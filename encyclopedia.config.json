@@ -553,7 +553,7 @@
     {
       "id": "vol-09",
       "number": 9,
-      "status": "planned",
+      "status": "ready",
       "data_root": "data/volumes/vol-09",
       "assets_root": "assets/volumes/vol-09",
       "pdf_prefix": "bep_phap_vol09",
