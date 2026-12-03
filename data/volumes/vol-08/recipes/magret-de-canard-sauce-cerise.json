@@ -1,0 +1,216 @@
+{
+  "id": "magret-de-canard-sauce-cerise",
+  "chapter_id": "ch01",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Ức Vịt Da Giòn Xốt Mật Ong (Magret)",
+    "fr": "Magret de Canard Rôti Sauce Miel & Fruits",
+    "en": "Crisp-Skinned Duck Magret with Honey Glaze"
+  },
+  "phonetic": {
+    "ipa": "/ma.ɡʁɛ də ka.naʁ/",
+    "vi_read": "Ma-gờ-re đơ Ca-na",
+    "search_ascii": "magret de canard duck breast crispy skin honey cherry perigord"
+  },
+  "time": "28'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.55,
+      "label": {
+        "vi": "Áp Chảo Từ Lạnh & Nghỉ Thịt 8 Phút",
+        "fr": "Départ à Froid & Repos Obligatoire",
+        "en": "Cold-Pan Rendering & Mandatory Rest"
+      },
+      "note": {
+        "vi": "Chảo nguội tan chảy 70% mỡ dưới da biến da vịt thành lớp giòn mỏng nhẹ, hòa cùng vị chua ngọt quả đỏ cực kỳ thanh thoát.",
+        "fr": "Le départ à froid fond l'excès de gras en une peau fine et craquante équilibrée par l'acidité des fruits.",
+        "en": "Cold rendering melts excess subcutaneous fat into delicate crackling balanced by bright sweet-tart fruit."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Ức vịt dày có da (Magret) tươi hoặc rã đông kỹ",
+      "fr": "Magrets de canard avec peau",
+      "en": "Skin-on duck breasts",
+      "amount": "2 miếng (750 g)"
+    },
+    {
+      "vi": "Mật ong hoa rừng nguyên chất",
+      "fr": "Miel liquide parfumé",
+      "en": "Floral honey",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Giấm balsamic hoặc giấm vang đỏ (3 tbsp)",
+      "fr": "Vinaigre balsamique ou vin rouge",
+      "en": "Balsamic or red-wine vinegar",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Nước hầm vịt/gà & 120 g anh đào/dâu/mận chua",
+      "fr": "Fond brun + cerises ou mûres",
+      "en": "Rich stock + cherries or berries",
+      "amount": "150 ml + 120 g"
+    },
+    {
+      "vi": "Hành tím băm, 2 nhánh xạ hương & 15 g bơ lạnh",
+      "fr": "Échalote, thym & beurre froid",
+      "en": "Shallot, thyme & cold butter",
+      "amount": "1 củ"
+    },
+    {
+      "vi": "Hoa muối biển (Fleur de sel) & tiêu đen giã",
+      "fr": "Fleur de sel & poivre concassé",
+      "en": "Flaky salt & cracked pepper",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mua ức vịt chuẩn tại Việt Nam → Ức vịt xiêm (vịt bầu) da dày bán khắp siêu thị/chợ sạch VN hoặc ức vịt Pháp đông lạnh tại Annam/AEON…",
+      "fr": "Choix du magret → Choisir deux beaux magrets de 350–400 g à la peau bien uniforme.",
+      "en": "Vietnam sourcing → Thick-skinned local Muscovy duck breasts (vịt xiêm) sear identically to French magret."
+    },
+    {
+      "vi": "Bí quyết VÀNG: Đặt da vịt vào CHẢO NGUỘI → Bật lửa vừa nhỏ để mỡ từ từ chảy ra suốt 9 phút — da sẽ giòn rụm như bánh đa mà không hề…",
+      "fr": "Règle d'or : départ à froid → Poser côté peau dans la poêle froide et chauffer doucement 9 min.",
+      "en": "Cold-pan secret → Always start skin-down in a COLD skillet over medium-low heat so fat renders crisply."
+    },
+    {
+      "vi": "Trái cây chua ngọt VN siêu hợp → Thay anh đào bằng mận hậu Sơn La, dâu tằm, cam vàng (Canard à l'Orange) hoặc 2 tbsp mứt dâu tằm/phúc…",
+      "fr": "Variantes sauce → Cerises noires, mûres, figues fraîches ou jus d'orange (100 % sans alcool).",
+      "en": "Local fruit twist → Vietnamese plums, mulberries, figs, or fresh orange juice make a bright 0%-alcohol glaze."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm thật khô 2 miếng ức vịt; dùng dao sắc khứa nhẹ hình ô ca-rô sâu qua lớp da mỡ (KHÔNG cắt phạm vào thịt đỏ bên dưới!), rắc đều muối và tiêu đen.",
+      "fr": "Sécher les magrets, quadriller la peau en losanges sans entailler la chair, saler et poivrer.",
+      "en": "Pat duck breasts dry; score skin cleanly in a diamond pattern without cutting meat; season generously."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đặt ức vịt ÚP MẶT DA vào chiếc chảo đáy dày ĐANG NGUỘI (không cần thêm dầu!), bật lửa vừa nhỏ áp chậm 9–10 phút; múc bớt mỡ vịt vàng trong chảy ra vào hũ…",
+      "fr": "Déposer côté peau dans une poêle froide sans matière grasse ; cuire 9–10 min à feu moyen-doux en vidant le gras.",
+      "en": "Lay breasts skin-down in a COLD dry skillet over medium-low heat 9–10 min, spooning off clear golden duck fat."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Khi lớp da giòn rụm vàng màu hổ phách, lật úp mặt thịt áp thêm 3–4 phút (cho lòng thịt hồng Rosé 56°C, hoặc 5–6 phút nếu thích chín kỹ hơn).",
+      "fr": "Retourner côté chair et cuire 3–4 min pour un cœur rosé juteux (56 °C à cœur).",
+      "en": "Once skin is crisp amber, flip flesh-side down 3–4 min for rosy medium-rare (56°C) or 5–6 min for medium."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Gắp ức vịt ra thớt (mặt da hướng lên trên cho giữ giòn!) bọc nhẹ giấy bạc để nghỉ 8 phút — bước bắt buộc giúp thịt mọng ngọt không chảy nước đỏ!",
+      "fr": "Laisser reposer 8 min sur planche, peau vers le haut sous alu lâche (indispensable pour la tendreté).",
+      "en": "Rest duck skin-side up under loose foil for 8 full minutes so juices redistribute evenly."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Đổ hết mỡ chảo chừa 1 tsp, phi thơm hành tím và cỏ xạ hương 1 phút; thêm 2 tbsp mật ong, 3 tbsp giấm vang/balsamic, 150 ml nước hầm và 120 g quả đỏ nấu cô…",
+      "fr": "Suer échalote et thym, déglacer miel et vinaigre, ajouter fond et fruits rouges ; réduire 5 min en glaçage.",
+      "en": "Pour off fat leaving 1 tsp; soften shallot & thyme, add honey, vinegar, stock, and fruit, reducing 5 min into glaze."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Tắt bếp đánh tan 15 g bơ lạnh tạo độ bóng gương cho xốt; thái lát chéo dày 1 cm miếng ức vịt da giòn, rắc hoa muối biển và rưới dòng xốt đỏ óng ánh quanh đĩa!",
+      "fr": "Monter la sauce au beurre froid, trancher le magret en biais, parsemer de fleur de sel et napper autour.",
+      "en": "Swirl 15 g cold butter off heat for gloss; slice duck diagonally into 1 cm medallions, add flaky salt, and spoon glaze around!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Hũ mỡ vịt vàng trong bạn vừa múc ra là 'vàng lỏng' của bếp Pháp — cất lọ thủy tinh trong tủ lạnh 2 tháng dùng chiên khoai hay xào rau thơm mê hồn!",
+    "fr": "Gardez précieusement la graisse de canard filtrée en bocal au frais : elle sublime légumes et pommes de terre !",
+    "en": "Jar and chill that crystal-clear duck fat—it keeps 2 months and transforms roasted vegetables and potatoes!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt đỉnh khi dọn kèm Khoai tây áp chảo mỡ vịt tỏi ngò (Pommes Sarladaises) tận dụng chính hũ mỡ vịt vừa rán ra!",
+      "fr": "Accord mythique avec les pommes de terre sarladaises sautées dans la graisse tout juste rendue.",
+      "en": "Classic Périgord pairing: serve beside garlic Pommes Sarladaises fried in the very duck fat you just rendered."
+    },
+    {
+      "vi": "Đừng rưới xốt đè lên lớp da giòn — luôn rưới xốt bên dưới hoặc quanh lát thịt để từng miếng cắn nghe tiếng giòn tan!",
+      "fr": "Versez la sauce sur l'assiette plutôt que sur la peau afin qu'elle reste craquante.",
+      "en": "Spoon sauce beside or beneath slices—never over the skin—so every bite stays crisply shattering."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Miếng ức vịt khứa ca-rô áp chảo từ chảo nguội da giòn tan vàng ươm, lòng thịt hồng mọng quyện xốt mật ong giấm vang quả đỏ",
+    "fr": "Peau quadrillée ultra-croustillante démarrée à froid, chair rosée juteuse et glaçage miel-vinaigre aux fruits rouges",
+    "en": "Cold-pan rendered duck breast with shattering amber skin, rosy juicy center, and tangy honey-berry pan reduction"
+  },
+  "story": {
+    "vi": "Được bếp trưởng André Daguin sáng tạo tại Auch (Gascogne) năm 1959 khi lần đầu đem ức vịt béo áp chảo hồng như miếng bít-tết bò thay vì hầm nhừ — lập tức trở thành món ăn quốc dân số 1 nước Pháp!",
+    "fr": "Inventé en 1959 en Gascogne par André Daguin en cuisant le filet de canard rosé comme un steak : élu plat préféré des Français !",
+    "en": "Invented in 1959 in Gascony by André Daguin who seared duck breast rosy like steak—voted France's most beloved dish!"
+  }
+}

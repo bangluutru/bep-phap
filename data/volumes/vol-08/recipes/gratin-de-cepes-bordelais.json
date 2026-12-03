@@ -1,0 +1,216 @@
+{
+  "id": "gratin-de-cepes-bordelais",
+  "chapter_id": "ch02",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Nấm Rừng Xào Tỏi Hành (Cèpes Bordelaise)",
+    "fr": "Cèpes & Champignons à la Bordelaise",
+    "en": "Bordeaux Garlicky Pan-Seared Mushrooms"
+  },
+  "phonetic": {
+    "ipa": "/sɛp a la bɔʁ.də.lɛz/",
+    "vi_read": "Xép a la Boóc-đơ-le-dơ",
+    "search_ascii": "cepes a la bordelaise mushrooms garlic shallots breadcrumbs parsley bordeaux"
+  },
+  "time": "26'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.2,
+      "label": {
+        "vi": "Vụn Bánh Mì Hút Tinh Chất Nấm Tỏi",
+        "fr": "Chapelure Dorée & Persillade Bordelaise",
+        "en": "Toasted Crumbs Lock In Mushroom Juice"
+      },
+      "note": {
+        "vi": "Chiêu thông minh của bếp Bordeaux: vài thìa vụn bánh mì rang giữ trọn nước ngọt nấm + bơ tỏi bám đều quanh từng miếng nấm.",
+        "fr": "La chapelure capture les sucs forestiers et le beurre aillé tout en offrant un délicieux contraste croquant.",
+        "en": "Coarse breadcrumbs trap savory mushroom juices and garlic butter while adding irresistible crunch."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Nấm đùi gà, nấm thông Cèpes hoặc nấm mỡ nâu",
+      "fr": "Cèpes (ou pleurotes & champignons bruns)",
+      "en": "Porcini, king oyster & cremini",
+      "amount": "650 g"
+    },
+    {
+      "vi": "Hành tím Échalote băm thật nhỏ",
+      "fr": "Échalotes finement hachées",
+      "en": "Finely minced shallots",
+      "amount": "3 củ"
+    },
+    {
+      "vi": "Tỏi tươi băm nhỏ",
+      "fr": "Gousses d'ail hachées",
+      "en": "Minced fresh garlic",
+      "amount": "3 tép"
+    },
+    {
+      "vi": "Vụn bánh mì đồng quê khô (Chapelure) giòn",
+      "fr": "Chapelure de pain maison",
+      "en": "Coarse dry breadcrumbs",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Ngò tây lá dẹp tươi băm nhỏ",
+      "fr": "Persil plat frais ciselé",
+      "en": "Chopped flat parsley",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Dầu olive + 25 g bơ (hoặc 100% dầu olive chay)",
+      "fr": "Huile d'olive & beurre doux",
+      "en": "Olive oil & unsalted butter",
+      "amount": "2 tbsp + 25 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phối 3 loại nấm chợ Việt siêu đỉnh → 350 g nấm đùi gà thái miếng dày (thịt chắc y hệt chân nấm Cèpes!) + 200 g nấm mỡ nâu + 100 g nấm…",
+      "fr": "Trio de champignons → Cèpes en saison, sinon pleurotes royaux, shiitakés frais et champignons bruns.",
+      "en": "Vietnam mushroom trio → Mix 350 g thick-cut king oyster, 200 g cremini, and 100 g fresh shiitake!"
+    },
+    {
+      "vi": "Phiên bản 100% Thuần Chay (Vegan) → Bỏ 25 g bơ, dùng toàn bộ dầu olive nguyên chất (hoặc thêm 1 tsp dầu hạt óc chó) vẫn thơm ngon hoàn…",
+      "fr": "100 % végétal → Remplacer le beurre par de l'huile d'olive fruitée : pur régal végétarien.",
+      "en": "100% Vegan option → Use all extra-virgin olive oil instead of butter for pure plant-based umami."
+    },
+    {
+      "vi": "Mẹo xào nấm KHÔNG RA NƯỚC → Đừng bao giờ rửa ngâm nấm lâu, dùng chảo thật nóng rộng (chia 2 mẻ nếu đầy) và CHỈ rắc muối sau khi nấm đã…",
+      "fr": "Zéro eau rendue → Poêle très chaude en deux fournées et saler uniquement une fois bien dorés.",
+      "en": "Zero-steam sear → Sear dry mushrooms in 2 uncrowded batches in a hot pan and salt ONLY after browning!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Lau sạch nấm bằng khăn ẩm (không ngâm nước), cắt nấm đùi gà/nấm thông thành miếng dày vừa ăn ~1.5 cm (tách riêng chân nấm và mũ nấm nếu cắt to).",
+      "fr": "Essuyer les champignons au linge humide et couper en beaux morceaux épais de 1,5 cm.",
+      "en": "Wipe mushrooms dry with a damp cloth and cut into hearty 1.5 cm thick chunks."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Làm nóng chảo rộng với 2 tbsp dầu olive lửa lớn; thả một nửa nấm vào dàn phẳng áp chảo 4–5 phút (ít đảo!) cho xém vàng thơm rồi trút ra đĩa; lặp lại với mẻ 2.",
+      "fr": "Saisir les champignons en deux fournées 4–5 min à feu vif dans l'huile jusqu'à belle dorure.",
+      "en": "Sear mushrooms in 2 uncrowded batches 4–5 min over high heat in olive oil until deeply browned; set aside."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đổ hết nấm trở lại chảo lửa vừa, thả 25 g bơ (hoặc 1 tbsp dầu olive), 3 củ hành tím băm và 3 tép tỏi băm đảo đều 2 phút dậy hương thơm nức.",
+      "fr": "Réunir tous les champignons, ajouter 25 g de beurre, échalotes et ail hachés ; sauter 2 min.",
+      "en": "Return all mushrooms to pan over medium heat with butter, minced shallots, and garlic; sauté 2 fragrant minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Rắc 3 tbsp vụn bánh mì khô (Chapelure) vào đảo nhanh 2 phút — vụn bánh mì hút trọn bơ tỏi thơm và tạo độ giòn lách tách chuẩn kiểu Bordeaux!",
+      "fr": "Saupoudrer de 3 c. à s. de chapelure et faire dorer 2 min pour enrober les champignons de croquant.",
+      "en": "Scatter in 3 tbsp coarse breadcrumbs and toss 2 min so crumbs absorb garlicky butter and toast crisp."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp nêm hoa muối biển, tiêu đen mới xay và xóc 4 tbsp ngò tây lá dẹp băm nhỏ phủ đều xanh mướt.",
+      "fr": "Hors du feu, saler à la fleur de sel, poivrer généreusement et mêler le persil plat ciselé.",
+      "en": "Off heat, season with flaky sea salt, generous black pepper, and toss through 4 tbsp fresh flat parsley."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Trút ra đĩa gốm ấm, vắt nhẹ vài giọt chanh vàng (tùy chọn) và dọn ngay lập tức bên cạnh thịt nướng hoặc bánh mì nướng giòn!",
+      "fr": "Servir brûlant en entrée sur pain grillé ou en garniture d'une volaille ou entrecôte.",
+      "en": "Pile into a warm ceramic dish and serve steaming on toasted sourdough or alongside roast meats!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Tự xay vụn bánh mì Baguette cũ còn hơi thô (đừng mịn như bột chiên xù) — khi đảo bơ tỏi sẽ giòn rụm thơm hơn hẳn!",
+    "fr": "Mixez grossièrement du vieux pain de campagne pour une chapelure bien plus croquante que l'industrielle.",
+    "en": "Pulse day-old baguette coarsely instead of fine store crumbs—the rustic crunch transforms the dish!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xúc lên lát bánh mì Pain de Campagne nướng giòn (Tartine aux Champignons) kèm trứng chần lòng đào thành bữa…",
+      "fr": "Parfaits sur une grande tartine de pain grillé avec un œuf mollet coulant.",
+      "en": "Heap onto crusty grilled sourdough beneath a soft-boiled egg for an extraordinary tartine!"
+    },
+    {
+      "vi": "Món ăn kèm đẳng cấp nhất cho Bò áp chảo Bordelaise, Ức vịt Magret hoặc cơm trắng nóng.",
+      "fr": "Garniture royale des viandes grillées et volailles rôties du Sud-Ouest.",
+      "en": "The ultimate savory side for Bordeaux steaks, duck breast, or roast poultry."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nấm đùi gà và nấm rừng áp chảo lửa lớn vàng xém cạnh, xóc hành tím băm, tỏi thơm, vụn bánh mì giòn và ngò tây xanh mướt",
+    "fr": "Champignons dorés à feu vif, sautés à l'échalote, ail, persil plat et chapelure dorée croquante",
+    "en": "Briskly seared golden mushrooms tossed with sweet shallots, garlic, flat parsley, and crisp toasted breadcrumbs"
+  },
+  "story": {
+    "vi": "Mỗi mùa thu sau cơn mưa rừng thông Landes và Gironde (Nouvelle-Aquitaine), chảo nấm Cèpes à la Bordelaise là món ngon khiến cả vùng Tây Nam nức lòng — 100% thuần chay nếu dùng dầu olive!",
+    "fr": "Rituel d'automne des forêts de Gironde et des Landes : un festival d'umami forestier en quinze minutes chrono.",
+    "en": "An autumn ritual across Bordeaux pine forests—pure, smoky woodland umami ready in 15 sizzling minutes."
+  }
+}

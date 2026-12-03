@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 2 · Bordeaux & Vườn Nho Sông Garonne",
+    "fr": "Chap. 2 · Bordeaux & Vignobles de Garonne",
+    "en": "Ch.2 · Bordeaux & Garonne Wine Estates"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Bordeaux & Vườn Nho Sông Garonne",
+    "fr": "CH.2 · Bordeaux & Vignobles de Garonne",
+    "en": "CH.2 · Bordeaux & Garonne Wine Estates"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Bordeaux & Vườn…",
+    "fr": "Ch.2 · Bordeaux &…",
+    "en": "Ch.2 · Bordeaux &…"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "mentor_id": "tante_margaux_bordeaux",
+  "recipes": [
+    "entrecote-a-la-bordelaise",
+    "gratin-de-cepes-bordelais",
+    "tourin-blanchi-a-l-ail",
+    "macarons-de-saint-emilion"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bordeaux_perigord.png",
+    "mentor_id": "tante_margaux_bordeaux",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · TÂY NAM · BORDEAUX & BASQUE",
+      "fr": "CHAPITRE 2 · SUD-OUEST · BORDEAUX & BASQUE",
+      "en": "CHAPTER 2 · SOUTHWEST · BORDEAUX & BASQUE"
+    },
+    "title": {
+      "vi": "Bordeaux & Vườn Nho Sông Garonne",
+      "fr": "Bordeaux & Vignobles de Garonne",
+      "en": "Bordeaux & Garonne Wine Estates"
+    },
+    "lead": {
+      "vi": "Bò Entrecôte xốt vang Bordeaux, nấm xào tỏi hành tím kiểu Bordeaux, súp tỏi Tourin và bánh hạnh nhân Saint-Émilion",
+      "fr": "Entrecôte bordelaise, cèpes à la bordelaise, tourin blanchi à l'ail et macarons de Saint-Émilion",
+      "en": "Entrecôte Bordelaise, garlicky Bordelaise mushrooms, midnight garlic Tourin soup, and Saint-Émilion macaroons"
+    },
+    "landmark_name": {
+      "vi": "Tây Nam · Bordeaux & Basque",
+      "fr": "Sud-Ouest · Bordeaux & Basque",
+      "en": "Southwest · Bordeaux & Basque"
+    },
+    "landmark_place": {
+      "vi": "Tây Nam · Bordeaux & Basque",
+      "fr": "Sud-Ouest · Bordeaux & Basque",
+      "en": "Southwest · Bordeaux & Basque"
+    },
+    "story": {
+      "vi": "Mọi món ăn Bordeaux xoay quanh hành tím Échalote băm mịn, tỏi, ngò tây lá dẹp và những dòng vang đỏ sậm màu.",
+      "fr": "Échalotes ciselées, persil plat et vins charpentés signent la table bordelaise.",
+      "en": "Finely minced shallots, flat-leaf parsley, and deep red wine define Bordeaux's unmistakable signature."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Thăn ngoại bò (Ribeye / Entrecôte) dày 2.5 cm",
+        "Nấm đùi gà, nấm thông Cèpes hoặc nấm mỡ nâu",
+        "Tỏi tươi bóc vỏ thái lát mỏng (1.5–2 củ lớn)"
+      ],
+      "fr": [
+        "Entrecôtes de bœuf (2,5 cm)",
+        "Cèpes (ou pleurotes & champignons bruns)",
+        "15 gousses d'ail en fines lamelles"
+      ],
+      "en": [
+        "Thick ribeye steaks (2.5 cm)",
+        "Porcini, king oyster & cremini",
+        "15 cloves garlic, thinly sliced"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Mọi món ăn Bordeaux xoay quanh hành tím Échalote băm mịn, tỏi, ngò tây lá dẹp và những dòng vang đỏ sậm màu.</span>",
+      "fr": "<b>Note chap. 2 :</b><span>Échalotes ciselées, persil plat et vins charpentés signent la table bordelaise.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>Finely minced shallots, flat-leaf parsley, and deep red wine define Bordeaux's unmistakable signature.</span>"
+    },
+    "card_descs": {
+      "entrecote-a-la-bordelaise": {
+        "vi": "Miếng thăn ngoại bò dày 2.5 cm áp chảo vỏ cháy Maillard thơm bơ, rưới dòng xốt vang đỏ Bordeaux sánh gương…",
+        "fr": "Entrecôte épaisse saisie saignante, nappée d'une sauce bordelaise brillante au vin rouge et échalotes fondantes",
+        "en": "Thick seared ribeye glazed in glossy Bordeaux red-wine and melted shallot reduction finished with cold butter"
+      },
+      "gratin-de-cepes-bordelais": {
+        "vi": "Nấm đùi gà và nấm rừng áp chảo lửa lớn vàng xém cạnh, xóc hành tím băm, tỏi thơm, vụn bánh mì giòn và ngò…",
+        "fr": "Champignons dorés à feu vif, sautés à l'échalote, ail, persil plat et chapelure dorée croquante",
+        "en": "Briskly seared golden mushrooms tossed with sweet shallots, garlic, flat parsley, and crisp toasted breadcrumbs"
+      },
+      "tourin-blanchi-a-l-ail": {
+        "vi": "Bát súp giải cảm ấm lòng kỳ diệu của Tây Nam Pháp: tỏi nấu mềm ngọt dịu không hăng, sợi lòng trắng mây và…",
+        "fr": "Soupe réconfortante à l'ail doux mijoté, filaments de blancs d'œufs soyeux et liaison au jaune vinaigré",
+        "en": "Restorative Southwest soup of sweet mellowed garlic, lacy poached egg whites, and tangy yolk-vinegar enriched broth"
+      },
+      "macarons-de-saint-emilion": {
+        "vi": "Tổ tiên 400 tuổi mộc mạc của Macaron Paris: vỏ nứt tự nhiên giòn nhẹ ngoài, ruột hạnh nhân dẻo mềm thơm lừng…",
+        "fr": "L'ancêtre rustique depuis 1620 : croûte craquelée fine, cœur moelleux d'amandes grillées, sans gluten ni ganache",
+        "en": "The 1620 monastery ancestor of Parisian macarons: crackled crisp exterior, chewy almond heart, naturally gluten-free"
+      }
+    }
+  }
+}

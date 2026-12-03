@@ -1,0 +1,216 @@
+{
+  "id": "soupe-corse-haricots-herbes",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "corse"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Súp Đậu Trắng Thảo Mộc Đảo (Soupe Corse)",
+    "fr": "Soupe Paysanne Corse aux Haricots & Herbes",
+    "en": "Corsican Country Bean, Herb & Vegetable Soup"
+  },
+  "phonetic": {
+    "ipa": "/sup kɔʁs/",
+    "vi_read": "Xúp Coóc-xơ",
+    "search_ascii": "soupe corse haricots blancs pancetta herbs corsica country soup"
+  },
+  "time": "80'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Sánh Tự Nhiên Từ Khoai & Đậu",
+        "fr": "Liaison Naturelle Sans Crème",
+        "en": "Natural Bean & Potato Velvet"
+      },
+      "note": {
+        "vi": "Không cần kem béo hay bột mì — tinh bột từ đậu trắng và khoai tây nghiền nhẹ làm nước súp sánh mượt, lành mạnh và ấm bụng.",
+        "fr": "Fécule des haricots et pommes de terre écrasées donnent une soupe veloutée, saine et généreuse.",
+        "en": "Gentle mashing of white beans and potatoes creates wholesome, silky body with zero heavy cream."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đậu trắng ngâm qua đêm (hoặc 2 lon đậu chín)",
+      "fr": "Haricots blancs secs (ou en boîte)",
+      "en": "Soaked white beans (or 2 cans)",
+      "amount": "200 g khô"
+    },
+    {
+      "vi": "Thịt ba chỉ muối/xông khói cắt khối (bỏ nếu chay)",
+      "fr": "Pancetta / lard fumé (ou os jambon)",
+      "en": "Smoked bacon/pancetta (optional)",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Khoai tây, cà rốt, bí đỏ/cải xanh & hành boa-rô",
+      "fr": "Pommes de terre, carottes, chou & poireau",
+      "en": "Potatoes, carrots, cabbage & leek",
+      "amount": "700 g tổng"
+    },
+    {
+      "vi": "Cà chua chín cắt lựu (hoặc 1 tbsp cà cô đặc)",
+      "fr": "Tomates concassées",
+      "en": "Diced ripe tomatoes",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Hành tây, 3 tép tỏi, hương thảo, xạ hương & ngò…",
+      "fr": "Oignon, ail, romarin, thym & persil",
+      "en": "Onion, garlic, rosemary & thyme",
+      "amount": "1 bó"
+    },
+    {
+      "vi": "Mì sợi nhỏ (60 g, tùy chọn) & dầu olive EVOO",
+      "fr": "Pâtes fines (60 g) & huile d'olive",
+      "en": "Small pasta & olive oil",
+      "amount": "2 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Nấu nhanh 35 phút bằng đậu trắng đóng hộp → Dùng 2 lon đậu trắng Cannellini (xả sạch nước) giúp rút gọn thời gian hầm còn đúng 35 phút…",
+      "fr": "Version rapide 35 min → Utiliser 2 boîtes de haricots blancs rincés et mijoter 35 min avec les légumes.",
+      "en": "35-min shortcut → Use 2 cans rinsed Cannellini white beans to bring the hearty pot together in 35 minutes!"
+    },
+    {
+      "vi": "Bản Chay Thuần Thực Vật (Vegan) → Bỏ thịt xông khói, tăng dầu olive lên 3 tbsp và thêm 2 miếng nấm hương khô + 1 mảnh vỏ phô mai (hoặc…",
+      "fr": "Version végétarienne → Supprimer le lard et parfumer d'huile d'olive, romarin et champignons séchés.",
+      "en": "Plant-based option → Omit cured pork and enrich with extra fruity olive oil, rosemary, and dried mushrooms."
+    },
+    {
+      "vi": "Đậm vị hơn với vỏ phô mai Parmesan/Comté → Thả 1 mẩu vỏ cứng phô mai vào ninh chung nồi súp rau — bí kíp vàng của vùng Địa Trung Hải…",
+      "fr": "Astuce Méditerranée → Glisser une croûte de tomme ou parmesan dans le bouillon pendant le mijotage.",
+      "en": "Mediterranean gold → Drop a hard cheese rind into the simmering pot for deep, savory umami richness!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "13'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt khúc vừa ăn (2 cm) khoai tây, cà rốt, bí đỏ/bí ngòi, bắp cải xanh và boa-rô; băm hành tây, tỏi và cắt nhỏ thịt ba chỉ muối/xông khói.",
+      "fr": "Couper tous les légumes en morceaux de 2 cm ; hacher oignon et ail, tailler la pancetta en dés.",
+      "en": "Cut potatoes, carrots, squash, cabbage, and leek into hearty 2 cm chunks; chop onion, garlic, and bacon."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_2.png",
+      "vi": "Phi thơm thịt xông khói (nếu dùng), hành tây, boa-rô và 3 tép tỏi với 2 tbsp dầu olive trong nồi lớn lửa vừa 5 phút.",
+      "fr": "Faire revenir lard, oignon, poireau et ail 5 min dans 2 c. à s. d'huile d'olive en grande marmite.",
+      "en": "Sauté bacon (if using), onion, leek, and garlic 5 min in 2 tbsp olive oil inside a heavy soup pot."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "13'",
+      "image": "steps/step_3.png",
+      "vi": "Thêm cà chua băm, cà rốt, bó thảo mộc (hương thảo, xạ hương, lá nguyệt quế) và đậu trắng đã ngâm (nếu dùng đậu hộp thì đợi bước 5!) cùng 1.8 L nước lọc đun…",
+      "fr": "Ajouter tomates, carottes, herbes du maquis, haricots trempés et 1,8 L d'eau ; frémir 25 min.",
+      "en": "Add tomatoes, carrots, rosemary-thyme bundle, soaked dry beans (save canned for step 5!), and 1.8 L water; simmer 25 min."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_4.png",
+      "vi": "Thả khoai tây, bí đỏ và bắp cải xanh cắt miếng vào nồi, đậy hé nắp ninh lửa nhỏ thêm 25 phút tới toàn bộ rau củ chín mềm ngọt.",
+      "fr": "Ajouter pommes de terre, courge et chou ; mijoter à demi-couvert 25 min jusqu'à tendreté.",
+      "en": "Add potatoes, squash, and shredded cabbage; simmer partially covered another 25 minutes until tender."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "13'",
+      "image": "steps/step_5.png",
+      "vi": "Cho đậu hộp (nếu dùng cách nhanh) và 60 g mì sợi nhỏ vào nấu thêm 8 phút; nghiền nhẹ vài miếng khoai vào thành nồi cho nước súp sánh đậm, nêm muối tiêu và…",
+      "fr": "Ajouter les pâtes fines (et haricots en boîte) 8 min ; écraser quelques pommes de terre pour lier.",
+      "en": "Stir in canned beans (if using) and 60 g small pasta 8 min; mash a few potatoes to thicken and season."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "13'",
+      "image": "steps/step_6.png",
+      "vi": "Múc ra tô nóng, rưới 1 vòng dầu olive nguyên chất tươi, rắc ngò tây băm và chút phô mai bào (tùy chọn); ăn cùng bánh mì đồng quê nướng giòn!",
+      "fr": "Servir brûlante arrosée d'un filet d'huile d'olive crue, persil frais et fromage râpé.",
+      "en": "Ladle steaming into bowls, finish with raw extra-virgin olive oil, fresh parsley, and crusty bread!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Chỉ dùng 1 nhánh hương thảo (Romarin) nhỏ vừa đủ — hương thảo đậm tinh dầu lắm, cho nhiều quá sẽ át vị ngọt dịu của rau củ!",
+    "fr": "Dosez le romarin avec délicatesse (un seul petit brin) pour parfumer sans dominer les légumes.",
+    "en": "Use just one small sprig of rosemary—it is potent and should perfume rather than overpower sweet roots."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cực kỳ ngon khi hâm lại vào tối hôm sau — rau củ, đậu và hương thảo quyện sánh mịn như kem tự nhiên!",
+      "fr": "Encore meilleure le lendemain, épaisse et parfumée aux herbes des montagnes corses.",
+      "en": "Even better the next evening once beans, roots, and wild island herbs meld completely!"
+    },
+    {
+      "vi": "Đặt 1 lát bánh mì nướng giòn chà tỏi dưới đáy tô trước khi chan súp nóng lên trên chuẩn nếp nhà đảo Corse.",
+      "fr": "Poser une tranche de pain de campagne grillé au fond de l'assiette avant de verser la soupe.",
+      "en": "Line each bowl with a thick slice of garlic-rubbed toast before ladling the hot soup over."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nồi súp làng núi đảo Corse ấm áp: đậu trắng bùi mềm, khoai tây, cà rốt, bắp cải, bí đỏ, chút thịt muối xông khói và hương thảo Maquis",
+    "fr": "Grande marmite des villages corses : haricots blancs, légumes de saison, herbes du maquis et une touche de jambon cru",
+    "en": "Hearty Corsican mountain-village pot of white beans, seasonal vegetables, smoky cured pork, and wild Mediterranean herbs"
+  },
+  "story": {
+    "vi": "Mỗi ngôi làng trên núi đảo Corse đều có công thức Soupe Corse theo mùa rau vườn, ninh chậm trên lửa nhỏ đến khi đậu trắng và khoai tây tự sánh hòa vào nước dùng thơm nức hương thảo và tỏi!",
+    "fr": "Chaque village de montagne corse a sa soupe paysanne, mijotée doucement avec tous les légumes du jardin et le parfum du maquis.",
+    "en": "Every Corsican mountain village simmers its own seasonal pot where white beans and roots thicken the herb broth naturally."
+  }
+}

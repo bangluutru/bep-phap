@@ -1,0 +1,222 @@
+{
+  "id": "petits-farcis-nicois-legumes",
+  "chapter_id": "ch02",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Rau Củ Nhồi Thịt Thảo Mộc (Petits Farcis)",
+    "fr": "Petits Farcis Niçois aux Herbes & Huile",
+    "en": "Nice Herb-Stuffed Summer Vegetables"
+  },
+  "phonetic": {
+    "ipa": "/pə.ti faʁ.si ni.swa/",
+    "vi_read": "Pơ-ti Phác-xi Ni-xoa",
+    "search_ascii": "petits farcis nicois stuffed tomatoes zucchini eggplant nice provence"
+  },
+  "time": "72'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Nhân Mềm Mọng Từ Ruột Rau Xào",
+        "fr": "Anti-Gaspi & Moelleux aux Herbes",
+        "en": "Zero-Waste Tender Stuffing"
+      },
+      "note": {
+        "vi": "Kết hợp ruột rau củ xào khô với bánh mì ngâm sữa giúp nhân thịt nướng lò 45 phút vẫn ẩm mềm tan, thơm dậy húng quế.",
+        "fr": "Chair des légumes revenus + mie au lait garantissent une farce juteuse qui ne sèche jamais au four.",
+        "en": "Sautéed vegetable flesh plus milk-soaked bread keep roasted meat fillings lush and juicy after 45 minutes."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Rau củ nhồi nhỏ: 4 cà chua, 3 bí ngòi, 2 ớt chuông",
+      "fr": "Tomates, courgettes & poivrons moyens",
+      "en": "Tomatoes, zucchini & bell peppers",
+      "amount": "1.2 kg tổng"
+    },
+    {
+      "vi": "Thịt nạc vai heo (hoặc thịt bê/gà) xay vừa",
+      "fr": "Chair à saucisse / porc & veau hachés",
+      "en": "Ground pork/veal (or chicken)",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Ruột bánh mì cũ ngâm 60 ml sữa tươi vắt ráo",
+      "fr": "Mie de pain trempée dans le lait",
+      "en": "Bread soaked in 60 ml milk",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Trứng gà tươi + 45 g phô mai Parmesan/Comté bào",
+      "fr": "1 œuf + parmesan/Comté râpé",
+      "en": "1 egg + grated Parmesan/Comté",
+      "amount": "1 quả + 45 g"
+    },
+    {
+      "vi": "Hành tây băm, 3 tép tỏi, húng quế & ngò tây",
+      "fr": "Oignon, ail, basilic & persil hachés",
+      "en": "Onion, garlic, basil & parsley",
+      "amount": "4 tbsp rau thơm"
+    },
+    {
+      "vi": "Vụn bánh mì rắc mặt & dầu olive nguyên chất",
+      "fr": "Chapelure fine & huile d'olive EVOO",
+      "en": "Breadcrumbs & olive oil",
+      "amount": "4 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản Chay siêu ngon (Farcis Végétariens) → Thay 400 g thịt xay bằng 250 g nấm mỡ băm xào khô + 150 g cơm chín/hạt Quinoa + 80 g phô mai…",
+      "fr": "Version végétarienne → Remplacer la viande par champignons hachés sautés, riz cuit et parmesan ou chèvre.",
+      "en": "Vegetarian stuffing → Swap ground meat for sautéed minced mushrooms, cooked rice, and generous Parmesan."
+    },
+    {
+      "vi": "Chống khô thịt tuyệt đối → Luôn băm nhỏ phần ruột bí ngòi & cà chua khoét ra đem xào ráo với hành tỏi rồi trộn vào nhân cùng ruột bánh…",
+      "fr": "Farce ultra-moelleuse → Toujours sauter la chair des courgettes évidées et l'incorporer avec la mie au lait.",
+      "en": "Juicy stuffing secret → Sauté the scooped zucchini flesh with garlic and fold it with milk-soaked bread into the meat!"
+    },
+    {
+      "vi": "Thêm 1/2 chén cơm sống dưới đáy khay → Rải 80 g gạo tẻ sống quanh đáy khay nướng cùng nước cà chua để gạo tự chín thấm nước rau thịt…",
+      "fr": "Astuce provençale → Semer un peu de riz cru au fond du plat pour qu'il cuise dans le jus des tomates.",
+      "en": "Provence rice trick → Scatter raw rice around the baking dish bottom to soak up roasting juices into savory pilaf!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt mũ nắp 4 quả cà chua (giữ lại nắp!) và cắt đôi dọc 3 quả bí ngòi + 2 quả ớt chuông; dùng thìa khoét rỗng ruột (giữ lại phần ruột bí ngòi và cà chua băm…",
+      "fr": "Chapeauter les tomates, couper courgettes et poivrons en deux et évider ; hacher la chair récupérée.",
+      "en": "Slice tops off tomatoes (save caps!), halve zucchini & peppers, and scoop interiors; chop scooped flesh finely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Rắc nhẹ chút muối vào lòng vỏ cà chua úp ngược 10 phút cho ráo bớt nước. Xào khô phần ruột bí ngòi, hành tây và 3 tép tỏi băm với 2 tbsp dầu olive 6 phút…",
+      "fr": "Faire suer la chair des légumes avec oignon et ail 6 min à l'huile d'olive jusqu'à évaporation ; tiédir.",
+      "en": "Sauté chopped scooped zucchini, onion, and garlic 6 min in olive oil until moisture cooks off; cool slightly."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn đều 400 g thịt xay, phần rau củ xào ấm, 60 g ruột bánh mì ngâm sữa vắt nhẹ, 1 quả trứng, 45 g phô mai bào, 4 tbsp húng quế & ngò tây băm, xạ hương…",
+      "fr": "Mélanger viande hachée, légumes revenus, mie essorée, œuf, fromage râpé, basilic, persil, sel et poivre.",
+      "en": "Mix ground meat, cooled sautéed vegetable pulp, milk-soaked bread, egg, cheese, basil, parsley, salt, and pepper."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Làm nóng lò 190°C. Nhồi nhân đầy vun (không nén quá cứng) vào từng chiếc vỏ cà chua, bí ngòi và ớt chuông; xếp khít vào khay gốm đã phết 1 tbsp dầu olive.",
+      "fr": "Garnir généreusement les légumes sans trop tasser et ranger serrés dans un plat huilé.",
+      "en": "Preheat oven to 190°C; mound stuffing loosely into hollowed shells and pack snugly in an oiled baking dish."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Rắc mỏng vụn bánh mì khô lên mặt nhân, đậy nắp cà chua nghiêng xinh xắn lên trên, rưới 2 tbsp dầu olive phủ đều khắp mặt rau củ.",
+      "fr": "Saupoudrer d'un voile de chapelure, reposer les chapeaux de tomates et arroser d'huile d'olive.",
+      "en": "Dust tops with fine breadcrumbs, perch tomato caps lightly on top, and drizzle generously with olive oil."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 190°C trong 40–45 phút đến khi rau củ mềm ngọt, rìa xém nhẹ và mặt nhân vàng nâu giòn rụm; nghỉ 8 phút ăn nóng hay nguội đều tuyệt vời!",
+      "fr": "Cuire 40–45 min à 190 °C jusqu'à légumes tendres et dessus bien gratiné ; déguster chaud ou tiède.",
+      "en": "Roast 40–45 min at 190°C until shells soften sweetly and tops turn golden-crisp; enjoy warm or room temp!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Xếp các quả rau củ ĐỨNG KHÍT SÁT vào nhau trong khay nướng để chúng tự tựa lưng giữ thẳng đứng, không bị đổ tràn nước nhân!",
+    "fr": "Calez bien les légumes les uns contre les autres pour qu'ils restent bien droits durant la cuisson.",
+    "en": "Pack stuffed vegetables shoulder-to-shoulder so they prop one another upright while roasting!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng với cơm trắng Việt Nam (cực kỳ bắt cơm!) hoặc ăn nguội ấm kiểu Nice cùng bánh mì giòn chấm nước sốt cà chua…",
+      "fr": "Délicieux chauds avec du riz ou tièdes à la niçoise sur une grande table d'été.",
+      "en": "Delicious piping hot with steamed rice, or room temperature Niçoise-style with crusty bread."
+    },
+    {
+      "vi": "Món nướng một khay tuyệt đẹp cho bữa tiệc gia đình — sắc đỏ, xanh, vàng xen kẽ nhìn thôi đã thấy mùa hè!",
+      "fr": "Un grand plat coloré convivial qui régale autant les yeux que les papilles.",
+      "en": "A vibrant one-pan centerpiece bursting with red, green, and golden Riviera color."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Rau củ mùa hè khoét ruột (cà chua, bí ngòi tròn, hành tây, ớt chuông) nhồi thịt băm thảo mộc phô mai, nướng vàng thơm dầu olive — gợi nhớ khổ qua/cà chua nhồi Việt!",
+    "fr": "Tomates, courgettes, poivrons et oignons garnis d'une farce fine aux herbes, ail et parmesan, dorés à l'huile d'olive",
+    "en": "Hollowed tomatoes, zucchini, peppers, and onions stuffed with garlicky herb-cheese filling and roasted golden"
+  },
+  "story": {
+    "vi": "Món cơm gia đình mùa hè ấm áp nhất xứ Nice — truyền thống ra đời từ nghệ thuật không bỏ phí đồ ăn ('cuisine anti-gaspi'), băm nhỏ phần ruột rau khoét ra trộn ngay vào nhân thịt cho cực kỳ mềm mọng!",
+    "fr": "Cœur de la cuisine familiale niçoise : la chair des légumes évidés est hachée et fondue dans la farce pour un moelleux divin.",
+    "en": "Nice's beloved summer family dish—folding chopped hollowed vegetable flesh back into the stuffing keeps every bite tender."
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Rất gần gũi với món Cà chua nhồi thịt sốt cà & Đậu hũ/Khổ qua nhồi của mâm cơm Việt — nhưng bản Nice đem đút lò dầu olive, húng quế, tỏi và phô mai bào thơm nức!",
+    "fr": "Pont Vietnam–France : écho gourmand aux tomates farcies vietnamiennes (cà chua nhồi thịt), rôties ici à l'huile d'olive et basilic.",
+    "en": "Franco-Vietnamese bridge: A sunny Mediterranean cousin to Vietnamese cà chua nhồi thịt, oven-roasted with olive oil, basil & Parmesan!"
+  }
+}

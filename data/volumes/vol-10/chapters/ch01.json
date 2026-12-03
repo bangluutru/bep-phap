@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#9E5231",
+  "title": {
+    "vi": "Chương 1 · Quầy Charcuterie & Pâté Thủ Công Pháp",
+    "fr": "Chap. 1 · Charcuteries Maison, Pâtés & Terrines",
+    "en": "Ch.1 · Artisan Pâtés, Terrines & Charcuterie"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Quầy Charcuterie & Pâté Thủ Công Pháp",
+    "fr": "CH.1 · Charcuteries Maison, Pâtés & Terrines",
+    "en": "CH.1 · Artisan Pâtés, Terrines & Charcuterie"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Quầy Charcuterie…",
+    "fr": "Ch.1 · Charcuteries…",
+    "en": "Ch.1 · Artisan Pâtés…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "pate-de-campagne-maison",
+    "terrine-de-foies-de-volaille",
+    "pate-en-croute-bistro",
+    "saucisson-brioche-lyonnais"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 1 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 1 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Quầy Charcuterie & Pâté Thủ Công Pháp",
+      "fr": "Charcuteries Maison, Pâtés & Terrines",
+      "en": "Artisan Pâtés, Terrines & Charcuterie"
+    },
+    "lead": {
+      "vi": "Patê đồng quê nướng khuôn, Patê gan gà mịn bơ, Patê bọc ngàn lớp (tiền thân Pâté Chaud) và Xúc xích bọc Brioche",
+      "fr": "Pâté de Campagne, Terrine de foies de volaille, Pâté en croûte et Saucisson brioché",
+      "en": "Rustic Country Pâté, silky Chicken Liver Terrine, crisp Pâté en Croûte, and Lyon Saucisson Brioché"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Tự làm Pâté và Terrine tại nhà giúp bạn kiểm soát 100% nguyên liệu sạch, không phụ gia mà thơm gấp bội đồ hộp.",
+      "fr": "Préparer ses terrines maison garantit des ingrédients purs et un parfum d'aromates incomparable.",
+      "en": "Making pâtés and terrines at home guarantees clean ingredients and aroma no store tin can match."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Thịt nạc vai heo + Ba chỉ heo (xay thô vừa)",
+        "Gan gà tươi chọn miếng sáng màu (ngâm sữa)",
+        "Vỏ ngàn lớp bơ nguyên chất (Pâte Feuilletée)"
+      ],
+      "fr": [
+        "Échine & poitrine fraîche hachées gros",
+        "Foies de volaille frais nettoyés",
+        "Pâte feuilletée pur beurre (2 rouleaux)"
+      ],
+      "en": [
+        "Coarse-ground pork shoulder & belly",
+        "Cleaned fresh chicken livers",
+        "All-butter puff pastry sheets"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Tự làm Pâté và Terrine tại nhà giúp bạn kiểm soát 100% nguyên liệu sạch, không phụ gia mà thơm gấp bội đồ hộp.</span>",
+      "fr": "<b>Note chap. 1 :</b><span>Préparer ses terrines maison garantit des ingrédients purs et un parfum d'aromates incomparable.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Making pâtés and terrines at home guarantees clean ingredients and aroma no store tin can match.</span>"
+    },
+    "card_descs": {
+      "pate-de-campagne-maison": {
+        "vi": "Khuôn patê nướng cách thủy chắc thịt thơm tiêu đen, cỏ xạ hương, hành tím và lá nguyệt quế — cội nguồn patê…",
+        "fr": "Terrine rustique de porc et foie cuite au bain-marie, parfumée aux échalotes, thym, laurier et quatre-épices",
+        "en": "Water-bath baked country pork-and-liver terrine scented with shallots, thyme, bay leaf, and warm spices"
+      },
+      "terrine-de-foies-de-volaille": {
+        "vi": "Hũ patê gan gà đánh mịn mượt như nhung với bơ lên men, hành tím ngọt, xạ hương và lớp bơ vàng khóa mặt — 20…",
+        "fr": "Mousse veloutée de foies de volaille sautés au beurre, échalotes confites et thym, scellée sous beurre clarifié",
+        "en": "Velvety whipped chicken liver pâté with sweet shallots, thyme, and cultured butter sealed under golden clarified butter"
+      },
+      "pate-en-croute-bistro": {
+        "vi": "Vỏ ngàn lớp bơ nướng phồng vàng bóng khứa vân sắc nét ôm khối nhân thịt heo, gan gà, hạt dẻ cười và nấm thơm…",
+        "fr": "Feuilleté pur beurre doré et rayé renfermant une farce parfumée de porc, volaille, champignons et pistaches",
+        "en": "Scored golden butter puff pastry baked crisp around savory spiced pork, mushroom, and pistachio filling"
+      },
+      "saucisson-brioche-lyonnais": {
+        "vi": "Cây xúc xích thịt tươi hạt dẻ cười luộc thơm nằm gọn trong ổ bánh mì bơ Brioche nở phồng vàng ươm cắt lát ăn…",
+        "fr": "Saucisson à cuire pistaché lové au cœur d'une brioche maison dorée et filante, tranché tiède en entrée",
+        "en": "Poached pistachio pork sausage encased inside a tall, tender golden butter brioche loaf sliced warm at the table"
+      }
+    }
+  }
+}

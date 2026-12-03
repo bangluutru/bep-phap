@@ -1,0 +1,216 @@
+{
+  "id": "piperade-basquaise-piment",
+  "chapter_id": "ch03",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Ớt Chuông Trứng Mềm Xứ Basque (Piperade)",
+    "fr": "Piperade Basquaise au Piment d'Espelette",
+    "en": "Basque Pepper, Tomato & Soft-Egg Piperade"
+  },
+  "phonetic": {
+    "ipa": "/pi.pə.ʁad bas.kɛz/",
+    "vi_read": "Pi-pơ-rát Bát-ke-dơ",
+    "search_ascii": "piperade basquaise espelette bell pepper tomato egg bayonne ham"
+  },
+  "time": "47'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.2,
+      "label": {
+        "vi": "Om Cạn Nước Trước Khi Thả Trứng",
+        "fr": "Compotée Sèche Avant Liaison aux Œufs",
+        "en": "Reduce Peppers Dry Before Folding Eggs"
+      },
+      "note": {
+        "vi": "Nấu cô cạn sạch nước cà chua trước giúp trứng khi khuấy vào quyện thành lớp kem mịn mượt chứ không bị tách nước loãng.",
+        "fr": "Réduire l'eau des tomates évite que la piperade ne rende de jus une fois les œufs incorporés.",
+        "en": "Evaporating tomato water first lets folded eggs form luscious creamy ribbons with zero watery weeping."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Ớt chuông xanh & đỏ (hoặc ớt sừng ngọt) thái sợi",
+      "fr": "Poivrons verts & rouges en lanières",
+      "en": "Green & red bell peppers, sliced",
+      "amount": "500 g (3 quả)"
+    },
+    {
+      "vi": "Cà chua chín mọng bỏ hạt cắt hạt lựu",
+      "fr": "Tomates mûres concassées",
+      "en": "Ripe diced tomatoes",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Hành tây vàng thái lát & 3 tép tỏi băm",
+      "fr": "Oignons émincés & ail haché",
+      "en": "Sliced onions & minced garlic",
+      "amount": "2 củ"
+    },
+    {
+      "vi": "Trứng gà tươi đánh tan nhẹ",
+      "fr": "Œufs fermiers battus",
+      "en": "Fresh eggs, lightly beaten",
+      "amount": "4–6 quả"
+    },
+    {
+      "vi": "Ớt bột Espelette (hoặc Paprika + ớt bột nhẹ)",
+      "fr": "Piment d'Espelette AOP",
+      "en": "Espelette chili powder",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "Dầu olive, cỏ xạ hương & giăm bông muối Bayonne",
+      "fr": "Huile d'olive, thym & jambon cru",
+      "en": "Olive oil, thyme & cured ham",
+      "amount": "3 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thay ớt bột Espelette AOP tại Việt Nam → Phối 3/4 tsp bột ớt ngọt Paprika + 1/4 tsp ớt bột cay dịu (hoặc ớt bột Hàn Quốc Gochugaru) …",
+      "fr": "Substitut Espelette → 3/4 c. à c. de paprika doux + 1/4 c. à c. de piment doux ou Cayenne très léger.",
+      "en": "Espelette swap → Blend 3/4 tsp sweet paprika with 1/4 tsp mild chili flakes or Korean gochugaru!"
+    },
+    {
+      "vi": "Bản Chay hoàn toàn (Vegetarian) → Chỉ cần bỏ lát giăm bông muối Bayonne bên trên — chảo trứng ớt chuông cà chua thơm lừng đã là bữa ăn…",
+      "fr": "Version végétarienne → Servir sans jambon de Bayonne avec une belle tranche de pain grillé frottée à l'ail.",
+      "en": "Vegetarian delight → Simply omit the cured ham—silky pepper-tomato eggs with crusty bread shine on their own."
+    },
+    {
+      "vi": "Hai cách nấu trứng chuẩn Basque → Cách 1: khuấy trứng vào chảo rau lửa nhỏ thành kem mềm mượt; Cách 2: tạo 4 hõm thả trứng ốp-la chín…",
+      "fr": "Deux styles → Œufs brouillés moelleux dans les légumes, ou cassés en puits à couvert comme une chakchouka.",
+      "en": "Two styles → Fold beaten eggs softly into the stewed peppers, OR crack whole eggs into wells and cover!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Bỏ hạt thái sợi dài 500 g ớt chuông xanh và đỏ, thái lát 2 củ hành tây, băm 3 tép tỏi và cắt hạt lựu 450 g cà chua chín.",
+      "fr": "Émincer poivrons et oignons, hacher l'ail et concasser les tomates mûres.",
+      "en": "Slice green and red peppers into strips, slice onions, mince garlic, and dice ripe tomatoes."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Đun 3 tbsp dầu olive trong chảo rộng lửa vừa, xào mềm hành tây và ớt chuông với 1/2 tsp muối và 2 nhánh xạ hương 12 phút (không cháy đen).",
+      "fr": "Faire fondre oignons et poivrons 12 min à l'huile d'olive avec sel et thym sans brûler.",
+      "en": "Cook sliced onions and peppers gently 12 min in olive oil with salt and thyme until softened."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Cho 3 tép tỏi băm và 450 g cà chua vào đảo đều, rắc 1 tsp ớt bột Espelette (hoặc hỗn hợp Paprika) và 1 nhúm đường nhỏ nếu cà chua chua.",
+      "fr": "Ajouter ail, tomates concassées et 1 c. à c. de piment d'Espelette ; bien mélanger.",
+      "en": "Stir in minced garlic, diced tomatoes, and 1 tsp Espelette pepper (plus a pinch of sugar if tomatoes are tart)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Hạ lửa nhỏ om mở nắp 15–18 phút cho cà chua tan quyện sánh đặc bốc hết nước thừa tạo thảm rau ngọt đậm màu đỏ cam rực rỡ.",
+      "fr": "Mijoter à découvert 15–18 min jusqu'à compotée brillante et bien réduite (plus d'eau libre).",
+      "en": "Simmer uncovered 15–18 min until excess liquid evaporates into a rich, glossy red-and-green pepper jam."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Đánh nhẹ 4–6 quả trứng với chút muối; hạ lửa thật nhỏ, đổ trứng vào chảo rau dùng thìa gỗ gấp nhẹ nhàng 2 phút tới khi trứng vừa chín sệt mềm mượt như kem…",
+      "fr": "Baisser à feu très doux, verser les œufs battus et plier délicatement 2 min jusqu'à texture crémeuse baveuse.",
+      "en": "Lower heat to minimum, pour in beaten eggs, and fold gently 2 minutes until softly set and custard-creamy."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Áp chảo nhanh 4 lát giăm bông muối Bayonne (nếu dùng) xếp lên mặt chảo Piperade, rắc thêm chút ớt Espelette và ngò tây rồi dọn nóng với bánh mì giòn!",
+      "fr": "Déposer le jambon de Bayonne juste poêlé, une pincée d'Espelette et persil ; servir aussitôt.",
+      "en": "Drape briefly seared cured ham across top (if using), dust with Espelette and parsley, and serve with crusty bread!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Nhớ rút bớt lửa xuống nhỏ nhất trước khi đổ trứng — trứng chín từ nhiệt dư của chảo rau sẽ mềm tan mịn màng hơn hẳn!",
+    "fr": "Coupez presque totalement le feu en versant les œufs : la chaleur des poivrons suffit à les rendre soyeux.",
+    "en": "Drop heat to a whisper before adding eggs—residual heat from the stewed peppers cooks them to silk!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chấm lát bánh mì Baguette/Campagne nướng giòn thẳng vào chảo Piperade ấm hoặc ăn với cơm trắng nóng cực kỳ đưa cơm!",
+      "fr": "À déguster brûlante directement à la poêle avec du bon pain de campagne grillé.",
+      "en": "Scoop steaming straight from the skillet with grilled country bread—or over hot steamed rice!"
+    },
+    {
+      "vi": "Phần Piperade chưa trộn trứng có thể cất hộp dùng ăn kèm cá áp chảo, ức gà hay làm nhân bánh mì kẹp siêu ngon!",
+      "fr": "Sans les œufs, la base de poivrons confits accompagne merveilleusement poissons grillés et volailles.",
+      "en": "The cooked pepper-tomato base without eggs doubles as a vibrant sauce for grilled fish or roast chicken."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chảo rau quả ba sắc cờ xứ Basque: ớt chuông xanh–đỏ, hành tây và cà chua om mềm thơm ớt Espelette, quyện trứng đánh mượt béo",
+    "fr": "Poêlée tricolore du Pays Basque : poivrons verts et rouges, tomates et oignons confits liés aux œufs doux",
+    "en": "Basque tricolor skillet of slow-melted red and green peppers, onions, and tomatoes folded with creamy soft eggs"
+  },
+  "story": {
+    "vi": "Mang ba màu đỏ – xanh lá – trắng của lá cờ Ikurriña xứ Basque (Nouvelle-Aquitaine): cà chua và ớt đỏ, ớt chuông xanh và lòng trắng trứng, luôn dậy hương ớt Espelette AOP nồng ấm!",
+    "fr": "Aux trois couleurs du drapeau basque (rouge, vert, blanc), la piperade est le rayon de soleil de Bayonne et Saint-Jean-de-Luz.",
+    "en": "Echoing the red, green, and white Basque flag, Piperade is the sunny everyday skillet of Bayonne and Biarritz."
+  }
+}

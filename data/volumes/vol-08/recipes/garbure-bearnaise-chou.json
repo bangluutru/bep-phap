@@ -1,0 +1,216 @@
+{
+  "id": "garbure-bearnaise-chou",
+  "chapter_id": "ch03",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Súp Bắp Cải Đậu Trắng Vịt (Garbure Béarn)",
+    "fr": "Garbure Béarnaise au Chou & Confit",
+    "en": "Pyrenean Cabbage, Bean & Duck Garbure Soup"
+  },
+  "phonetic": {
+    "ipa": "/ɡaʁ.byʁ be.aʁ.nɛz/",
+    "vi_read": "Gác-buya Bê-ác-ne-dơ",
+    "search_ascii": "garbure bearnaise cabbage white beans duck confit pyrenees soup"
+  },
+  "time": "120'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Chần Sơ Bắp Cải Giữ Nước Súp Ngọt Thanh",
+        "fr": "Blanchiment du Chou & Mijotage Doux",
+        "en": "Blanched Cabbage & Rustic Thickening"
+      },
+      "note": {
+        "vi": "Chần nhanh bắp cải 3 phút trước giúp loại mùi lưu huỳnh nồng và giúp nồi súp dễ tiêu hóa, ngọt thanh rau củ mùa đông.",
+        "fr": "Blanchir le chou 3 min adoucit son goût et rend la garbure merveilleusement digeste.",
+        "en": "A 3-minute blanch tames sharp cabbage notes so the winter pot tastes sweet, mellow, and comforting."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đậu trắng hạt to Tarbais (hoặc đậu trắng ngâm)",
+      "fr": "Haricots blancs Tarbais (trempés)",
+      "en": "Soaked dry white beans (or canned)",
+      "amount": "220 g khô"
+    },
+    {
+      "vi": "Bắp cải xanh (hoặc bắp cải thảo xoăn) cắt khúc",
+      "fr": "Chou vert frisé en lanières",
+      "en": "Savoy or green cabbage, shredded",
+      "amount": "1/2 bắp (450 g)"
+    },
+    {
+      "vi": "Khoai tây, cà rốt, củ cải trắng & boa-rô",
+      "fr": "Pommes de terre, carottes, navets, poireau",
+      "en": "Potatoes, carrots, turnips & leek",
+      "amount": "650 g tổng"
+    },
+    {
+      "vi": "2 đùi vịt Confit (hoặc 300 g sườn heo/giò muối)",
+      "fr": "2 cuisses de canard confit (ou jambonneau)",
+      "en": "2 duck confit legs (or pork hock)",
+      "amount": "2 đùi"
+    },
+    {
+      "vi": "Hành tây cắm 2 đinh hương, tỏi & Bouquet Garni",
+      "fr": "Oignon clouté, ail & bouquet garni",
+      "en": "Cloved onion, garlic & herbs",
+      "amount": "1 củ"
+    },
+    {
+      "vi": "Nước hầm gà/xương (2 L) & ớt bột Espelette",
+      "fr": "Bouillon (2 L) & piment d'Espelette",
+      "en": "Broth (2 L) & Espelette pepper",
+      "amount": "2 L"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Rút ngắn còn 45 phút với đậu trắng đóng hộp → Thay 220 g đậu khô ngâm qua đêm bằng 2 lon đậu trắng Cannellini (xả sạch nước) thả vào ở…",
+      "fr": "Version rapide 45 min → Utiliser 2 boîtes de haricots blancs rincés ajoutés aux 25 dernières minutes.",
+      "en": "45-min shortcut → Swap soaked dry beans for 2 cans rinsed Cannellini beans added for the last 25 min."
+    },
+    {
+      "vi": "Không có đùi vịt Confit sẵn → Dùng 400 g chân giò heo (hoặc thịt sườn heo xông khói/đùi vịt tươi rán vàng) ninh chung từ đầu cho nước…",
+      "fr": "Sans confit → Un jarret de porc demi-sel ou un talon de jambon de Bayonne parfume merveilleusement le bouillon.",
+      "en": "No duck confit swap → Simmer a smoked pork hock, ham bone, or browned fresh duck legs from the start."
+    },
+    {
+      "vi": "Bản Súp Chay Mùa Đông → Bỏ thịt, xào thơm rau củ với 2 tbsp dầu olive và 15 g nấm hương khô — nồi súp đậu bắp cải vẫn béo bùi ngọt tự…",
+      "fr": "Garbure végétarienne → Sans viande, relevée de champignons séchés et d'huile d'olive : très nourrissante.",
+      "en": "Hearty vegan pot → Omit meat and enrich with olive oil and dried wild mushrooms for deep vegetable sweetness."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "20'",
+      "image": "steps/step_1.png",
+      "vi": "Ngâm 220 g đậu trắng khô trong nước lạnh qua đêm (hoặc 8 giờ), xả sạch. Chần sơ 1/2 bắp cải xanh cắt miếng 3 phút nước sôi rồi vớt ráo để dịu vị hăng.",
+      "fr": "Faire tremper les haricots blancs une nuit ; blanchir le chou vert 3 min et égoutter.",
+      "en": "Soak dry white beans overnight and drain; blanch chopped green cabbage 3 min in boiling water and drain."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "20'",
+      "image": "steps/step_2.png",
+      "vi": "Cho đậu trắng, hành tây cắm 2 nụ đinh hương, 4 tép tỏi, bó Bouquet Garni và 2 L nước hầm (hoặc nước lọc + xương/thịt giò nếu dùng) vào nồi lớn đun sôi nhẹ…",
+      "fr": "Cuire haricots, oignon clouté, ail et bouquet garni 40 min dans 2 L de bouillon frémissant.",
+      "en": "Simmer beans, cloved onion, garlic, and bouquet garni in 2 L broth for 40 minutes until beans start softening."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "20'",
+      "image": "steps/step_3.png",
+      "vi": "Cắt khúc vừa ăn cà rốt, củ cải trắng, boa-rô và khoai tây; thả toàn bộ rau củ và bắp cải đã chần vào nồi tiếp tục ninh liu riu 35 phút.",
+      "fr": "Ajouter carottes, navets, poireau, pommes de terre et chou blanchi ; mijoter doucement 35 min.",
+      "en": "Add chunky carrots, turnips, leek, potatoes, and blanched cabbage; simmer gently another 35 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "20'",
+      "image": "steps/step_4.png",
+      "vi": "Tách thịt 2 đùi vịt Confit (hoặc thịt heo hầm mềm) thành miếng lớn, thả vào nồi Garbure đun hòa quyện thêm 15 phút cuối.",
+      "fr": "Effilocher grossièrement le confit de canard dans la marmite et laisser parfumer 15 min.",
+      "en": "Flake duck confit meat into generous chunks and simmer inside the soup pot for the final 15 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "20'",
+      "image": "steps/step_5.png",
+      "vi": "Vớt bỏ bó thảo mộc và hành đinh hương; dùng muôi nghiền nhẹ vài miếng khoai tây và đậu vào thành nồi cho nước súp sánh tự nhiên, nêm muối, tiêu và 1/2 tsp…",
+      "fr": "Écraser légèrement quelques pommes de terre pour épaissir le bouillon ; assaisonner de sel, poivre et Espelette.",
+      "en": "Discard herbs; crush a few potatoes against the pot wall to naturally thicken broth; season with salt and Espelette."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "20'",
+      "image": "steps/step_6.png",
+      "vi": "Múc ra tô sâu nóng hổi đặt lên lát bánh mì đồng quê nướng giòn (có thể rắc chút phô mai bào đút lò mặt) và thưởng thức ấm lòng!",
+      "fr": "Servir brûlante sur tranches de pain de campagne grillé (gratinée au fromage si souhaité).",
+      "en": "Ladle piping hot over crusty toasted country bread (broil with grated mountain cheese if desired)!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Nhớ chỉ nêm muối SAU KHI đậu trắng đã chín mềm — cho muối sớm vào nồi đậu khô sẽ làm vỏ đậu bị cứng lâu nhừ!",
+    "fr": "Ne salez jamais les haricots secs en début de cuisson, sinon leur peau reste ferme.",
+    "en": "Wait to salt until dry white beans turn tender—early salting toughens bean skins!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Một tô Garbure đầy đặn là trọn vẹn bữa tối giàu chất xơ, đạm và tinh bột — ngày hôm sau hâm nóng còn sánh ngon hơn…",
+      "fr": "Plat complet par excellence : encore meilleure réchauffée le lendemain !",
+      "en": "A complete, deeply nourishing one-bowl supper that tastes even richer reheated the next day!"
+    },
+    {
+      "vi": "Rắc thêm chút ớt bột Espelette và ngò tây tươi ngay trên bàn cho dậy hương núi Pyrénées.",
+      "fr": "Ajouter une touche de piment d'Espelette et persil frais au moment de servir.",
+      "en": "Top bowls at the table with fresh parsley and a vibrant pinch of Espelette chili."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nồi súp hầm đặc đến mức cắm đứng chiếc muỗng gỗ: đậu trắng mềm bùi, bắp cải xanh, củ cải, cà rốt và thịt vịt Confit ngọt sâu",
+    "fr": "Soupe paysanne des Pyrénées où la cuillère tient debout : haricots blancs, chou vert, légumes d'hiver et confit de canard",
+    "en": "Thick Pyrenean hearth soup where a wooden spoon stands upright: white beans, Savoy cabbage, winter roots & duck confit"
+  },
+  "story": {
+    "vi": "Niềm tự hào vùng Béarn (chân núi Pyrénées, Nouvelle-Aquitaine) — từng có cả Giải Vô Địch Nấu Garbure Quốc Gia! Tục lệ cổ gọi màn nhấm nháp cuối bát với chút vang đỏ là 'faire chabrot'.",
+    "fr": "Soupe mythique du Béarn (championnat national à Oloron !), réconfort absolu des hivers pyrénéens.",
+    "en": "Beloved winter soup of Béarn in the French Pyrenees—so iconic it hosts its own annual national championship!"
+  }
+}

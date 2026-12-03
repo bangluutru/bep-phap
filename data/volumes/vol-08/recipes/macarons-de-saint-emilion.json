@@ -1,0 +1,225 @@
+{
+  "id": "macarons-de-saint-emilion",
+  "chapter_id": "ch02",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Hạnh Nhân Cổ (Macarons Saint-Émilion)",
+    "fr": "Macarons Anciens de Saint-Émilion",
+    "en": "Rustic Saint-Émilion Almond Macaroons"
+  },
+  "phonetic": {
+    "ipa": "/ma.ka.ʁɔ̃ sɛ̃.te.mi.ljɔ̃/",
+    "vi_read": "Ma-ca-rông Xanh Tê-mi-li-ông",
+    "search_ascii": "macarons de saint emilion bordeaux rustic almond cookies gluten free"
+  },
+  "time": "30'",
+  "servings": "18",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Lịch Sử Macaron Nguyên Bản Không Nhân",
+        "fr": "Pureté du Macaron d'Origine (1620)",
+        "en": "Original 1620 Monastery Simplicity"
+      },
+      "note": {
+        "vi": "Không kem bơ nặng nề, chỉ vị hạnh nhân rang dẻo ngọt dưới lớp vỏ nứt mỏng tang — nét đẹp vượt thời gian của làng Saint-Émilion.",
+        "fr": "Ni beurre ni farine : uniquement l'amande fondante sous une fine croûte craquelée.",
+        "en": "Zero butter, zero flour—just pure chewy almond aroma beneath a delicate crackled sugar crust."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột hạnh nhân mịn (hoặc hạnh nhân trắng xay)",
+      "fr": "Poudre d'amande fine",
+      "en": "Fine almond flour",
+      "amount": "220 g"
+    },
+    {
+      "vi": "Đường cát trắng (hoặc 1/2 đường bột)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Lòng trắng trứng (KHÔNG cần đánh bông!)",
+      "fr": "Blancs d'œufs (non montés)",
+      "en": "Egg whites (unwhipped)",
+      "amount": "75 g (~2.5 quả)"
+    },
+    {
+      "vi": "Tinh chất hạnh nhân đắng (hoặc vỏ cam bào)",
+      "fr": "Extrait d'amande amère",
+      "en": "Almond extract (or orange zest)",
+      "amount": "1/2 tsp"
+    },
+    {
+      "vi": "Vani Bourbon & 1 nhúm hoa muối biển",
+      "fr": "Vanille & pincée de sel",
+      "en": "Vanilla & pinch of sea salt",
+      "amount": "1/2 tsp"
+    },
+    {
+      "vi": "Đường bột rắc mặt tạo vết nứt đẹp",
+      "fr": "Sucre glace (finition)",
+      "en": "Powdered sugar (dusting)",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "100% không bột mì (Gluten-Free) & không bơ → Siêu dễ thành công ngay lần đầu (khác hẳn Macaron Paris khó tính!), không cần hong khô vỏ…",
+      "fr": "Zéro stress → Contrairement aux macarons parisiens, pas de croûtage ni de meringue : succès à 100 % !",
+      "en": "Zero-stress baking → Unlike finicky Parisian macarons, no whipping or drying needed—100% beginner-proof!"
+    },
+    {
+      "vi": "Không có tinh chất hạnh nhân đắng → Thay bằng 1/2 tsp vỏ cam/chanh bào mịn + 1 tsp vani Bourbon thơm dịu thanh tao tuyệt vời!",
+      "fr": "Arôme → Zeste de citron bio ou fleur d'oranger remplacent délicieusement l'amande amère.",
+      "en": "Flavor swap → Replace almond extract with orange blossom water or fresh grated lemon zest."
+    },
+    {
+      "vi": "Mẹo gỡ bánh khỏi giấy nến chuẩn Saint-Émilion → Phun nhẹ vài giọt nước lạnh vào MẶT SAU tờ giấy nến ngay khi vừa ra lò giúp hơi nước…",
+      "fr": "Astuce démoulage → Glisser un filet d'eau sous le papier cuisson encore chaud pour décoller sans casser.",
+      "en": "Bakery peel trick → Slip a splash of cold water beneath hot parchment to steam-release chewy cookies cleanly!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 170°C, lót giấy nến lên khay nướng rộng (dùng giấy nến chống dính tốt).",
+      "fr": "Préchauffer à 170 °C et chemiser une plaque de papier cuisson.",
+      "en": "Preheat oven to 170°C and line a large baking sheet with parchment paper."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn đều 220 g bột hạnh nhân, 200 g đường cát và 1 nhúm muối biển trong tô lớn (có thể xay sơ 5 giây cho thật tơi mịn).",
+      "fr": "Mélanger poudre d'amande, sucre semoule et sel fin dans un saladier.",
+      "en": "Combine almond flour, granulated sugar, and a pinch of salt thoroughly in a mixing bowl."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Thêm 75 g lòng trắng trứng (không đánh bông!), 1/2 tsp tinh chất hạnh nhân và 1/2 tsp vani; trộn ép bằng phới dẹt thành khối bột hạnh nhân dẻo đặc mịn.",
+      "fr": "Incorporer les blancs d'œufs liquides, vanille et extrait d'amande jusqu'à pâte d'amande épaisse et souple.",
+      "en": "Mix in unwhipped egg whites, almond extract, and vanilla with a spatula into a thick, glossy almond paste."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Cho vào túi bắt kem (hoặc dùng 2 thìa) tạo 18 hình tròn đường kính 4.5 cm cách nhau 3 cm; ấn nhẹ chóp nhọn bằng tay ẩm.",
+      "fr": "Dresser 18 palets de 4,5 cm bien espacés sur la plaque et lisser au doigt humide.",
+      "en": "Pipe or spoon 18 neat 4.5 cm mounds spaced well apart; smooth tops gently with damp fingers."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Rắc nhẹ đường bột qua rây phủ mỏng lên mặt bánh (tạo vết nứt nghệ thuật tuyệt đẹp khi nướng!).",
+      "fr": "Voiler très légèrement les palets de sucre glace pour dessiner de jolies craquelures.",
+      "en": "Dust tops very lightly with powdered sugar to encourage signature rustic crackles."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở 170°C trong 14–16 phút đến khi mặt bánh vàng nhạt nứt nhẹ nhưng chạm vào còn hơi mềm (KHÔNG nướng khô cứng!); để nguội 10 phút rồi gỡ ra thưởng thức!",
+      "fr": "Cuire 14–16 min à 170 °C (bords dorés, cœur encore souple) ; refroidir 10 min avant de décoller.",
+      "en": "Bake 14–16 min at 170°C until lightly golden-cracked yet soft at center; cool 10 min before peeling off!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Lấy bánh ra khi thấy tâm bánh còn hơi mềm — khi nguội lớp đường hạnh nhân tự kết dẻo lại đúng chuẩn ngoài giòn trong mềm!",
+    "fr": "Sortez-les encore légèrement souples au centre : ils prennent leur texture moelleuse idéale en refroidissant.",
+    "en": "Pull from the oven while centers still feel slightly soft—they firm into chewy perfection as they cool."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon xuất sắc khi uống kèm trà đen, cà phê đen, hoặc ăn cạnh ly kem vani và món Lê rim vang đỏ!",
+      "fr": "Délicieux avec un café, un thé ou en accompagnement d'une salade de fruits ou poires au vin.",
+      "en": "Wonderful with espresso, black tea, vanilla ice cream, or alongside red-wine poached pears."
+    },
+    {
+      "vi": "Cất hộp sắt kín giữ dẻo ngon tới 5 ngày (nếu hơi khô đặt thêm 1 lát táo nhỏ vào hộp kín qua đêm sẽ mềm lại ngay!).",
+      "fr": "Se conservent 5 jours en boîte métallique en gardant tout leur cœur fondant.",
+      "en": "Store airtight up to 5 days—their chewy marzipan-like center stays tender and fragrant."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Tổ tiên 400 tuổi mộc mạc của Macaron Paris: vỏ nứt tự nhiên giòn nhẹ ngoài, ruột hạnh nhân dẻo mềm thơm lừng — không gluten, 15 phút xong!",
+    "fr": "L'ancêtre rustique depuis 1620 : croûte craquelée fine, cœur moelleux d'amandes grillées, sans gluten ni ganache",
+    "en": "The 1620 monastery ancestor of Parisian macarons: crackled crisp exterior, chewy almond heart, naturally gluten-free"
+  },
+  "story": {
+    "vi": "Được các nữ tu dòng Ursuline lưu truyền từ năm 1620 tại làng rượu vang di sản Saint-Émilion (Bordeaux) — chỉ gồm đúng 3 nguyên liệu chính: hạnh nhân, đường và lòng trắng trứng không cần đánh bông cầu kỳ!",
+    "fr": "Recette secrète des sœurs Ursulines de Saint-Émilion depuis 1620 : amandes, sucre et blancs d'œufs dans leur plus pure vérité.",
+    "en": "Guarded by Ursuline nuns in UNESCO wine village Saint-Émilion since 1620—pure almond, sugar, and egg whites with zero fuss."
+  }
+}

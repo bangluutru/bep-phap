@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#9C4A2D",
+  "title": {
+    "vi": "Chương 3 · Xứ Basque & Dãy Pyrénées Rực Lửa",
+    "fr": "Chap. 3 · Pays Basque & Béarn au Piment d'Espelette",
+    "en": "Ch.3 · Basque Country & Pyrenean Hearths"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Xứ Basque & Dãy Pyrénées Rực Lửa",
+    "fr": "CH.3 · Pays Basque & Béarn au Piment d'Espelette",
+    "en": "CH.3 · Basque Country & Pyrenean Hearths"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Xứ Basque & Dãy…",
+    "fr": "Ch.3 · Pays Basque &…",
+    "en": "Ch.3 · Basque Country &…"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "mentor_id": "tante_margaux_bordeaux",
+  "recipes": [
+    "piperade-basquaise-piment",
+    "axoa-de-veau-espelette",
+    "garbure-bearnaise-chou",
+    "gateau-basque-creme-cerise"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bordeaux_perigord.png",
+    "mentor_id": "tante_margaux_bordeaux",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · TÂY NAM · BORDEAUX & BASQUE",
+      "fr": "CHAPITRE 3 · SUD-OUEST · BORDEAUX & BASQUE",
+      "en": "CHAPTER 3 · SOUTHWEST · BORDEAUX & BASQUE"
+    },
+    "title": {
+      "vi": "Xứ Basque & Dãy Pyrénées Rực Lửa",
+      "fr": "Pays Basque & Béarn au Piment d'Espelette",
+      "en": "Basque Country & Pyrenean Hearths"
+    },
+    "lead": {
+      "vi": "Piperade ớt chuông trứng mềm, thịt băm Axoa ớt Espelette, súp bắp cải Garbure và bánh Gâteau Basque nhân kem",
+      "fr": "Piperade basquaise, Axoa de veau, Garbure béarnaise et Gâteau Basque à la crème",
+      "en": "Silky Basque Piperade, Espelette-spiced Axoa, hearty Garbure soup, and vanilla-custard Gâteau Basque"
+    },
+    "landmark_name": {
+      "vi": "Tây Nam · Bordeaux & Basque",
+      "fr": "Sud-Ouest · Bordeaux & Basque",
+      "en": "Southwest · Bordeaux & Basque"
+    },
+    "landmark_place": {
+      "vi": "Tây Nam · Bordeaux & Basque",
+      "fr": "Sud-Ouest · Bordeaux & Basque",
+      "en": "Southwest · Bordeaux & Basque"
+    },
+    "story": {
+      "vi": "Ớt Espelette AOP xứ Basque không cay xé mà thơm ngọt mùi trái cây chín — dùng thay tiêu đen tạo sắc đỏ ấm đặc trưng.",
+      "fr": "Le piment d'Espelette AOP réchauffe doucement sans brûler, avec un parfum fruité unique.",
+      "en": "Basque Espelette chili warms gently rather than burning, adding sweet fruity red spice to every skillet."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Ớt chuông xanh & đỏ (hoặc ớt sừng ngọt) thái sợi",
+        "Thịt bê vai (hoặc nạc vai heo/bò) thái lựu 1 cm",
+        "Đậu trắng hạt to Tarbais (hoặc đậu trắng ngâm)"
+      ],
+      "fr": [
+        "Poivrons verts & rouges en lanières",
+        "Épaule de veau coupée en dés 1 cm",
+        "Haricots blancs Tarbais (trempés)"
+      ],
+      "en": [
+        "Green & red bell peppers, sliced",
+        "Veal or pork shoulder, 1 cm dice",
+        "Soaked dry white beans (or canned)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Ớt Espelette AOP xứ Basque không cay xé mà thơm ngọt mùi trái cây chín — dùng thay tiêu đen tạo sắc đỏ ấm đặc…</span>",
+      "fr": "<b>Note chap. 3 :</b><span>Le piment d'Espelette AOP réchauffe doucement sans brûler, avec un parfum fruité unique.</span>",
+      "en": "<b>Chapter 3 tip:</b><span>Basque Espelette chili warms gently rather than burning, adding sweet fruity red spice to every skillet.</span>"
+    },
+    "card_descs": {
+      "piperade-basquaise-piment": {
+        "vi": "Chảo rau quả ba sắc cờ xứ Basque: ớt chuông xanh–đỏ, hành tây và cà chua om mềm thơm ớt Espelette, quyện…",
+        "fr": "Poêlée tricolore du Pays Basque : poivrons verts et rouges, tomates et oignons confits liés aux œufs doux",
+        "en": "Basque tricolor skillet of slow-melted red and green peppers, onions, and tomatoes folded with creamy soft eggs"
+      },
+      "axoa-de-veau-espelette": {
+        "vi": "Thịt bê (hoặc heo/bò) thái hạt lựu nhỏ xào thơm cùng hành tây, ớt chuông xanh–đỏ, tỏi, giăm bông muối và ớt…",
+        "fr": "Émincé fin de veau mijoté aux poivrons verts et rouges, oignons, jambon de Bayonne, vin blanc et Espelette",
+        "en": "Hand-diced tender veal or pork simmered with sweet peppers, onions, cured ham, white wine, and warm Espelette spice"
+      },
+      "garbure-bearnaise-chou": {
+        "vi": "Nồi súp hầm đặc đến mức cắm đứng chiếc muỗng gỗ: đậu trắng mềm bùi, bắp cải xanh, củ cải, cà rốt và thịt vịt…",
+        "fr": "Soupe paysanne des Pyrénées où la cuillère tient debout : haricots blancs, chou vert, légumes d'hiver et confit de…",
+        "en": "Thick Pyrenean hearth soup where a wooden spoon stands upright: white beans, Savoy cabbage, winter roots & duck confit"
+      },
+      "gateau-basque-creme-cerise": {
+        "vi": "Lớp vỏ bơ hạnh nhân dày mềm giòn như bánh quy khổng lồ khứa hoa văn vàng bóng, ẩn giấu nhân kem trứng vani…",
+        "fr": "Pâte sablée dorée et fondante aux amandes renfermant une onctueuse crème pâtissière vanille-citron",
+        "en": "Thick, tender almond butter-cookie crust scored golden-brown around a lush Bourbon vanilla pastry-cream heart"
+      }
+    }
+  }
+}

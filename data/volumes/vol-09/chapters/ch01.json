@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 1 · Provence: Dầu Olive, Húng Quế & Thảo Mộc",
+    "fr": "Chap. 1 · Provence : Huile d'Olive & Herbes",
+    "en": "Ch.1 · Provence: Olive Oil, Basil & Herbs"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Provence: Dầu Olive, Húng Quế & Thảo Mộc",
+    "fr": "CH.1 · Provence : Huile d'Olive & Herbes",
+    "en": "CH.1 · Provence: Olive Oil, Basil & Herbs"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Provence: Dầu…",
+    "fr": "Ch.1 · Provence : Huile…",
+    "en": "Ch.1 · Provence: Olive…"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "daube-provencale-olives",
+    "tian-de-legumes-provence",
+    "soupe-au-pistou-basilic",
+    "tapenade-olives-noires-capres"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · NAM ĐỊA TRUNG HẢI & CORSE",
+      "fr": "CHAPITRE 1 · MIDI MÉDITERRANÉEN & CORSE",
+      "en": "CHAPTER 1 · MEDITERRANEAN SOUTH & CORSICA"
+    },
+    "title": {
+      "vi": "Provence: Dầu Olive, Húng Quế & Thảo Mộc",
+      "fr": "Provence : Huile d'Olive & Herbes",
+      "en": "Provence: Olive Oil, Basil & Herbs"
+    },
+    "lead": {
+      "vi": "Bò hầm vỏ cam Daube Provençale, khay rau củ Tian, súp mùa hè Soupe au Pistou và xốt ô-liu đen Tapenade",
+      "fr": "Daube provençale, Tian de légumes, Soupe au Pistou et Tapenade d'olives noires",
+      "en": "Orange-scented Provence Daube, roasted vegetable Tian, summer Pistou soup, and black olive Tapenade"
+    },
+    "landmark_name": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "landmark_place": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "story": {
+      "vi": "Tại Provence, dầu olive nguyên chất ép nguội thay thế bơ, còn tỏi và húng quế tươi là nhịp tim của mọi bữa ăn.",
+      "fr": "En Provence, l'huile d'olive fruitée remplace le beurre et le basilic frais parfume toute l'assiette.",
+      "en": "In Provence, fruity extra-virgin olive oil replaces butter while sweet basil and garlic lead every meal."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Thịt bắp bò hoặc nạm bò (cắt khối 4.5 cm)",
+        "Bí ngòi xanh & bí ngòi vàng (đường kính ~4.5 cm)",
+        "Đậu ve Pháp cắt khúc + bí ngòi cắt hạt lựu"
+      ],
+      "fr": [
+        "Bœuf à braiser (macreuse/paleron)",
+        "Courgettes vertes & jaunes",
+        "Haricots verts & courgettes en dés"
+      ],
+      "en": [
+        "Chuck or beef shank, 4.5 cm cubes",
+        "Medium green & yellow zucchini",
+        "Green beans & diced zucchini"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Tại Provence, dầu olive nguyên chất ép nguội thay thế bơ, còn tỏi và húng quế tươi là nhịp tim của mọi bữa ăn.</span>",
+      "fr": "<b>Note chap. 1 :</b><span>En Provence, l'huile d'olive fruitée remplace le beurre et le basilic frais parfume toute l'assiette.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>In Provence, fruity extra-virgin olive oil replaces butter while sweet basil and garlic lead every meal.</span>"
+    },
+    "card_descs": {
+      "daube-provencale-olives": {
+        "vi": "Người em phương Nam của Bœuf Bourguignon: bắp bò hầm chậm dầu olive, vang đỏ Rhône, vỏ cam tươi, thảo mộc và…",
+        "fr": "Cousine solaire du bourguignon : bœuf mijoté à l'huile d'olive, vin rouge, zeste d'orange, herbes et olives noires",
+        "en": "Sunlit southern cousin to Beef Bourguignon: beef braised with olive oil, red wine, orange zest, herbs & black olives"
+      },
+      "tian-de-legumes-provence": {
+        "vi": "Bức tranh màu nước ăn được của mùa hè Provence: cà tím, bí ngòi xanh–vàng, cà chua xếp đứng đều tăm tắp…",
+        "fr": "Rondelles serrées de courgettes, aubergines et tomates rôties lentement à l'huile d'olive, ail et thym",
+        "en": "Tightly shingled rows of zucchini, eggplant, and ripe tomatoes slow-roasted with sweet onions, garlic & olive oil"
+      },
+      "soupe-au-pistou-basilic": {
+        "vi": "Nồi súp rau củ rực rỡ sắc hè (đậu ve, bí ngòi, đậu trắng, cà chua, mì nhỏ), khuấy ngay 1 muỗng xốt Pistou…",
+        "fr": "Mijoté de légumes d'été (haricots, courgettes, tomates, pâtes fines) couronné de pistou frais au basilic et ail",
+        "en": "Vibrant summer soup of beans, zucchini, tomatoes, and tiny pasta swirled tableside with emerald garlic-basil pistou"
+      },
+      "tapenade-olives-noires-capres": {
+        "vi": "Bí quyết khai vị 5 phút của cả vùng Marseille–Provence: ô-liu đen, nụ bạch hoa, tỏi, cỏ xạ hương và dầu…",
+        "fr": "Apéritif provençal en 5 minutes : olives noires, câpres, ail, thym, citron et huile d'olive pilés grossièrement",
+        "en": "Provence's 5-minute sun-drenched spread: coarse-chopped black olives, briny capers, garlic, thyme & fruity olive oil"
+      }
+    }
+  }
+}

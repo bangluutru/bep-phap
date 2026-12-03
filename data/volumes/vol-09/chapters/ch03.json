@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 3 · Languedoc, Cảng Sète & Đồng Bằng Camargue",
+    "fr": "Chap. 3 · Languedoc, Sète & Camargue Sauvage",
+    "en": "Ch.3 · Languedoc, Port of Sète & Camargue"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Languedoc, Cảng Sète & Đồng Bằng Camargue",
+    "fr": "CH.3 · Languedoc, Sète & Camargue Sauvage",
+    "en": "CH.3 · Languedoc, Port of Sète & Camargue"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Languedoc, Cảng…",
+    "fr": "Ch.3 · Languedoc, Sète…",
+    "en": "Ch.3 · Languedoc, Port…"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "tielle-setoise-calamar",
+    "brandade-de-morue-nimes",
+    "gardiane-de-taureau-camargue",
+    "creme-catalane-agrumes"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · NAM ĐỊA TRUNG HẢI & CORSE",
+      "fr": "CHAPITRE 3 · MIDI MÉDITERRANÉEN & CORSE",
+      "en": "CHAPTER 3 · MEDITERRANEAN SOUTH & CORSICA"
+    },
+    "title": {
+      "vi": "Languedoc, Cảng Sète & Đồng Bằng Camargue",
+      "fr": "Languedoc, Sète & Camargue Sauvage",
+      "en": "Languedoc, Port of Sète & Camargue"
+    },
+    "lead": {
+      "vi": "Bánh mực Tielle Sétoise, cá tuyết đánh kem Brandade Nîmes, bò hầm Camargue và Crème Catalane hương cam quế",
+      "fr": "Tielle sétoise au poulpe, Brandade de Nîmes, Gardiane camarguaise et Crème Catalane",
+      "en": "Spicy squid Tielle pie, whipped salt-cod Brandade, Camargue red-rice beef stew, and citrus Crème Catalane"
+    },
+    "landmark_name": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "landmark_place": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "story": {
+      "vi": "Bờ biển Occitanie giao thoa sắc sảo giữa văn hóa cảng biển Ý–Tây Ban Nha và thổ nhưỡng đầm lầy muối Camargue.",
+      "fr": "Entre Sète, Nîmes et Perpignan, le Languedoc marie mer, garrigue et épices méditerranéennes.",
+      "en": "Along France's Occitanie coast, Mediterranean ports blend seafood, wild rice marshes, and bright citrus."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Mực ống hoặc bạch tuộc tươi làm sạch cắt nhỏ",
+        "Phi-lê cá tuyết (hoặc cá chẽm/cá basa tươi sạch)",
+        "Thịt bắp bò hoặc gầu/nạm bò cắt khối 4 cm"
+      ],
+      "fr": [
+        "Calamars ou poulpe coupés en dés",
+        "Morue dessalée ou cabillaud frais",
+        "Bœuf (ou taureau AOP) en cubes"
+      ],
+      "en": [
+        "Cleaned squid or octopus, diced",
+        "Desalted salt cod or fresh cod",
+        "Beef chuck or shank, 4 cm cubes"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Bờ biển Occitanie giao thoa sắc sảo giữa văn hóa cảng biển Ý–Tây Ban Nha và thổ nhưỡng đầm lầy muối Camargue.</span>",
+      "fr": "<b>Note chap. 3 :</b><span>Entre Sète, Nîmes et Perpignan, le Languedoc marie mer, garrigue et épices méditerranéennes.</span>",
+      "en": "<b>Chapter 3 tip:</b><span>Along France's Occitanie coast, Mediterranean ports blend seafood, wild rice marshes, and bright citrus.</span>"
+    },
+    "card_descs": {
+      "tielle-setoise-calamar": {
+        "vi": "Vỏ bánh mì dầu olive viền xoắn vỏ sò vàng óng cam đỏ, ôm nhân bạch tuộc/mực ống om cà chua vang trắng cay…",
+        "fr": "Tourte cannelée dorée à l'huile d'olive garnie d'un ragoût épicé de poulpe ou calamar à la tomate et safran",
+        "en": "Fluted olive-oil bread pie enclosing tender octopus or squid braised in saffron-spiced garlicky tomato sauce"
+      },
+      "brandade-de-morue-nimes": {
+        "vi": "Cá tuyết trắng đánh tơi nhũ tương với dầu olive ấm, tỏi ngọt, sữa tươi và khoai tây thành món phết kem mặn…",
+        "fr": "Émulsion onctueuse de cabillaud ou morue effilochée à l'huile d'olive, ail doux et lait, dorée au four",
+        "en": "Velvety emulsion of flaked white cod whipped with fruity olive oil, sweet garlic, milk & potato, baked bubbling gold"
+      },
+      "gardiane-de-taureau-camargue": {
+        "vi": "Món hầm cao bồi vùng đầm lầy Camargue: bắp bò ướp vang đỏ sẫm, vỏ cam, ô-liu và thảo mộc hầm nhừ, dọn trên…",
+        "fr": "Mijoté des gardians de Camargue au vin rouge, zeste d'orange, olives et herbes, servi sur riz rouge parfumé",
+        "en": "Camargue cowboy stew of dark red-wine braised beef, herbs, and olives served over nutty Camargue red rice"
+      },
+      "creme-catalane-agrumes": {
+        "vi": "Phiên bản nhẹ thanh vùng nắng Roussillon của Crème Brûlée: nấu trên bếp bằng sữa tươi, vỏ cam chanh, thanh…",
+        "fr": "Sœur légère de la crème brûlée : cuite à la casserole au lait entier, zestes d'agrumes et cannelle, caramélisée minute",
+        "en": "Lighter southern cousin to Crème Brûlée: stovetop milk custard infused with citrus zest & cinnamon under crackled…"
+      }
+    }
+  }
+}

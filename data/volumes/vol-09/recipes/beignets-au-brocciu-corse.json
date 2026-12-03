@@ -1,0 +1,216 @@
+{
+  "id": "beignets-au-brocciu-corse",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "corse"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Bánh Rán Phô Mai Chanh Corse (Beignets)",
+    "fr": "Beignets Corses au Brocciu & Citron",
+    "en": "Corsican Lemon-Ricotta Puffs (Frittelle)"
+  },
+  "phonetic": {
+    "ipa": "/bɛ.ɲɛ o bʁɔ.tʃu/",
+    "vi_read": "Be-nhê ô Bờ-rốt-chu",
+    "search_ascii": "beignets au brocciu frittelle corse corsica ricotta lemon fritters"
+  },
+  "time": "27'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 2,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Nhiệt Dầu 170°C Vừa Chín Tới Tâm",
+        "fr": "Friture Douce à 170 °C",
+        "en": "Steady 170°C Gentle Frying"
+      },
+      "note": {
+        "vi": "Dầu quá nóng (190°C) làm vỏ cháy đen trong khi ruột sống; giữ đúng 170°C bánh nở tròn xoe vàng óng và hoàn toàn không ngấm dầu!",
+        "fr": "À 170 °C précis, les beignets gonflent à cœur tout en restant secs et légers en bouche.",
+        "en": "Steady 170°C oil puffs the fritters golden through the center without ever turning greasy."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phô mai tươi Brocciu hoặc Ricotta (ráo nước)",
+      "fr": "Brocciu frais ou Ricotta égouttée",
+      "en": "Drained Brocciu or Ricotta",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55) + 6 g bột nở (Baking powder)",
+      "fr": "Farine T55 + levure chimique",
+      "en": "Flour + 1.5 tsp baking powder",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Trứng gà tươi",
+      "fr": "Œufs frais",
+      "en": "Fresh eggs",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Đường cát (40 g trong bột + 40 g áo ngoài)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "80 g"
+    },
+    {
+      "vi": "Vỏ 1 quả chanh vàng bào mịn & 40 ml sữa tươi",
+      "fr": "Zeste de citron bio & lait",
+      "en": "Grated lemon zest & milk",
+      "amount": "1 quả + 40 ml"
+    },
+    {
+      "vi": "Dầu hướng dương (để chiên ngập) & 1 nhúm muối",
+      "fr": "Huile de friture & pincée de sel",
+      "en": "Frying oil & pinch of salt",
+      "amount": "500 ml dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thay Brocciu bằng Ricotta hoặc Phô mai tươi mịn (Mascarpone/Cream cheese pha chút sữa chua) → Ricotta vắt ráo 20 phút cho kết cấu xốp…",
+      "fr": "Ricotta fraîche → Égouttée 20 min, la ricotta offre exactement la légèreté du brocciu frais.",
+      "en": "Ricotta swap → Well-drained whole-milk Ricotta creates the exact pillowy Corsican crumb."
+    },
+    {
+      "vi": "Hương vị 0% cồn cực thơm → Bỏ rượu mạnh Eau-de-vie truyền thống, thay bằng vỏ chanh vàng bào + 1 tsp nước hoa cam (hoặc vani Bourbon)…",
+      "fr": "Sans alcool → Remplacer l'eau-de-vie par zeste de citron jaune et 1 c. à c. d'eau de fleur d'oranger.",
+      "en": "0% alcohol swap → Skip island brandy and scent with fresh grated lemon zest and orange blossom water."
+    },
+    {
+      "vi": "Bản nướng ít dầu bằng khuôn Mini Muffin → Nếu ngại chiên dầu, đổ bột vào khuôn Mini Muffin phết bơ nướng 190°C trong 15 phút rồi lăn…",
+      "fr": "Version four sans friture → Cuire 15 min à 190 °C en moules mini-muffins puis rouler dans le sucre.",
+      "en": "Baked version → Bake 15 min at 190°C in buttered mini-muffin cups, brush with butter, and roll in lemon sugar!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Đặt 250 g phô mai Ricotta/Brocciu trên rây 15 phút cho ráo nước, rồi dùng nĩa tán nhẹ cho tơi mịn trong tô lớn.",
+      "fr": "Égoutter 250 g de brocciu/ricotta et écraser souplement à la fourchette dans un saladier.",
+      "en": "Drain 250 g Brocciu or Ricotta 15 min, then mash gently with a fork in a mixing bowl."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh quyện 2 quả trứng, 40 g đường, 1 nhúm muối, vỏ 1 quả chanh vàng bào mịn và 40 ml sữa tươi vào tô phô mai.",
+      "fr": "Incorporer 2 œufs, 40 g de sucre, sel, zeste de citron finement râpé et 40 ml de lait.",
+      "en": "Whisk in 2 eggs, 40 g sugar, pinch of salt, finely grated lemon zest, and 40 ml milk."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Rây 180 g bột mì + 6 g bột nở vào trộn nhẹ tay vừa đủ thành khối bột đặc mềm dẻo dính (múc bằng thìa được — đừng khuấy quá kỹ!); nghỉ 15 phút.",
+      "fr": "Tamiser farine et levure chimique et mélanger juste assez pour une pâte souple épaisse ; reposer 15 min.",
+      "en": "Fold in sifted flour and baking powder just until a thick, scoopable batter forms; rest 15 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Đun nóng dầu ăn trong nồi sâu lòng đạt đúng 170°C (thử thả mẩu nhỏ bột thấy sủi tăm nổi lên nhẹ nhàng trong 2 giây là đạt nhiệt chuẩn!).",
+      "fr": "Chauffer l'huile à 170 °C précis (un bout de pâte doit remonter doucement en frémissant).",
+      "en": "Heat neutral frying oil to exactly 170°C (a test drop sizzles gently and floats within 2 seconds)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Dùng 2 chiếc thìa cà phê nhúng dầu thả từng viên bột cỡ quả óc chó vào chiên từng mẻ 6–7 viên trong 3–4 phút (bánh sẽ tự xoay tròn nở phồng vàng rụm!).",
+      "fr": "Glisser des noix de pâte à deux petites cuillères et frire 3–4 min par fournée jusqu'à dorure uniforme.",
+      "en": "Drop walnut-sized spoonfuls in batches of 6–7 and fry 3–4 min until puffed, golden-amber, and cooked inside."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Vớt bánh ra giấy thấm dầu 1 phút rồi lăn ngay lúc còn ấm vào đĩa đường cát mịn trộn chút vỏ chanh bào; ăn nóng hổi ngay tức thì!",
+      "fr": "Égoutter sur papier absorbant 1 min puis rouler encore chauds dans le sucre fin citronné ; servir aussitôt !",
+      "en": "Drain 1 min on paper towels, toss warm puffs in lemon-scented sugar, and serve immediately!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Nhúng 2 chiếc thìa vào chảo dầu nóng trước khi múc bột — viên bột sẽ tự trượt tròn đẹp xuống dầu không hề dính thìa!",
+    "fr": "Trempez les petites cuillères dans l'huile chaude avant de prélever la pâte : elle glisse toute seule !",
+    "en": "Dip your spoons briefly into the hot oil before scooping so each fritter slides off effortlessly!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xé đôi chiếc bánh nóng bốc khói tỏa mùi vỏ chanh vàng và sữa tươi — ăn ngon nhất trong vòng 15 phút đầu bên tách cà…",
+      "fr": "Irrésistibles dégustés chauds au goûter avec un thé ou un café, nature ou trempés dans du miel corse.",
+      "en": "Tear open piping hot—sublimely airy and lemony on their own, or dipped in warm floral honey!"
+    },
+    {
+      "vi": "Biến tấu mặn cực hay của Corse: giảm đường bột còn 5 g, thêm lá bạc hà tươi + tiêu đen để làm bánh rán khai vị…",
+      "fr": "Version salée apéritive : sans sucre, avec menthe fraîche hachée et fleur de sel !",
+      "en": "Savory apéritif twist: omit sugar and fold in fresh chopped mint and black pepper instead!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những viên bánh rán tròn căng vàng ươm nhẹ như mây: vỏ giòn mỏng rắc đường cát, ruột phô mai tươi béo dịu thơm lừng vỏ chanh vàng!",
+    "fr": "Frittelle dorées et aériennes : fine croûte sucrée et cœur nuageux de brocciu frais au zeste de citron",
+    "en": "Cloud-light golden island fritters with crisp sugar-dusted shells and warm, lemon-scented fresh cheese interiors"
+  },
+  "story": {
+    "vi": "Gọi là 'Frittelle' hay 'Beignets au Brocciu' trên Đảo Ngọc Corse — món quà chiều ngọt ngào mùa đông–xuân khiến trẻ em lẫn người lớn quây quần quanh chảo bánh nóng thơm nức vỏ chanh!",
+    "fr": "Appelées Frittelle en corse, ces bouchées nuageuses parfumées au citron régalent toutes les générations au goûter !",
+    "en": "Called 'Frittelle' in Corsican—airy lemon-kissed cheese fritters devoured warm off the platter by every generation!"
+  }
+}

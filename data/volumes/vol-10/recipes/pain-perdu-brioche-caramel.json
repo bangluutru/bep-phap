@@ -1,0 +1,231 @@
+{
+  "id": "pain-perdu-brioche-caramel",
+  "chapter_id": "ch04",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "bretagne"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mì Brioche Chiên Bơ Sữa (Pain Perdu)",
+    "fr": "Pain Perdu Brioché Caramélisé au Beurre",
+    "en": "Caramelized French Brioche Pain Perdu"
+  },
+  "phonetic": {
+    "ipa": "/pɛ̃ pɛʁ.dy/",
+    "vi_read": "Păng Péc-đuy",
+    "search_ascii": "pain perdu brioche french toast caramelized butter vanilla banh mi chien bo"
+  },
+  "time": "20'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Cắt Dày 2.5 cm & Lửa Vừa Caramen",
+        "fr": "Épaisseur 2,5 cm & Caramélisation Douce",
+        "en": "2.5 cm Thickness & Gentle Caramelization"
+      },
+      "note": {
+        "vi": "Lát bánh dày giữ lòng tâm mềm ẩm như Crème Brûlée trong khi lửa vừa cùng bơ mặn đường vàng tạo lớp vỏ giòn thơm hạt dẻ.",
+        "fr": "Une tranche épaisse cuite à feu doux donne un cœur de flan sous une croûte au beurre caramélisé.",
+        "en": "Thick slices over gentle heat turn the interior into warm vanilla custard beneath crisp salted-butter caramel."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bánh mì Brioche (hoặc bánh mì hoa cúc) để qua 1…",
+      "fr": "4 tranches épaisses de brioche (2,5 cm)",
+      "en": "4 thick slices day-old brioche",
+      "amount": "4 lát dày"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem + 50 ml kem tươi béo",
+      "fr": "Lait entier + crème liquide",
+      "en": "Whole milk + heavy cream",
+      "amount": "200 ml + 50 ml"
+    },
+    {
+      "vi": "Trứng gà tươi",
+      "fr": "Œufs frais",
+      "en": "Fresh eggs",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Đường cát vàng (30 g trong sữa + 25 g rắc áp chảo)",
+      "fr": "Cassonade ou sucre semoule",
+      "en": "Golden brown or white sugar",
+      "amount": "55 g"
+    },
+    {
+      "vi": "Bơ mặn nhẹ (hoặc bơ lạt + 1 nhúm muối)",
+      "fr": "Beurre demi-sel",
+      "en": "Salted French butter",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Vani Bourbon & chút quế/vỏ cam (tùy chọn)",
+      "fr": "Vanille Bourbon & zeste d'orange",
+      "en": "Bourbon vanilla & orange zest",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bánh mì cũ ngon HƠN bánh mới! → Nếu bánh mì hoa cúc/Brioche mới mua còn mềm ẩm, nướng sấy nhẹ lò 130°C đúng 8 phút cho hơi se mặt …",
+      "fr": "Pain trop frais ? → Sécher les tranches 8 min au four à 130 °C avant trempage : cœur fondant garanti !",
+      "en": "Fresh bread fix → Dry soft store brioche 8 min at 130°C so it drinks custard cleanly without turning mushy!"
+    },
+    {
+      "vi": "Tuyệt kỹ rắc đường áp chảo tạo VỎ CRÈME BRÛLÉE → Rắc 1 tsp đường vàng trực tiếp lên 2 mặt lát bánh lúc đang áp chảo bơ lửa vừa — đường…",
+      "fr": "Croûte caramélisée → Saupoudrer un voile de cassonade sur chaque face dans le beurre chaud : pur génie !",
+      "en": "Brûlée crust hack → Sprinkle brown sugar right onto each face in the hot buttered pan for crackly caramel!"
+    },
+    {
+      "vi": "Biến tấu Bánh Mì Baguette cũ → Cắt xéo ổ Baguette hôm qua dày 2.5 cm ngâm lâu hơn 1 phút mỗi mặt áp chảo bơ đường ăn kèm chuối áp…",
+      "fr": "Avec baguette rassie → Tailler en tranches épaisses en biais et imbiber 1 min par face.",
+      "en": "Day-old baguette swap → Slice stale baguette 2.5 cm thick on the bias and soak 1 min per side."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt 4 lát bánh mì Brioche (hoặc bánh mì hoa cúc để qua đêm) dày đều 2.5 cm — cắt dày mới tạo được độ tương phản vỏ giòn ruột tan như bánh flan!",
+      "fr": "Couper 4 tranches généreuses de brioche rassie de 2,5 cm d'épaisseur.",
+      "en": "Slice day-old brioche into hearty 2.5 cm thick slabs for optimal crisp-outside, custard-inside contrast."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh quyện 200 ml sữa tươi, 50 ml kem tươi, 2 quả trứng, 30 g đường, 1 tsp vani Bourbon và 1 nhúm muối trong đĩa sâu lòng rộng miệng.",
+      "fr": "Fouetter lait entier, crème, 2 œufs, 30 g de sucre, vanille Bourbon et sel dans un plat creux.",
+      "en": "Whisk whole milk, cream, 2 eggs, 30 g sugar, Bourbon vanilla, and a pinch of salt in a shallow dish."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Ngâm từng lát Brioche khoảng 20–30 giây mỗi mặt cho sữa trứng thấm sâu vào giữa tâm (đừng ngâm quá lâu làm rách lát bánh!).",
+      "fr": "Imbiber les tranches 20–30 s par face pour gorger le cœur sans les détremper.",
+      "en": "Soak thick brioche slices 20–30 seconds per side until custard saturates the center without falling apart."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Đun chảy 25 g bơ mặn nhẹ trong chảo rộng lửa vừa đến khi sủi bọt thơm; đặt nhẹ 2 lát bánh vào áp chảo 2.5 phút tới đáy vàng ruộm.",
+      "fr": "Faire mousser 25 g de beurre demi-sel à feu moyen et dorer 2 tranches 2,5 min sur la première face.",
+      "en": "Foam 25 g salted butter in a wide skillet over medium heat; pan-fry 2 slices 2.5 min until deep golden."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Rắc 1 tsp đường vàng đều lên mặt trên mỗi lát bánh rồi lật úp xuống áp chảo tiếp 2.5 phút cho đường chảy thành lớp vỏ caramen mỏng óng ánh (thêm bơ và lặp…",
+      "fr": "Saupoudrer de cassonade, retourner et caraméliser 2,5 min à feu doux jusqu'à croûte ambrée craquante.",
+      "en": "Sprinkle brown sugar over tops, flip, and cook 2.5 min until lightly caramelized and crisp; repeat batch 2."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Dọn nóng hổi ngay lập tức với một viên kem vani lạnh (hoặc trái cây tươi, xốt Caramen Bơ Muối Bretagne hay chút mật ong hoa rừng)!",
+      "fr": "Servir brûlant avec une boule de glace vanille, fruits frais ou caramel au beurre salé !",
+      "en": "Serve steaming hot topped with melting vanilla ice cream, fresh berries, or Breton salted-butter caramel!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nếu cắt lát quá dày (3 cm) sợ tâm còn hơi mát, chỉ cần cho cả chảo (hoặc khay) vào lò 180°C đúng 4 phút sau khi áp chảo vàng hai mặt — bánh phồng bồng bềnh như Soufflé!",
+    "fr": "Astuce de palace : 4 minutes au four à 180 °C après poêlage font gonfler la brioche comme un soufflé !",
+    "en": "Palace hotel secret: finish extra-thick slices 4 minutes in a 180°C oven so they puff up like a soufflé!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt đỉnh nhất khi ăn ngay lúc vừa rời chảo — lớp vỏ caramen giòn khẽ dưới răng để lộ ruột kem trứng vani nóng mềm…",
+      "fr": "Irrésistible tout juste sorti de la poêle, quand la glace vanille fond sur la croûte caramélisée !",
+      "en": "Pure bliss straight from the pan as cold vanilla ice cream melts across crackling caramelized brioche!"
+    },
+    {
+      "vi": "Rắc thêm ít dâu tây/xoài chín cắt miếng và lá bạc hà tươi cho bữa sáng cuối tuần chuẩn khách sạn 5 sao Paris.",
+      "fr": "Sublimé par des fruits de saison et quelques feuilles de menthe fraîche au petit-déjeuner.",
+      "en": "Crown with fresh sliced strawberries or mango and mint for a five-star Parisian weekend breakfast."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lát bánh mì Brioche dày 2.5 cm thấm đẫm sữa trứng vani Bourbon, áp chảo bơ mặn rắc đường tạo vỏ caramen giòn rụm ngoài, ruột mềm như flan!",
+    "fr": "Épaisses tranches de brioche rassie imbibées de lait vanillé, dorées et caramélisées au beurre demi-sel",
+    "en": "Thick slices of day-old brioche steeped in Bourbon-vanilla custard, pan-caramelized in salted butter to custard silk"
+  },
+  "story": {
+    "vi": "'Pain Perdu' nghĩa là 'Bánh mì bị bỏ quên' — phép màu biến những lát bánh mì khô cũ hôm qua thành món ăn sáng và tráng miệng Brasserie quyến rũ nhất nước Pháp!",
+    "fr": "Littéralement « pain retrouvé » : la plus merveilleuse recette anti-gaspi de toute la gastronomie française !",
+    "en": "Literally 'lost bread'—France's most magical zero-waste alchemy turning stale brioche into restaurant luxury!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Mọi thế hệ Việt Nam đều nhớ món Bánh Mì Chiên Bơ Trứng Sữa tuổi thơ — nâng cấp với lát Brioche dày 2.5 cm, vani Bourbon và lớp đường rắc áp chảo caramen chuẩn Paris!",
+    "fr": "Pont Vietnam–France : écho tendre au pain doré au lait concentré de l'enfance vietnamienne, sublimé à la vanille Bourbon !",
+    "en": "Franco-Vietnamese bridge: A Parisian elevation of Vietnam's nostalgic buttered-egg toast—thick brioche with crisp caramelized crust!"
+  }
+}

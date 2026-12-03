@@ -72,8 +72,8 @@ def render_five_flavors_radar(flavors: dict, accent_color: str = "#7F2232", lang
         "en": [("creamy", "Creamy"), ("sour", "Wine/Acid"), ("umami", "Fond"), ("herbal", "Herbal"), ("roasted", "Toasty")],
     }
     axes = axis_labels.get(lang, axis_labels["vi"])
-    cx, cy = 98.0, 66.0
-    max_r = 34.0
+    cx, cy = 114.0, 66.0
+    max_r = 33.0
     n = len(axes)
 
     def pt(idx: int, radius: float) -> tuple[float, float]:
@@ -103,10 +103,10 @@ def render_five_flavors_radar(flavors: dict, accent_color: str = "#7F2232", lang
 
     label_offsets = [
         (0, -8.5, "middle"),
-        (9.5, 3.0, "start"),
-        (8.5, 11.5, "start"),
-        (-8.5, 11.5, "end"),
-        (-9.5, 3.0, "end"),
+        (7.5, 3.0, "start"),
+        (7.0, 11.5, "start"),
+        (-7.0, 11.5, "end"),
+        (-7.5, 3.0, "end"),
     ]
     labels = []
     for i, (_, lbl) in enumerate(axes):
@@ -118,7 +118,7 @@ def render_five_flavors_radar(flavors: dict, accent_color: str = "#7F2232", lang
         )
 
     return (
-        f'<svg class="radar-svg" viewBox="0 0 196 128" xmlns="http://www.w3.org/2000/svg">'
+        f'<svg class="radar-svg" viewBox="0 0 228 128" xmlns="http://www.w3.org/2000/svg">'
         f'{"".join(rings)}'
         f'{"".join(spokes)}'
         f'<polygon points="{" ".join(data_pts)}" fill="{accent_color}" fill-opacity="0.24" '

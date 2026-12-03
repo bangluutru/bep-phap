@@ -1,0 +1,225 @@
+{
+  "id": "tapenade-olives-noires-capres",
+  "chapter_id": "ch01",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Xốt Ô-liu Đen Nụ Bạch Hoa (Tapenade)",
+    "fr": "Tapenade Provençale aux Olives Noires",
+    "en": "Provence Black Olive & Caper Tapenade"
+  },
+  "phonetic": {
+    "ipa": "/ta.pə.nad/",
+    "vi_read": "Ta-pơ-nát",
+    "search_ascii": "tapenade olives noires capres provence marseille olive spread"
+  },
+  "time": "8'",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.35,
+      "label": {
+        "vi": "Giã Thô & Dầu Olive Nguyên Chất",
+        "fr": "Texture Rustique & Huile Fruitée",
+        "en": "Coarse Texture & Raw Fruity Oil"
+      },
+      "note": {
+        "vi": "Không nấu chín và không xay mịn quá tay giúp từng hạt ô-liu, nụ bạch hoa và tinh dầu tỏi bật rõ trên đầu lưỡi.",
+        "fr": "Hachée au couteau ou pilée grossièrement, chaque note d'olive et de câpre explose en bouche.",
+        "en": "Coarse chopping lets every olive, caper, and bright citrus note pop cleanly on the palate."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Ô-liu đen ngon tách hạt (Kalamata/Nyons)",
+      "fr": "Olives noires dénoyautées de qualité",
+      "en": "Good pitted black olives",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Nụ bạch hoa muối chua (Câpres) xả ráo",
+      "fr": "Câpres au vinaigre égouttées",
+      "en": "Drained briny capers",
+      "amount": "2 tbsp (30 g)"
+    },
+    {
+      "vi": "Phi-lê cá cơm ngâm dầu (tùy chọn — bỏ nếu chay)",
+      "fr": "Filets d'anchois à l'huile (facultatif)",
+      "en": "Oil-packed anchovies (optional)",
+      "amount": "4 lát"
+    },
+    {
+      "vi": "Tỏi tươi bỏ mầm xanh",
+      "fr": "Gousse d'ail dégermée",
+      "en": "1 clove garlic, germ removed",
+      "amount": "1 tép"
+    },
+    {
+      "vi": "Dầu olive nguyên chất EVOO & nước cốt chanh",
+      "fr": "Huile d'olive EVOO & jus de citron",
+      "en": "Extra-virgin olive oil & lemon",
+      "amount": "5 tbsp + 1 tbsp"
+    },
+    {
+      "vi": "Lá cỏ xạ hương tươi, tiêu đen (KHÔNG thêm muối!)",
+      "fr": "Thym frais & poivre noir (sans sel !)",
+      "en": "Fresh thyme & black pepper",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản 100% Thuần Chay (Vegan) → Bỏ 4 lát cá cơm Anchovy, thêm 1/2 tbsp nụ bạch hoa và 3 miếng cà chua phơi khô ngâm dầu — vị umami mặn…",
+      "fr": "Version 100 % végétale → Omettre les anchois et ajouter 3 tomates séchées pour l'umami.",
+      "en": "100% Vegan swap → Skip anchovies and blend in 3 oil-packed sun-dried tomatoes for lush umami."
+    },
+    {
+      "vi": "Tapenade Xanh (Tapenade Verte) → Dùng 250 g ô-liu xanh bỏ hạt + 25 g hạnh nhân rang trắng + lá ngò tây tươi tạo phiên bản màu xanh…",
+      "fr": "Tapenade verte → Remplacer par olives vertes + 25 g d'amandes émondées grillées : un délice !",
+      "en": "Green Tapenade twist → Swap black olives for green olives plus 25 g toasted blanched almonds!"
+    },
+    {
+      "vi": "Chọn ô-liu chuẩn tại VN → Chọn hũ ô-liu đen nguyên vị (Kalamata tím sậm hoặc ô-liu đen Tây Ban Nha/Pháp nguyên quả tự tách hạt), tránh…",
+      "fr": "Choix des olives → Choisir de vraies olives noires de Nyons, Nice ou Kalamata charnues et fruitées.",
+      "en": "Olive quality matters → Choose meaty Kalamata or Niçoise black olives rather than bland canned black rings."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Kiểm tra kỹ đảm bảo 250 g ô-liu đen đã tách sạch hạt, thấm ráo nước ngâm; xả nhẹ và để ráo 2 tbsp nụ bạch hoa Câpres.",
+      "fr": "Vérifier que les 250 g d'olives noires sont bien dénoyautées et égoutter soigneusement les câpres.",
+      "en": "Double-check all 250 g black olives are pit-free and drain both olives and 2 tbsp capers well."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Bóc vỏ 1 tép tỏi, chẻ đôi bỏ mầm xanh giữa (để không hăng gắt khi ăn sống); tuốt lá 1 tsp cỏ xạ hương tươi.",
+      "fr": "Dégermér 1 gousse d'ail et effeuiller le thym frais.",
+      "en": "Peel 1 garlic clove, remove the bitter inner germ, and strip fresh thyme leaves."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Cho ô-liu đen, nụ bạch hoa, cá cơm Anchovy (nếu dùng), tỏi và cỏ xạ hương vào cối giã tay (hoặc máy xay nhỏ bấm nhấp từng nhịp ngắn 6–8 lần).",
+      "fr": "Piler au mortier (ou mixer par brèves impulsions) olives, câpres, anchois, ail et thym.",
+      "en": "Pound in a mortar (or pulse 6–8 short bursts in a mini chopper) olives, capers, optional anchovies, garlic, and thyme."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Giữ kết cấu HƠI THÔ lợn cợn tự nhiên (tránh xay nhuyễn thành kem mịn mất độ giòn sật đặc trưng của Tapenade!).",
+      "fr": "Conserver une texture légèrement granuleuse et rustique (jamais en purée trop lisse).",
+      "en": "Keep a lively, slightly coarse texture rather than pureeing into baby food."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Rưới từ từ 5 tbsp dầu olive nguyên chất EVOO, 1 tbsp nước cốt chanh vàng tươi và tiêu đen mới xay trộn quyện bóng mượt (tuyệt đối KHÔNG thêm muối!).",
+      "fr": "Incorporer progressivement 5 c. à s. d'huile d'olive fruitée, le jus de citron et le poivre noir (zéro sel !).",
+      "en": "Stir in 5 tbsp fruity olive oil, 1 tbsp fresh lemon juice, and cracked black pepper (zero extra salt!)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Múc vào hũ thủy tinh, rưới lớp dầu olive mỏng phủ kín mặt; để nghỉ 30 phút cho dậy hương rồi phết bánh mì nướng giòn (cất tủ lạnh dùng dần 2 tuần!).",
+      "fr": "Mettre en bocal sous un fin voile d'huile d'olive ; déguster après 30 min (se garde 2 semaines au frais).",
+      "en": "Pack into a jar topped with a thin olive-oil seal; rest 30 min to meld (keeps 2 weeks chilled!)."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Ô-liu, nụ bạch hoa và cá cơm đều đã rất đậm vị mặn — TUYỆT ĐỐI không nêm thêm muối, chỉ thêm tiêu đen và chanh tươi là hoàn hảo!",
+    "fr": "Ne salez jamais une tapenade : olives, câpres et anchois suffisent largement, poivrez simplement !",
+    "en": "Never add salt to Tapenade—olives and capers bring plenty; balance only with fresh lemon and pepper!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết lên lát Baguette nướng giòn, chấm que cà rốt/cần tây tươi, hoặc trộn trực tiếp 2 tbsp vào đĩa mì Pasta nóng hổi…",
+      "fr": "Sur croûtons de baguette grillés, avec crudités croquantes, ou mélangée à des pâtes chaudes !",
+      "en": "Spread on crisp baguette toasts, dip crunchy crudités, or stir 2 tbsp straight into hot pasta!"
+    },
+    {
+      "vi": "Phết 1 lớp Tapenade dưới da ức gà hoặc lên phi-lê cá trắng trước khi nướng lò 15 phút cho món chính thơm lừng…",
+      "fr": "Astuce chef : badigeonner un filet de poisson blanc de tapenade avant de le passer 12 min au four.",
+      "en": "Chef shortcut: coat white fish fillets in Tapenade before roasting 12 minutes for instant Provence flair!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bí quyết khai vị 5 phút của cả vùng Marseille–Provence: ô-liu đen, nụ bạch hoa, tỏi, cỏ xạ hương và dầu olive giã thô đậm đà",
+    "fr": "Apéritif provençal en 5 minutes : olives noires, câpres, ail, thym, citron et huile d'olive pilés grossièrement",
+    "en": "Provence's 5-minute sun-drenched spread: coarse-chopped black olives, briny capers, garlic, thyme & fruity olive oil"
+  },
+  "story": {
+    "vi": "Sáng tạo năm 1880 tại nhà hàng La Maison Dorée ở Marseille — tên gọi bắt nguồn từ chữ tiếng Provence 'tapéno' (nụ bạch hoa Câpres), thứ nguyên liệu tạo vị chua mặn sắc nét không thể thiếu!",
+    "fr": "Créée à Marseille en 1880 et baptisée d'après le provençal « tapéno » qui signifie câpre !",
+    "en": "Created in Marseille in 1880 and named after 'tapéno'—the Provençal word for bright, briny capers!"
+  }
+}

@@ -2449,7 +2449,7 @@ def _render_index_html() -> str:
       line-height: 1.32;
       box-shadow: 0 6px 18px rgba(15, 23, 42, 0.26);
       border: 1px solid rgba(255, 255, 255, 0.14);
-      max-width: 220px;
+      max-width: 270px;
       opacity: 0;
       visibility: hidden;
       transform: translate3d(0, 0, 0);
@@ -2467,7 +2467,8 @@ def _render_index_html() -> str:
       display: flex;
       align-items: center;
       gap: 6px;
-      white-space: nowrap;
+      white-space: normal;
+      overflow-wrap: break-word;
     }
     .atlas-tt-dot {
       width: 7px;
@@ -2480,7 +2481,8 @@ def _render_index_html() -> str:
       font-size: 10.5px;
       color: #D7E2EE;
       margin-top: 2px;
-      white-space: nowrap;
+      white-space: normal;
+      overflow-wrap: break-word;
     }
     .atlas-map-hint {
       font-size: 11px;
@@ -7277,6 +7279,26 @@ def _render_index_html() -> str:
           const diffStars = Array.from({ length: 3 }, (_, idx) => icoSvg(idx < diffCount ? "star-filled" : "star-empty", 13)).join("");
           if (!checkedIngs[recId]) checkedIngs[recId] = {};
 
+          const locAmt = (amt) => {
+            if (lang === "vi" || !amt) return amt || "";
+            const tbl = [
+              ["vừa đủ","à goût","to taste"],["tùy thích","au choix","to taste"],["lòng đỏ","jaunes","yolks"],
+              ["bó lớn","grands bouquets","large bunches"],["củ lớn","gros","large"],["ổ lớn","grand pain","large loaf"],
+              ["bánh mì","pain","bread"],["mỗi loại","chacun","each"],["nhúm","pincée","pinch"],
+              ["nhánh","brins","sprigs"],["miếng","morceaux","pcs"],["phần","portions","parts"],
+              ["tổng","total","total"],["trái","pièces","pcs"],["quả","pièces","pcs"],["tép","gousses","cloves"],
+              ["cây","tiges","stalks"],["củ","pièces","pcs"],["bó","bouquet","bunch"],["lát","tranches","slices"],
+              ["lá","feuilles","sheets"],["hộp","boîte","box"],["đùi","cuisses","legs"],["búp","pièces","heads"],
+              ["bắp","chou","head"],["ổ","pain","loaf"],["đế","fond","shell"],["mẻ","lot","batch"],
+              ["hạt","grains","whole"],["viên","pièces","pcs"],["giọt","gouttes","drops"],["khô","sec","dry"],
+              ["sữa","lait","milk"],["khoai","p.d.t","potatoes"],["vang","vin","wine"],["giấm","vinaigre","vinegar"],
+              ["dầu","huile","oil"],["bơ","beurre","butter"],["tấm","pâte","sheet"],["khuôn","moule","pan"],
+            ];
+            let s = String(amt);
+            const k = lang === "fr" ? 1 : 2;
+            for (const row of tbl) { if (s.includes(row[0])) s = s.split(row[0]).join(row[k]); }
+            return s;
+          };
           const ingHtml = rec.ingredients.map((ing, idx) => {
             const isChecked = !!checkedIngs[recId][idx];
             return `
@@ -7285,7 +7307,7 @@ def _render_index_html() -> str:
                   <input type="checkbox" ${isChecked ? "checked" : ""} data-rec="${esc(recId)}" data-idx="${idx}">
                   <span>${esc(ing[lang])}</span>
                 </span>
-                <span class="r-ing-amt">${esc(ing.amount)}</span>
+                <span class="r-ing-amt">${esc(locAmt(ing.amount))}</span>
               </label>`;
           }).join("");
 

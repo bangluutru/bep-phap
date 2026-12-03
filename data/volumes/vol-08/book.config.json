@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 8 — Tây Nam Trù Phú: Vịt, Bordeaux & Basque",
+    "fr": "Bếp Pháp Vol. 8 — Gastronomie du Sud-Ouest : Canard & Basque",
+    "en": "Bếp Pháp Vol. 8 — Generous Southwest: Duck, Bordeaux & Basque"
+  },
+  "subtitle": {
+    "vi": "16 tinh hoa Tây Nam: Magret de Canard, Entrecôte Bordelaise, Piperade, Axoa, Garbure, Gâteau Basque & Aligot",
+    "fr": "16 trésors du Sud-Ouest : Magret, Entrecôte Bordelaise, Piperade, Axoa, Garbure, Gâteau Basque & Aligot",
+    "en": "16 Southwest icons: Seared Duck Magret, Entrecôte Bordelaise, Piperade, Axoa, Garbure, Gâteau Basque & Aligot"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-perigord",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#6D462F",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 8 · Tây Nam Trù Phú: Vịt, Bordeaux & Basque",
+    "badge": {
+      "vi": "TẬP 8 · TÂY NAM: VỊT, BORDEAUX & BASQUE",
+      "fr": "TOME 8 · SUD-OUEST, BORDEAUX & BASQUE",
+      "en": "VOL. 8 · SOUTHWEST, BORDEAUX & BASQUE"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 8",
+      "fr": "Bếp Pháp · Volume 8",
+      "en": "Bếp Pháp · Volume 8"
+    },
+    "title_sub": {
+      "vi": "Tây Nam Trù Phú: Vịt, Bordeaux & Basque",
+      "fr": "Gastronomie du Sud-Ouest : Canard & Basque",
+      "en": "Generous Southwest: Duck, Bordeaux & Basque"
+    },
+    "subtitle": {
+      "vi": "16 tinh hoa Tây Nam: Magret de Canard, Entrecôte Bordelaise, Piperade, Axoa, Garbure, Gâteau Basque & Aligot",
+      "fr": "16 trésors du Sud-Ouest : Magret, Entrecôte Bordelaise, Piperade, Axoa, Garbure, Gâteau Basque & Aligot",
+      "en": "16 Southwest icons: Seared Duck Magret, Entrecôte Bordelaise, Piperade, Axoa, Garbure, Gâteau Basque & Aligot"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 CÔNG THỨC TẬP 8",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES VOL. 8",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES VOL. 8"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Chào mừng bạn mở trang sách Bếp Pháp!",
+      "fr": "<b>Bon appétit !</b> Bienvenue dans ce carnet de cuisine française !",
+      "en": "<b>Bon appétit!</b> Welcome into this chapter of French home cooking!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 8 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 8",
+      "en": "bếp pháp culinary handbook · volume 8"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "tante_margaux_bordeaux",
+      "chef_henri_paris",
+      "madame_claire_normandie"
+    ],
+    "mentor_colors": [
+      "#6D462F",
+      "#233D5E",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#6D462F",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 8 · TÂY NAM TRÙ PHÚ: VỊT, BORDEAUX & BASQUE",
+      "q": "Xứ Sở Mỡ Vịt Vàng, Nấm Rừng, Vang Đỏ & Ớt Espelette",
+      "story": "Không nơi nào nước Pháp hiếu khách và phóng khoáng bằng miền Tây Nam (Nouvelle-Aquitaine & Tây Occitanie): nơi chảo ức vịt da giòn, nấm rừng xào tỏi, súp Garbure, ớt đỏ Espelette thơm dịu xứ Basque và dải khoai phô mai Aligot kéo dài bất tận tôn vinh niềm vui sống.",
+      "mentors_head": "3 CỐ VẤN ĐỒNG HÀNH TẬP 8",
+      "mentors": [
+        [
+          "Cô Margaux · Bordeaux",
+          "Dẫn dắt kỹ thuật cốt lõi và chuẩn vị vùng miền của tập sách."
+        ],
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Gợi ý chọn bơ, gia vị và mẹo thay thế nguyên liệu thực tế tại nhà."
+        ],
+        [
+          "Bà Claire · Normandie",
+          "Khóa nhịp lửa, thời gian nướng–hầm và cách bày biện bàn ăn Pháp."
+        ]
+      ],
+      "b_right": "NGUYÊN TẮC VÀNG KHI THỰC HÀNH",
+      "w_title": "1. Chuẩn Bị Sẵn Sàng (Mise en Place)",
+      "w_rules_title": "3 Bí quyết thành công ngay lần đầu",
+      "w_r1": [
+        "Cân đong chính xác nguyên liệu",
+        "Đọc trọn 6 bước và cân sẵn bơ, bột, gia vị trước khi bật bếp"
+      ],
+      "w_r2": [
+        "Tôn trọng nhiệt độ và thời gian nghỉ",
+        "Nhiệt độ phòng, ủ lạnh hay hầm lửa nhỏ quyết định 80% độ ngon"
+      ],
+      "w_r3": [
+        "Linh hoạt nguyên liệu Việt Nam",
+        "Tận dụng bảng gợi ý thay thế và phiên bản 0% cồn cuối mỗi trang"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Mỗi món đều có phiên âm IPA & cách đọc ngắn để bạn gọi tên chuẩn như người Paris!"
+    },
+    "fr": {
+      "b_left": "VOL. 8 · GASTRONOMIE DU SUD-OUEST : CANARD & BASQUE",
+      "q": "Terre de Canard, Cèpes, Grands Bordeaux & Espelette",
+      "story": "Généreux et solaire, le Sud-Ouest marie magret doré, cèpes persillés, grands vins de Bordeaux, piment d'Espelette et aligot filant.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 8",
+      "mentors": [
+        [
+          "Tante Margaux · Bordeaux",
+          "Guide les gestes clés et l'équilibre des saveurs."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Partage ses astuces d'ingrédients et d'équivalences maison."
+        ],
+        [
+          "Madame Claire · Normandie",
+          "Veille aux cuissons justes et à l'art de la table française."
+        ]
+      ],
+      "b_right": "RÈGLES D'OR EN CUISINE",
+      "w_title": "1. La Mise en Place avant tout",
+      "w_rules_title": "3 Clés pour réussir dès la première fois",
+      "w_r1": [
+        "Peser avec précision",
+        "Préparer chaque ingrédient avant d'allumer le feu"
+      ],
+      "w_r2": [
+        "Respecter températures et repos",
+        "Chaleur douce ou repos au frais font la texture"
+      ],
+      "w_r3": [
+        "Adapter avec justesse",
+        "Chaque fiche propose des alternatives pratiques sans alcool"
+      ],
+      "an_tip": "<b>Astuce :</b> Chaque recette inclut sa prononciation IPA et son équilibre des 5 notes."
+    },
+    "en": {
+      "b_left": "VOL. 8 · GENEROUS SOUTHWEST: DUCK, BORDEAUX & BASQUE",
+      "q": "Land of Duck Fat, Wild Ceps, Bordeaux Reds & Espelette",
+      "story": "Warm and deeply generous, Southwest France celebrates crisp-skinned duck, garlicky forest mushrooms, Bordeaux reds, fragrant Basque Espelette pepper, and endless ribbons of Aligot.",
+      "mentors_head": "YOUR VOLUME 8 MENTORS",
+      "mentors": [
+        [
+          "Tante Margaux · Bordeaux",
+          "Guides the core French techniques and flavor balance."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Shares practical ingredient tips and home-cook swaps."
+        ],
+        [
+          "Madame Claire · Normandy",
+          "Masters heat timing, finishing touches, and French table craft."
+        ]
+      ],
+      "b_right": "GOLDEN HOME-KITCHEN RULES",
+      "w_title": "1. Start with Calm Mise en Place",
+      "w_rules_title": "Three keys to first-try success",
+      "w_r1": [
+        "Weigh ingredients upfront",
+        "Measure butter, flour, and aromatics before heating the pan"
+      ],
+      "w_r2": [
+        "Honor temperature & resting",
+        "Gentle heat and proper chilling create authentic French texture"
+      ],
+      "w_r3": [
+        "Use practical local swaps",
+        "Every spread includes real Vietnam swaps and 0% alcohol options"
+      ],
+      "an_tip": "<b>Kitchen Tip:</b> Every dish includes IPA phonetics and 5-note balance guidance!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Dẫn Nhập <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Chương Tập 8 <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Intro <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Intro <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "HƯƠNG VỊ XUÂN – HẠ",
+      "sl": "Nguyên liệu tươi sáng, chua thanh, thảo mộc vườn và trái cây chín mọng",
+      "hr": "HƯƠNG VỊ THU – ĐÔNG",
+      "sr": "Nồi hầm ấm áp, bơ cháy thơm nồng, phô mai tan chảy và bánh lò nóng"
+    },
+    "fr": {
+      "hl": "SAVEURS PRINTEMPS–ÉTÉ",
+      "sl": "Produits frais, herbes du jardin, agrumes et fruits de saison",
+      "hr": "SAVEURS AUTOMNE–HIVER",
+      "sr": "Mijotés réconfortants, beurre noisette, fromages et four chaud"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER TABLE",
+      "sl": "Bright herbs, fresh citrus, tender produce, and sunlit flavors",
+      "hr": "AUTUMN–WINTER TABLE",
+      "sr": "Cozy braises, brown butter, melted cheese, and warm oven bakes"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#6D462F",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "BẢN ĐỒ 4 CHƯƠNG TẬP 8",
+      "fr": "CARTE DES 4 CHAPITRES · VOL. 8",
+      "en": "FOUR CHAPTERS OF VOLUME 8"
+    },
+    "right_banner": {
+      "vi": "ĐIỂM NHẤN TERROIR & KỸ PHÁP",
+      "fr": "TERROIR & SAVOIR-FAIRE",
+      "en": "TERROIR & TECHNIQUE HIGHLIGHTS"
+    },
+    "essay_title": {
+      "vi": "Xứ Sở Mỡ Vịt Vàng, Nấm Rừng, Vang Đỏ & Ớt Espelette",
+      "fr": "Terre de Canard, Cèpes, Grands Bordeaux & Espelette",
+      "en": "Land of Duck Fat, Wild Ceps, Bordeaux Reds & Espelette"
+    },
+    "essay_body": {
+      "vi": "Không nơi nào nước Pháp hiếu khách và phóng khoáng bằng miền Tây Nam (Nouvelle-Aquitaine & Tây Occitanie): nơi chảo ức vịt da giòn, nấm rừng xào tỏi, súp Garbure, ớt đỏ Espelette thơm dịu xứ Basque và dải khoai phô mai Aligot kéo dài bất tận tôn vinh niềm vui sống.",
+      "fr": "Généreux et solaire, le Sud-Ouest marie magret doré, cèpes persillés, grands vins de Bordeaux, piment d'Espelette et aligot filant.",
+      "en": "Warm and deeply generous, Southwest France celebrates crisp-skinned duck, garlicky forest mushrooms, Bordeaux reds, fragrant Basque Espelette pepper, and endless ribbons of Aligot."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Công Thức Tập 8",
+      "fr": "4 Chapitres · 16 Recettes Vol. 8",
+      "en": "4 Chapters · 16 Recipes Vol. 8"
+    },
+    "table_rows": [
+      {
+        "color": "#6D462F",
+        "cols": {
+          "vi": [
+            "Ch.1 · Périgord: Ức…",
+            "Ức Vịt Da Giòn Xốt Mật Ong, Khoai Tây Mỡ Vịt Tỏi…",
+            "Ức vịt áp chảo da giòn xốt quả đỏ, khoai Sarladaise tỏi ngò…"
+          ],
+          "fr": [
+            "Ch.1 · Périgord …",
+            "Magret de Canard Rôti Sauce Miel & Fruits, Pommes…",
+            "Magret rôti, pommes sarladaises, salade périgourdine aux noix et…"
+          ],
+          "en": [
+            "Ch.1 · Périgord: Duck…",
+            "Crisp-Skinned Duck Magret with Honey Glaze…",
+            "Crisp-skinned duck breast, garlic duck-fat potatoes, walnut…"
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.2 · Bordeaux & Vườn…",
+            "Bò Áp Chảo Vang Bordeaux, Nấm Rừng Xào Tỏi Hành…",
+            "Bò Entrecôte xốt vang Bordeaux, nấm xào tỏi hành tím kiểu…"
+          ],
+          "fr": [
+            "Ch.2 · Bordeaux &…",
+            "Entrecôte à la Bordelaise & Échalotes, Cèpes &…",
+            "Entrecôte bordelaise, cèpes à la bordelaise, tourin blanchi à…"
+          ],
+          "en": [
+            "Ch.2 · Bordeaux &…",
+            "Bordeaux Ribeye Steak in Red-Wine Sauce, Bordeaux…",
+            "Entrecôte Bordelaise, garlicky Bordelaise mushrooms, midnight…"
+          ]
+        }
+      },
+      {
+        "color": "#9C4A2D",
+        "cols": {
+          "vi": [
+            "Ch.3 · Xứ Basque & Dãy…",
+            "Ớt Chuông Trứng Mềm Xứ Basque, Thịt Băm Xào Ớt…",
+            "Piperade ớt chuông trứng mềm, thịt băm Axoa ớt Espelette, súp…"
+          ],
+          "fr": [
+            "Ch.3 · Pays Basque &…",
+            "Piperade Basquaise au Piment d'Espelette, Axoa de…",
+            "Piperade basquaise, Axoa de veau, Garbure béarnaise et Gâteau…"
+          ],
+          "en": [
+            "Ch.3 · Basque Country &…",
+            "Basque Pepper, Tomato & Soft-Egg Piperade, Basque…",
+            "Silky Basque Piperade, Espelette-spiced Axoa, hearty Garbure…"
+          ]
+        }
+      },
+      {
+        "color": "#C99936",
+        "cols": {
+          "vi": [
+            "Ch.4 · Toulouse…",
+            "Khoai Nghiền Phô Mai Kéo Dải, Xúc Xích Toulouse…",
+            "Khoai nghiền phô mai kéo sợi Aligot, xúc xích Toulouse hầm đậu…"
+          ],
+          "fr": [
+            "Ch.4 · Toulouse…",
+            "Aligot Filant de l'Aubrac à l'Ail, Saucisse de…",
+            "Aligot filant d'Aubrac, Saucisse de Toulouse aux lentilles…"
+          ],
+          "en": [
+            "Ch.4 · Toulouse…",
+            "Stretchy Aubrac Garlic-Cheese Mashed Potatoes…",
+            "Stretchy Aubrac Aligot, Toulouse sausage with lentils, wispy…"
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hành trình Tập 8:</b> 16 công thức chọn lọc với định lượng gam/ml chuẩn xác, 6 bước minh họa màu nước và hướng dẫn mua nguyên liệu tại Việt Nam.",
+      "fr": "<b>Parcours Vol. 8 :</b> 16 recettes illustrées étape par étape à l'aquarelle avec grammages précis et astuces terroir.",
+      "en": "<b>Volume 8 Journey:</b> 16 curated recipes with gram-accurate ratios, 6 watercolor step panels, and practical swaps."
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ chương để đi thẳng đến nhóm món yêu thích trong Tập 8.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 8.",
+      "en": "Tap any card to jump directly into that Volume 8 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "ch01",
+        "image": "landmarks/landmark_bordeaux_perigord.png",
+        "name": {
+          "vi": "Ch.1 · Périgord: Ức…",
+          "fr": "Ch.1 · Périgord …",
+          "en": "Ch.1 · Périgord: Duck…"
+        },
+        "place": {
+          "vi": "Tây Nam · Bordeaux & Basque",
+          "fr": "Sud-Ouest · Bordeaux & Basque",
+          "en": "Southwest · Bordeaux & Basque"
+        },
+        "signature": {
+          "vi": "Ức Vịt Da Giòn Xốt Mật Ong, Khoai Tây Mỡ Vịt…",
+          "fr": "Magret de Canard Rôti Sauce Miel & Fruits…",
+          "en": "Crisp-Skinned Duck Magret with Honey Glaze…"
+        }
+      },
+      {
+        "chapter_id": "ch02",
+        "image": "landmarks/landmark_bordeaux_perigord.png",
+        "name": {
+          "vi": "Ch.2 · Bordeaux & Vườn…",
+          "fr": "Ch.2 · Bordeaux &…",
+          "en": "Ch.2 · Bordeaux &…"
+        },
+        "place": {
+          "vi": "Tây Nam · Bordeaux & Basque",
+          "fr": "Sud-Ouest · Bordeaux & Basque",
+          "en": "Southwest · Bordeaux & Basque"
+        },
+        "signature": {
+          "vi": "Bò Áp Chảo Vang Bordeaux, Nấm Rừng Xào Tỏi…",
+          "fr": "Entrecôte à la Bordelaise & Échalotes, Cèpes &…",
+          "en": "Bordeaux Ribeye Steak in Red-Wine Sauce…"
+        }
+      },
+      {
+        "chapter_id": "ch03",
+        "image": "landmarks/landmark_bordeaux_perigord.png",
+        "name": {
+          "vi": "Ch.3 · Xứ Basque & Dãy…",
+          "fr": "Ch.3 · Pays Basque &…",
+          "en": "Ch.3 · Basque Country &…"
+        },
+        "place": {
+          "vi": "Tây Nam · Bordeaux & Basque",
+          "fr": "Sud-Ouest · Bordeaux & Basque",
+          "en": "Southwest · Bordeaux & Basque"
+        },
+        "signature": {
+          "vi": "Ớt Chuông Trứng Mềm Xứ Basque, Thịt Băm Xào Ớt…",
+          "fr": "Piperade Basquaise au Piment d'Espelette, Axoa…",
+          "en": "Basque Pepper, Tomato & Soft-Egg Piperade…"
+        }
+      },
+      {
+        "chapter_id": "ch04",
+        "image": "landmarks/landmark_provence_corse.png",
+        "name": {
+          "vi": "Ch.4 · Toulouse…",
+          "fr": "Ch.4 · Toulouse…",
+          "en": "Ch.4 · Toulouse…"
+        },
+        "place": {
+          "vi": "Nam Địa Trung Hải & Corse",
+          "fr": "Midi Méditerranéen & Corse",
+          "en": "Mediterranean South & Corsica"
+        },
+        "signature": {
+          "vi": "Khoai Nghiền Phô Mai Kéo Dải, Xúc Xích…",
+          "fr": "Aligot Filant de l'Aubrac à l'Ail, Saucisse de…",
+          "en": "Stretchy Aubrac Garlic-Cheese Mashed Potatoes…"
+        }
+      }
+    ]
+  }
+}

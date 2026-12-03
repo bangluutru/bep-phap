@@ -1,0 +1,222 @@
+{
+  "id": "steak-tartare-au-couteau",
+  "chapter_id": "ch03",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Bò Tái Chanh Thái Tay (Steak Tartare)",
+    "fr": "Steak Tartare au Couteau de Brasserie",
+    "en": "Hand-Cut Paris Bistro Steak Tartare"
+  },
+  "phonetic": {
+    "ipa": "/stɛk taʁ.taʁ/",
+    "vi_read": "Xờ-tếch Tác-ta",
+    "search_ascii": "steak tartare au couteau raw beef capers shallot egg yolk paris bistro"
+  },
+  "time": "20'",
+  "servings": "2",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 5,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.55,
+      "label": {
+        "vi": "Thái Dao 'Au Couteau' & Trộn Phút Chót",
+        "fr": "Taillé au Couteau & Assaisonné Minute",
+        "en": "Hand-Cut Texture & Minute Dressing"
+      },
+      "note": {
+        "vi": "Thái hạt lựu 4 mm giữ trọn cấu trúc thịt ngọt thanh, còn trộn gia vị ở phút chót giữ thịt giữ màu đỏ ruby rực rỡ.",
+        "fr": "La coupe au couteau respecte la fibre et l'assaisonnement minute garde la couleur rubis intacte.",
+        "en": "Hand-dicing preserves delicate bite, while dressing at the last second keeps beef vivid ruby-red."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thăn nội bò cực tươi chuẩn ăn sống (Sashimi/Prime)",
+      "fr": "Filet ou rumsteck ultra-frais (boucher)",
+      "en": "Ultra-fresh butcher tenderloin",
+      "amount": "320 g"
+    },
+    {
+      "vi": "Hành tím Échalote băm thật mịn",
+      "fr": "Échalote finement ciselée",
+      "en": "Finely minced shallot",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Dưa chuột Cornichons & nụ bạch hoa băm nhỏ",
+      "fr": "Cornichons & câpres hachés",
+      "en": "Finely diced cornichons & capers",
+      "amount": "2 tbsp + 1 tbsp"
+    },
+    {
+      "vi": "Lòng đỏ trứng gà thanh trùng (ăn sống an toàn!)",
+      "fr": "Jaunes d'œufs extra-frais pasteurisés",
+      "en": "Pasteurized fresh egg yolks",
+      "amount": "2 lòng đỏ"
+    },
+    {
+      "vi": "Mù tạt Dijon, xốt Worcestershire, Tabasco &…",
+      "fr": "Dijon, Worcestershire, Tabasco & ketchup",
+      "en": "Dijon, Worcestershire & Tabasco",
+      "amount": "1 tbsp tổng"
+    },
+    {
+      "vi": "Dầu olive dịu (2 tbsp) & ngò tây/hành tăm băm",
+      "fr": "Huile d'olive douce & persil-ciboulette",
+      "en": "Mild olive oil & fresh herbs",
+      "amount": "2 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "An toàn vệ sinh tuyệt đối tại VN → CHỈ dùng thăn nội bò tươi loại ăn sống/nhập khẩu lạnh sâu từ cửa hàng thịt uy tín…",
+      "fr": "Hygiène stricte → Commander une pièce fraîche du jour au boucher et garder au froid tout au long de la coupe.",
+      "en": "Food-safety rule → Only buy peak-fresh butcher tenderloin kept icy-cold and use pasteurized fresh egg yolks!"
+    },
+    {
+      "vi": "Phiên bản 'Tartare Aller-Retour' cho người ngại ăn sống hoàn toàn → Nặn viên thịt đã trộn thành miếng tròn rồi áp chảo nóng rực đúng…",
+      "fr": "Aller-Retour → Saisir le tartare façonné 20 secondes par face sur poêle brûlante : croûte dorée, cœur fondant !",
+      "en": "Seared 'Aller-Retour' option → Sear shaped patties 20 seconds per side in a scorching pan for a lightly cooked exterior!"
+    },
+    {
+      "vi": "Phiên bản Cá Hồi (Tartare de Saumon) → Thay bò bằng 320 g cá hồi Sashimi cắt hạt lựu trộn hành tím, thì là, vỏ chanh vàng và dầu olive…",
+      "fr": "Tartare de Saumon → Même méthode au couteau avec saumon sashimi, aneth frais, échalote et citron vert !",
+      "en": "Salmon Tartare swap → Use sashimi-grade salmon with fresh dill, shallots, lemon zest, and olive oil!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Cất miếng thăn nội bò tươi 320 g vào ngăn đá đúng 15 phút cho hơi se cứng (siêu dễ thái hạt lựu sắc nét!); đặt luôn tô trộn vào tủ lạnh giữ mát.",
+      "fr": "Placer le filet de bœuf 15 min au congélateur pour le raffermir et faciliter une taille nette au couteau.",
+      "en": "Chill beef tenderloin 15 min in the freezer so it firms slightly for razor-clean dicing; chill mixing bowl too."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Lọc sạch mọi gân trắng, dùng dao thật sắc thái thịt thành lát 4 mm → cắt sợi 4 mm → cắt ngang thành những hạt lựu vuông 4 mm đều tăm tắp (tuyệt đối KHÔNG…",
+      "fr": "Parer tout nerf, puis tailler au couteau bien affûté en petits dés réguliers de 4 mm sans écraser la chair.",
+      "en": "Trim all silver skin and slice with a sharp knife into clean, distinct 4 mm cubes (never mash or grind!)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Băm thật mịn hành tím, dưa chuột bao tử Cornichons, nụ bạch hoa Câpres, ngò tây lá dẹp và hành tăm.",
+      "fr": "Hacher très finement échalote, cornichons, câpres, persil plat et ciboulette.",
+      "en": "Finely mince shallot, cornichons, drained capers, flat-leaf parsley, and fresh chives."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh nền xốt trong tô lạnh: 1 lòng đỏ trứng thanh trùng (giữ 1 lòng đỏ còn lại trang trí, hoặc dùng cả 2 tùy thích), 1.5 tsp mù tạt Dijon, 1 tsp xốt…",
+      "fr": "Émulsionner en bol froid : moutarde de Dijon, Worcestershire, ketchup, Tabasco et 2 c. à s. d'huile d'olive.",
+      "en": "Whisk dressing in the chilled bowl: Dijon, Worcestershire, 1 tsp ketchup, dashes of Tabasco, and 2 tbsp olive oil."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Trộn nhẹ nhàng thịt bò thái hạt lựu, hành tím, dưa chuột, nụ bạch hoa, rau thơm, muối biển và tiêu đen vào tô xốt ngay trước khi ăn (nếm cân chỉnh độ chua…",
+      "fr": "Incorporer délicatement bœuf, condiments, herbes, fleur de sel et poivre juste avant de servir ; goûter !",
+      "en": "Fold diced beef, shallots, pickles, capers, herbs, sea salt, and pepper gently into dressing right before serving."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Dùng khuôn vòng inox 9 cm tạo 2 đĩa tròn sắc nét trên đĩa lạnh, ấn lõm nhẹ giữa tâm đặt lòng đỏ trứng thanh trùng óng ánh (nếu thích); dọn ngay cùng khoai…",
+      "fr": "Mouler au cercle sur assiettes froides, déposer le jaune frais au centre et servir aussitôt avec frites et salade !",
+      "en": "Press lightly into 9 cm rings on chilled plates, crown with a glistening pasteurized yolk, and serve with hot fries!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Không bao giờ trộn sẵn Steak Tartare trước quá 10 phút — axit trong giấm và mù tạt sẽ làm thịt chuyển màu xám tái mất vẻ tươi ngon!",
+    "fr": "Assaisonnez toujours à la dernière minute : l'acidité des condiments « cuit » et grise la viande si on attend.",
+    "en": "Always dress tartare right before plating—acid turns raw beef grey if left sitting longer than 10 minutes!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức ngay lập tức khi thịt còn mát lạnh cạnh đĩa khoai tây chiên nóng rụm (Pommes Frites) và bánh mì nướng…",
+      "fr": "Contraste parfait de brasserie : tartare frais assaisonné minute et frites dorées brûlantes.",
+      "en": "Classic Paris contrast: icy-fresh zesty tartare alongside piping-hot crisp fries and grilled toast!"
+    },
+    {
+      "vi": "Đặt thêm lọ mù tạt Dijon, Tabasco và xốt Worcestershire trên bàn để mỗi thực khách tự gia giảm đúng gu riêng.",
+      "fr": "Laisser Tabasco, Worcestershire et moulin à poivre à table selon le goût de chaque convive.",
+      "en": "Set Tabasco, Worcestershire, and Dijon on the table so each guest can customize their spice."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Thịt thăn nội bò tươi ngon nhất thái hạt lựu bằng dao sắc, trộn hành tím, nụ bạch hoa, dưa chuột bao tử, mù tạt Dijon và lòng đỏ trứng!",
+    "fr": "Filet de bœuf ultra-frais taillé au couteau, assaisonné d'échalote, câpres, cornichons, Dijon et jaune d'œuf",
+    "en": "Peak-fresh beef tenderloin hand-diced with a sharp knife, dressed in shallots, capers, cornichons, Dijon & silky yolk"
+  },
+  "story": {
+    "vi": "Món thử thách độ tươi và tay nghề dao của mọi tiệm Brasserie danh tiếng Paris: thịt luôn thái hạt lựu 4 mm bằng tay ('au couteau') chứ không bao giờ xay nát, giữ trọn vị ngọt thanh như lụa!",
+    "fr": "Fleuron des brasseries parisiennes : toujours taillé au couteau en petits dés de 4 mm pour préserver toute la mâche.",
+    "en": "A hallmark of classic Paris brasseries—always hand-diced with a sharp blade ('au couteau') for clean, tender texture!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Rất gần gũi với tinh thần món Bò Tái Chanh và Gỏi Bò tươi Việt Nam — bản Pháp thay nước cốt chanh & rau răm bằng nụ bạch hoa, dưa chuột bao tử, mù tạt Dijon và dầu olive!",
+    "fr": "Pont Vietnam–France : cousin raffiné du bò tái chanh vietnamien, relevé ici de câpres, cornichons et moutarde de Dijon.",
+    "en": "Franco-Vietnamese bridge: A refined cousin to Vietnamese bò tái chanh—brightened here with capers, cornichons & Dijon!"
+  }
+}

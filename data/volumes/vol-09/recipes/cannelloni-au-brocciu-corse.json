@@ -1,0 +1,216 @@
+{
+  "id": "cannelloni-au-brocciu-corse",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "corse"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Mì Ống Phô Mai Bạc Hà (Cannelloni Corse)",
+    "fr": "Cannelloni Corses au Brocciu & Menthe",
+    "en": "Corsican Cheese & Fresh Mint Cannelloni"
+  },
+  "phonetic": {
+    "ipa": "/ka.ne.lɔ.ni o bʁɔ.tʃu/",
+    "vi_read": "Ca-nê-lô-ni ô Bờ-rốt-chu",
+    "search_ascii": "cannelloni au brocciu corse corsica ricotta mint tomato pasta bake"
+  },
+  "time": "65'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Bạc Hà Tươi — Dấu Ấn Của Đảo Corse",
+        "fr": "Menthe Fraîche & Brocciu Insulaire",
+        "en": "Fresh Mint Defines Corsican Pasta"
+      },
+      "note": {
+        "vi": "Trong khi Ý dùng húng quế, người Corse chọn lá bạc hà tươi cắt sợi trộn vào phô mai tươi tạo mùi thơm the mát đầy cá tính.",
+        "fr": "Là où l'Italie choisit le basilic, la Corse célèbre la menthe sauvage dans les farces au brocciu.",
+        "en": "Where Italy reaches for basil, Corsica pairs sweet fresh cheese with abundant cool wild mint."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Ống mì Cannelloni khô (12–16 ống)",
+      "fr": "Tubes de cannelloni secs",
+      "en": "Dry cannelloni pasta tubes",
+      "amount": "200 g (14 ống)"
+    },
+    {
+      "vi": "Phô mai tươi Brocciu hoặc Ricotta (vắt ráo nước)",
+      "fr": "Brocciu frais ou Ricotta égouttée",
+      "en": "Drained Brocciu or Ricotta",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Lá bạc hà tươi thái chỉ (tinh túy đảo Corse!)",
+      "fr": "Menthe fraîche finement ciselée",
+      "en": "Finely shredded fresh mint",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Trứng gà tươi & 80 g phô mai Tomme/Parmesan bào",
+      "fr": "1 œuf + tomme corse/parmesan",
+      "en": "1 egg + grated hard cheese",
+      "amount": "1 quả + 80 g"
+    },
+    {
+      "vi": "Cà chua nghiền nhuyễn (Passata) + hành tỏi & xạ…",
+      "fr": "Coulis de tomates, ail & herbes",
+      "en": "Crushed tomato sauce & herbs",
+      "amount": "600 g"
+    },
+    {
+      "vi": "Rau chân vịt/bó xôi (100 g, tùy chọn) & dầu olive",
+      "fr": "Épinards frais (facultatif) & huile",
+      "en": "Spinach (optional) & olive oil",
+      "amount": "3 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thay phô mai Brocciu đảo Corse tại Việt Nam → Dùng 450 g phô mai Ricotta tươi (để rổ lót khăn giấy 20 phút cho ráo nước — có bán tại…",
+      "fr": "Substitut Brocciu → Une bonne Ricotta fraîche bien égouttée remplace fidèlement le brocciu hors saison.",
+      "en": "Brocciu swap → Well-drained fresh whole-milk Ricotta closely matches Corsican sheep-whey Brocciu."
+    },
+    {
+      "vi": "Không mua được ống Cannelloni → Dùng 12 tấm mì Lasagna tươi (hoặc luộc sơ mì Lasagna khô 3 phút) trải nhân rồi cuộn tròn thành ống cực…",
+      "fr": "Sans tubes → Des feuilles de lasagnes fraîches roulées autour de la farce sont encore plus faciles à garnir !",
+      "en": "No tubes swap → Roll fresh or briefly parboiled lasagna sheets neatly around the minty cheese filling!"
+    },
+    {
+      "vi": "100% Món Chay Có Trứng Sữa (Vegetarian) → Đầy đủ đạm từ phô mai và trứng, thanh mát nhẹ bụng nhờ lá bạc hà và xốt cà chua dầu olive!",
+      "fr": "Plat végétarien complet → Léger, parfumé à la menthe et adoré de toute la tablée.",
+      "en": "Complete vegetarian feast → Protein-rich, bright with fresh mint, and deeply comforting."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "11'",
+      "image": "steps/step_1.png",
+      "vi": "Làm xốt cà chua nhanh: phi thơm 1 củ hành tây băm và 2 tép tỏi trong 2 tbsp dầu olive; thêm 600 g cà chua nghiền, 100 ml nước, 2 nhánh xạ hương, 1 lá nguyệt…",
+      "fr": "Cuire une sauce tomate fluide 15 min avec oignon, ail, 600 g coulis, 100 ml eau, thym et laurier.",
+      "en": "Simmer a slightly saucy tomato base 15 min with onion, garlic, 600 g crushed tomatoes, 100 ml water, thyme & bay."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn nhân phô mai Corse: đánh mượt 450 g Ricotta/Brocciu ráo nước với 1 quả trứng, 30 g phô mai bào, 4 tbsp lá bạc hà tươi thái chỉ (và 100 g bó xôi chần…",
+      "fr": "Mélanger brocciu/ricotta, 1 œuf, 30 g de fromage, 4 c. à s. de menthe ciselée, muscade, sel et poivre.",
+      "en": "Blend drained Ricotta/Brocciu with 1 egg, 30 g grated cheese, 4 tbsp fresh shredded mint, nutmeg, salt & pepper."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "11'",
+      "image": "steps/step_3.png",
+      "vi": "Cho nhân phô mai vào túi bắt kem (hoặc túi zip cắt góc rộng 1.5 cm) rồi bơm đầy nhân vào từng ống mì Cannelloni dễ dàng trong 3 phút!",
+      "fr": "Remplir les tubes de cannelloni proprement à l'aide d'une poche à douille (ou sac congélation coupé).",
+      "en": "Spoon minty cheese filling into a piping bag (or snipped zip bag) and pipe cleanly into every pasta tube!"
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_4.png",
+      "vi": "Làm nóng lò 190°C. Dàn 1/3 lượng xốt cà chua xuống đáy khay gốm nướng (22×30 cm), xếp đều 14 ống Cannelloni khít một lớp duy nhất.",
+      "fr": "Étaler un tiers de sauce tomate au fond d'un plat (22×30 cm) et ranger les cannelloni en une seule couche.",
+      "en": "Preheat oven to 190°C; coat a 22×30 cm dish with a third of tomato sauce and arrange tubes in a single layer."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "11'",
+      "image": "steps/step_5.png",
+      "vi": "Rưới toàn bộ 2/3 xốt cà chua còn lại phủ ngập kín hết mọi đầu ống mì (tránh lộ đầu mì khô bị cứng!), rắc 50 g phô mai bào và 1 tbsp dầu olive.",
+      "fr": "Couvrir totalement les pâtes du reste de sauce tomate (aucun bord sec !), fromage râpé et filet d'huile.",
+      "en": "Cover pasta completely with remaining sauce (no dry tips exposed!), scatter remaining cheese, and drizzle oil."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "11'",
+      "image": "steps/step_6.png",
+      "vi": "Đậy giấy bạc nướng 20 phút cho ống mì chín mềm, sau đó bỏ giấy bạc nướng tiếp 12–15 phút tới mặt phô mai sôi vàng xém cạnh; rắc thêm vài lá bạc hà tươi ăn…",
+      "fr": "Cuire 20 min sous alu puis 12–15 min découvert jusqu'à gratin doré ; garnir de menthe fraîche.",
+      "en": "Bake foil-covered 20 min until pasta softens, then uncover 12–15 min until bubbling gold; scatter fresh mint!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Luôn pha thêm 100 ml nước vào xốt cà chua và phủ kín mọi đầu ống mì khô — đủ ẩm là bí quyết giúp mì chín mềm đều không cần luộc trước!",
+    "fr": "Une sauce tomate légèrement fluide qui recouvre bien les tubes cuit les cannelloni secs sans précuisson.",
+    "en": "Keep tomato sauce slightly saucy and cover every tube tip so dry pasta bakes silky with zero pre-boiling!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Nghỉ 8 phút sau khi ra lò để các ống Cannelloni định hình đẹp mắt, dọn nóng với đĩa salad rau xanh giấm dầu olive!",
+      "fr": "Laisser reposer 8 min hors du four puis servir bien chaud avec une salade verte croquante.",
+      "en": "Rest 8 minutes after baking so tubes hold shape cleanly; serve alongside crisp green salad."
+    },
+    {
+      "vi": "Thơm mát bất ngờ nhờ lá bạc hà tươi hòa cùng xốt cà chua ngọt — cảm giác nhẹ nhàng hơn hẳn Lasagna thịt béo!",
+      "fr": "Plus légers et parfumés que des lasagnes classiques grâce à la fraîcheur de la menthe corse.",
+      "en": "Remarkably brighter and lighter than heavy meat lasagna thanks to fresh Corsican mint!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những ống mì lớn nhồi phô mai tươi Brocciu (hoặc Ricotta) thơm lá bạc hà tươi, phủ xốt cà chua thảo mộc nướng phồng phô mai vàng",
+    "fr": "Tubes de pâtes garnis de brocciu frais parfumé à la menthe, nappés de sauce tomate corse et gratinés dorés",
+    "en": "Baked pasta tubes filled with fresh mint-scented island ricotta beneath herb-simmered tomato sauce and golden cheese"
+  },
+  "story": {
+    "vi": "Món ăn Chủ nhật trứ danh trên Đảo Ngọc Corse: dấu ấn Địa Trung Hải hòa quyện tinh tế giữa mì ống nhồi và phô mai tươi Brocciu AOP đánh cùng lá bạc hà hái từ sườn núi Maquis!",
+    "fr": "Plat du dimanche incontournable en Corse : le parfum vif de la menthe fraîche dans le brocciu est pure magie !",
+    "en": "Corsica's beloved Sunday pasta bake—fresh wild mint folded into sweet island cheese is a revelation!"
+  }
+}

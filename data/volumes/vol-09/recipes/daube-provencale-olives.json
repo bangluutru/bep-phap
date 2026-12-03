@@ -1,0 +1,216 @@
+{
+  "id": "daube-provencale-olives",
+  "chapter_id": "ch01",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bò Hầm Vang Đỏ Vỏ Cam (Daube Provençale)",
+    "fr": "Daube Provençale aux Olives & Orange",
+    "en": "Provence Red-Wine Beef Daube with Olives"
+  },
+  "phonetic": {
+    "ipa": "/dob pʁɔ.vɑ̃.sal/",
+    "vi_read": "Đốp Pờ-rô-văng-xan",
+    "search_ascii": "daube provencale beef stew red wine orange peel olives provence"
+  },
+  "time": "190'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.75,
+      "label": {
+        "vi": "Vỏ Cam Tươi Cân Bằng Nồi Bò Hầm",
+        "fr": "Écorce d'Orange & Olives Noires",
+        "en": "Orange Zest Lifts Rich Beef Stew"
+      },
+      "note": {
+        "vi": "Tinh dầu vỏ cam và vị mặn dịu của ô-liu đen biến món bò hầm mùa đông trở nên thanh thoát, đầy nắng Địa Trung Hải.",
+        "fr": "Les huiles essentielles d'orange allègent magistralement la puissance du bœuf mijoté au vin rouge.",
+        "en": "Essential oils from orange peel lift heavy red-wine beef into sunlit Mediterranean harmony."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bắp bò hoặc nạm bò (cắt khối 4.5 cm)",
+      "fr": "Bœuf à braiser (macreuse/paleron)",
+      "en": "Chuck or beef shank, 4.5 cm cubes",
+      "amount": "1.1 kg"
+    },
+    {
+      "vi": "Vang đỏ đậm Côtes-du-Rhône (hoặc bản 0%)",
+      "fr": "Vin rouge charpenté du Rhône",
+      "en": "Full-bodied dry red wine",
+      "amount": "600 ml"
+    },
+    {
+      "vi": "Vỏ 1 quả cam vàng (bào dải mỏng, bỏ cùi trắng)",
+      "fr": "Zeste d'une orange bio en rubans",
+      "en": "Wide strips orange zest",
+      "amount": "1 quả"
+    },
+    {
+      "vi": "Ô-liu đen (hoặc xanh) bỏ hạt & cà chua băm",
+      "fr": "Olives noires & tomates concassées",
+      "en": "Pitted black olives & tomatoes",
+      "amount": "120 g + 250 g"
+    },
+    {
+      "vi": "Cà rốt, hành tây, 5 tép tỏi & ba chỉ xông khói",
+      "fr": "Carottes, oignons, ail & lardons",
+      "en": "Carrots, onions, garlic & bacon",
+      "amount": "450 g tổng"
+    },
+    {
+      "vi": "Herbes de Provence, nguyệt quế & dầu olive",
+      "fr": "Herbes de Provence & huile d'olive",
+      "en": "Herbes de Provence & olive oil",
+      "amount": "3 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn vẫn chuẩn vị Provence → Thay 600 ml vang đỏ bằng 350 ml nước hầm bò + 200 ml nước ép nho đỏ không đường + 2 tbsp giấm…",
+      "fr": "Sans alcool → 350 ml fond brun + 200 ml jus de raisin rouge sec + 2 c. à s. vinaigre de vin.",
+      "en": "0% alcohol swap → Replace red wine with 350 ml beef stock, 200 ml dry red grape juice, and 2 tbsp red-wine vinegar."
+    },
+    {
+      "vi": "Bí quyết vỏ cam KHÔNG BỊ ĐẮNG → Dùng dao bào hai lưỡi gọt CHỈ lớp vỏ cam màu vàng bên ngoài (không dính cùi trắng) và vớt bỏ vỏ cam…",
+      "fr": "Zeste sans amertume → Prélever uniquement la peau orange à l'économe sans le blanc amer.",
+      "en": "Bitter-free citrus → Peel only the bright orange zest with a vegetable peeler, avoiding white pith."
+    },
+    {
+      "vi": "Nấu bằng nồi áp suất điện (Instant Pot) → Hầm áp suất cao 45 phút rồi mở nắp đun cô sánh cùng ô-liu đen thêm 10 phút — mềm tan tiết…",
+      "fr": "Cocotte-minute → 45 min sous pression puis 10 min à découvert avec les olives noires.",
+      "en": "Pressure cooker shortcut → Pressure-cook 45 min, then uncover and simmer 10 min with black olives."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "32'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt 1.1 kg bắp bò khối lớn 4.5 cm; ướp 4–12 giờ lạnh với 600 ml vang đỏ, cà rốt cắt khoanh, hành tây, tỏi đập dập, dải vỏ cam vàng, 1 tbsp Herbes de…",
+      "fr": "Mariner bœuf, carottes, oignons, ail, rubans d'orange et herbes dans 600 ml de vin rouge 4 à 12 h.",
+      "en": "Marinate cubed beef 4–12 h chilled with red wine, carrots, onions, garlic, orange zest, and Herbes de Provence."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "32'",
+      "image": "steps/step_2.png",
+      "vi": "Vớt thịt bò ra thấm thật khô (giữ nguyên toàn bộ nước vang và rau củ ướp). Áp chảo vàng đều thịt bò với 3 tbsp dầu olive trong nồi gang Cocotte (chia 2 mẻ)…",
+      "fr": "Égoutter et sécher la viande ; la saisir en deux fournées dans l'huile d'olive en cocotte ; réserver.",
+      "en": "Drain and blot beef bone-dry (save marinade & veg); brown beef in 2 batches in olive oil inside a Dutch oven."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "32'",
+      "image": "steps/step_3.png",
+      "vi": "Đảo 100 g ba chỉ xông khói 3 phút trong nồi rồi xào rau củ đã vớt từ nước ướp 5 phút; rắc 1.5 tbsp bột mì đảo thơm 1 phút để tạo độ sánh tự nhiên.",
+      "fr": "Dorer les lardons 3 min, suer les légumes de la marinade 5 min et singer d'1,5 c. à s. de farine.",
+      "en": "Crisp bacon 3 min, sauté strained marinade vegetables 5 min, then dust with 1.5 tbsp flour for 1 minute."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "32'",
+      "image": "steps/step_4.png",
+      "vi": "Trút toàn bộ nước ướp vang đỏ, 250 g cà chua băm và 150 ml nước hầm bò vào cạo sạch đáy nồi; xếp thịt bò, vỏ cam và thảo mộc trở lại nồi đun sôi lăn tăn.",
+      "fr": "Mouiller du vin de marinade, tomates concassées et fond ; remettre viande, zestes et herbes.",
+      "en": "Pour in wine marinade, crushed tomatoes, and 150 ml stock scraping fond; return beef, zest, and herbs."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "32'",
+      "image": "steps/step_5.png",
+      "vi": "Đậy thật kín nắp nồi hầm ở lò 150°C (hoặc bếp lửa nhỏ nhất) suốt 2 giờ 30 phút đến khi khối thịt bò mềm rục cắt bằng cạnh nĩa.",
+      "fr": "Couvrir hermétiquement et mijoter 2 h 30 au four à 150 °C (ou feu très doux) jusqu'à fondant total.",
+      "en": "Cover tightly and braise 2.5 hours at 150°C (or lowest stovetop shimmer) until fork-tender."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "32'",
+      "image": "steps/step_6.png",
+      "vi": "Thả 120 g ô-liu đen bỏ hạt vào om mở vung thêm 15 phút cuối cho xốt sánh bóng; vớt bỏ vỏ cam và lá nguyệt quế, nêm tiêu đen và rắc ngò tây ăn nóng!",
+      "fr": "Ajouter les olives noires 15 min à découvert pour lier la sauce ; ôter zeste/laurier et servir chaud.",
+      "en": "Simmer pitted black olives uncovered the final 15 min to glaze sauce; discard peel & bay and serve!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Chỉ cho ô-liu đen vào ở 15 phút cuối để giữ nguyên hương thơm béo và không làm nước hầm bị quá mặn!",
+    "fr": "Ajoutez toujours les olives dans les 15 dernières minutes pour ne pas trop saler la sauce.",
+    "en": "Add olives only in the final 15 minutes so they infuse gently without oversalting the braise!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Truyền thống Provence ăn Daube nóng hổi với mì ống dày (Penne/Rigatoni), Polenta bơ vàng hoặc bánh mì đồng quê chấm…",
+      "fr": "Traditionnellement servie avec des pâtes fraîches (daube-macaroni), de la polenta ou pommes vapeur.",
+      "en": "Traditionally ladled over broad pasta, creamy golden polenta, or crusty country bread."
+    },
+    {
+      "vi": "Nấu trước 1 ngày hâm lại càng thơm đượm hương vỏ cam và ô-liu — món đãi tiệc cuối tuần số 1 miền Nam Pháp!",
+      "fr": "Toujours encore meilleure réchauffée le lendemain, quand l'orange et le vin ont pleinement fusionné.",
+      "en": "Tastes even deeper reheated the next day once orange oil, herbs, and rich beef jus fully meld."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Người em phương Nam của Bœuf Bourguignon: bắp bò hầm chậm dầu olive, vang đỏ Rhône, vỏ cam tươi, thảo mộc và ô-liu đen",
+    "fr": "Cousine solaire du bourguignon : bœuf mijoté à l'huile d'olive, vin rouge, zeste d'orange, herbes et olives noires",
+    "en": "Sunlit southern cousin to Beef Bourguignon: beef braised with olive oil, red wine, orange zest, herbs & black olives"
+  },
+  "story": {
+    "vi": "Nếu Bourgogne hầm bò bằng bơ và nấm mỡ, thì Provence dùng dầu olive, dải vỏ cam vàng thơm tinh dầu, cà chua và ô-liu đen vùng Nyons trong nồi đất nung Daubière suốt 3 tiếng!",
+    "fr": "Version méridionale du bourguignon, mijotée jadis dans une daubière en terre cuite avec écorce d'orange et olives de Nyons.",
+    "en": "Provence's sun-warmed reply to Burgundy's stew, fragrant with wide strips of orange peel and plump black olives."
+  }
+}

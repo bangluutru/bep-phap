@@ -1,0 +1,216 @@
+{
+  "id": "tarte-aux-noix-du-perigord",
+  "chapter_id": "ch04",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Tart Hạt Óc Chó Caramen (Tarte aux Noix)",
+    "fr": "Tarte aux Noix du Périgord au Caramel",
+    "en": "Périgord Caramelized Walnut Tart"
+  },
+  "phonetic": {
+    "ipa": "/taʁt o nwa/",
+    "vi_read": "Tác-tơ ô Noa",
+    "search_ascii": "tarte aux noix perigord caramel walnut tart honey cream"
+  },
+  "time": "53'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.65,
+      "label": {
+        "vi": "Rang Hạt Trước & Caramen Hổ Phách",
+        "fr": "Torréfaction Préalable & Caramel Ambré",
+        "en": "Pre-Toasting & Amber Cream Caramel"
+      },
+      "note": {
+        "vi": "Rang óc chó trước giúp nhân giòn bùi suốt nhiều ngày và loại bỏ độ ẩm thừa trong hạt khi hòa với caramen bơ muối.",
+        "fr": "Torréfier les noix à l'avance décuple leur parfum boisé et garde la garniture croquante des jours durant.",
+        "en": "Pre-toasting walnuts intensifies their nutty perfume and locks in crunch beneath velvety salted caramel."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ Pâte Sucrée nướng mù (khuôn tart 22 cm)",
+      "fr": "Fond de pâte sucrée cuit (22 cm)",
+      "en": "Blind-baked sweet crust (22 cm)",
+      "amount": "1 đế"
+    },
+    {
+      "vi": "Nhân hạt óc chó (hoặc hạt điều/hồ đào) rang thơm",
+      "fr": "Cerneaux de noix du Périgord",
+      "en": "Toasted walnut halves",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Đường cát trắng (thắng caramen hổ phách)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "160 g"
+    },
+    {
+      "vi": "Mật ong hoa rừng nguyên chất",
+      "fr": "Miel liquide doux",
+      "en": "Floral liquid honey",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream 35%) đun nóng",
+      "fr": "Crème liquide entière chaude",
+      "en": "Hot heavy cream",
+      "amount": "180 ml"
+    },
+    {
+      "vi": "Bơ mặn nhẹ (hoặc bơ lạt + 1/2 tsp hoa muối)",
+      "fr": "Beurre demi-sel & vanille",
+      "en": "Salted butter & vanilla",
+      "amount": "55 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Hạt Việt Nam biến tấu siêu sang → Thay hoặc phối một nửa hạt óc chó bằng hạt điều Bình Phước rang hoặc hạt mắc-ca Tây Nguyên cắt đôi …",
+      "fr": "Mélange de fruits secs → Délicieuse aussi moitié noix du Périgord, moitié noisettes ou noix de pécan.",
+      "en": "Local nut blend → Mix walnuts half-and-half with roasted Vietnamese cashews or macadamias for crisp luxury!"
+    },
+    {
+      "vi": "Mẹo bỏ vị chát nhẹ của vỏ lụa óc chó → Rang hạt óc chó ở lò 170°C trong 8 phút rồi xoa nhẹ trong khăn vải sạch để rụng bớt lớp vỏ lụa…",
+      "fr": "Adoucir les noix → Torréfier 8 min à 170 °C puis frotter dans un torchon pour retirer l'excès de peau amère.",
+      "en": "Tame walnut astringency → Roast walnuts 8 min at 170°C and rub in a towel to shed bitter papery skins."
+    },
+    {
+      "vi": "Thắng caramen màu hổ phách đậm (172°C) → Chính hậu vị đắng nhẹ của caramen đậm và hoa muối biển giữ cho chiếc tart hạt óc chó sâu vị…",
+      "fr": "Caramel bien ambré → La légère amertume du caramel poussé équilibre parfaitement la richesse des noix.",
+      "en": "Push caramel to amber → Deep amber caramel plus sea salt prevents excessive sweetness and highlights roasted nuts."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Nướng mù vỏ Pâte Sucrée (khuôn 22 cm) ở 175°C trong 20 phút tới vàng giòn; để nguội trên rack.",
+      "fr": "Cuire à blanc le fond de pâte sucrée 20 min à 175 °C jusqu'à belle dorure ; refroidir.",
+      "en": "Blind-bake a 22 cm sweet tart shell 20 min at 175°C until crisp and golden; cool."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Rang 250 g nhân hạt óc chó trong lò 170°C khoảng 8 phút cho dậy mùi bùi giòn; xoa nhẹ khăn bỏ bớt vỏ lụa vụn rồi bẻ miếng lớn đều đẹp.",
+      "fr": "Torréfier les 250 g de noix 8 min à 170 °C, frotter brièvement et concasser en gros morceaux.",
+      "en": "Toast 250 g walnuts 8 min at 170°C until fragrant, rub off loose skins, and break into generous halves."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Đun nóng 180 ml kem tươi 35% để sẵn cạnh bếp. Cho 160 g đường và 45 g mật ong vào nồi thành cao nấu trên lửa vừa không khuấy đến màu hổ phách đậm thơm nồng.",
+      "fr": "Chauffer la crème ; cuire 160 g de sucre et 45 g de miel en caramel ambré sans remuer.",
+      "en": "Heat 180 ml cream nearby; cook 160 g sugar and 45 g honey undisturbed in a tall pot to deep fragrant amber."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Tắt bếp rót TỪ TỪ 180 ml kem tươi nóng vào nồi caramen (cẩn thận hơi bốc lên!) khuấy mượt, sau đó đánh tan 55 g bơ mặn nhẹ, 1/2 tsp vani và 1 nhúm hoa muối…",
+      "fr": "Hors du feu, déglacer lentement à la crème brûlante puis incorporer beurre demi-sel, vanille et fleur de sel.",
+      "en": "Off heat, stream hot cream slowly into amber caramel, then whisk in 55 g salted butter, vanilla, and flaky salt."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Bật lửa nhỏ nấu sôi nhẹ dòng caramen thêm 2 phút cho đạt độ sánh dẻo, rồi đổ toàn bộ 250 g hạt óc chó rang vào đảo nhẹ cho phủ bóng đều từng mảnh hạt.",
+      "fr": "Laisser bouillir 2 min pour épaissir légèrement puis enrober toutes les noix grillées dans le caramel.",
+      "en": "Simmer caramel 2 min to thicken slightly, then fold in all 250 g toasted walnuts until gleaming and coated."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Đổ nhân hạt óc chó caramen vào vỏ tart đã nướng, dàn phẳng đẹp rồi nướng lại 175°C đúng 8–10 phút cho mặt sủi bọt hòa quyện; để nguội hoàn toàn mới cắt lát!",
+      "fr": "Verser dans le fond de tarte, repasser 8–10 min à 175 °C pour lier, puis laisser figer totalement avant découpe.",
+      "en": "Pour glazed walnuts into crust, bake 8–10 min at 175°C until bubbling together, and cool completely before slicing!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Đừng cất lạnh sâu trước khi cắt — ở nhiệt độ phòng 22°C, nhân caramen óc chó dẻo mềm cắt ngọt lưỡi dao như bơ!",
+    "fr": "Ne la servez jamais glacée : à température ambiante, le caramel reste tendre sous la lame.",
+    "en": "Serve at room temperature—refrigeration hardens caramel, while 22°C keeps every bite dreamily chewy!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt lát mảnh thưởng thức ở nhiệt độ phòng cùng một thìa kem Crème fraîche lạnh không đường và tách trà đen đậm hoặc…",
+      "fr": "Servir en fines parts à température ambiante avec une cuillerée de crème fraîche froide et un espresso.",
+      "en": "Serve slim wedges at room temperature with cold unsweetened crème fraîche and bitter espresso."
+    },
+    {
+      "vi": "Bảo quản hộp kín 4 ngày ở nhiệt độ phòng — vỏ vẫn giòn, hạt vẫn bùi và caramen dẻo tan cực kỳ sang!",
+      "fr": "Se conserve 4 jours à température ambiante en gardant tout son croquant-fondant.",
+      "en": "Keeps 4 days at room temp with crisp shell, crunchy toasted nuts, and silky soft-chew caramel."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vỏ Pâte Sucrée giòn thơm nâng trọn 250 g nhân hạt óc chó rang đẫm xốt caramen bơ muối mật ong béo bùi sang trọng",
+    "fr": "Pâte sucrée dorée garnie d'une généreuse couche de noix du Périgord enrobées de caramel doux au beurre salé",
+    "en": "Crisp butter pastry packed with toasted Périgord walnuts bathed in glossy salted-butter honey caramel"
+  },
+  "story": {
+    "vi": "Đỉnh cao tráng miệng mùa thu vùng Périgord và Grenoble (Noix AOP): thanh tao và ít ngọt gắt hơn Pecan Pie kiểu Mỹ nhờ xốt caramen đắng nhẹ nấu cùng kem tươi béo và mật ong hoa rừng!",
+    "fr": "Fleuron automnal du Périgord : bien plus fine qu'une pecan pie grâce à son caramel ambré à la crème fraîche.",
+    "en": "Autumn jewel of Périgord—far more refined and less cloying than American pecan pie thanks to amber cream caramel!"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 4 · Cầu Nối Lịch Sử Bếp Việt – Pháp",
+    "fr": "Chap. 4 · Passerelles Historiques France – Vietnam",
+    "en": "Ch.4 · Historic Franco-Vietnamese Kitchen Bridges"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Cầu Nối Lịch Sử Bếp Việt – Pháp",
+    "fr": "CH.4 · Passerelles Historiques France – Vietnam",
+    "en": "CH.4 · Historic Franco-Vietnamese Kitchen Bridges"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Cầu Nối Lịch Sử…",
+    "fr": "Ch.4 · Passerelles…",
+    "en": "Ch.4 · Historic…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "ragout-de-boeuf-carottes",
+    "langue-de-boeuf-sauce-piquante",
+    "baba-au-rhum-chantilly",
+    "pain-perdu-brioche-caramel"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 4 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 4 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Cầu Nối Lịch Sử Bếp Việt – Pháp",
+      "fr": "Passerelles Historiques France – Vietnam",
+      "en": "Historic Franco-Vietnamese Kitchen Bridges"
+    },
+    "lead": {
+      "vi": "Bò hầm cà rốt Bœuf Carottes, Lưỡi bò xốt chua ngọt Piquante, bánh Baba kem tươi và Pain Perdu chiên bơ vàng",
+      "fr": "Bœuf aux carottes, Langue sauce piquante, Baba chantilly et Pain perdu brioché caramélisé",
+      "en": "Classic Beef & Carrots, tangy Sauce Piquante tongue, airy Baba Chantilly & caramelized Pain Perdu"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Khám phá cách kỹ pháp bếp Pháp gặp gỡ gia vị bản địa đã tạo nên bao món ngon vượt thời gian của cả hai dân tộc.",
+      "fr": "Découvrez comment le savoir-faire français a dialogué avec la gourmandise vietnamienne au fil du temps.",
+      "en": "Explore how French technique met Vietnamese sensibilities to inspire timeless comfort classics."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Thịt bắp bò hoặc nạm gầu bò cắt khối 4 cm",
+        "Lưỡi bò tươi làm sạch (~1–1.2 kg)",
+        "Bột mì T55 (160 g) + 5 g men khô + 20 g đường"
+      ],
+      "fr": [
+        "Paleron ou macreuse de bœuf (4 cm)",
+        "1 langue de bœuf fraîche (1,1 kg)",
+        "Farine, levure & sucre (pâte)"
+      ],
+      "en": [
+        "Beef chuck or brisket, 4 cm cubes",
+        "1 fresh beef tongue (1.1 kg)",
+        "Flour, dry yeast & 20 g sugar"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Khám phá cách kỹ pháp bếp Pháp gặp gỡ gia vị bản địa đã tạo nên bao món ngon vượt thời gian của cả hai dân tộc.</span>",
+      "fr": "<b>Note chap. 4 :</b><span>Découvrez comment le savoir-faire français a dialogué avec la gourmandise vietnamienne au fil du temps.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>Explore how French technique met Vietnamese sensibilities to inspire timeless comfort classics.</span>"
+    },
+    "card_descs": {
+      "ragout-de-boeuf-carottes": {
+        "vi": "Nồi bò hầm bà ngoại Pháp thân thương nhất: bắp bò mềm rục trong nước xốt cà chua vang trắng/đỏ dịu ngọt…",
+        "fr": "Le grand mijoté de grand-mère : paleron fondant, rondelles de carottes douces, vin blanc ou rouge et bouquet garni",
+        "en": "France's ultimate grandmother comfort braise: melting beef chuck, sweet coin-cut carrots, thyme & glossy wine jus"
+      },
+      "langue-de-boeuf-sauce-piquante": {
+        "vi": "Thớ lưỡi bò hầm rau củ mềm như bơ thái lát mỏng, tắm trong Xốt Piquante chua cay tinh tế từ hành tím, giấm…",
+        "fr": "Tranches de langue fondante nappées d'une sauce piquante brillante aux échalotes, vinaigre, cornichons et câpres",
+        "en": "Velvety braised beef tongue sliced thin under glossy, tangy French Sauce Piquante with shallots, capers & cornichons"
+      },
+      "baba-au-rhum-chantilly": {
+        "vi": "Chiếc bánh Brioche nấm nở xốp nhẹ như bọt biển, tắm đẫm xirô cam chanh vani (kèm tùy chọn Rhum hổ phách) và…",
+        "fr": "Bouchon de brioche légère imbibé d'un sirop aux agrumes et vanille (avec ou sans rhum), couronné de chantilly",
+        "en": "Featherlight yeasted brioche babas soaked juicy in citrus-vanilla syrup (0% or amber rum) crowned with cold Chantilly"
+      },
+      "pain-perdu-brioche-caramel": {
+        "vi": "Lát bánh mì Brioche dày 2.5 cm thấm đẫm sữa trứng vani Bourbon, áp chảo bơ mặn rắc đường tạo vỏ caramen giòn…",
+        "fr": "Épaisses tranches de brioche rassie imbibées de lait vanillé, dorées et caramélisées au beurre demi-sel",
+        "en": "Thick slices of day-old brioche steeped in Bourbon-vanilla custard, pan-caramelized in salted butter to custard silk"
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 3 · Bistro Thường Nhật & Bánh Mì Paris",
+    "fr": "Chap. 3 · Comptoirs de Bistro & Pains Parisiens",
+    "en": "Ch.3 · Everyday Paris Bistro & Counter Icons"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Bistro Thường Nhật & Bánh Mì Paris",
+    "fr": "CH.3 · Comptoirs de Bistro & Pains Parisiens",
+    "en": "CH.3 · Everyday Paris Bistro & Counter Icons"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Bistro Thường…",
+    "fr": "Ch.3 · Comptoirs de…",
+    "en": "Ch.3 · Everyday Paris…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "jambon-beurre-parisien",
+    "steak-tartare-au-couteau",
+    "oeufs-mayonnaise-bistro",
+    "croque-madame-oeuf-cheval"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 3 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 3 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Bistro Thường Nhật & Bánh Mì Paris",
+      "fr": "Comptoirs de Bistro & Pains Parisiens",
+      "en": "Everyday Paris Bistro & Counter Icons"
+    },
+    "lead": {
+      "vi": "Jambon-Beurre kinh điển, Steak Tartare thái tay, Œufs Mayonnaise lòng đào và Croque-Madame ốp-la nóng hổi",
+      "fr": "Jambon-Beurre, Steak Tartare au couteau, Œufs Mayonnaise et Croque-Madame doré",
+      "en": "Paris Jambon-Beurre, hand-cut Steak Tartare, bistro Œufs Mayonnaise & sunny Croque-Madame"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Những món ăn nhanh nhất nhưng cũng khắc khe nhất về chất lượng nguyên liệu tươi trên bàn bistro Paris.",
+      "fr": "Des plats simples en apparence où la fraîcheur absolue de chaque produit fait toute la magie.",
+      "en": "Deceptively simple counter classics where peak ingredient quality makes all the difference."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bánh mì Baguette de Tradition vỏ giòn (mới nướng)",
+        "Thăn nội bò cực tươi chuẩn ăn sống (Sashimi/Prime)",
+        "Trứng gà tươi cỡ vừa (nhiệt độ phòng 20°C)"
+      ],
+      "fr": [
+        "1 baguette de tradition croustillante",
+        "Filet ou rumsteck ultra-frais (boucher)",
+        "Œufs fermiers calibre moyen (20 °C)"
+      ],
+      "en": [
+        "1 crisp Baguette de Tradition",
+        "Ultra-fresh butcher tenderloin",
+        "Room-temp medium farm eggs"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Những món ăn nhanh nhất nhưng cũng khắc khe nhất về chất lượng nguyên liệu tươi trên bàn bistro Paris.</span>",
+      "fr": "<b>Note chap. 3 :</b><span>Des plats simples en apparence où la fraîcheur absolue de chaque produit fait toute la magie.</span>",
+      "en": "<b>Chapter 3 tip:</b><span>Deceptively simple counter classics where peak ingredient quality makes all the difference.</span>"
+    },
+    "card_descs": {
+      "jambon-beurre-parisien": {
+        "vi": "Biểu tượng ăn trưa số 1 của Paris — chỉ 3 nguyên liệu hoàn hảo: Baguette de Tradition vỏ nổ giòn, bơ lên men…",
+        "fr": "Le sandwich culte de Paris : baguette de tradition craquante, beurre demi-sel généreux et jambon blanc plié en vagues",
+        "en": "Paris's quintessential 3-ingredient lunch: crackling Baguette de Tradition, thick cultured salted butter & ruffled…"
+      },
+      "steak-tartare-au-couteau": {
+        "vi": "Thịt thăn nội bò tươi ngon nhất thái hạt lựu bằng dao sắc, trộn hành tím, nụ bạch hoa, dưa chuột bao tử, mù…",
+        "fr": "Filet de bœuf ultra-frais taillé au couteau, assaisonné d'échalote, câpres, cornichons, Dijon et jaune d'œuf",
+        "en": "Peak-fresh beef tenderloin hand-diced with a sharp knife, dressed in shallots, capers, cornichons, Dijon & silky yolk"
+      },
+      "oeufs-mayonnaise-bistro": {
+        "vi": "Món khai vị huyền thoại có cả Hiệp Hội Bảo Vệ riêng tại Paris: trứng luộc đúng 8 phút lòng đỏ dẻo cam phủ…",
+        "fr": "Icône des bistrots parisiens (défendue par l'ASOM !) : œuf cuit 8 min au jaune confit sous mayonnaise maison moutardée",
+        "en": "Paris's cult bistro starter with its own official guild: 8-minute jammy eggs blanketed in hand-whisked Dijon mayonnaise"
+      },
+      "croque-madame-oeuf-cheval": {
+        "vi": "Quý bà kiêu kỳ của quán cà phê Paris: bánh mì gối bơ áp chảo giòn kẹp giăm bông, xốt Béchamel phô mai…",
+        "fr": "Pain de mie doré au beurre, jambon blanc, béchamel muscadée, Gruyère gratiné et chapeau d'œuf au plat coulant",
+        "en": "Butter-griddled brioche toast layered with Paris ham, nutmeg Béchamel, bubbling Gruyère & a sunny runny-yolk crown"
+      }
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "gardiane-de-taureau-camargue",
+  "chapter_id": "ch03",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bò Hầm Vang Cơm Đỏ (Gardiane Camargue)",
+    "fr": "Gardiane de Camargue au Riz Rouge",
+    "en": "Camargue Red-Wine Beef Stew & Red Rice"
+  },
+  "phonetic": {
+    "ipa": "/ɡaʁ.djan də ka.maʁɡ/",
+    "vi_read": "Gác-đi-an đơ Ca-mác-gơ",
+    "search_ascii": "gardiane de taureau camargue red rice beef stew red wine olives"
+  },
+  "time": "175'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.8,
+      "label": {
+        "vi": "Sô-cô-la Đen & Gạo Đỏ Châu Thổ",
+        "fr": "Chocolat Noir & Riz Rouge de Delta",
+        "en": "Dark Chocolate Depth & Nutty Red Rice"
+      },
+      "note": {
+        "vi": "Độ bùi giòn tự nhiên của hạt gạo lứt đỏ và chút sô-cô-la đen 70% tạo nên bản sắc không thể nhầm lẫn của ẩm thực Camargue.",
+        "fr": "Le croquant noisetté du riz rouge et la touche de cacao noir donnent toute sa noblesse à la gardiane.",
+        "en": "Nutty whole-grain red rice and a subtle whisper of 70% cocoa create Camargue's unmistakable terroir."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bắp bò hoặc gầu/nạm bò cắt khối 4 cm",
+      "fr": "Bœuf (ou taureau AOP) en cubes",
+      "en": "Beef chuck or shank, 4 cm cubes",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Gạo lứt đỏ / Gạo đỏ Camargue (nấu cơm ăn kèm)",
+      "fr": "Riz rouge de Camargue IGP",
+      "en": "Camargue or red cargo rice",
+      "amount": "320 g"
+    },
+    {
+      "vi": "Vang đỏ đậm Languedoc/Rhône (hoặc bản 0%)",
+      "fr": "Vin rouge corsé du Languedoc",
+      "en": "Full-bodied dry red wine",
+      "amount": "650 ml"
+    },
+    {
+      "vi": "Hành tây, cà rốt, cần tây, tỏi & vỏ 1/2 quả cam",
+      "fr": "Oignon, carotte, céleri, ail & orange",
+      "en": "Mirepoix, garlic & orange peel",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Ô-liu đen, 1 tbsp cà chua cô đặc & 10 g sô-cô-la…",
+      "fr": "Olives, concentré & chocolat noir",
+      "en": "Black olives, paste & dark chocolate",
+      "amount": "100 g ô-liu"
+    },
+    {
+      "vi": "Cỏ xạ hương, hương thảo, nguyệt quế & dầu olive",
+      "fr": "Thym, romarin, laurier & huile",
+      "en": "Thyme, rosemary, bay & olive oil",
+      "amount": "3 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết 1 ô sô-cô-la đen 70% cuối nồi → Một ô nhỏ 10 g sô-cô-la đen tan vào xốt bò hầm Camargue không làm ngọt mà tạo độ bóng mượt…",
+      "fr": "Secret des gardians → Un carré (10 g) de chocolat noir 70 % en finition veloute et approfondit la sauce !",
+      "en": "Cowboy chef secret → Stirring 10 g 70% dark chocolate in at the end deepens color and creates satin gloss!"
+    },
+    {
+      "vi": "Phiên bản 0% cồn hoàn hảo → Thay 650 ml vang đỏ bằng 400 ml nước hầm bò + 220 ml nước ép nho đỏ không đường + 2 tbsp giấm vang đỏ hầm…",
+      "fr": "Sans alcool → 400 ml fond de bœuf + 220 ml jus de raisin rouge sec + 2 c. à s. vinaigre de vin.",
+      "en": "0% alcohol swap → Use 400 ml beef stock, 220 ml dry red grape juice, and 2 tbsp red-wine vinegar."
+    },
+    {
+      "vi": "Nấu Gạo lứt đỏ Việt Nam dẻo bùi → Vo sạch 320 g gạo huyết rồng/gạo lứt đỏ, ngâm 30 phút rồi nấu nồi cơm điện với tỷ lệ 1 gạo : 1.7…",
+      "fr": "Cuisson du riz rouge → Cuire le riz rouge 30–35 min en eau salée (ou façon pilaf à l'huile d'olive).",
+      "en": "Perfect red rice → Soak red cargo rice 30 min and cook in a 1:1.7 water ratio with 1 tbsp olive oil until nutty."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "29'",
+      "image": "steps/step_1.png",
+      "vi": "Ướp 1 kg thịt bò cắt khối 4 cm với 650 ml vang đỏ, cà rốt, hành tây, cần tây, 4 tép tỏi, vỏ 1/2 quả cam, cỏ xạ hương, hương thảo, lá nguyệt quế và tiêu hạt…",
+      "fr": "Mariner le bœuf 6–12 h avec 650 ml de vin rouge, aromates, zeste d'orange, thym, romarin et laurier.",
+      "en": "Marinate 1 kg cubed beef 6–12 hours chilled with red wine, mirepoix, garlic, orange peel, and herbs."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "29'",
+      "image": "steps/step_2.png",
+      "vi": "Vớt bò ra thấm thật khô (giữ nước vang và rau ướp). Áp chảo xém vàng thịt bò trong nồi gang Cocotte với 3 tbsp dầu olive lửa lớn (chia 2 mẻ); gắp ra đĩa.",
+      "fr": "Égoutter, sécher et saisir la viande en deux fournées à feu vif dans l'huile d'olive ; réserver.",
+      "en": "Drain and pat beef dry; sear in 2 brisk batches in 3 tbsp olive oil inside a Dutch oven until deeply browned."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "29'",
+      "image": "steps/step_3.png",
+      "vi": "Xào rau củ từ nước ướp 5 phút với 1 tbsp cà chua cô đặc và 1.5 tbsp bột mì đảo thơm 1 phút cho dậy mùi và sánh xốt.",
+      "fr": "Faire revenir les légumes 5 min avec 1 c. à s. de concentré de tomate et 1,5 c. à s. de farine.",
+      "en": "Sauté strained marinade vegetables 5 min with 1 tbsp tomato paste, then cook 1.5 tbsp flour 1 minute."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "29'",
+      "image": "steps/step_4.png",
+      "vi": "Rót toàn bộ nước vang ướp (và 150 ml nước hầm bò) cạo đáy nồi, xếp thịt bò, vỏ cam và bó thảo mộc trở lại; đậy kín nắp hầm 150°C trong 2 giờ 15 phút tới mềm…",
+      "fr": "Mouiller du vin de marinade et fond, remettre viande et herbes ; couvrir et mijoter 2 h 15 à 150 °C.",
+      "en": "Deglaze with wine marinade and 150 ml stock, return beef and herbs, cover tightly, and braise 2 h 15 min at 150°C."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "29'",
+      "image": "steps/step_5.png",
+      "vi": "Trong lúc hầm, nấu chín 320 g gạo đỏ Camargue (hoặc gạo lứt đỏ Việt Nam) với chút muối và 1 tbsp dầu olive cho tơi dẻo bùi thơm.",
+      "fr": "Cuire le riz rouge de Camargue jusqu'à grains tendres et légèrement croquants ; égoutter et huiler.",
+      "en": "Cook 320 g Camargue or Vietnamese red cargo rice until tender with a pleasant nutty bite; fluff with olive oil."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "29'",
+      "image": "steps/step_6.png",
+      "vi": "Bỏ lá nguyệt quế và vỏ cam; thả 100 g ô-liu đen đun mở nắp 10 phút, tắt bếp khuấy tan 10 g sô-cô-la đen 70% tạo sắc nâu bóng huyền rồi múc ăn nóng trên cơm…",
+      "fr": "Ajouter olives 10 min, hors du feu fondre 10 g de chocolat noir 70 % et servir brûlant sur le riz rouge !",
+      "en": "Simmer black olives 10 min, remove from heat to melt in 10 g dark chocolate for velvet depth, and serve over red rice!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Không chỉ người Việt thích ăn bò hầm với cơm — ở miền Nam nước Pháp, Gardiane LUÔN PHẢI ăn cùng cơm gạo đỏ mới đúng chuẩn!",
+    "fr": "En Camargue, une vraie gardiane ne se conçoit jamais sans son riz rouge parfumé !",
+    "en": "In Camargue, an authentic Gardiane is ALWAYS served over red rice—never mashed potatoes!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xới bát cơm gạo lứt đỏ bùi giòn, chan ngập bò hầm Gardiane màu nâu cánh gián bóng mượt — hòa quyện hoàn hảo đến bất…",
+      "fr": "Servir généreusement sur le riz rouge de Camargue qui absorbe la sauce corsée à merveille.",
+      "en": "Ladle rich mahogany beef sauce generously over nutty steamed red rice—an unforgettable rustic match!"
+    },
+    {
+      "vi": "Rắc thêm chút ngò tây tươi và vỏ cam bào mịn ngay trên đĩa để tạo điểm nhấn hương thơm rực rỡ.",
+      "fr": "Une pointe de persil frais ou de zeste d'orange au service illumine tout le plat.",
+      "en": "Finish with fresh parsley and a whisper of grated orange zest to brighten the deep wine sauce."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món hầm cao bồi vùng đầm lầy Camargue: bắp bò ướp vang đỏ sẫm, vỏ cam, ô-liu và thảo mộc hầm nhừ, dọn trên gạo lứt đỏ bùi thơm",
+    "fr": "Mijoté des gardians de Camargue au vin rouge, zeste d'orange, olives et herbes, servi sur riz rouge parfumé",
+    "en": "Camargue cowboy stew of dark red-wine braised beef, herbs, and olives served over nutty Camargue red rice"
+  },
+  "story": {
+    "vi": "Món ăn kiêu hãnh của những kỵ sĩ chăn bò (Gardians) giữa đồng bằng châu thổ sông Rhône (Camargue) — vùng đất duy nhất ở nước Pháp trồng lúa gạo (Gạo Đỏ Camargue IGP)!",
+    "fr": "Plat légendaire des cavaliers gardians du delta du Rhône, unique terroir rizicole de France (Riz de Camargue IGP) !",
+    "en": "Signature dish of Camargue's white-horse cowboys in the Rhône delta—France's sole historic rice-growing terroir!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Camargue là vùng duy nhất của Pháp trồng lúa nước — ăn Gardiane bò hầm với Gạo lứt đỏ / Gạo huyết rồng Việt Nam tạo cầu nối thổ nhưỡng kỳ thú giữa hai châu thổ sông Rhône và sông Cửu Long!",
+    "fr": "Pont Vietnam–France : un riz rouge vietnamien (gạo lứt đỏ) fait écho au célèbre Riz Rouge de Camargue IGP !",
+    "en": "Franco-Vietnamese bridge: Vietnamese nutty red cargo rice (gạo lứt đỏ) mirrors IGP Camargue Red Rice—uniting the Rhône and Mekong deltas!"
+  }
+}

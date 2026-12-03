@@ -1,0 +1,231 @@
+{
+  "id": "jambon-beurre-parisien",
+  "chapter_id": "ch03",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "viennoiserie",
+    "patisserie",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mì Bơ & Giăm Bông (Jambon-Beurre)",
+    "fr": "Le Vrai Jambon-Beurre Parisien",
+    "en": "Authentic Parisian Jambon-Beurre Baguette"
+  },
+  "phonetic": {
+    "ipa": "/ʒɑ̃.bɔ̃ bœʁ/",
+    "vi_read": "Dăm-bông Bơ",
+    "search_ascii": "jambon beurre parisien baguette ham butter cornichons banh mi"
+  },
+  "time": "8'",
+  "servings": "2",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.1,
+      "label": {
+        "vi": "Tối Giản Tuyệt Đối — Không Có Chỗ Che Giấu",
+        "fr": "L'Excellence de Trois Ingrédients",
+        "en": "Three-Ingredient Purity"
+      },
+      "note": {
+        "vi": "Chính vì chỉ có 3 thứ, chất lượng bơ lên men (82% béo) và độ giòn của Baguette tươi quyết định 100% đẳng cấp của món ăn.",
+        "fr": "Avec seulement trois éléments, la qualité du beurre de baratte et de la baguette fait toute la magie.",
+        "en": "With nowhere to hide, true 82% cultured butter and crackling sourdough baguette make pure magic."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bánh mì Baguette de Tradition vỏ giòn (mới nướng)",
+      "fr": "1 baguette de tradition croustillante",
+      "en": "1 crisp Baguette de Tradition",
+      "amount": "1 ổ (250 g)"
+    },
+    {
+      "vi": "Bơ lên men Pháp có muối nhẹ (nhiệt độ 16°C!)",
+      "fr": "Beurre de baratte demi-sel (16 °C)",
+      "en": "Cultured salted French butter",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Giăm bông trắng Paris cắt lát thật mỏng",
+      "fr": "Jambon blanc de Paris tranché fin",
+      "en": "Paper-thin Paris cooked ham",
+      "amount": "140 g (4 lát)"
+    },
+    {
+      "vi": "Dưa chuột bao tử Cornichons thái dọc (tùy chọn)",
+      "fr": "Cornichons croquants (facultatif)",
+      "en": "Crunchy cornichons (optional)",
+      "amount": "4 trái"
+    },
+    {
+      "vi": "Phô mai Comté thái lát mỏng (bản 'Mixte')",
+      "fr": "Comté en lamelles (version Mixte)",
+      "en": "Thin Comté slices (optional)",
+      "amount": "50 g"
+    },
+    {
+      "vi": "Tiêu đen xay mới & chút búp xà lách giòn",
+      "fr": "Poivre noir du moulin",
+      "en": "Cracked black pepper",
+      "amount": "vừa đủ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết XẾP NẾP LƯỢN SÓNG giăm bông → Đừng bao giờ đặt lát thịt phẳng bẹp! Hãy gấp nhẹ từng lát giăm bông thành hình sóng lượn…",
+      "fr": "Pliage en vagues → Ne jamais poser le jambon à plat : le plier en accordéon aère chaque bouchée !",
+      "en": "Parisian ruffle secret → Never lay ham flat! Fold paper-thin slices into airy ribbons so every bite tastes lush."
+    },
+    {
+      "vi": "Nhiệt độ bơ chuẩn Paris (16°C) → Không dùng bơ chảy mềm quá! Để bơ hơi mát chắc tay cắt thành từng lát mỏng 2 mm (hoặc phết thành gờ…",
+      "fr": "Beurre en copeaux → Un beurre frais ferme tranché en fines lamelles (jamais fondu) sublime la mie chaude.",
+      "en": "Cool-butter ribbons → Slice chilled cultured butter in visible 2 mm ribbons rather than melting it into the crumb!"
+    },
+    {
+      "vi": "Nướng giòn lại Baguette trong 3 phút → Nếu ổ bánh mì đã nguội vài tiếng, vẩy nhẹ 3 giọt nước lên vỏ rồi sấy lò 200°C đúng 3 phút — vỏ…",
+      "fr": "Raviver la baguette → 3 min au four à 200 °C redonnent instantanément tout le craquant de la croûte.",
+      "en": "Revive baguette crust → Mist lightly with water and crisp 3 min at 200°C for fresh-from-the-bakery crackle!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Chọn ổ Baguette de Tradition (hoặc bánh mì vỏ giòn ruột rỗng đẹp) còn mới, cắt đôi thành 2 phần dài ~22 cm.",
+      "fr": "Couper une baguette de tradition bien croustillante en deux tronçons de 22 cm.",
+      "en": "Halve a crisp, crusty Baguette de Tradition into two generous 22 cm sections."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Dùng dao răng cưa xẻ dọc bên hông ổ bánh mì (GIỮ dính một mép bản lề không cắt rời hoàn toàn để nhân không rơi tuột!).",
+      "fr": "Fendre dans la longueur au couteau-scie en gardant une charnière intacte sur un côté.",
+      "en": "Slice lengthwise with a serrated knife leaving one hinged edge attached so fillings stay snug."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Cắt bơ lên men mặn nhẹ (đang mát chắc tay ~16°C) thành những lát mỏng đều 2 mm (hoặc phết lớp dày hào phóng) xếp kín cả mặt dưới bánh mì.",
+      "fr": "Répartir généreusement le beurre demi-sel frais en fines lamelles visibles sur toute la longueur.",
+      "en": "Lay visible 2 mm cool slabs of cultured salted butter evenly down the entire bottom half of the bread."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Gấp lượn sóng từng lát giăm bông trắng Paris cắt thật mỏng (2 lát mỗi ổ) xếp bồng bềnh đầy đặn trên lớp bơ lạnh.",
+      "fr": "Plier délicatement les tranches fines de jambon blanc en vagues aérées sur le beurre.",
+      "en": "Drape paper-thin Paris ham slices in generous, airy folded ruffles over the butter."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "(Tùy chọn chuẩn Bistro 'Jambon-Beurre Mixte') Kẹp thêm vài lát phô mai Comté ủ mỏng, vài lát dưa chuột bao tử Cornichons cắt dọc và 1 vòng tiêu đen mới xay.",
+      "fr": "(Facultatif) Ajouter quelques lamelles de Comté affiné, cornichons fendus et un tour de poivre.",
+      "en": "(Optional 'Mixte' upgrade) Tuck in shaved aged Comté, sliced cornichons, and a twist of black pepper."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Gấp nhẹ ổ bánh mì, gói nửa dưới trong giấy nến trắng chuẩn tiệm bánh Paris và thưởng thức ngay khi vỏ bánh còn giòn nổ rụm!",
+      "fr": "Refermer sans écraser, glisser dans du papier boulanger et croquer aussitôt !",
+      "en": "Close gently without squashing, wrap in crisp white bakery paper, and crunch right in!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Bí quyết mua bơ chuẩn cho Jambon-Beurre tại VN: chọn bơ lên men Pháp có hạt muối nhỏ (Président / Paysan Breton Demi-sel — vỏ xanh dương có chữ 'Demi-sel')!",
+    "fr": "Choisissez un beurre demi-sel à cristaux de sel marin (Guérande ou Noirmoutier) : un vrai bonheur !",
+    "en": "Seek out French Demi-Sel butter studded with sea-salt crystals—each salty crunch transforms the baguette!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn ngay trên ghế công viên nắng ấm hay bàn trưa văn phòng — sự tinh khiết tuyệt đối của bánh mì ngon, bơ thơm và…",
+      "fr": "Le bonheur parisien à l'état pur : croûte chantante, beurre salé fondant et jambon délicat.",
+      "en": "Pure Parisian joy—singing crisp crust, cool salted butter, and delicate sweet ham."
+    },
+    {
+      "vi": "Thử đặt 1 ổ Jambon-Beurre Pháp cạnh 1 ổ Bánh Mì Việt Nam để thấy rõ cuộc hành trình lịch sử 150 năm kỳ thú giữa hai…",
+      "fr": "Comparez-le à un bánh mì vietnamien : 150 ans de dialogue gourmand en une bouchée !",
+      "en": "Taste it alongside a Vietnamese bánh mì to savor 150 years of shared culinary evolution!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Biểu tượng ăn trưa số 1 của Paris — chỉ 3 nguyên liệu hoàn hảo: Baguette de Tradition vỏ nổ giòn, bơ lên men mặn nhẹ và giăm bông Paris xếp nếp!",
+    "fr": "Le sandwich culte de Paris : baguette de tradition craquante, beurre demi-sel généreux et jambon blanc plié en vagues",
+    "en": "Paris's quintessential 3-ingredient lunch: crackling Baguette de Tradition, thick cultured salted butter & ruffled Paris ham"
+  },
+  "story": {
+    "vi": "Hơn 1 tỷ ổ Jambon-Beurre được bán mỗi năm trên khắp nước Pháp! Dù chỉ gồm 3 nguyên liệu cơ bản nhưng mỗi chi tiết — từ cách xếp nếp thịt tạo độ thoáng đến nhiệt độ bơ — đều là cả một nghệ thuật Paris.",
+    "fr": "Plus d'un milliard vendus chaque année en France : trois ingrédients simples qui exigent chacun l'excellence absolue.",
+    "en": "Over a billion sold annually across France—just three deceptively simple ingredients where every detail counts!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Đây chính là 'bản nguyên mẫu' trước khi người Việt biến tấu tài tình thành Bánh Mì Thịt Nguội nổi tiếng toàn cầu bằng cách thêm patê gan, đồ chua củ cải cà rốt, ngò rí và ớt tươi!",
+    "fr": "Pont Vietnam–France : matrice originelle du bánh mì vietnamien, que le Vietnam enrichit de pâté, pickles et coriandre !",
+    "en": "Franco-Vietnamese bridge: The minimalist Parisian ancestor that Vietnamese bakers transformed into world-famous Bánh Mì with pâté, pickles & cilantro!"
+  }
+}

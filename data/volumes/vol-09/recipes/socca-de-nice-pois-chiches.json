@@ -1,0 +1,219 @@
+{
+  "id": "socca-de-nice-pois-chiches",
+  "chapter_id": "ch02",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "viennoiserie",
+    "patisserie"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Đậu Gà Chảo Gang Nice (Socca)",
+    "fr": "Socca de Nice Croustillante aux Pois Chiches",
+    "en": "Nice Crispy Chickpea Flatbread (Socca)"
+  },
+  "phonetic": {
+    "ipa": "/sɔ.ka də nis/",
+    "vi_read": "Xô-ca đơ Nít-xơ",
+    "search_ascii": "socca de nice farinata chickpea flour gluten free vegan street food"
+  },
+  "time": "22'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.1,
+      "label": {
+        "vi": "Chảo Nóng Rực & Lớp Bột Mỏng 4 mm",
+        "fr": "Fonte Brûlante & Finesse de 4 mm",
+        "en": "Scorching Cast Iron & 4 mm Thinness"
+      },
+      "note": {
+        "vi": "Đổ bột thật mỏng vào chảo nóng 240°C tạo lớp vỏ cháy xém phồng rộp thơm mùi hạt đậu rang mà không cần một hạt men nở.",
+        "fr": "La poêle brûlante saisit la fine couche de pâte en une croûte boursouflée et parfumée sans levure.",
+        "en": "Blazing cast iron flashes thin chickpea batter into blistered, nutty perfection with zero leavening."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột đậu gà nguyên chất (Farine de pois chiches)",
+      "fr": "Farine de pois chiches fine",
+      "en": "Fine chickpea (gram) flour",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Nước lọc ấm nhẹ",
+      "fr": "Eau tiède",
+      "en": "Lukewarm water",
+      "amount": "320 ml"
+    },
+    {
+      "vi": "Dầu olive nguyên chất EVOO (trong bột + tráng…",
+      "fr": "Huile d'olive EVOO",
+      "en": "Extra-virgin olive oil",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Muối biển tinh (và hoa muối rắc sau)",
+      "fr": "Sel fin & fleur de sel",
+      "en": "Fine & flaky sea salt",
+      "amount": "3/4 tsp"
+    },
+    {
+      "vi": "Lá hương thảo tươi (tùy chọn) & thật nhiều tiêu…",
+      "fr": "Romarin frais & poivre noir",
+      "en": "Fresh rosemary & black pepper",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mua bột đậu gà (Chickpea / Besan / Gram Flour) cực dễ tại VN → Có sẵn túi 500 g tại các siêu thị thực dưỡng, Annam, AEON, Shopee với…",
+      "fr": "Farine de pois chiches → Indispensable : sa richesse protéique permet de lier la pâte sans œufs ni gluten.",
+      "en": "Easy sourcing → Look for Chickpea Flour (Besan/Gram flour) at health grocers—naturally vegan & gluten-free!"
+    },
+    {
+      "vi": "Nướng không cần lò củi bằng chảo gang + lửa trên (Broil) → Làm nóng chảo gang 28 cm sẵn trong lò 240°C rồi đổ bột vào nướng 10 phút …",
+      "fr": "Four domestique → Préchauffer une poêle en fonte à 240 °C puis finir 2 min sous le gril pour les taches dorées.",
+      "en": "Home-oven secret → Preheat a 28 cm cast-iron skillet inside a 240°C oven, pour batter, and broil the final 2 min!"
+    },
+    {
+      "vi": "Chiên chảo chống dính trên bếp ga/từ → Nếu không có lò, tráng mỏng như bánh xèo dày 4 mm trên chảo gang lửa vừa 4 phút mỗi mặt vẫn…",
+      "fr": "Sans four → Cuire à la poêle épaisse huilée 4 min par face comme une crêpe épaisse dorée.",
+      "en": "Stovetop version → Fry in an oiled heavy skillet 4 min per side like a crisp thick savory crêpe."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Rây 150 g bột đậu gà vào tô cùng 3/4 tsp muối; rót từ từ 320 ml nước lọc và 2 tbsp dầu olive đánh tan bằng phới lồng thành bột lỏng mịn như bột crêpe.",
+      "fr": "Fouetter 150 g de farine de pois chiches, sel, 320 ml d'eau et 2 c. à s. d'huile d'olive en pâte fluide sans grumeaux.",
+      "en": "Whisk sifted chickpea flour, salt, 320 ml water, and 2 tbsp olive oil into a smooth crêpe-like batter."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Để bột nghỉ tối thiểu 30 phút (hoặc tới 2 giờ) ở nhiệt độ phòng để bột đậu gà nở ngậm nước hết mùi đậu sống; hớt nhẹ lớp bọt trắng trên mặt.",
+      "fr": "Laisser reposer 30 min à 2 h pour hydrater la farine ; écumer la fine mousse en surface.",
+      "en": "Rest batter 30 min to 2 hours so chickpea flour hydrates smoothly; skim off surface foam."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Làm nóng lò 240°C (kèm chế độ Grill/Broil sẵn sàng) và đặt luôn chiếc chảo gang 28 cm (hoặc khay tròn) vào trong lò làm nóng rực suốt 12 phút.",
+      "fr": "Préchauffer le four à 240 °C avec une poêle en fonte de 28 cm à l'intérieur pendant 12 min.",
+      "en": "Preheat oven to 240°C with a 28 cm cast-iron skillet (or pizza pan) heating inside for 12 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Đeo găng chống nóng lấy chảo ra, rót 2 tbsp dầu olive tráng nhanh kín đáy chảo đang xèo, rồi đổ ngay hỗn hợp bột đậu gà vào (lớp dày chỉ 3–4 mm!).",
+      "fr": "Huiler la poêle brûlante de 2 c. à s. d'huile d'olive et verser aussitôt la pâte sur 3–4 mm d'épaisseur.",
+      "en": "Swirl 2 tbsp olive oil over the scorching pan and immediately pour in batter (keep thin: 3–4 mm!)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Rắc vài lá hương thảo tươi nếu thích; đặt lên rãnh cao lò nướng ở 240°C khoảng 8–10 phút (2 phút cuối bật Grill) tới mặt bánh phồng đốm nâu vàng giòn rụm!",
+      "fr": "Enfourner en haut du four 8–10 min à 240 °C (2 min sous le gril) jusqu'à bulles dorées et bords croquants.",
+      "en": "Bake on upper rack 8–10 min at 240°C (broil final 2 min) until blistered, golden-brown, and crisp-edged!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy ra xẻ từng mảnh lớn không đều tay bằng xẻng (kiểu phố cổ Nice!), rắc thật nhiều tiêu đen xay mới và hoa muối biển rồi ăn nóng hổi ngay lập tức!",
+      "fr": "Découper grossièrement à la spatule, poivrer généreusement au moulin et déguster brûlante avec les doigts !",
+      "en": "Tear into rustic wedges with a spatula, shower generously with cracked black pepper & sea salt, and eat piping hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Luôn ăn Socca trong vòng 10 phút sau khi ra lò — giống như bánh xèo Việt Nam, để nguội bánh sẽ mềm mất độ giòn rụm!",
+    "fr": "La socca n'attend pas : savourez-la dans les 10 minutes pour profiter de son croquant irrésistible.",
+    "en": "Serve Socca immediately within 10 minutes—just like Vietnamese bánh xèo, crispness peaks piping hot!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng bằng tay ngay khi vừa ra lò (lúc viền giòn tan, lòng mềm bùi thơm dầu olive) — hoặc phết thêm Tapenade ô-liu…",
+      "fr": "À manger chaude avec les doigts à l'apéritif, nature poivrée ou avec une pointe de tapenade.",
+      "en": "Eat hot with your fingers straight from the pan—sublime plain with black pepper or dipped in olive Tapenade!"
+    },
+    {
+      "vi": "Bữa khai vị 4 nguyên liệu siêu rẻ, giàu đạm thực vật, 100% thuần chay và không gluten cho mọi thực khách.",
+      "fr": "Apéritif 100 % végétal, sans gluten et riche en protéines prêt en un clin d'œil.",
+      "en": "An effortless 4-ingredient vegan, gluten-free appetizer everyone at the table devours."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món ăn đường phố huyền thoại phố cổ Nice: bánh bột đậu gà mỏng nướng cháy xém giòn rụm ngoài, mềm bùi trong — 100% thuần chay & không gluten!",
+    "fr": "Star des rues du Vieux-Nice : fine galette de farine de pois chiches dorée et craquante à l'huile d'olive, 100 % sans gluten",
+    "en": "Old Nice's iconic street-food flatbread: blistered, crispy-edged chickpea crêpe with tender nutty interior (vegan & GF!)"
+  },
+  "story": {
+    "vi": "Tại chợ Cours Saleya phố cổ Nice, những chiếc mâm đồng khổng lồ đường kính 1 mét rực lửa củi cho ra lò những mảnh Socca nóng bỏng tay bọc giấy nến rắc ngập tiêu đen ăn ngay khi dạo phố!",
+    "fr": "Cuite sur d'immenses plaques de cuivre brûlantes au marché du Cours Saleya à Nice, dégustée brûlante et poivrée dans un cornet.",
+    "en": "Baked on giant blistering copper platters in Old Nice's market, torn hot into paper cones under a shower of black pepper!"
+  }
+}

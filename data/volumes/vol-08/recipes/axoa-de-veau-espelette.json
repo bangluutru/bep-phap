@@ -1,0 +1,216 @@
+{
+  "id": "axoa-de-veau-espelette",
+  "chapter_id": "ch03",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Thịt Băm Xào Ớt Espelette (Axoa Basque)",
+    "fr": "Axoa de Veau au Piment d'Espelette",
+    "en": "Basque Espelette Veal Skillet (Axoa)"
+  },
+  "phonetic": {
+    "ipa": "/a.ʃo.a də vo/",
+    "vi_read": "A-sô-a đơ Vô",
+    "search_ascii": "axoa de veau espelette basque minced veal bell pepper bayonne"
+  },
+  "time": "60'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Thái Tay Hạt Lựu Giữ Độ Mọng Thịt",
+        "fr": "Taillé Au Couteau & Jus Glacé",
+        "en": "Hand-Diced Texture & Glazed Jus"
+      },
+      "note": {
+        "vi": "Thái hạt lựu 1 cm giúp thịt thấm gia vị nhanh gấp 3 lần thịt hầm tảng mà vẫn giữ độ mọng sật hơn hẳn thịt xay công nghiệp.",
+        "fr": "Les petits dés de 1 cm mijotent vite en gardant un moelleux qu'aucune viande hachée n'égale.",
+        "en": "1 cm hand-cut cubes braise fast while preserving succulent chew that ground meat can never match."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bê vai (hoặc nạc vai heo/bò) thái lựu 1 cm",
+      "fr": "Épaule de veau coupée en dés 1 cm",
+      "en": "Veal or pork shoulder, 1 cm dice",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Giăm bông muối (hoặc ba chỉ xông khói) thái nhỏ",
+      "fr": "Jambon de Bayonne en dés",
+      "en": "Diced cured ham or bacon",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Ớt chuông xanh & đỏ thái hạt lựu nhỏ",
+      "fr": "Poivrons verts & rouges en dés",
+      "en": "Finely diced green & red peppers",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Hành tây thái nhỏ & 3 tép tỏi băm",
+      "fr": "Oignons & ail hachés",
+      "en": "Diced onions & minced garlic",
+      "amount": "2 củ"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc nước hầm) + nước hầm gà",
+      "fr": "Vin blanc sec + fond blanc",
+      "en": "Dry white wine + stock",
+      "amount": "120 ml + 150 ml"
+    },
+    {
+      "vi": "Ớt bột Espelette (1.5 tsp), xạ hương & dầu olive",
+      "fr": "Piment d'Espelette, thym & huile",
+      "en": "Espelette, thyme & olive oil",
+      "amount": "1.5 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thịt cực ngon dễ mua tại VN → Thái hạt lựu 1 cm thịt nạc vai heo (có chút vân mỡ mềm) hoặc thịt bê thui/bắp bò non — KHÔNG xay nhuyễn…",
+      "fr": "Découpe au couteau → Toujours tailler la viande au couteau en petits dés de 1 cm (jamais hachée machine).",
+      "en": "Knife-cut rule → Dice pork shoulder or veal into 1 cm cubes by hand (never ground meat) for juicy texture."
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Thay 120 ml vang trắng khô bằng 120 ml nước hầm gà + 1 tbsp giấm táo hoặc nước cốt chanh nhẹ.",
+      "fr": "Sans alcool → Remplacer le vin blanc par du bouillon et 1 c. à s. de vinaigre de cidre.",
+      "en": "0% alcohol swap → Swap dry white wine for chicken stock plus 1 tbsp cider vinegar."
+    },
+    {
+      "vi": "Thay ớt bột Espelette AOP → Dùng 1 tsp bột ớt Paprika ngọt + 1/2 tsp ớt bột cay dịu (hoặc 1/2 quả ớt sừng đỏ băm nhỏ) thơm nồng ấm…",
+      "fr": "Épices → Paprika doux + pointe de piment doux si l'Espelette AOP vient à manquer.",
+      "en": "Spice swap → Mix 1 tsp sweet paprika with 1/2 tsp mild red chili powder for classic Basque warmth."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Dùng dao sắc thái tay 750 g thịt bê (hoặc nạc vai heo) thành hạt lựu nhỏ 1 cm; thái nhỏ giăm bông muối, hành tây, ớt chuông xanh–đỏ và băm tỏi.",
+      "fr": "Tailler la viande au couteau en dés de 1 cm ; couper jambon, oignons et poivrons en brunoise.",
+      "en": "Hand-dice veal or pork shoulder into neat 1 cm cubes; finely dice cured ham, onions, peppers, and garlic."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Xào mềm hành tây và ớt chuông xanh–đỏ với 2 tbsp dầu olive trên lửa vừa 8 phút trong nồi gang Cocotte; thêm tỏi và giăm bông muối đảo thơm 2 phút rồi trút…",
+      "fr": "Suer oignons et poivrons 8 min à l'huile d'olive, ajouter ail et jambon 2 min ; réserver.",
+      "en": "Soften onions and peppers 8 min in olive oil in a Dutch oven; add garlic and diced ham 2 min, then set aside."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Thêm 1 tbsp dầu vào nồi tăng lửa lớn, áp chảo thịt thái hạt lựu thành 2 mẻ cho xém vàng thơm (không hấp nước), rắc muối và 1.5 tsp ớt bột Espelette.",
+      "fr": "Saisir la viande à feu vif en deux fournées jusqu'à coloration dorée, assaisonner de sel et piment d'Espelette.",
+      "en": "Sear hand-diced meat briskly in 2 batches until golden; season with salt and 1.5 tsp Espelette pepper."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Trút rau củ và giăm bông trở lại nồi cùng 2 nhánh xạ hương, 1 lá nguyệt quế; rót 120 ml vang trắng khô cạo sạch đáy nồi đun sôi 2 phút.",
+      "fr": "Réunir viande et légumes avec thym et laurier, déglacer avec 120 ml de vin blanc sec 2 min.",
+      "en": "Return vegetables and ham with thyme and bay leaf; deglaze with 120 ml dry white wine for 2 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Thêm 150 ml nước hầm gà (vừa xâm xấp mặt thịt), đậy vung om lửa nhỏ 25–30 phút đến khi thịt mềm mọng thấm gia vị.",
+      "fr": "Mouiller de 150 ml de fond blanc, couvrir et mijoter doucement 25–30 min jusqu'à viande fondante.",
+      "en": "Pour in 150 ml stock, cover, and braise gently 25–30 min until meat turns tender and aromatic."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Mở vung đun lửa vừa 5 phút cuối cho nước xốt cô sệt óng ánh bám chặt lấy từng miếng thịt; rắc ngò tây băm và một nhúm ớt Espelette tươi màu!",
+      "fr": "Découvrir 5 min pour glacer le jus autour des dés de viande ; parsemer de persil et d'Espelette.",
+      "en": "Uncover final 5 min so juices reduce into a glossy glaze clinging to meat; finish with parsley and Espelette!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Đừng cho nhiều nước quá — Axoa ngon chuẩn là món om sánh khô bóng dầu ớt chuông chứ không phải canh loãng!",
+    "fr": "L'axoa doit rester bien réduit et brillant, jamais noyé dans un bouillon liquide.",
+    "en": "Keep the liquid modest—authentic Axoa finishes glossy and clingy, never soupy!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cực kỳ hợp ăn với khoai tây luộc hấp bơ, cơm trắng nóng Việt Nam (rất hao cơm!) hoặc bánh mì nướng giòn.",
+      "fr": "Servir traditionnellement avec des pommes de terre vapeur ou du riz blanc nature.",
+      "en": "Traditionally served with steamed potatoes—and equally irresistible over steaming white rice!"
+    },
+    {
+      "vi": "Món nấu sẵn bảo quản hộp mát 3 ngày càng thấm đậm vị ớt chuông và thảo mộc Pyrénées.",
+      "fr": "Encore plus savoureux réchauffé le lendemain, comme tous les grands mijotés basques.",
+      "en": "Tastes even richer reheated the next day once peppers and Basque spice fully infuse."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Thịt bê (hoặc heo/bò) thái hạt lựu nhỏ xào thơm cùng hành tây, ớt chuông xanh–đỏ, tỏi, giăm bông muối và ớt Espelette đỏ ấm",
+    "fr": "Émincé fin de veau mijoté aux poivrons verts et rouges, oignons, jambon de Bayonne, vin blanc et Espelette",
+    "en": "Hand-diced tender veal or pork simmered with sweet peppers, onions, cured ham, white wine, and warm Espelette spice"
+  },
+  "story": {
+    "vi": "Phát âm 'A-sô-a' (nghĩa là 'thái nhỏ' trong tiếng Basque), món thịt hầm khô đặc sản làng Espelette ngày xưa luôn được dọn nóng trong các phiên chợ gia súc vùng núi Pyrénées.",
+    "fr": "Signifiant « haché » en basque, l'axoa est le plat festif emblématique du village d'Espelette les jours de foire.",
+    "en": "Meaning 'finely chopped' in Basque, Axoa is the festive fair-day skillet of Espelette village in the Pyrenees."
+  }
+}

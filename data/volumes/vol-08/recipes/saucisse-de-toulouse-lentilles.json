@@ -1,0 +1,216 @@
+{
+  "id": "saucisse-de-toulouse-lentilles",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Xúc Xích Toulouse Hầm Đậu Lăng (Lentilles)",
+    "fr": "Saucisse de Toulouse aux Lentilles du Puy",
+    "en": "Toulouse Sausage Braised with Green Lentils"
+  },
+  "phonetic": {
+    "ipa": "/so.sis də tu.luz o lɑ̃.tij/",
+    "vi_read": "Xô-xít đơ Tu-lu-dơ ô Lăng-ti",
+    "search_ascii": "saucisse de toulouse lentilles du puy sausage green lentils mustard"
+  },
+  "time": "57'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.55,
+      "label": {
+        "vi": "Không Châm Xúc Xích & Giấm Mù Tạt Cuối",
+        "fr": "Saucisse Intacte & Finition Vinaigrée",
+        "en": "Unpricked Sausage & Bright Dijon Finish"
+      },
+      "note": {
+        "vi": "Giữ nguyên vỏ xúc xích khóa trọn nước thịt bên trong; chút giấm và mù tạt cuối nâng nồi đậu lăng mộc mạc lên tầm bistro Pháp.",
+        "fr": "Ne jamais piquer garde le jus ; vinaigre et moutarde finale illuminent la terre des lentilles.",
+        "en": "Leaving sausages unpricked locks in juices, while vinegar and grainy Dijon lift earthy lentils."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Xúc xích heo tươi (Toulouse / kiểu Đức tươi)",
+      "fr": "Saucisses de Toulouse fraîches",
+      "en": "Fresh Toulouse pork sausages",
+      "amount": "600 g (4–6 cây)"
+    },
+    {
+      "vi": "Đậu lăng xanh Pháp Puy (không cần ngâm trước!)",
+      "fr": "Lentilles vertes du Puy",
+      "en": "French green Puy lentils",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Cà rốt thái hạt lựu & hành tây thái nhỏ",
+      "fr": "Carottes & oignon en dés",
+      "en": "Diced carrots & onion",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói cắt hạt lựu nhỏ",
+      "fr": "Lardons fumés",
+      "en": "Smoked bacon lardons",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Nước hầm gà (hoặc rau củ) + bó Bouquet Garni",
+      "fr": "Bouillon (900 ml) & bouquet garni",
+      "en": "Broth (900 ml) & herbs",
+      "amount": "900 ml"
+    },
+    {
+      "vi": "Mù tạt hạt Dijon (1.5 tbsp) & giấm vang đỏ",
+      "fr": "Moutarde à l'ancienne & vinaigre",
+      "en": "Whole-grain Dijon & vinegar",
+      "amount": "1.5 tbsp + 1 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mua đậu lăng xanh tại VN → Có sẵn túi đậu lăng xanh/nâu (Green/Puy Lentils) tại Annam, AEON, Shopee — ưu tiên đậu lăng xanh vỏ chắc…",
+      "fr": "Lentilles vertes → Les lentilles du Puy tiennent parfaitement à la cuisson sans éclater en purée.",
+      "en": "Lentil tip → Choose French green Puy or dark green lentils so they cook tender yet hold clean shape."
+    },
+    {
+      "vi": "Xúc xích tươi tại Việt Nam → Chọn xúc xích heo tươi thảo mộc (Fresh Pork/Toulouse/Italian Sausage) bán tại siêu thị/cửa hàng thịt…",
+      "fr": "Saucisses → Choisir de vraies saucisses fraîches de porc gros hachage (Toulouse ou Morteau).",
+      "en": "Sausage choice → Always use raw fresh coarse-ground pork sausages rather than pre-cooked hot dogs."
+    },
+    {
+      "vi": "Bí quyết bừng vị phút cuối → Đừng bao giờ quên 1 tbsp giấm vang đỏ (hoặc giấm táo) + 1.5 tbsp mù tạt hạt trộn vào nồi đậu lăng khi tắt…",
+      "fr": "Touche bistrot → Un trait de vinaigre de vin et de la moutarde à l'ancienne réveillent instantanément les lentilles.",
+      "en": "Bistro magic → Stirring in red-wine vinegar and grainy mustard off heat brightens earthy lentils dramatically!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch 300 g đậu lăng xanh dưới vòi nước lạnh để ráo (KHÔNG cần ngâm trước!). Thái hạt lựu 2 củ cà rốt, 1 củ hành tây và băm 2 tép tỏi.",
+      "fr": "Rincer les 300 g de lentilles vertes sans trempage ; tailler carottes, oignon et ail.",
+      "en": "Rinse 300 g green lentils in cold water (no soaking needed!); finely dice carrots, onion, and garlic."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Áp chảo 4–6 cây xúc xích tươi (KHÔNG châm lỗ kẻo mất nước ngọt!) với 1 tbsp dầu/mỡ trong nồi gang Cocotte lửa vừa 7 phút tới vỏ vàng nâu đẹp; gắp ra đĩa.",
+      "fr": "Dorer les saucisses entières (sans les piquer !) 7 min en cocotte jusqu'à belle couleur ; réserver.",
+      "en": "Brown whole sausages (never prick!) 7 min in a Dutch oven until deeply golden; set aside."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Đảo thơm 100 g ba chỉ xông khói 3 phút trong nồi, rồi cho cà rốt, hành tây và tỏi vào xào dịu thêm 5 phút tới hành trong ngọt.",
+      "fr": "Faire rissoler les lardons 3 min, puis suer carottes, oignon et ail 5 min dans les sucs.",
+      "en": "Crisp bacon lardons 3 min in the drippings, then soften diced carrots, onion, and garlic for 5 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Trút 300 g đậu lăng xanh và bó Bouquet Garni (+ 2 nụ đinh hương nếu thích) vào nồi, rót 900 ml nước hầm gà (KHÔNG nêm muối ngay để vỏ đậu mềm nhanh!).",
+      "fr": "Verser les lentilles, le bouquet garni et 900 ml de bouillon (ne pas saler au départ !).",
+      "en": "Add rinsed lentils, bouquet garni, and 900 ml broth (hold salt until tender so lentil skins soften!)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Đậy nắp ninh liu riu 20 phút, sau đó đặt những cây xúc xích vàng lên mặt nồi đậu đậy nắp om tiếp 12–15 phút cho xúc xích chín ngọt và đậu mềm bùi vừa tới.",
+      "fr": "Mijoter 20 min à couvert puis déposer les saucisses dessus pour les 12–15 dernières minutes.",
+      "en": "Cover and simmer 20 min, then nestle browned sausages atop lentils and braise 12–15 min more until tender."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Gắp xúc xích ra, bỏ bó thảo mộc; khuấy 1.5 tbsp mù tạt hạt Dijon, 1 tbsp giấm vang đỏ, 15 g bơ lạnh, muối tiêu và ngò tây vào nồi đậu rồi xếp xúc xích lên…",
+      "fr": "Incorporer moutarde à l'ancienne, vinaigre, 15 g de beurre, sel, poivre et persil aux lentilles ; dresser les saucisses.",
+      "en": "Stir grainy Dijon, red-wine vinegar, 15 g cold butter, salt, pepper, and parsley into lentils; top with sausages!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Thấy nước hầm đậu cạn hơi nhanh thì châm thêm chút nước nóng (vừa đủ ẩm sệt), tránh khuấy mạnh làm nát hạt đậu lăng xanh!",
+    "fr": "Ajustez avec un peu d'eau chaude si besoin sans trop remuer pour garder les lentilles entières.",
+    "en": "Top up gently with hot water if dry, stirring sparingly so green lentils stay neat and intact."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn nóng hổi trong bát sâu lòng cùng thêm hũ mù tạt Dijon mạnh cay bên cạnh để chấm từng lát xúc xích mọng nước.",
+      "fr": "Servir bien chaud en assiette creuse avec un pot de moutarde forte de Dijon à table.",
+      "en": "Serve steaming in deep bowls with an extra jar of sharp Dijon mustard at the table."
+    },
+    {
+      "vi": "Dùng kèm lát bánh mì đồng quê nướng giòn và một ly vang đỏ nhẹ miền Tây Nam hoặc trà thảo mộc ấm.",
+      "fr": "Parfait avec du pain de campagne croustillant et un vin rouge souple du Sud-Ouest.",
+      "en": "Delicious with crusty country bread and a light Southwest red wine or warm herbal tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Xúc xích tươi áp chảo vàng cạnh nằm trên thảm đậu lăng xanh hầm mềm bùi với cà rốt, hành tây đinh hương và mù tạt hạt Dijon",
+    "fr": "Saucisse fraîche dorée sur un lit de lentilles vertes mijotées aux carottes, oignon clouté et moutarde à l'ancienne",
+    "en": "Golden pan-seared fresh pork sausage nestled over savory green lentils braised with carrots, herbs & whole-grain Dijon"
+  },
+  "story": {
+    "vi": "Món bistro gia đình yêu thích nhất khắp từ Toulouse đến Paris (Petit Salé / Saucisse aux Lentilles): giàu dinh dưỡng, ấm áp, cực dễ nấu trong một chiếc nồi Cocotte duy nhất.",
+    "fr": "Grand favori des bistrots de Toulouse à Paris : généreux, parfumé aux herbes et cuit dans une seule cocotte.",
+    "en": "A beloved everyday bistro staple from Toulouse to Paris—nourishing, earthy, and effortlessly cooked in one cocotte."
+  }
+}

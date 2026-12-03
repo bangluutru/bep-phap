@@ -1,0 +1,216 @@
+{
+  "id": "entrecote-a-la-bordelaise",
+  "chapter_id": "ch02",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Bò Áp Chảo Vang Bordeaux (Bordelaise)",
+    "fr": "Entrecôte à la Bordelaise & Échalotes",
+    "en": "Bordeaux Ribeye Steak in Red-Wine Sauce"
+  },
+  "phonetic": {
+    "ipa": "/ɑ̃.tʁə.kɔt bɔʁ.də.lɛz/",
+    "vi_read": "Ăng-tơ-cốt Boóc-đơ-le-dơ",
+    "search_ascii": "entrecote a la bordelaise steak ribeye red wine shallot bordeaux"
+  },
+  "time": "32'",
+  "servings": "2",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.75,
+      "label": {
+        "vi": "Rưới Bơ Arroser & Đánh Bóng Bơ Lạnh",
+        "fr": "Arrosage au Beurre & Sauce Miroir",
+        "en": "Butter Basting & Mirror Reduction"
+      },
+      "note": {
+        "vi": "Hai lần dùng bơ khác nhau: bơ nóng hương xạ hương tạo vỏ thơm thịt, còn bơ lạnh tắt bếp biến vang chát thành nhung mượt.",
+        "fr": "Beurre moussant pour parfumer la croûte, beurre glacé hors du feu pour velouter les tanins du vin.",
+        "en": "Foaming herb butter perfumes the sear, while off-heat cold butter turns sharp red-wine tannins into satin."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thăn ngoại bò (Ribeye / Entrecôte) dày 2.5 cm",
+      "fr": "Entrecôtes de bœuf (2,5 cm)",
+      "en": "Thick ribeye steaks (2.5 cm)",
+      "amount": "2 miếng (550 g)"
+    },
+    {
+      "vi": "Vang đỏ Bordeaux khô (hoặc bản 0% bên dưới)",
+      "fr": "Vin rouge de Bordeaux sec",
+      "en": "Dry Bordeaux red wine",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Hành tím Échalote băm thật nhỏ",
+      "fr": "Échalotes finement ciselées",
+      "en": "Finely minced shallots",
+      "amount": "4 củ"
+    },
+    {
+      "vi": "Nước hầm bò nâu đậm (Demi-Glace / Fond brun)",
+      "fr": "Fond brun de bœuf corsé",
+      "en": "Rich brown beef stock",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Bơ lạnh cắt khối (áp chảo + đánh bóng xốt)",
+      "fr": "Beurre froid en dés",
+      "en": "Cold diced butter",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Cỏ xạ hương, tỏi đập dập, dầu hạt & hoa muối",
+      "fr": "Thym, ail, huile & fleur de sel",
+      "en": "Thyme, garlic, oil & flaky salt",
+      "amount": "2 nhánh"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn sắc sảo → Thay 200 ml vang đỏ bằng 140 ml nước ép nho đỏ không đường + 60 ml trà đen đậm + 1 tbsp giấm vang đỏ cô cạn…",
+      "fr": "Sans alcool → 140 ml jus de raisin rouge sec + 60 ml thé noir corsé + 1 c. à s. vinaigre de vin rouge.",
+      "en": "0% alcohol swap → Reduce 140 ml unsweetened red grape juice, 60 ml strong black tea, and 1 tbsp red-wine vinegar!"
+    },
+    {
+      "vi": "Thay tủy bò truyền thống (Moelle) → Nếu khó mua xương ống tủy, đánh 30 g bơ lạnh vào xốt ở bước cuối (Monter au beurre) vẫn cho độ béo…",
+      "fr": "Sans moelle → Monter généreusement la sauce au beurre glacé hors du feu donne le même velours.",
+      "en": "Skip beef marrow → Swirling 30 g icy-cold butter off the heat creates identical luxurious sheen."
+    },
+    {
+      "vi": "Để thịt bò ra nhiệt độ phòng 30 phút trước khi áp chảo → Thịt lạnh từ tủ lạnh sẽ làm rớt nhiệt chảo, mất lớp vỏ cháy vàng Maillard và…",
+      "fr": "Tempérer la viande 30 min → Une viande froide saisit mal ; 30 min hors du frais assure une croûte parfaite.",
+      "en": "Temper steak 30 min → Room-temp meat sears a crisp brown crust while staying juicy and rosy inside."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Lấy 2 miếng thăn ngoại bò ra nhiệt độ phòng 30 phút, thấm khô bong và rắc muối tiêu ngay trước khi đặt lên chảo.",
+      "fr": "Sortir les entrecôtes 30 min avant, éponger soigneusement, saler et poivrer juste avant saisie.",
+      "en": "Temper steaks 30 min, blot completely dry, and season generously with salt and pepper right before searing."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Làm nóng chảo gang dày với 1 tbsp dầu hạt đến vừa bốc khói nhẹ; đặt bò áp chảo 2.5 phút mỗi mặt cho vỏ cháy nâu giòn đều.",
+      "fr": "Saisir les entrecôtes 2,5 min par face dans une poêle fonte brûlante avec un filet d'huile neutre.",
+      "en": "Sear ribeyes 2.5 min per side in a scorching cast-iron skillet with 1 tbsp high-heat oil until deeply crusted."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Thả 15 g bơ, 2 tép tỏi đập dập và 2 nhánh xạ hương vào chảo, nghiêng chảo dùng thìa rưới liên tục bơ sủi bọt lên thịt 1 phút (Arroser); gắp ra đĩa ấm nghỉ 7…",
+      "fr": "Ajouter 15 g beurre, ail et thym, arroser 1 min à la cuillère puis reposer la viande 7 min au chaud.",
+      "en": "Add 15 g butter, crushed garlic, and thyme; baste steaks 1 min with foaming butter, then rest warm 7 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Chắt bớt dầu thừa chừa 1 tbsp, xào mềm 4 củ hành tím băm nhỏ trên lửa nhỏ 2 phút rồi rót 200 ml vang đỏ Bordeaux cạo sạch đáy chảo, đun cô cạn còn 1/3 (~6…",
+      "fr": "Suer les échalotes 2 min, déglacer avec 200 ml de Bordeaux et réduire aux deux tiers environ 6 min.",
+      "en": "Pour off excess oil, soften shallots 2 min, deglaze with 200 ml Bordeaux red, and reduce by two-thirds (~6 min)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Rót 200 ml nước hầm bò nâu đậm (+ phần nước ngọt từ đĩa nghỉ thịt!) vào đun sôi liu riu thêm 5 phút tới sánh nhẹ bóng đậm.",
+      "fr": "Ajouter 200 ml de fond brun (et le jus de repos de la viande) et réduire 5 min jusqu'à consistance nappante.",
+      "en": "Add 200 ml rich beef stock plus resting meat juices; simmer 5 minutes until lightly syrupy."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Tắt bếp đánh tan 30 g bơ lạnh từng miếng nhỏ cho xốt bóng như gương ruby; thái lát dày miếng bò, rắc hoa muối biển và rưới dòng xốt Bordeaux nóng hổi!",
+      "fr": "Hors du feu, monter la sauce avec 30 g de beurre froid en dés ; trancher l'entrecôte, fleur de sel et napper !",
+      "en": "Off heat, swirl in 30 g cold diced butter for a ruby mirror glaze; slice steak thick, add flaky salt, and pour sauce!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Muốn xốt mịn không xác hành tím như nhà hàng 5 sao thì lọc qua rây trước khi đánh bơ lạnh; còn thích kiểu bistro thì giữ nguyên hành tím ngọt ăn cực đã!",
+    "fr": "Gardez les échalotes fondues version bistrot gourmand, ou chinoisez-les pour un miroir gastronomique.",
+    "en": "Leave melted shallots in for rustic bistro style, or strain before butter-mounting for fine-dining polish."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng kèm khoai tây chiên giòn, Khoai Sarladaises hoặc đậu ve xào tỏi bơ và một ly vang đỏ Bordeaux đậm đà.",
+      "fr": "Servir avec frites maison, pommes sarladaises ou haricots verts sautés.",
+      "en": "Pair with crisp French fries, garlic duck-fat potatoes, or buttered French green beans."
+    },
+    {
+      "vi": "Đừng bỏ qua thời gian nghỉ thịt 7 phút — đó là bí quyết giữ từng lát bò hồng mọng không chảy máu ra đĩa!",
+      "fr": "Le repos de 7 minutes détend les fibres pour une entrecôte juteuse du premier au dernier morceau.",
+      "en": "The 7-minute rest relaxes muscle fibers so every slice stays juicy from edge to edge."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Miếng thăn ngoại bò dày 2.5 cm áp chảo vỏ cháy Maillard thơm bơ, rưới dòng xốt vang đỏ Bordeaux sánh gương cùng hành tím ngọt",
+    "fr": "Entrecôte épaisse saisie saignante, nappée d'une sauce bordelaise brillante au vin rouge et échalotes fondantes",
+    "en": "Thick seared ribeye glazed in glossy Bordeaux red-wine and melted shallot reduction finished with cold butter"
+  },
+  "story": {
+    "vi": "Món bít-tết trứ danh vùng vang đỏ Bordeaux (từ truyền thống nướng trên than gốc nho khô 'sarments de vigne'), kết đôi hoàn hảo với xốt Bordelaise sánh mượt màu hồng ngọc sậm.",
+    "fr": "Joyau des châteaux viticoles de Bordeaux, jadis grillée sur sarments de vigne et servie avec sa célèbre sauce au vin rouge.",
+    "en": "Icon of Bordeaux wine châteaux—traditionally grilled over dried vine cuttings and bathed in glossy red-wine shallot sauce."
+  }
+}

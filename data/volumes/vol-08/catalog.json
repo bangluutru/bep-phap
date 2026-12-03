@@ -1,0 +1,490 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 8",
+      "fr": "Sommaire Tome 8",
+      "en": "Volume 8 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "magret-de-canard-sauce-cerise",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Ức Vịt Da Giòn Xốt Mật Ong (Magret)",
+        "fr": "Magret de Canard Rôti Sauce Miel & Fruits",
+        "en": "Crisp-Skinned Duck Magret with Honey Glaze"
+      }
+    },
+    {
+      "id": "pommes-de-terre-sarladaises",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Khoai Tây Mỡ Vịt Tỏi Ngò (Sarladaises)",
+        "fr": "Pommes de Terre Sarladaises à l'Ail",
+        "en": "Périgord Garlic Duck-Fat Potatoes"
+      }
+    },
+    {
+      "id": "salade-perigourdine-gesiers",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Salad Périgord Hạt Óc Chó & Vịt Xé",
+        "fr": "Salade Périgourdine aux Noix & Canard",
+        "en": "Périgord Warm Duck & Toasted Walnut Salad"
+      }
+    },
+    {
+      "id": "omelette-aux-cepes-perigord",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Trứng Cuộn Mềm Nấm Rừng (Omelette Cèpes)",
+        "fr": "Omelette Baveuse aux Cèpes & Persillade",
+        "en": "French Soft-Folded Wild Mushroom Omelette"
+      }
+    },
+    {
+      "id": "entrecote-a-la-bordelaise",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Bò Áp Chảo Vang Bordeaux (Bordelaise)",
+        "fr": "Entrecôte à la Bordelaise & Échalotes",
+        "en": "Bordeaux Ribeye Steak in Red-Wine Sauce"
+      }
+    },
+    {
+      "id": "gratin-de-cepes-bordelais",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Nấm Rừng Xào Tỏi Hành (Cèpes Bordelaise)",
+        "fr": "Cèpes & Champignons à la Bordelaise",
+        "en": "Bordeaux Garlicky Pan-Seared Mushrooms"
+      }
+    },
+    {
+      "id": "tourin-blanchi-a-l-ail",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Súp Tỏi Ngọt Trứng Sợi Tây Nam (Tourin)",
+        "fr": "Tourin Blanchi à l'Ail du Sud-Ouest",
+        "en": "Southwest Sweet Garlic & Egg-Drop Soup"
+      }
+    },
+    {
+      "id": "macarons-de-saint-emilion",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Hạnh Nhân Cổ (Macarons Saint-Émilion)",
+        "fr": "Macarons Anciens de Saint-Émilion",
+        "en": "Rustic Saint-Émilion Almond Macaroons"
+      }
+    },
+    {
+      "id": "piperade-basquaise-piment",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Ớt Chuông Trứng Mềm Xứ Basque (Piperade)",
+        "fr": "Piperade Basquaise au Piment d'Espelette",
+        "en": "Basque Pepper, Tomato & Soft-Egg Piperade"
+      }
+    },
+    {
+      "id": "axoa-de-veau-espelette",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Thịt Băm Xào Ớt Espelette (Axoa Basque)",
+        "fr": "Axoa de Veau au Piment d'Espelette",
+        "en": "Basque Minced Veal & Espelette Skillet (Axoa)"
+      }
+    },
+    {
+      "id": "garbure-bearnaise-chou",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Súp Bắp Cải Đậu Trắng Vịt (Garbure Béarn)",
+        "fr": "Garbure Béarnaise au Chou & Confit",
+        "en": "Pyrenean Cabbage, Bean & Duck Garbure Soup"
+      }
+    },
+    {
+      "id": "gateau-basque-creme-cerise",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Nướng Xứ Basque (Gâteau Basque)",
+        "fr": "Gâteau Basque à la Crème Pâtissière",
+        "en": "Traditional Basque Vanilla-Custard Cake"
+      }
+    },
+    {
+      "id": "aligot-d-aubrac-filant",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Khoai Nghiền Phô Mai Kéo Dải (Aligot)",
+        "fr": "Aligot Filant de l'Aubrac à l'Ail",
+        "en": "Stretchy Aubrac Garlic-Cheese Mashed Potatoes"
+      }
+    },
+    {
+      "id": "saucisse-de-toulouse-lentilles",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Xúc Xích Toulouse Hầm Đậu Lăng (Lentilles)",
+        "fr": "Saucisse de Toulouse aux Lentilles du Puy",
+        "en": "Toulouse Sausage Braised with Green Lentils"
+      }
+    },
+    {
+      "id": "croustade-aux-pommes-gasconne",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Bánh Táo Vỏ Lụa Giòn (Croustade Gasconne)",
+        "fr": "Croustade aux Pommes de Gascogne",
+        "en": "Gascon Crispy Phyllo Apple Pastry"
+      }
+    },
+    {
+      "id": "tarte-aux-noix-du-perigord",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Tart Hạt Óc Chó Caramen (Tarte aux Noix)",
+        "fr": "Tarte aux Noix du Périgord au Caramel",
+        "en": "Périgord Caramelized Walnut Tart"
+      }
+    }
+  ]
+}

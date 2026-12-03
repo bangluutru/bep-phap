@@ -1,0 +1,225 @@
+{
+  "id": "canistrelli-corse-citron",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "corse"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Quy Giòn Chanh Đảo (Canistrelli)",
+    "fr": "Canistrelli Corses Croquants au Citron",
+    "en": "Corsican Crisp Lemon & Almond Canistrelli"
+  },
+  "phonetic": {
+    "ipa": "/ka.nis.tʁɛ.li kɔʁs/",
+    "vi_read": "Ca-nít-tờ-re-li Coóc-xơ",
+    "search_ascii": "canistrelli corse corsica olive oil white wine lemon almond cookies"
+  },
+  "time": "37'",
+  "servings": "24",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.25,
+      "label": {
+        "vi": "Bánh Quy Dầu Olive Giòn Xốp Thuần Thực Vật",
+        "fr": "Sablage à l'Huile d'Olive Sans Beurre",
+        "en": "Egg-Free Olive-Oil Crispness"
+      },
+      "note": {
+        "vi": "Dầu olive kết hợp axit nhẹ từ chanh/vang trắng tạo kết cấu giòn xốp ráo dầu đặc trưng không giống bất kỳ loại bánh quy bơ nào.",
+        "fr": "L'huile d'olive et l'acidité du vin/citron créent un croquant aérien unique, léger et digeste.",
+        "en": "Olive oil paired with citrus acidity yields a snappy, airy crunch completely distinct from butter shortbread."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng (T55) + 5 g bột nở",
+      "fr": "Farine T55 + levure chimique",
+      "en": "All-purpose flour + baking powder",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Đường cát (85 g bột + 15 g rắc mặt)",
+      "fr": "Sucre semoule (pâte + dessus)",
+      "en": "Granulated sugar",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Dầu olive nguyên chất loại dịu (hoặc dầu hướng…",
+      "fr": "Huile d'olive douce",
+      "en": "Mild extra-virgin olive oil",
+      "amount": "75 ml"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc nước cam/chanh 0% cồn)",
+      "fr": "Vin blanc sec (ou jus d'orange)",
+      "en": "Dry white wine or citrus juice",
+      "amount": "80 ml"
+    },
+    {
+      "vi": "Vỏ 2 quả chanh vàng bào mịn & hạt hạnh nhân cắt…",
+      "fr": "Zestes de 2 citrons & amandes",
+      "en": "Zest of 2 lemons & chopped almonds",
+      "amount": "60 g hạnh nhân"
+    },
+    {
+      "vi": "Hoa muối biển (1/2 tsp) & hạt hồi/vani (tùy chọn)",
+      "fr": "Fleur de sel & pointe d'anis",
+      "en": "Flaky salt & optional anise/vanilla",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn 100% Thuần Chay → Thay 80 ml vang trắng khô bằng 65 ml nước cam tươi vắt + 15 ml nước cốt chanh vàng — thơm vị Địa…",
+      "fr": "Version 0 % alcool → Remplacer le vin blanc par 65 ml de jus d'orange + 15 ml de jus de citron frais.",
+      "en": "0% alcohol & vegan → Swap white wine for 65 ml fresh orange juice + 15 ml lemon juice—incredibly fragrant!"
+    },
+    {
+      "vi": "Biến tấu 3 vị cổ điển đảo Corse → Vị 1: Vỏ chanh + Hạnh nhân; Vị 2: Hạt tiểu hồi (Graines d'anis) rang thơm; Vị 3: Hạt dẻ (hoặc hạt…",
+      "fr": "Trois parfums corses → Citron-amandes, graines d'anis vert, ou pépites de chocolat noir-noisettes !",
+      "en": "Three Corsican twists → Lemon-almond, toasted anise seed, or dark chocolate chunk & toasted hazelnut!"
+    },
+    {
+      "vi": "Chọn dầu olive dịu (Mild/Light EVOO) → Hoặc pha 45 ml dầu olive EVOO + 30 ml dầu hướng dương để bánh dậy mùi olive thanh tao mà không…",
+      "fr": "Huile d'olive douce → Une huile fruitée mûre (ou moitié tournesol) parfume délicatement sans amertume.",
+      "en": "Oil balance → Use mild fruity olive oil (or half sunflower oil) for delicate floral richness without bitterness."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 180°C, lót giấy nến lên khay nướng rộng. Rang sơ 60 g hạnh nhân nguyên vỏ 5 phút rồi chặt miếng thô vừa.",
+      "fr": "Préchauffer à 180 °C ; torréfier 60 g d'amandes 5 min et concasser grossièrement.",
+      "en": "Preheat oven to 180°C; lightly toast 60 g almonds 5 min and chop coarsely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn đều 280 g bột mì, 5 g bột nở, 85 g đường cát, 1/2 tsp hoa muối biển, vỏ 2 quả chanh vàng bào mịn và 60 g hạnh nhân băm trong tô lớn.",
+      "fr": "Mélanger farine, levure, 85 g de sucre, sel, zestes de 2 citrons et amandes concassées.",
+      "en": "Whisk flour, baking powder, 85 g sugar, sea salt, grated zest of 2 lemons, and chopped almonds in a bowl."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Rót 75 ml dầu olive dịu và 80 ml vang trắng khô (hoặc nước cam chanh 0% cồn) vào trộn nhanh bằng tay 1 phút thành khối bột dẻo mềm không dính tay (không…",
+      "fr": "Verser 75 ml d'huile d'olive et 80 ml de vin blanc (ou jus d'agrumes) ; rassembler vite en boule souple.",
+      "en": "Pour in 75 ml mild olive oil and 80 ml white wine (or citrus juice); bring together briefly into a soft dough."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Cán tấm bột trên giấy nến thành hình chữ nhật dày đều đúng 1 cm; dùng dao sắc cắt xéo thành khoảng 24 miếng hình thoi (hoặc hình vuông) truyền thống đảo…",
+      "fr": "Étaler sur 1 cm d'épaisseur et découper environ 24 losanges réguliers au couteau.",
+      "en": "Roll dough 1 cm thick on parchment and slice diagonally into ~24 rustic diamond-shaped biscuits."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Xếp các miếng bánh cách nhau 2 cm trên khay nướng, rắc đều 15 g đường cát hạt lên mặt cho độ lấp lánh giòn nhẹ.",
+      "fr": "Espacer les losanges sur la plaque et saupoudrer des 15 g de sucre restants.",
+      "en": "Space diamonds 2 cm apart on lined baking sheet and sprinkle tops with remaining 15 g granulated sugar."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 180°C trong 20–24 phút đến khi cạnh bánh vàng ruộm (bánh còn hơi mềm nhẹ lúc mới ra lò, nguội hoàn toàn trên rack sẽ giòn rụm tan thơm!).",
+      "fr": "Cuire 20–24 min à 180 °C jusqu'à bords dorés ; refroidir totalement sur grille pour un croquant parfait.",
+      "en": "Bake 20–24 min at 180°C until golden-edged; cool completely on a rack until crisply snappy!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Nhớ cán bột dày ĐÚNG 1 cm — mỏng quá bánh sẽ bị khô cứng thay vì giòn xốp rụm đúng kiểu đảo Corse!",
+    "fr": "Gardez bien 1 cm d'épaisseur à l'étalage : c'est le secret du croquant-friable des vrais canistrelli.",
+    "en": "Roll dough a generous 1 cm thick—thin cuts turn hard, whereas 1 cm bakes delightfully crisp-crumbly!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chấm nhẹ vào tách cà phê đen buổi sáng, trà xanh hoa nhài hoặc trà thảo mộc — giòn rụm thơm ngát hương chanh vàng!",
+      "fr": "Parfaits trempés dans un café, un thé ou servis à côté d'une crème catalane ou glace.",
+      "en": "Dunk into morning espresso, fragrant tea, or serve alongside chilled Crème Catalane and gelato."
+    },
+    {
+      "vi": "Đóng hũ thủy tinh hoặc hộp thiếc làm quà biếu cực kỳ tinh tế — giữ giòn ngon nguyên vẹn suốt 3–4 tuần!",
+      "fr": "Se gardent 3 à 4 semaines en boîte hermétique : cadeau gourmand corse par excellence !",
+      "en": "Keeps crisply for 3–4 weeks in an airtight tin—Corsica's ultimate homemade gift cookie!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bánh quy hình thoi mộc mạc không trứng không bơ của đảo Corse: làm bằng dầu olive, vỏ chanh vàng, hạnh nhân rang giòn tan thơm lừng!",
+    "fr": "Biscuits corses rustiques en losanges sans œufs ni beurre : huile d'olive, vin blanc (ou jus), citron et amandes",
+    "en": "Egg-free, butter-free Corsican diamond biscuits baked crisp with fruity olive oil, bright lemon zest & toasted almonds"
+  },
+  "story": {
+    "vi": "Bánh quy truyền thống gắn liền với mọi tách cà phê trên Đảo Ngọc Corse từ thời Trung Cổ — làm hoàn toàn bằng dầu olive (không trứng, không bơ) nên bảo quản giòn thơm suốt cả tháng trong hũ thủy tinh!",
+    "fr": "Biscuit emblématique de Corse depuis le Moyen Âge, pur produit du soleil qui se conserve un mois en boîte en fer !",
+    "en": "Corsica's beloved coffee biscuit since medieval times—naturally vegan with olive oil so it stays crisp for weeks!"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "cordon-bleu-escalope-fromage",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Thịt Cuộn Phô Mai Giòn (Cordon Bleu)",
+    "fr": "Cordon Bleu Maison au Comté & Jambon",
+    "en": "Crispy French Homemade Cordon Bleu"
+  },
+  "phonetic": {
+    "ipa": "/kɔʁ.dɔ̃ blø/",
+    "vi_read": "Coóc-đông Bờ-lơ",
+    "search_ascii": "cordon bleu escalope chicken veal ham comte gruyere crispy"
+  },
+  "time": "34'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Áo Bột Panure & Nghỉ Lạnh 20 Phút",
+        "fr": "Panure à l'Anglaise & Repos Froid",
+        "en": "Three-Stage Bread & 20-Min Chill"
+      },
+      "note": {
+        "vi": "Nghỉ lạnh 20 phút giúp lớp trứng–bột kết keo chắc vào thịt và giữ thanh phô mai ở trạng thái rắn đủ lâu để vỏ vàng mà nhân không trào.",
+        "fr": "Le passage au froid soude la panure et retarde la fonte du fromage jusqu'au dernier moment.",
+        "en": "Chilling 20 minutes bonds the breading tightly and keeps the cheese contained until the crust turns crisp."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Ức gà phi-lê lớn (hoặc thăn bê/thăn heo)",
+      "fr": "Escalopes fines de volaille ou veau",
+      "en": "Large chicken breasts or veal",
+      "amount": "4 miếng (600 g)"
+    },
+    {
+      "vi": "Giăm bông trắng Paris cắt lát mỏng",
+      "fr": "Tranches de jambon blanc",
+      "en": "Thin cooked Paris ham slices",
+      "amount": "4 lát"
+    },
+    {
+      "vi": "Phô mai Comté / Gruyère / Emmental lát dày",
+      "fr": "Tranches de Comté ou Emmental",
+      "en": "Thick Comté or Gruyère slices",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Áo bột 3 tầng: Bột mì (60 g), 2 trứng, Vụn Panko…",
+      "fr": "Farine, 2 œufs battus & chapelure",
+      "en": "Flour, 2 eggs & crisp crumbs",
+      "amount": "1 bộ"
+    },
+    {
+      "vi": "Mù tạt Dijon (phết mỏng bên trong tạo thơm)",
+      "fr": "Moutarde de Dijon (fine couche)",
+      "en": "Thin swipe Dijon mustard",
+      "amount": "2 tsp"
+    },
+    {
+      "vi": "Dầu hướng dương + 35 g bơ lạt (chiên áp chảo vàng)",
+      "fr": "Huile neutre + 35 g beurre doux",
+      "en": "Neutral oil + 35 g butter",
+      "amount": "4 tbsp + 35 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết phô mai KHÔNG TRÀN RA CHẢO → Bọc thanh phô mai nằm gọn BÊN TRONG lát giăm bông (như cái phong bì nhỏ) rồi mới đặt vào giữa…",
+      "fr": "Zéro fuite de fromage → Envelopper le fromage dans le jambon avant de fermer l'escalope, puis 20 min au frais !",
+      "en": "Leak-proof secret → Wrap cheese snugly INSIDE the ham slice first, seal inside pounded meat, and chill 20 min!"
+    },
+    {
+      "vi": "Nướng nồi chiên không dầu (Air Fryer) siêu gọn → Phun đều lớp dầu ăn mỏng lên lớp vụn Panko rồi nướng 190°C trong 14–16 phút (trở mặt…",
+      "fr": "Version four/Air Fryer → Vaporiser d'huile et cuire 15 min à 190 °C en retournant à mi-cuisson.",
+      "en": "Air fryer / Oven option → Mist breaded cutlets generously with oil and roast 15 min at 190°C, flipping halfway!"
+    },
+    {
+      "vi": "Thay vụn bánh mì thường bằng vụn Panko → Vụn Panko hạt xốp tạo độ giòn lâu hơn, màu vàng sáng đẹp không bị hút dầu!",
+      "fr": "Chapelure croustillante → La chapelure Panko offre un doré léger et ultra-croquant.",
+      "en": "Ultra-crisp crust → Coarse Panko breadcrumbs stay lighter, crispier, and far less oily than fine crumbs."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Xẻ bướm ngang từng miếng ức gà (không cắt đứt hoàn toàn), kẹp giữa 2 tờ màng bọc rồi dùng chày/búa đập dàn mỏng đều dày đúng 5 mm; rắc muối, tiêu và quét…",
+      "fr": "Ouvrir les blancs en portefeuille, aplatir à 5 mm entre deux films, saler, poivrer et voiler de Dijon.",
+      "en": "Butterfly chicken breasts, pound evenly to 5 mm between wrap, season, and swipe lightly inside with Dijon."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Gói 35 g phô mai Comté/Emmental gọn trong 1 lát giăm bông trắng, đặt vào nửa miếng thịt rồi gập đôi mép lại ép chặt viền (có thể ghim 2 chiếc tăm gọn).",
+      "fr": "Envelopper le fromage dans le jambon, poser sur une moitié d'escalope et replier en soudant les bords.",
+      "en": "Tuck Comté snugly inside each ham slice, lay on one half of pounded meat, fold shut, and press edges tight."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Chuẩn bị 3 đĩa sâu (Áo bột kiểu Anh — Panure à l'anglaise): Đĩa 1 bột mì, Đĩa 2 trứng đánh tan + chút muối, Đĩa 3 vụn bánh mì Panko.",
+      "fr": "Préparer les 3 assiettes de panure à l'anglaise : farine, œufs battus et chapelure croustillante.",
+      "en": "Set up 3 dredging dishes: seasoned flour, beaten eggs, and crisp Panko breadcrumbs."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Lăn từng miếng thịt qua bột mì (vỗ sạch bột thừa) → nhúng ướt trứng → ấn chặt phủ kín vụn Panko; cất lạnh 20 phút để lớp áo bám chắc không bong khi chiên!",
+      "fr": "Passer dans farine, œuf puis chapelure en pressant bien ; laisser raffermir 20 min au réfrigérateur.",
+      "en": "Coat sequentially in flour, egg, and firmly pressed crumbs; chill 20 minutes so crust adheres tightly."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Đun nóng chảo rộng với 4 tbsp dầu + 35 g bơ trên lửa vừa (KHÔNG quá lớn kẻo cháy vỏ sống thịt!); chiên áp chảo 5–6 phút mỗi mặt tới vàng rụm đều (rút tăm…",
+      "fr": "Dorer à feu moyen 5–6 min par face dans huile et beurre moussant jusqu'à croûte ambrée et cœur cuit.",
+      "en": "Pan-fry over medium heat 5–6 min per side in oil + butter until deeply golden and cooked through (74°C)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Thấm nhẹ trên rack lưới 3 phút cho ráo dầu, vắt vài giọt chanh vàng tươi rồi cắt đôi xéo để dòng phô mai Comté nóng chảy tràn quyến rũ!",
+      "fr": "Égoutter 3 min sur grille, servir brûlant avec un quartier de citron pour laisser couler le Comté !",
+      "en": "Rest 3 min on a wire rack, serve with fresh lemon wedges, and slice diagonally to reveal molten Comté!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Luôn dùng lửa VỪA (không lớn!) khi chiên Cordon Bleu dày — đủ thời gian 11 phút cho thịt chín mọng và phô mai tan chảy hoàn toàn bên trong!",
+    "fr": "Feu moyen impératif : une poêle trop vive brûle la chapelure avant que le cœur ne soit fondu.",
+    "en": "Stick to steady medium heat—high heat scorches crumbs long before the chicken cooks through!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn nóng cùng đậu Hà Lan xào bơ (Petits pois à la française), khoai tây nghiền hoặc salad xanh giòn trộn giấm mù tạt!",
+      "fr": "Accompagner de petits pois à la française, purée maison ou salade verte croquante.",
+      "en": "Serve hot alongside buttered French peas, creamy mashed potatoes, or crisp Dijon-dressed greens!"
+    },
+    {
+      "vi": "Kẹp giữa bánh mì nóng với chút xà lách và chanh tươi thành chiếc bánh mì kẹp Cordon Bleu siêu ngon!",
+      "fr": "Irrésistible aussi en sandwich chaud bistrot dans une baguette fraîche.",
+      "en": "Slices make a jaw-dropping crisp hot baguette sandwich with crisp lettuce and lemon."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lát ức gà (hoặc thịt bê) dát mỏng cuộn giăm bông Paris và thanh phô mai Comté, áo bột chiên vàng rụm xẻ ra phô mai chảy sóng sánh!",
+    "fr": "Escalope fine garnie de jambon blanc et Comté fondant, panée dorée à la poêle au beurre et huile",
+    "en": "Thinly pounded cutlet wrapped around Paris ham and aged Comté, breaded golden so molten cheese oozes when cut"
+  },
+  "story": {
+    "vi": "'Cordon Bleu' (Dải ruy-băng xanh) vốn là huân chương cao quý nhất triều đình Pháp dùng để vinh danh những đầu bếp xuất chúng — và trở thành món Brasserie được mọi thế hệ yêu thích nhất!",
+    "fr": "Du ruban bleu des grands chefs de France : fait maison avec vrai jambon et Comté, il enterre à jamais les versions industrielles !",
+    "en": "Named for the royal Blue Ribbon of master chefs—homemade with real ham and Comté, it outshines every frozen version!"
+  }
+}

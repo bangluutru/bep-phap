@@ -1,0 +1,216 @@
+{
+  "id": "tourin-blanchi-a-l-ail",
+  "chapter_id": "ch02",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Súp Tỏi Ngọt Trứng Sợi Tây Nam (Tourin)",
+    "fr": "Tourin Blanchi à l'Ail du Sud-Ouest",
+    "en": "Southwest Sweet Garlic & Egg-Drop Soup"
+  },
+  "phonetic": {
+    "ipa": "/tu.ʁɛ̃ blɑ̃.ʃi/",
+    "vi_read": "Tu-răng Bờ-lăng-si",
+    "search_ascii": "tourin blanchi a l ail garlic egg drop soup perigord bordeaux"
+  },
+  "time": "35'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.2,
+      "label": {
+        "vi": "Trắng Sữa 'Blanchi' Không Cần Kem",
+        "fr": "Liaison Vinaigrée Au Jaune (Blanchi)",
+        "en": "Creamless Velvet Via Vinegar-Yolk Liaison"
+      },
+      "note": {
+        "vi": "Vị giấm chua thanh đánh cùng lòng đỏ tắt bếp giúp bát súp có màu trắng sữa mịn mượt thanh nhẹ mà không cần giọt kem nào.",
+        "fr": "Jaunes d'œufs et vinaigre créent une texture lactée acidulée sans une goutte de crème.",
+        "en": "Vinegar-whisked yolks turn clear garlic broth pearly and velvety without a single drop of heavy cream."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Tỏi tươi bóc vỏ thái lát mỏng (1.5–2 củ lớn)",
+      "fr": "15 gousses d'ail en fines lamelles",
+      "en": "15 cloves garlic, thinly sliced",
+      "amount": "15 tép"
+    },
+    {
+      "vi": "Mỡ vịt (hoặc dầu olive dịu / bơ lạt)",
+      "fr": "Graisse de canard ou huile d'olive",
+      "en": "Duck fat or olive oil",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Bột mì đa dụng (tạo độ sánh nhẹ)",
+      "fr": "Farine T55",
+      "en": "All-purpose flour",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Nước hầm gà (hoặc nước hầm rau củ chay)",
+      "fr": "Bouillon de volaille ou légumes",
+      "en": "Chicken or vegetable broth",
+      "amount": "1.2 L"
+    },
+    {
+      "vi": "Trứng gà tươi (tách riêng 2 trắng & 2 đỏ)",
+      "fr": "2 œufs séparés (blancs / jaunes)",
+      "en": "2 eggs, whites & yolks separated",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Giấm vang đỏ/giấm táo (1.5 tbsp) & bánh mì nướng",
+      "fr": "Vinaigre de vin & pain grillé",
+      "en": "Red-wine vinegar & crusty toast",
+      "amount": "4 lát bánh mì"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Đừng sợ 15 tép tỏi bị hăng! → Xào thật dịu trên lửa nhỏ 6 phút (tuyệt đối không cháy vàng!) rồi ninh 15 phút biến tỏi thành vị ngọt…",
+      "fr": "Ail ultra-doux → Suer doucement sans jamais colorer transforme les 15 gousses en douceur sucrée.",
+      "en": "Zero garlic bite → Sweating gently without browning turns 15 cloves velvety, sweet, and soothing."
+    },
+    {
+      "vi": "Bản súp chay giải cảm 100% → Dùng dầu olive và nước hầm rau củ chay, thêm vài nhánh cỏ xạ hương và 1 nắm miến/bánh mì giòn cực ấm bụng!",
+      "fr": "Version végétarienne → Huile d'olive et bouillon de légumes au thym : parfait contre le froid.",
+      "en": "Vegetarian version → Cook with olive oil and thyme-scented vegetable broth for a restorative bowl."
+    },
+    {
+      "vi": "Thêm sợi miến bún nhỏ (Vermicelles) → Nhiều gia đình vùng Bordeaux thả thêm 40 g mì sợi mảnh vào nồi 3 phút trước khi đổ lòng trắng ăn…",
+      "fr": "Touche familiale → Ajouter 40 g de vermicelles fins 3 min avant les blancs d'œufs.",
+      "en": "Heartier supper → Simmer 40 g thin vermicelli noodles in the broth 3 min before ribboning egg whites."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Bóc vỏ, bỏ mầm xanh giữa (để dịu vị hoàn toàn) và thái lát mỏng 15 tép tỏi tươi; tách riêng 2 lòng trắng và 2 lòng đỏ trứng ra 2 bát nhỏ.",
+      "fr": "Éplucher, dégermer et émincer finement 15 gousses d'ail ; séparer blancs et jaunes de 2 œufs.",
+      "en": "Peel, halve to remove green germs, and thinly slice 15 garlic cloves; separate 2 egg whites from yolks."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Đun nóng 2 tbsp mỡ vịt (hoặc dầu olive) trên lửa nhỏ trong nồi, thả tỏi thái lát vào xào mềm 5–6 phút cho thơm dịu trong suốt (TUYỆT ĐỐI không để cháy vàng…",
+      "fr": "Faire fondre l'ail 5–6 min à feu très doux sans coloration dans la graisse de canard ou l'huile d'olive.",
+      "en": "Soften sliced garlic gently 5–6 min over very low heat until sweet and translucent (never browned!)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Rắc 1.5 tbsp bột mì đảo nhẹ 1 phút, sau đó rót từ từ 1.2 L nước hầm gà (hoặc rau củ) khuấy tan đều cùng 2 nhánh cỏ xạ hương, muối và tiêu đen; ninh liu riu…",
+      "fr": "Singer de farine 1 min, mouiller de 1,2 L de bouillon chaud avec thym, sel et poivre ; mijoter 15 min.",
+      "en": "Dust with 1.5 tbsp flour 1 min, whisk in 1.2 L hot broth, thyme, salt, and pepper; simmer 15 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh nhẹ 2 lòng trắng trứng cho tan bớt sợi đặc rồi rót thành dòng mảnh vào nồi súp đang sôi lăn tăn vừa rót vừa khuấy nhẹ tạo vân mây trắng đẹp mắt (1 phút).",
+      "fr": "Verser les 2 blancs d'œufs en mince filet dans le bouillon frémissant en tournant pour former des filaments.",
+      "en": "Stream lightly whisked egg whites slowly into simmering broth while stirring gently into silky clouds (1 min)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp ngay! Đánh 2 lòng đỏ trứng với 1.5 tbsp giấm vang đỏ (hoặc giấm táo) trong tô lớn, múc 2 muôi nước súp nóng hòa đều từ từ cho không vón (Tempering).",
+      "fr": "Hors du feu, fouetter 2 jaunes avec 1,5 c. à s. de vinaigre dans la soupière puis tempérer au bouillon chaud.",
+      "en": "Turn off heat! Whisk 2 yolks with 1.5 tbsp vinegar in a tureen, gradually tempering with two ladles of hot soup."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Đổ phần súp tỏi mây trắng vào tô khuấy mượt thành màu trắng sữa nhẹ ('Blanchi'); đặt lát bánh mì nướng giòn lên mặt, rắc ngò tây và ăn nóng hổi!",
+      "fr": "Verser toute la soupe en remuant (elle blanchit en velours) ; servir sur tranches de pain grillé !",
+      "en": "Stir remaining soup into the tempered yolks so it turns pearly-velvet; top with crisp toast and parsley!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Giấm đánh vào lòng đỏ trước không chỉ tạo vị thanh sáng mà còn giúp lòng đỏ bền nhiệt hơn, khó bị lợn cợn khi gặp nước súp nóng!",
+    "fr": "Le vinaigre protège les jaunes contre la coagulation au contact du bouillon chaud : double astuce de grand-mère !",
+    "en": "Whisking vinegar into yolks first both brightens the soup and helps prevent curdling when hot broth hits!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Múc ngập bát súp trắng ngà lên lát bánh mì nướng giòn rụm — ấm bụng tức thì vào tối mưa lạnh hoặc khi mới chớm cảm!",
+      "fr": "À savourer brûlant sur pain grillé les soirs d'hiver ou pour chasser un coup de froid.",
+      "en": "Ladle steaming over crusty toasted bread on chilly nights or whenever you need pure restorative warmth."
+    },
+    {
+      "vi": "Rắc thêm chút tiêu đen mới xay và 1 tbsp phô mai Comté bào nhỏ nếu muốn đậm đà hơn.",
+      "fr": "Une pincée de poivre du moulin et un peu de fromage râpé le transforment en dîner complet.",
+      "en": "Add freshly cracked black pepper and a pinch of grated Comté for an extra-cozy supper."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bát súp giải cảm ấm lòng kỳ diệu của Tây Nam Pháp: tỏi nấu mềm ngọt dịu không hăng, sợi lòng trắng mây và nước dùng đánh lòng đỏ giấm",
+    "fr": "Soupe réconfortante à l'ail doux mijoté, filaments de blancs d'œufs soyeux et liaison au jaune vinaigré",
+    "en": "Restorative Southwest soup of sweet mellowed garlic, lacy poached egg whites, and tangy yolk-vinegar enriched broth"
+  },
+  "story": {
+    "vi": "Theo phong tục cổ xưa vùng Périgord – Gascogne, món súp tỏi nóng hổi này được mang đến phục vụ cô dâu chú rể lúc rạng sáng sau đêm tiệc cưới và cũng là 'thần dược' ngày đông lạnh!",
+    "fr": "Traditionnellement servie aux jeunes mariés au petit matin en Périgord et Gascogne pour redonner force et chaleur.",
+    "en": "Traditionally brought steaming to newlyweds at dawn in Périgord and Gascony—France's gentlest restorative garlic soup."
+  }
+}

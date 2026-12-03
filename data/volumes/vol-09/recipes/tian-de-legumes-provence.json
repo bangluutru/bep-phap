@@ -1,0 +1,216 @@
+{
+  "id": "tian-de-legumes-provence",
+  "chapter_id": "ch01",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Rau Củ Xếp Quạt Nướng (Tian Provençal)",
+    "fr": "Tian de Légumes du Soleil au Thym",
+    "en": "Provence Roasted Vegetable Tian"
+  },
+  "phonetic": {
+    "ipa": "/tjɑ̃ pʁɔ.vɑ̃.sal/",
+    "vi_read": "Ti-ăng Pờ-rô-văng-xan",
+    "search_ascii": "tian provencal zucchini eggplant tomato garlic thyme roasted vegetables"
+  },
+  "time": "80'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.55,
+      "label": {
+        "vi": "Đậy 30 Phút & Mở 25 Phút Cô Đường Rau",
+        "fr": "Confisage Couvert Puis Caramélisation",
+        "en": "Covered Tenderness, Uncovered Caramelization"
+      },
+      "note": {
+        "vi": "Hai nhịp lò giúp cà tím và bí ngòi chín mềm tận tâm mà vẫn giữ viền nướng vàng khô đậm đà, không bị ra nhiều nước lõng bõng.",
+        "fr": "Couvrir d'abord attendrit à cœur, découvrir ensuite évapore l'eau et concentre les sucres naturels.",
+        "en": "Covering steams slices tender while uncovering drives off moisture to caramelize natural vegetable sugars."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bí ngòi xanh & bí ngòi vàng (đường kính ~4.5 cm)",
+      "fr": "Courgettes vertes & jaunes",
+      "en": "Medium green & yellow zucchini",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Cà tím trái thon dài (đồng cỡ bí ngòi)",
+      "fr": "Aubergines fines allongées",
+      "en": "Slender eggplants",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Cà chua chín thịt chắc (Roma/cà chua trứng)",
+      "fr": "Tomates allongées fermes",
+      "en": "Firm Roma plum tomatoes",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Hành tây vàng thái mỏng & 3 tép tỏi (lót đáy)",
+      "fr": "Oignons émincés & ail (lit du fond)",
+      "en": "Sliced onions & garlic (base)",
+      "amount": "2 củ"
+    },
+    {
+      "vi": "Dầu olive nguyên chất EVOO & cỏ xạ hương tươi",
+      "fr": "Huile d'olive EVOO & thym frais",
+      "en": "Extra-virgin olive oil & thyme",
+      "amount": "5 tbsp dầu"
+    },
+    {
+      "vi": "Hoa muối biển, tiêu đen & phô mai dê (tùy chọn)",
+      "fr": "Fleur de sel, poivre & chèvre",
+      "en": "Flaky salt, pepper & optional cheese",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết xếp hàng đều đẹp như phim Ratatouille → Chọn cà tím trái dài nhỏ, bí ngòi và cà chua Roma có ĐƯỜNG KÍNH BẰNG NHAU (~4–5 cm)…",
+      "fr": "Calibre identique → Choisir courgettes, aubergines longues et tomates Roma de même diamètre (4–5 cm).",
+      "en": "Visual perfection → Pick slender eggplants, zucchini, and Roma tomatoes of matching 4–5 cm diameter!"
+    },
+    {
+      "vi": "Lớp đệm hành tây xào đáy khay → Đừng bỏ bước xào mềm 2 củ hành tây tỏi trải dưới đáy — lớp hành ngọt hút trọn nước cà chua biến thành…",
+      "fr": "Lit d'oignons → La compotée d'oignons au fond boit le jus des tomates et évite tout dessèchement.",
+      "en": "Sweet onion bed → Melting 2 onions across the base absorbs roasting juices into natural vegetable jam."
+    },
+    {
+      "vi": "Biến tấu phủ phô mai dê hoặc vụn bánh mì → 15 phút cuối có thể rắc ít lát phô mai dê tươi hoặc 2 tbsp vụn bánh mì tỏi cho bề mặt giòn…",
+      "fr": "Variante gourmande → Ajouter quelques rondelles de chèvre frais ou chapelure aillée les 15 dernières minutes.",
+      "en": "Savory topping → Scatter crumbled fresh goat cheese or garlic breadcrumbs during the final 15 minutes."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "13'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 190°C. Xào mềm 2 củ hành tây thái lát mỏng và 2 tép tỏi băm với 2 tbsp dầu olive, 1 nhúm muối và cỏ xạ hương lửa nhỏ 10 phút tới vàng ngọt.",
+      "fr": "Préchauffer à 190 °C ; faire fondre oignons émincés, ail et thym 10 min dans 2 c. à s. d'huile d'olive.",
+      "en": "Preheat oven to 190°C; soften sliced onions, garlic, and thyme 10 min in 2 tbsp olive oil until sweet."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_2.png",
+      "vi": "Dàn đều lớp hành tây tỏi ngọt xuống đáy khay gốm bầu dục hoặc tròn (đường kính ~26 cm).",
+      "fr": "Étaler cette fondue d'oignons parfumée en lit régulier au fond d'un plat en grès (26 cm).",
+      "en": "Spread the sweet garlicky onion bed evenly across the bottom of a 26 cm ceramic baking dish."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "13'",
+      "image": "steps/step_3.png",
+      "vi": "Rửa sạch, thái lát tròn đều dày 4 mm cà tím, bí ngòi xanh–vàng và cà chua Roma (dùng dao sắc hoặc bàn bào Mandoline cho đẹp đều).",
+      "fr": "Trancher courgettes, aubergines et tomates Roma en rondelles régulières de 4 mm.",
+      "en": "Slice zucchini, slender eggplants, and firm Roma tomatoes into uniform 4 mm rounds."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_4.png",
+      "vi": "Xếp đứng xen kẽ từng chồng 4 màu (cà tím – bí xanh – cà chua – bí vàng) thật khít chặt nhau thành từng hàng hoặc vòng xoắn ốc kín khay (rau sẽ teo lại khi…",
+      "fr": "Alterner verticalement les rondelles bien serrées (elles réduisent au four !) en rangs ou spirale.",
+      "en": "Shingle slices tightly upright in repeating color rows or a spiral (pack snugly—vegetables shrink in the oven!)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "13'",
+      "image": "steps/step_5.png",
+      "vi": "Rưới đều 3 tbsp dầu olive nguyên chất lên kín mặt rau, rắc hoa muối biển, tiêu đen, 1 tép tỏi băm mịn và vài nhánh cỏ xạ hương tươi.",
+      "fr": "Arroser de 3 c. à s. d'huile d'olive, fleur de sel, poivre, ail finement haché et brins de thym frais.",
+      "en": "Drizzle generously with 3 tbsp olive oil; scatter flaky sea salt, black pepper, minced garlic, and fresh thyme."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "13'",
+      "image": "steps/step_6.png",
+      "vi": "Đậy giấy nến/giấy bạc nướng 30 phút cho rau chín mềm thấm vị, sau đó BỎ NẮP nướng tiếp 25–30 phút tới rìa rau xém vàng caramen thơm lừng; rắc lá húng quế ăn…",
+      "fr": "Cuire 30 min couvert de papier cuisson puis 25–30 min à découvert jusqu'à bords confits et dorés.",
+      "en": "Bake covered 30 min until tender, then uncover 25–30 min until edges caramelize deeply; garnish with fresh basil!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Xếp các lát rau THẬT KHÍT CHẶT vào nhau lúc còn sống — khi nướng rau mất 30% nước sẽ co lại vừa khít đẹp như hoa nở!",
+    "fr": "Serrez bien les rondelles crues : en perdant leur eau au four, elles s'ajustent parfaitement.",
+    "en": "Pack raw slices tightly upright—once water cooks out they settle into a gorgeous floral mosaic!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt vời làm món chay chính ăn với bánh mì giòn và phô mai dê, hoặc làm món rau kèm cá nướng, gà nướng hay thịt cừu!",
+      "fr": "Délicieux chaud ou tiède en plat végétarien avec du chèvre, ou en garniture de poissons et grillades.",
+      "en": "Stunning warm or room temp as a vegan main with crusty bread, or beside roast chicken and grilled fish."
+    },
+    {
+      "vi": "Rưới thêm 1 thìa dầu olive tươi nguyên chất ngay trước khi dọn để hương thảo mộc bùng nở.",
+      "fr": "Un filet d'huile d'olive crue au service réveille tous les parfums du soleil.",
+      "en": "Finish with a fresh drizzle of raw extra-virgin olive oil right at the table."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bức tranh màu nước ăn được của mùa hè Provence: cà tím, bí ngòi xanh–vàng, cà chua xếp đứng đều tăm tắp nướng dầu olive thảo mộc",
+    "fr": "Rondelles serrées de courgettes, aubergines et tomates rôties lentement à l'huile d'olive, ail et thym",
+    "en": "Tightly shingled rows of zucchini, eggplant, and ripe tomatoes slow-roasted with sweet onions, garlic & olive oil"
+  },
+  "story": {
+    "vi": "Khác Ratatouille hầm mềm trong nồi, Tian (đặt theo tên chiếc khay gốm đất nung nông lòng vùng Provence) nướng khô trong lò giúp rìa rau củ xém caramen ngọt đậm trong khi lòng vẫn mọng mềm — 100% thuần chay!",
+    "fr": "Baptisé d'après le plat en terre vernissée provençal : les légumes confisent au four jusqu'à bords dorés et concentrés.",
+    "en": "Named after the shallow earthenware baker of Provence—oven roasting concentrates summer produce into sweet caramelized ribbons."
+  }
+}

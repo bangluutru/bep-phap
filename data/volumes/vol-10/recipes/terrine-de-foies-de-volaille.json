@@ -1,0 +1,231 @@
+{
+  "id": "terrine-de-foies-de-volaille",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Patê Gan Gà Bơ Mịn (Terrine de Foies)",
+    "fr": "Mousse & Terrine de Foies de Volaille",
+    "en": "Silky French Chicken Liver Pâté"
+  },
+  "phonetic": {
+    "ipa": "/tɛ.ʁin də fwa də vɔ.laj/",
+    "vi_read": "Te-rin đơ Phoa đơ Vô-lai",
+    "search_ascii": "terrine mousse de foies de volaille chicken liver pate butter banh mi"
+  },
+  "time": "27'",
+  "servings": "10",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.65,
+      "label": {
+        "vi": "Áp Chảo Nhanh Giữ Lòng Hồng Ngọt",
+        "fr": "Cuisson Rosée & Émulsion au Beurre",
+        "en": "Rosy Sear & Smooth Butter Emulsion"
+      },
+      "note": {
+        "vi": "Gan nấu quá lửa sẽ bở khô và có vị chát sắt; áp chảo nhanh 4–5 phút giữ lòng hồng rồi xay bơ giúp vị ngọt thanh tuyệt vời.",
+        "fr": "Un foie juste rosé mixé au beurre frais reste doux, soyeux et totalement dénué d'amertume.",
+        "en": "Brief searing leaves livers faintly rosy so they puree with cultured butter into sweet, clean silk."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Gan gà tươi chọn miếng sáng màu (ngâm sữa)",
+      "fr": "Foies de volaille frais nettoyés",
+      "en": "Cleaned fresh chicken livers",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Bơ lạt lên men (chia: 40 g xào, 140 g xay, 50 g…",
+      "fr": "Beurre doux (en 3 temps)",
+      "en": "Cultured butter (divided)",
+      "amount": "230 g"
+    },
+    {
+      "vi": "Hành tím Échalote thái mỏng & 2 tép tỏi",
+      "fr": "Échalotes émincées & 2 ail",
+      "en": "Sliced shallots & garlic",
+      "amount": "4 củ"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream 35%)",
+      "fr": "Crème fraîche entière",
+      "en": "Heavy cream",
+      "amount": "50 ml"
+    },
+    {
+      "vi": "Cỏ xạ hương tươi, tiêu xanh/đen & muối biển",
+      "fr": "Thym frais, poivre & sel fin",
+      "en": "Fresh thyme, pepper & sea salt",
+      "amount": "1.5 tsp"
+    },
+    {
+      "vi": "Nước táo/nước nho đỏ (hoặc 2 tbsp Cognac/Port)",
+      "fr": "Jus de pomme ou Cognac (2 c. à s.)",
+      "en": "Apple juice or 2 tbsp Cognac",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Khử sạch 100% mùi gan tanh → Lọc bỏ hết dây gân trắng và mật xanh, ngâm 450 g gan gà trong 200 ml sữa tươi không đường 30 phút rồi…",
+      "fr": "Zéro amertume → Dénerver soigneusement et tremper les foies 30 min dans le lait froid puis sécher.",
+      "en": "Sweet, clean flavor → Trim sinews cleanly and soak livers 30 min in cold milk, then blot dry before searing!"
+    },
+    {
+      "vi": "Phiên bản 0% cồn hoàn hảo → Thay 2 tbsp rượu Cognac/Port bằng 2 tbsp nước ép táo (hoặc nước nho đỏ) + 1 tsp giấm balsamic để cạo đáy…",
+      "fr": "Sans alcool → Déglacer avec 2 c. à s. de jus de pomme ou raisin rouge + 1 c. à c. de balsamique.",
+      "en": "0% alcohol swap → Deglaze the skillet with 2 tbsp apple or grape juice plus 1 tsp balsamic vinegar."
+    },
+    {
+      "vi": "Lọc rây cho độ mịn đẳng cấp 5 sao → Sau khi xay máy mịn, miết hỗn hợp qua rây lưới mịn 1 lần trước khi đổ hũ — miếng patê sẽ mướt như…",
+      "fr": "Finesse 3 étoiles → Passer la mousse chaude au tamis fin avant de couler en pots pour un velours absolu.",
+      "en": "Fine-dining silk → Press blended pâté once through a fine mesh sieve for velvet restaurant smoothness!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt bỏ sạch gân trắng trên 450 g gan gà, ngâm trong sữa tươi lạnh 30 phút rồi xả nhẹ và thấm thật khô bằng khăn giấy.",
+      "fr": "Dénerver les 450 g de foies de volaille, tremper 30 min dans le lait puis éponger parfaitement.",
+      "en": "Trim white sinews from 450 g chicken livers, soak 30 min in cold milk, drain, and pat bone-dry."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Phi mềm 4 củ hành tím thái mỏng, 2 tép tỏi và 1 tsp cỏ xạ hương tươi với 40 g bơ trên lửa nhỏ 6 phút tới hành trong ngọt (không cháy); trút ra đĩa.",
+      "fr": "Faire suer échalotes, ail et thym 6 min dans 40 g de beurre doux sans colorer ; réserver.",
+      "en": "Soften sliced shallots, garlic, and thyme 6 min in 40 g butter until sweet and translucent; transfer out."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Tăng lửa vừa lớn, thả gan gà thấm khô vào chảo áp chảo nhanh 4–5 phút (trở đều các mặt) đến khi ngoài xém vàng nhưng ruột còn hơi hồng nhạt (KHÔNG nấu chín…",
+      "fr": "Saisir les foies 4–5 min à feu vif : dorés dehors, encore légèrement rosés au centre (ne pas surcuire !).",
+      "en": "Sear dried livers 4–5 min over medium-high heat until browned outside yet faintly rosy inside (never dry grey!)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Rót 2 tbsp nước táo/giấm balsamic (hoặc Cognac) cạo sạch đáy chảo 30 giây, cho lại hành tím và 50 ml kem tươi vào đảo ấm rồi tắt bếp.",
+      "fr": "Déglacer 30 s, remettre les échalotes, verser 50 ml de crème fraîche et retirer aussitôt du feu.",
+      "en": "Deglaze 30 sec, return shallots, swirl in 50 ml cream, and take immediately off the heat."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Cho toàn bộ vào máy xay cùng 140 g bơ lạt cắt khối mềm, 1 tsp muối và 1/2 tsp tiêu đen (thêm 1 nhúm nhục đậu khấu) xay thật nhuyễn bóng; rây mịn rồi múc vào…",
+      "fr": "Mixer chaud avec 140 g de beurre en dés, sel, poivre et muscade ; passer au tamis fin et verser en bocaux.",
+      "en": "Puree hot mixture with 140 g diced soft butter, salt, pepper, and nutmeg until glossy; sieve and pot into jars."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Đun chảy 50 g bơ còn lại hớt bọt trắng gạn lấy dầu bơ vàng trong rót kín mặt hũ (đặt 1 nhánh xạ hương đẹp) chống thâm; cất lạnh 4 giờ là phết bánh mì ăn ngay!",
+      "fr": "Sceller chaque pot d'un voile de beurre clarifié avec un brin de thym ; réfrigérer 4 h avant dégustation !",
+      "en": "Seal tops with golden clarified butter and a thyme sprig so pâté stays rosy; chill 4 hours before spreading!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Rắc vài hạt tiêu xanh ngâm Phú Quốc (hoặc quả hồ trăn xanh) trộn nhẹ sau khi rây mịn để khi phết lên bánh mì vừa đẹp mắt vừa cay thơm!",
+    "fr": "Incorporez quelques grains de poivre vert ou pistaches vertes après tamisage pour une touche festive !",
+    "en": "Fold a few whole green peppercorns or crushed pistachios in after sieving for a bistro showstopper!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết dày lên lát bánh mì Baguette nướng nóng giòn kèm mứt hành tây (Confit d'oignons) hoặc dưa leo muối chua…",
+      "fr": "Tartinée généreusement sur baguette grillée avec confit d'oignons ou cornichons croquants.",
+      "en": "Spread thickly on hot toasted baguette alongside sweet onion jam or crisp cornichons!"
+    },
+    {
+      "vi": "Lớp bơ vàng khóa khí giúp patê giữ màu hồng đẹp và thơm béo tới 5 ngày trong tủ lạnh!",
+      "fr": "La couche de beurre clarifié protège la mousse de l'oxydation pendant 5 jours au frais.",
+      "en": "The clarified-butter seal prevents oxidation and keeps the silky mousse fresh for 5 days chilled."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hũ patê gan gà đánh mịn mượt như nhung với bơ lên men, hành tím ngọt, xạ hương và lớp bơ vàng khóa mặt — 20 phút xong không cần lò!",
+    "fr": "Mousse veloutée de foies de volaille sautés au beurre, échalotes confites et thym, scellée sous beurre clarifié",
+    "en": "Velvety whipped chicken liver pâté with sweet shallots, thyme, and cultured butter sealed under golden clarified butter"
+  },
+  "story": {
+    "vi": "Món khai vị tinh tế không cần bật lò nướng của mọi quán Bistro Pháp — siêu mịn béo, mềm tan như bơ lạnh, là chị em song sinh thân thiết với món Patê gan Hải Phòng–Hà Nội!",
+    "fr": "Entrée bistrot soyeuse sans cuisson au four, cousine élégante du fameux pâté de foie vietnamien de Hải Phòng.",
+    "en": "An effortless no-bake Paris bistro classic—smooth as silk butter and a beloved cousin to Vietnam's iconic liver pâté!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Mềm mịn béo thơm y như Patê Cột Đèn Hải Phòng nhưng thay mỡ phần bằng bơ lên men Pháp và cỏ xạ hương, phết bánh mì nóng ăn sáng ngon quên lối về!",
+    "fr": "Pont Vietnam–France : rappelle le célèbre pâté de Hải Phòng, sublimé ici au beurre français et au thym frais.",
+    "en": "Franco-Vietnamese bridge: Echoes famed Hai Phong street liver pâté, elevated with cultured French butter and fresh thyme!"
+  }
+}

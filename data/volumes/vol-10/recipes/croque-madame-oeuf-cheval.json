@@ -1,0 +1,225 @@
+{
+  "id": "croque-madame-oeuf-cheval",
+  "chapter_id": "ch03",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "hauts-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mì Nướng Ốp-la (Croque-Madame)",
+    "fr": "Croque-Madame Gratiné & Œuf au Plat",
+    "en": "Golden Parisian Croque-Madame with Fried Egg"
+  },
+  "phonetic": {
+    "ipa": "/kʁɔk ma.dam/",
+    "vi_read": "Cờ-rốc Ma-đam",
+    "search_ascii": "croque madame fried egg bechamel gruyere ham paris cafe brunch"
+  },
+  "time": "30'",
+  "servings": "2",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.65,
+      "label": {
+        "vi": "Độ Dày Béchamel & Mũ Trứng Lòng Đào",
+        "fr": "Béchamel Épaisse & Jaune Coulant",
+        "en": "Sturdy Béchamel & Runny-Yolk Finish"
+      },
+      "note": {
+        "vi": "Xốt Béchamel nấu hơi đặc giúp bám gọn trên mặt bánh mì không chảy tràn ra khay, nâng đỡ chiếc trứng ốp-la hoàn hảo.",
+        "fr": "Une béchamel bien liée tient sur le pain au four et forme un nid doré pour l'œuf au plat.",
+        "en": "Thickened Béchamel clings cleanly atop the toast, creating a bubbling golden crown for the sunny egg."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bánh mì gối bơ Pain de Mie (hoặc Brioche dày 1.5…",
+      "fr": "4 belles tranches de pain de mie",
+      "en": "4 thick butter loaf slices",
+      "amount": "4 lát"
+    },
+    {
+      "vi": "Giăm bông trắng Paris cắt lát",
+      "fr": "Jambon blanc de Paris",
+      "en": "Cooked Paris ham slices",
+      "amount": "4 lát"
+    },
+    {
+      "vi": "Phô mai Gruyère hoặc Comté bào sợi",
+      "fr": "Gruyère ou Comté râpé",
+      "en": "Grated Gruyère or Comté",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Xốt Béchamel (20 g bơ, 20 g bột, 220 ml sữa…",
+      "fr": "Sauce Béchamel muscadée",
+      "en": "Nutmeg Béchamel sauce",
+      "amount": "220 ml"
+    },
+    {
+      "vi": "Trứng gà tươi (ốp-la lòng đào đội mũ)",
+      "fr": "2 œufs frais (au plat)",
+      "en": "2 fresh eggs (sunny-side up)",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Mù tạt Dijon (2 tsp) & bơ lạt (25 g áp chảo)",
+      "fr": "Moutarde de Dijon & beurre",
+      "en": "Dijon mustard & butter",
+      "amount": "25 g bơ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Áp chảo 1 mặt bánh mì trước giúp giòn không ngấm ướt → Phết bơ áp chảo sơ cả 4 lát bánh mì trên chảo nóng 2 phút trước khi lắp ráp…",
+      "fr": "Pain pré-doré → Toaster légèrement les tranches au beurre avant montage pour un croquant absolu.",
+      "en": "Never-soggy crunch → Butter-toast bread slices 2 min in a skillet first so the base stays crisp under Béchamel!"
+    },
+    {
+      "vi": "Bản Chay siêu ngon (Croque-Madame aux Champignons) → Thay giăm bông bằng nấm mỡ xào tỏi bơ thơm lừng hoặc vài lát cà chua nướng kèm…",
+      "fr": "Version végétarienne → Remplacer le jambon par des champignons poêlés au thym et beurre.",
+      "en": "Vegetarian brunch twist → Swap ham for thyme-sautéed mushrooms under bubbling Gruyère and a fried egg!"
+    },
+    {
+      "vi": "Làm nhanh 10 phút bằng nồi chiên không dầu → Nướng 2 ổ Croque ở 195°C đúng 6 phút tới mặt phô mai sôi vàng xém rồi đặt ngay trứng…",
+      "fr": "Air Fryer express → 6 min à 195 °C pour un gratinage parfait pendant que l'œuf cuit à la poêle.",
+      "en": "Air-fryer brunch → Gratinate assembled sandwiches 6 min at 195°C while frying the eggs on the stove!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu nhanh xốt Béchamel đặc mượt: đun chảy 20 g bơ, xào 20 g bột mì 1 phút rồi rót từ từ 220 ml sữa tươi khuấy sôi sánh 3 phút; nêm muối, tiêu trắng và 1/4…",
+      "fr": "Cuire une béchamel épaisse (20 g beurre, 20 g farine, 220 ml lait) relevée de muscade, sel et poivre blanc.",
+      "en": "Whisk thick nutmeg Béchamel from 20 g butter, 20 g flour, and 220 ml milk; season with salt and white pepper."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Phết mỏng 15 g bơ lên mặt ngoài 4 lát bánh mì Pain de Mie, áp chảo nóng 2 phút tới vừa vàng giòn nhẹ rồi xếp lên khay nướng.",
+      "fr": "Dorer légèrement une face des 4 tranches de pain de mie au beurre à la poêle puis poser sur plaque.",
+      "en": "Griddle buttered outsides of 4 thick bread slices 2 min until lightly crisp; arrange on a baking sheet."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Quét 1 tsp mù tạt Dijon lên 2 lát đáy, phết 1 muỗng Béchamel, xếp 2 lát giăm bông Paris và rắc 40 g phô mai Gruyère/Comté bào.",
+      "fr": "Tartiner les 2 bases de Dijon et d'un peu de béchamel, garnir de jambon et de 40 g de Gruyère râpé.",
+      "en": "Swipe bottom slices with Dijon and Béchamel, fold on Paris ham, and scatter with 40 g grated Gruyère."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Đậy 2 lát bánh mì còn lại lên trên, trét kín lớp Béchamel nóng phủ đầy mặt trên và rắc dày 80 g phô mai bào còn lại.",
+      "fr": "Poser les tranches supérieures, napper généreusement du reste de béchamel et couvrir de 80 g de Gruyère.",
+      "en": "Cap with remaining bread, blanket tops thickly with Béchamel, and mound with remaining 80 g grated cheese."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Nướng lò lửa trên (Grill/Broil) 215°C trong 6–8 phút đến khi phô mai sôi sục phồng rộp vàng nâu quyến rũ.",
+      "fr": "Gratiner 6–8 min à 215 °C (position gril) jusqu'à croûte dorée et bouillonnante.",
+      "en": "Broil or bake 6–8 min at 215°C until deeply blistered, bubbling, and golden brown."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Trong lúc nướng, chiên 2 quả trứng ốp-la với 10 g bơ trên lửa nhỏ (lòng trắng chín gọn, lòng đỏ tròn căng lỏng!); trượt nhẹ 'chiếc mũ' trứng lên đỉnh mỗi ổ…",
+      "fr": "Cuire 2 œufs au plat au beurre doux (jaune bien coulant), poser sur chaque croque brûlant et servir aussitôt !",
+      "en": "Fry 2 sunny-side-up eggs gently in 10 g butter; slide one atop each bubbling sandwich, add chives, and eat!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Quét đúng 1/2 tsp mù tạt Dijon lên lớp bánh mì bên trong — nét chua cay ẩn giấu này làm chiếc Croque-Madame ngon sắc nét hơn hẳn!",
+    "fr": "Une fine couche de moutarde de Dijon cachée sous le jambon réveille magistralement le fromage fondu.",
+    "en": "A secret whisper of Dijon mustard beneath the ham sharpens the rich cheese and Béchamel brilliantly!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng dao nĩa xẻ vỡ lòng đỏ trứng cho hòa tan vào lớp phô mai Béchamel nóng bóng, ăn kèm salad xanh trộn giấm mù tạt…",
+      "fr": "Déguster au couteau et à la fourchette avec une salade verte bien vinaigrée pour équilibrer.",
+      "en": "Eat with knife and fork so runny yolk mingles with bubbling cheese alongside crisp vinegared greens!"
+    },
+    {
+      "vi": "Bữa Brunch Chủ nhật chuẩn vị quán café vỉa hè Paris cùng ly cà phê sữa nóng (Café Crème) hoặc nước cam vắt!",
+      "fr": "Le roi absolu du brunch parisien avec un café crème ou un jus d'orange pressé.",
+      "en": "Paris's undefeated Sunday brunch star beside a hot café crème or freshly squeezed orange juice!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Quý bà kiêu kỳ của quán cà phê Paris: bánh mì gối bơ áp chảo giòn kẹp giăm bông, xốt Béchamel phô mai Gruyère cháy cạnh và 'chiếc mũ' trứng ốp-la!",
+    "fr": "Pain de mie doré au beurre, jambon blanc, béchamel muscadée, Gruyère gratiné et chapeau d'œuf au plat coulant",
+    "en": "Butter-griddled brioche toast layered with Paris ham, nutmeg Béchamel, bubbling Gruyère & a sunny runny-yolk crown"
+  },
+  "story": {
+    "vi": "Ra đời tại các quán café Paris thập niên 1960 ngay sau đàn anh Croque-Monsieur: chiếc trứng ốp-la lòng đào đặt chễm chệ trên đỉnh bánh trông hệt như chiếc mũ rộng vành thanh lịch của các quý bà Paris!",
+    "fr": "Apparu dans les cafés parisiens dans les années 1960 : l'œuf au plat posé dessus évoque le chapeau d'une dame élégante !",
+    "en": "Born in 1960s Paris cafés—the sunny-side-up egg perched atop bubbling cheese mimics a chic Parisian lady's hat!"
+  }
+}

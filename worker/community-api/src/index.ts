@@ -883,7 +883,7 @@ export default {
           return r2JsonResp(request, env, obj.body);
         }
 
-        const spreadMatch = path.match(/^\/api\/content\/spread\/(vol-\d{2})\/(vi|it|en)\/(\d{1,2})$/);
+        const spreadMatch = path.match(/^\/api\/content\/spread\/(vol-\d{2})\/(vi|fr|en)\/(\d{1,2})$/);
         if (spreadMatch) {
           const [, volId, langCode, spStr] = spreadMatch;
           const spIdx = Number(spStr);

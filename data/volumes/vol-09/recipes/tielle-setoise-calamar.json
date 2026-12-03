@@ -1,0 +1,216 @@
+{
+  "id": "tielle-setoise-calamar",
+  "chapter_id": "ch03",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Bánh Nướng Nhân Mực Cay Sète (Tielle)",
+    "fr": "Tielle Sétoise au Poulpe & Calamar",
+    "en": "Sète Spicy Octopus & Squid Tomato Pie"
+  },
+  "phonetic": {
+    "ipa": "/tjɛl se.twaz/",
+    "vi_read": "Ti-en Xê-toa-dơ",
+    "search_ascii": "tielle setoise sete squid octopus spicy tomato pie occitanie"
+  },
+  "time": "95'",
+  "servings": "6",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Vỏ Bánh Mì Dầu Olive Khóa Trọn Xốt Cay",
+        "fr": "Croûte à l'Huile d'Olive & Ragoût Réduit",
+        "en": "Olive-Oil Bread Crust & Reduced Ragout"
+      },
+      "note": {
+        "vi": "Khác vỏ bơ Pâte Brisée dễ mềm, bột bánh mì dầu olive chịu lực tốt giữ nhân mực cà chua đậm đà mà vỏ vẫn giòn khô ráo.",
+        "fr": "La pâte levée à l'huile d'olive reste ferme et croustillante même au contact d'une garniture marinée.",
+        "en": "Olive-oil bread dough stays crisp and sturdy beneath rich spiced tomato seafood where butter crust would soften."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Mực ống hoặc bạch tuộc tươi làm sạch cắt nhỏ",
+      "fr": "Calamars ou poulpe coupés en dés",
+      "en": "Cleaned squid or octopus, diced",
+      "amount": "650 g"
+    },
+    {
+      "vi": "Vỏ bột bánh mì dầu olive (bột 320 g, 5 g men, 4…",
+      "fr": "Pâte à pain à l'huile d'olive",
+      "en": "Olive-oil bread dough (320 g flour)",
+      "amount": "1 mẻ"
+    },
+    {
+      "vi": "Cà chua nghiền nhuyễn (Passata) + 1 tbsp cà đặc",
+      "fr": "Coulis de tomates & concentré",
+      "en": "Crushed tomatoes & paste",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Hành tây băm, 4 tép tỏi & 100 ml vang trắng khô",
+      "fr": "Oignon, 4 ail & vin blanc sec",
+      "en": "Onion, garlic & dry white wine",
+      "amount": "100 ml vang"
+    },
+    {
+      "vi": "Cỏ xạ hương, nguyệt quế, ớt bột Cayenne/Espelette",
+      "fr": "Thym, laurier & piment doux/fort",
+      "en": "Thyme, bay & red chili pinch",
+      "amount": "1/2 tsp ớt"
+    },
+    {
+      "vi": "Vài sợi nghệ tây (Safran — tùy chọn) & dầu olive",
+      "fr": "Safran (facultatif) & huile d'olive",
+      "en": "Pinch saffron & olive oil",
+      "amount": "3 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mực ống/mực nang Việt Nam cực tiện & mềm nhanh → Nếu dùng bạch tuộc cần hầm 50 phút cho mềm, còn dùng mực ống tươi cắt miếng 1.5 cm…",
+      "fr": "Poulpe ou calamar → Le calamar (encornet) cuit deux fois plus vite que le poulpe tout en restant très tendre.",
+      "en": "Squid vs octopus → Fresh squid rings tenderize in 25 min (whereas octopus needs 50 min gentle braising)."
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Thay 100 ml vang trắng khô bằng 100 ml nước lọc pha 1 tbsp giấm vang trắng (hoặc nước cốt chanh) vẫn thơm nồng vị…",
+      "fr": "Sans alcool → Remplacer le vin blanc par de l'eau relevée d'1 c. à s. de jus de citron.",
+      "en": "0% alcohol swap → Replace dry white wine with water plus 1 tbsp fresh lemon juice."
+    },
+    {
+      "vi": "Tạo màu cam đỏ vỏ bánh chuẩn cảng Sète → Quét lên mặt bánh trước khi nướng hỗn hợp 1 tbsp dầu olive pha 1 tsp xốt cà chua đỏ (hoặc 1/2…",
+      "fr": "Dorure sétoise → Badigeonner la croûte d'huile d'olive teintée d'un peu de sauce tomate ou paprika.",
+      "en": "Authentic orange glaze → Brush pie top with olive oil tinted with tomato sauce or paprika for Sète's signature hue!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "16'",
+      "image": "steps/step_1.png",
+      "vi": "Nhồi vỏ bột bánh mì dầu olive (320 g bột mì, 5 g men khô, 1 tsp muối, 160 ml nước ấm, 4 tbsp dầu olive + 1/2 tsp bột Paprika tạo sắc ấm) 7 phút; đậy khăn ủ…",
+      "fr": "Pétrir la pâte à l'huile d'olive (320 g farine, levure, eau tiède, huile, sel, paprika) ; lever 1 heure.",
+      "en": "Knead olive-oil bread dough with a pinch of paprika 7 min; cover and proof 1 hour until doubled."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "16'",
+      "image": "steps/step_2.png",
+      "vi": "Trong lúc ủ bột làm nhân mực: phi thơm 1 củ hành tây băm và 4 tép tỏi trong 3 tbsp dầu olive 4 phút; thả 650 g mực/bạch tuộc cắt miếng 1.5 cm đảo săn 3 phút.",
+      "fr": "Suer oignon et ail 4 min à l'huile d'olive, puis saisir les 650 g de calamars/poulpe en dés 3 min.",
+      "en": "Sauté minced onion and garlic 4 min in olive oil; add diced squid/octopus and sear briskly 3 minutes."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "16'",
+      "image": "steps/step_3.png",
+      "vi": "Rót 100 ml vang trắng đun cạn 2 phút, thêm 450 g cà chua nghiền, 1 tbsp cà chua cô đặc, cỏ xạ hương, lá nguyệt quế, 1/2 tsp ớt bột cay nhẹ và vài sợi nghệ…",
+      "fr": "Déglacer au vin blanc, ajouter coulis, concentré, thym, laurier, piment et safran.",
+      "en": "Deglaze with wine, then add crushed tomatoes, paste, thyme, bay leaf, chili, and pinch of saffron."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "16'",
+      "image": "steps/step_4.png",
+      "vi": "Hầm liu riu mở hé nắp 25–30 phút (50 phút nếu dùng bạch tuộc) đến khi mực mềm ngọt và xốt cà chua cô sánh sệt không chảy lỏng; bỏ lá nguyệt quế và để nguội…",
+      "fr": "Mijoter 25–30 min (50 min pour le poulpe) jusqu'à garniture épaisse et bien réduite ; laisser tiédir.",
+      "en": "Simmer 25–30 min (50 min for octopus) until tender and sauce reduces thick and jammy; cool to warm."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "16'",
+      "image": "steps/step_5.png",
+      "vi": "Chia bột làm 2 phần (60% đáy, 40% nắp), cán mỏng 3 mm. Lót đáy vào khuôn tart 24 cm phết dầu olive, đổ nhân mực nguội vào, phủ đĩa bột nắp rồi bấm xoắn viền…",
+      "fr": "Foncer un moule de 24 cm, garnir de farce tiède, couvrir du second disque et pincer le bord cannelé.",
+      "en": "Roll dough thin (3 mm), line oiled 24 cm tart pan, fill with cooled squid stew, cap, and crimp fluted edges!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "16'",
+      "image": "steps/step_6.png",
+      "vi": "Chọc 1 lỗ thoát hơi giữa tâm, quét dầu olive pha chút xốt cà chua lên mặt; nướng 200°C trong 28–32 phút tới vỏ vàng cam giòn thơm; ăn ấm hoặc nguội đều cực…",
+      "fr": "Percer une cheminée, huiler au jus de tomate et cuire 28–32 min à 200 °C ; savourer tiède ou froide !",
+      "en": "Cut a tiny steam vent, brush with tomato-tinted olive oil, and bake 28–32 min at 200°C until burnished crisp!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Đảm bảo nhân mực xốt cà đã NGUỘI ẤM và CÔ ĐẶC SỆT trước khi bọc vỏ — nhân lỏng nóng sẽ làm nhão đáy bánh mì!",
+    "fr": "Garnissez toujours avec un ragoût bien réduit et refroidi pour obtenir un dessous parfaitement cuit.",
+    "en": "Always reduce the squid filling thick and cool it before filling so the bottom crust bakes crisp!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đúng điệu dân cảng Sète là ăn Tielle lúc ấm vừa hoặc nguội (mang đi biển, dã ngoại cực tiện) kèm đĩa salad xanh trộn…",
+      "fr": "Se déguste traditionnellement tiède ou froide avec une salade croquante et un Picpoul de Pinet frais.",
+      "en": "Enjoyed warm or cool right out of hand with crisp lemony salad greens—ultimate coastal picnic fare!"
+    },
+    {
+      "vi": "Nướng nóng lại 8 phút ở 170°C hôm sau vỏ lại giòn rụm và nhân mực cà chua càng đậm cay thơm lừng!",
+      "fr": "Délicieuse réchauffée 8 min à 170 °C le lendemain pour raviver son croquant marin.",
+      "en": "Re-crisp 8 minutes at 170°C the next day for even deeper spiced seafood flavor."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vỏ bánh mì dầu olive viền xoắn vỏ sò vàng óng cam đỏ, ôm nhân bạch tuộc/mực ống om cà chua vang trắng cay nhẹ thơm nghệ tây",
+    "fr": "Tourte cannelée dorée à l'huile d'olive garnie d'un ragoût épicé de poulpe ou calamar à la tomate et safran",
+    "en": "Fluted olive-oil bread pie enclosing tender octopus or squid braised in saffron-spiced garlicky tomato sauce"
+  },
+  "story": {
+    "vi": "Biểu tượng tự hào của thành phố cảng Sète (Occitanie): do những gia đình ngư dân gốc Ý–Pháp sáng tạo đầu thế kỷ 20 để mang theo ra khơi — lớp vỏ bánh giữ nhân mực thơm nóng suốt nhiều giờ!",
+    "fr": "Emblème absolu du port de Sète (Hérault), tourte marine épicée autrefois emportée en mer par les pêcheurs.",
+    "en": "Icon of the Mediterranean port of Sète—created by fishing families as a spiced, portable savory seafood pie!"
+  }
+}

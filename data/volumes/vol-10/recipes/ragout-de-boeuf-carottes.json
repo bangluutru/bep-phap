@@ -1,0 +1,222 @@
+{
+  "id": "ragout-de-boeuf-carottes",
+  "chapter_id": "ch04",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bò Hầm Cà Rốt Khoai Tây (Bœuf Carottes)",
+    "fr": "Bœuf aux Carottes Fondantes Grand-Mère",
+    "en": "Grandmother's French Beef & Carrot Stew"
+  },
+  "phonetic": {
+    "ipa": "/bœf o ka.ʁɔt/",
+    "vi_read": "Bớp ô Ca-rốt",
+    "search_ascii": "boeuf aux carottes ragout beef carrot stew bo sot vang vietnam"
+  },
+  "time": "160'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Thả Cà Rốt Nửa Sau Giữ Nguyên Khoanh Đẹp",
+        "fr": "Carottes Ajoutées à Mi-Cuisson",
+        "en": "Staggered Carrots Stay Sweet & Intact"
+      },
+      "note": {
+        "vi": "Cho cà rốt vào sau 75 phút giúp miếng bò chín nhừ trong khi từng khoanh cà rốt vẫn giữ dáng nguyên vẹn, mềm ngọt chứ không bị nát bét.",
+        "fr": "Ajouter les carottes à mi-parcours les garde fondantes, sucrées et parfaitement entières.",
+        "en": "Adding thick carrot coins midway lets beef turn fork-tender while every carrot stays intact and velvety."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bắp bò hoặc nạm gầu bò cắt khối 4 cm",
+      "fr": "Paleron ou macreuse de bœuf (4 cm)",
+      "en": "Beef chuck or brisket, 4 cm cubes",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Cà rốt tươi ngọt thái khoanh dày 1 cm",
+      "fr": "Carottes en rondelles épaisses",
+      "en": "Thick-sliced sweet carrots",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Hành tây, 3 tép tỏi & 120 g ba chỉ xông khói",
+      "fr": "Oignons, ail & lardons fumés",
+      "en": "Onions, garlic & smoked bacon",
+      "amount": "320 g tổng"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc vang đỏ / bản 0% cồn)",
+      "fr": "Vin blanc sec (ou vin rouge)",
+      "en": "Dry white or red wine",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Nước hầm bò (400 ml) + 2 tbsp cà chua cô đặc",
+      "fr": "Fond de bœuf & concentré de tomate",
+      "en": "Beef stock & tomato paste",
+      "amount": "400 ml"
+    },
+    {
+      "vi": "Bột mì (2 tbsp), Bouquet Garni & dầu/bơ",
+      "fr": "Farine, bouquet garni & beurre",
+      "en": "Flour, bouquet garni & butter",
+      "amount": "2 tbsp bột"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn ngọt thanh tự nhiên → Thay 250 ml vang trắng bằng 200 ml nước hầm bò + 50 ml nước ép táo không đường + 1 tbsp giấm…",
+      "fr": "Sans alcool → Remplacer le vin par 200 ml de bouillon + 50 ml de jus de pomme sec + 1 c. à s. vinaigre de cidre.",
+      "en": "0% alcohol swap → Use 200 ml extra stock, 50 ml dry apple juice, and 1 tbsp cider vinegar—kid-friendly!"
+    },
+    {
+      "vi": "Thêm khoai tây hoặc làm biến tấu Bò Sốt Vang → Thả 350 g khoai tây cắt miếng lớn vào ở 35 phút cuối (hoặc thêm 1 hoa hồi + 1/2 thanh…",
+      "fr": "Touche Hanoï → Glisser 1 étoile de badiane et 1/2 bâton de cannelle pour un pont franco-vietnamien irrésistible !",
+      "en": "Hanoi Sốt Vang bridge → Add 1 star anise and half a cinnamon stick for instant Franco-Vietnamese magic!"
+    },
+    {
+      "vi": "Nồi áp suất điện tiết kiệm 1.5 giờ → Áp chảo xong đậy nắp áp suất cao 40 phút rồi mở vung cô sệt nước xốt cà rốt thêm 8 phút — bò mềm…",
+      "fr": "Cocotte-minute → 40 min sous pression puis 8 min à découvert pour glacer la sauce aux carottes.",
+      "en": "Instant Pot shortcut → Pressure-cook 40 minutes, then reduce sauce uncovered 8 minutes for glossy richness."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "27'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm thật khô 1 kg thịt bò cắt khối 4 cm, rắc muối tiêu; gọt 750 g cà rốt cắt khoanh dày 1 cm, bổ múi cau 2 củ hành tây và băm 3 tép tỏi.",
+      "fr": "Sécher le bœuf en cubes, tailler les 750 g de carottes en rondelles épaisses et émincer oignons et ail.",
+      "en": "Blot cubed beef bone-dry and season; cut 750 g carrots into thick 1 cm coins, wedge onions, and mince garlic."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "27'",
+      "image": "steps/step_2.png",
+      "vi": "Đảo giòn 120 g ba chỉ xông khói trong nồi gang Cocotte lớn rồi vớt ra đĩa. Tăng lửa áp chảo vàng đều thịt bò thành 2 mẻ trong mỡ thơm (+ 1 tbsp dầu); gắp ra…",
+      "fr": "Dorer les lardons (réserver), puis saisir le bœuf en deux fournées bien colorées dans la cocotte.",
+      "en": "Render bacon lardons and remove; brown beef cubes deeply in 2 batches in the Dutch oven; set aside."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "27'",
+      "image": "steps/step_3.png",
+      "vi": "Hạ lửa vừa xào hành tây 5 phút tới vàng ngọt, thêm tỏi và 2 tbsp cà chua cô đặc đảo thơm 1 phút; cho thịt bò trở lại rắc 2 tbsp bột mì đảo áo đều 1 phút.",
+      "fr": "Suer les oignons 5 min, ajouter ail et concentré de tomate ; remettre le bœuf et singer de 2 c. à s. de farine.",
+      "en": "Soften onions 5 min, add garlic and tomato paste 1 min; return beef and coat evenly with 2 tbsp flour."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "27'",
+      "image": "steps/step_4.png",
+      "vi": "Rót 250 ml vang trắng khô (hoặc vang đỏ / bản 0%) cạo sạch đáy nồi đun sôi 2 phút; thêm 400 ml nước hầm bò nóng, thịt xông khói và bó Bouquet Garni.",
+      "fr": "Déglacer au vin 2 min en grattant les sucs, puis mouiller de 400 ml de fond chaud avec lardons et bouquet garni.",
+      "en": "Deglaze with wine scraping fond 2 min, then pour in 400 ml hot beef stock, bacon, and bouquet garni."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "27'",
+      "image": "steps/step_5.png",
+      "vi": "Đậy kín nắp hầm lửa nhỏ nhất (hoặc lò 150°C) trong 1 giờ 15 phút trước, sau đó thả 750 g cà rốt khoanh vào hầm tiếp 50–60 phút tới khi thịt và cà rốt cùng…",
+      "fr": "Mijoter couvert 1 h 15 à feu très doux, puis ajouter les carottes pour encore 50–60 min jusqu'à fondant parfait.",
+      "en": "Braise covered 75 min at low shimmer (or 150°C oven), then add carrots for 50–60 min until silky tender."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "27'",
+      "image": "steps/step_6.png",
+      "vi": "Gắp bỏ bó thảo mộc, mở vung đun nhẹ 5 phút cuối nếu muốn xốt sánh bóng hơn; rắc ngò tây lá dẹp băm nhỏ và dọn nóng hổi!",
+      "fr": "Ôter le bouquet garni, ajuster la liaison 5 min à découvert, parsemer de persil plat et servir brûlant !",
+      "en": "Discard bouquet garni, reduce 5 min uncovered if needed for glossy sheen, scatter flat parsley, and serve!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Thử nấu bằng vang TRẮNG khô thay vang đỏ như đúng công thức gốc bà ngoại Pháp — xốt sẽ có màu nâu hổ phách sáng và tôn trọn vị ngọt thơm của cà rốt!",
+    "fr": "Le vin blanc sec (recette traditionnelle) garde une sauce ambrée lumineuse qui sublime la douceur des carottes !",
+    "en": "Traditional French grandmothers use dry WHITE wine here—it yields a luminous amber sauce highlighting sweet carrots!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chấm ổ bánh mì Baguette giòn nóng hoặc ăn với cơm trắng Việt Nam, mì tươi Spätzle hay khoai tây luộc hấp bơ!",
+      "fr": "Savourer avec baguette croustillante, pommes de terre vapeur ou riz blanc nature.",
+      "en": "Dip warm crusty baguette straight into the carrot-sweetened sauce, or spoon over steamed rice!"
+    },
+    {
+      "vi": "Như mọi nồi bò hầm Pháp, hâm nóng lại ngày hôm sau nước xốt càng đậm vị cà rốt ngọt thanh và thịt mềm tan hơn nữa.",
+      "fr": "Toujours encore meilleur réchauffé le lendemain !",
+      "en": "Even richer reheated the next day once carrots and gelatin-rich beef stock fully marry."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nồi bò hầm bà ngoại Pháp thân thương nhất: bắp bò mềm rục trong nước xốt cà chua vang trắng/đỏ dịu ngọt, ngập khoanh cà rốt và khoai tây — chị em ruột của Bò Sốt Vang Việt Nam!",
+    "fr": "Le grand mijoté de grand-mère : paleron fondant, rondelles de carottes douces, vin blanc ou rouge et bouquet garni",
+    "en": "France's ultimate grandmother comfort braise: melting beef chuck, sweet coin-cut carrots, thyme & glossy wine jus"
+  },
+  "story": {
+    "vi": "Mộc mạc, nhẹ nhàng và ít cầu kỳ hơn Bœuf Bourguignon: đây là nồi bò hầm cơm nhà phổ biến nhất khắp nước Pháp — và cũng là người anh em song sinh gần gũi nhất với món Bò Sốt Vang Hà Nội!",
+    "fr": "Plus doux et quotidien que le bourguignon, ce grand classique familial évoque irrésistiblement le Bò Sốt Vang vietnamien.",
+    "en": "Simpler and sweeter than Bourguignon, this everyday grandmother stew is the closest French kin to Hanoi's beloved Bò Sốt Vang!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Bò hầm cà rốt khoai tây kiểu Pháp khi gặp quế, hoa hồi và chút ngũ vị hương ở Hà Nội đã hóa thành món Bò Sốt Vang ăn bánh mì & phở sốt vang huyền thoại!",
+    "fr": "Pont Vietnam–France : ajoutez une étoile de badiane et un bâton de cannelle, et voici le légendaire Bò Sốt Vang de Hanoï !",
+    "en": "Franco-Vietnamese bridge: Add a star anise and cinnamon stick to this grandmother braise and you arrive right at Hanoi's famed Bò Sốt Vang!"
+  }
+}

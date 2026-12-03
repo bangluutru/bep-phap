@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 2 · Đại Tiệc Brasserie Paris Kinh Điển",
+    "fr": "Chap. 2 · Les Grands Plats de Brasserie Parisienne",
+    "en": "Ch.2 · Grand Paris Brasserie Classics"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Đại Tiệc Brasserie Paris Kinh Điển",
+    "fr": "CH.2 · Les Grands Plats de Brasserie Parisienne",
+    "en": "CH.2 · Grand Paris Brasserie Classics"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Đại Tiệc…",
+    "fr": "Ch.2 · Les Grands Plats…",
+    "en": "Ch.2 · Grand Paris…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "steak-au-poivre-cognac",
+    "hachis-parmentier-gratin",
+    "vol-au-vent-bouchee-reine",
+    "cordon-bleu-escalope-fromage"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 2 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 2 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Đại Tiệc Brasserie Paris Kinh Điển",
+      "fr": "Les Grands Plats de Brasserie Parisienne",
+      "en": "Grand Paris Brasserie Classics"
+    },
+    "lead": {
+      "vi": "Steak au Poivre tiêu đập, Hachis Parmentier phủ khoai nướng, Vol-au-Vent hoàng hậu và Cordon Bleu nhân phô mai chảy",
+      "fr": "Steak au poivre, Hachis Parmentier gratiné, Bouchée à la Reine et Cordon Bleu maison",
+      "en": "Cracked-pepper Steak au Poivre, golden Hachis Parmentier, Bouchée à la Reine & crispy Cordon Bleu"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Bốn món ăn biểu tượng luôn nằm trên bảng phấn của mọi tiệm Brasserie lâu đời tại thủ đô Paris.",
+      "fr": "Quatre piliers intemporels inscrits sur toutes les ardoises des brasseries de Paris.",
+      "en": "Four timeless main courses proudly chalked onto every classic Parisian brasserie board."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Thăn nội (Filet) hoặc thăn ngoại bò dày 2.5 cm",
+        "Thịt bò băm (hoặc thịt Pot-au-Feu xé sợi dư!)",
+        "Vỏ ngàn lớp bơ nguyên chất (dày ~3 mm)"
+      ],
+      "fr": [
+        "Pavés de filet ou faux-filet (2,5 cm)",
+        "Bœuf haché (ou reste de pot-au-feu)",
+        "Pâte feuilletée pur beurre (2 plaques)"
+      ],
+      "en": [
+        "Thick beef tenderloin or strip (2.5 cm)",
+        "Ground beef (or shredded braise)",
+        "All-butter puff pastry sheets"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Bốn món ăn biểu tượng luôn nằm trên bảng phấn của mọi tiệm Brasserie lâu đời tại thủ đô Paris.</span>",
+      "fr": "<b>Note chap. 2 :</b><span>Quatre piliers intemporels inscrits sur toutes les ardoises des brasseries de Paris.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>Four timeless main courses proudly chalked onto every classic Parisian brasserie board.</span>"
+    },
+    "card_descs": {
+      "steak-au-poivre-cognac": {
+        "vi": "Miếng thăn bò áo kín lớp hạt tiêu đen Phú Quốc đập dập áp chảo giòn thơm, rưới dòng xốt kem béo cạo đáy chảo…",
+        "fr": "Pavé de bœuf en croûte de poivre noir concassé saisi au beurre, nappé d'une sauce crémée déglacée minute",
+        "en": "Thick steak encrusted in coarsely cracked black pepper seared golden and glazed in rich pan-deglazed cream sauce"
+      },
+      "hachis-parmentier-gratin": {
+        "vi": "Tầng đáy thịt bò băm xào hành tím cà chua thảo mộc đậm đà, phủ chăn khoai tây nghiền bơ sữa mịn mướt nướng…",
+        "fr": "Effiloché de bœuf parfumé aux échalotes et herbes sous une purée maison au beurre gratinée dorée au Comté",
+        "en": "Savory herb-and-shallot beef layer tucked beneath silky buttered mashed potatoes baked crisp with Comté cheese"
+      },
+      "vol-au-vent-bouchee-reine": {
+        "vi": "Tháp bánh ngàn lớp bơ nướng phồng cao nhẹ tênh như bay trong gió, tràn ngập nhân thịt gà nấm mỡ và xốt nhung…",
+        "fr": "Écrin feuilleté pur beurre garni de volaille tendre, champignons sautés et sauce suprême veloutée",
+        "en": "Towering flaky butter pastry cups overflowing with tender chicken, sautéed mushrooms & silky Velouté cream sauce"
+      },
+      "cordon-bleu-escalope-fromage": {
+        "vi": "Lát ức gà (hoặc thịt bê) dát mỏng cuộn giăm bông Paris và thanh phô mai Comté, áo bột chiên vàng rụm xẻ ra…",
+        "fr": "Escalope fine garnie de jambon blanc et Comté fondant, panée dorée à la poêle au beurre et huile",
+        "en": "Thinly pounded cutlet wrapped around Paris ham and aged Comté, breaded golden so molten cheese oozes when cut"
+      }
+    }
+  }
+}

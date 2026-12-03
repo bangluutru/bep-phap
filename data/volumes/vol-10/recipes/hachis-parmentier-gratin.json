@@ -1,0 +1,216 @@
+{
+  "id": "hachis-parmentier-gratin",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Thịt Bò Hầm Phủ Khoai Nướng (Parmentier)",
+    "fr": "Hachis Parmentier Gratiné au Comté",
+    "en": "French Beef & Mash (Hachis Parmentier)"
+  },
+  "phonetic": {
+    "ipa": "/a.ʃi paʁ.mɑ̃.tje/",
+    "vi_read": "A-si Pác-măng-ti-ê",
+    "search_ascii": "hachis parmentier cottage pie beef mashed potato gratin comte"
+  },
+  "time": "65'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Vân Nĩa Tạo Đỉnh Nướng Giòn Rụm",
+        "fr": "Stries à la Fourchette & Croûte Comté",
+        "en": "Fork Ridges Maximize Golden Crunch"
+      },
+      "note": {
+        "vi": "Những đường gờ rãnh vẽ bằng răng nĩa làm tăng gấp đôi diện tích tiếp xúc nhiệt lò, tạo hàng trăm đỉnh giòn thơm bơ phô mai.",
+        "fr": "Les crêtes dessinées à la fourchette dorent et croustillent irrésistiblement sous la chaleur du four.",
+        "en": "Raking fork ridges across mashed potatoes doubles surface area so every peak toasts crisp and golden."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bò băm (hoặc thịt Pot-au-Feu xé sợi dư!)",
+      "fr": "Bœuf haché (ou reste de pot-au-feu)",
+      "en": "Ground beef (or shredded braise)",
+      "amount": "600 g"
+    },
+    {
+      "vi": "Khoai tây ruột bở (làm tầng nghiền mịn mượt)",
+      "fr": "Pommes de terre farineuses",
+      "en": "Floury potatoes for mash",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Hành tây, hành tím, cà rốt băm nhỏ & 3 tép tỏi",
+      "fr": "Oignon, échalotes, carotte & ail",
+      "en": "Onion, shallots, carrot & garlic",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Bơ lạt (80 g cho khoai) & 150 ml sữa tươi nóng",
+      "fr": "Beurre (80 g) & lait entier chaud",
+      "en": "80 g butter & warm whole milk",
+      "amount": "80 g + 150 ml"
+    },
+    {
+      "vi": "Nước hầm bò (180 ml) + 2 tbsp tương cà + xạ hương",
+      "fr": "Fond brun, concentré tomate & thym",
+      "en": "Beef stock, tomato paste & thyme",
+      "amount": "180 ml"
+    },
+    {
+      "vi": "Phô mai Comté/Gruyère bào & 2 tbsp vụn bánh mì",
+      "fr": "Comté râpé & chapelure fine",
+      "en": "Grated Comté & breadcrumbs",
+      "amount": "90 g phô mai"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 'Parmentier de Canard' siêu đỉnh → Thay thịt bò bằng thịt 4 đùi vịt Confit xé sợi (hoặc gà hầm xé sợi) — món tủ đắt khách…",
+      "fr": "Parmentier de Canard → Remplacer le bœuf par des cuisses de canard confit effilochées : pur délice !",
+      "en": "Duck Parmentier upgrade → Swap beef for shredded duck confit—one of modern Paris's most loved bistro dishes!"
+    },
+    {
+      "vi": "Tận dụng thịt bò Pot-au-Feu ngày hôm trước → Đúng truyền thống gốc nước Pháp: xé sợi thịt bò hầm còn thừa trộn nước dùng cô đặc rồi…",
+      "fr": "Anti-gaspi royal → Idéal pour sublimer un reste de pot-au-feu ou de bœuf bourguignon effiloché !",
+      "en": "Classic French remix → Originally invented to transform leftover Pot-au-Feu beef into a brand-new golden feast!"
+    },
+    {
+      "vi": "Khoai nghiền mịn bùi không vón → Thêm 1 lòng đỏ trứng sống và 1/4 tsp nhục đậu khấu đánh nhanh vào khoai nghiền nóng giúp lớp mặt…",
+      "fr": "Purée dorée → Ajouter 1 jaune d'œuf et une pointe de muscade dans la purée pour un gratinage parfait.",
+      "en": "Golden crust trick → Stir 1 egg yolk and nutmeg into warm mash so oven ridges brown to shimmering gold!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "11'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ 1 kg khoai tây cắt miếng đều, luộc từ nước lạnh pha muối 20–22 phút tới chín bở; chắt khô sấy 1 phút rồi nghiền thật mịn cùng 80 g bơ, 150 ml sữa…",
+      "fr": "Cuire 1 kg de pommes de terre 20 min, égoutter et écraser avec 80 g de beurre, 150 ml de lait chaud et muscade.",
+      "en": "Boil 1 kg potatoes 20 min until tender; drain dry and mash smoothly with 80 g butter, 150 ml hot milk, and nutmeg."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_2.png",
+      "vi": "Xào mềm hành tây, hành tím và cà rốt thái hạt lựu thật nhỏ với 1 tbsp dầu + 15 g bơ trong chảo rộng 6 phút, thêm 3 tép tỏi băm đảo thơm.",
+      "fr": "Faire fondre oignon, échalotes et carotte en brunoise fine 6 min au beurre, puis ajouter l'ail haché.",
+      "en": "Soften finely diced onion, shallots, and carrot 6 min in butter and oil; stir in minced garlic."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "11'",
+      "image": "steps/step_3.png",
+      "vi": "Tăng lửa lớn cho 600 g thịt bò băm vào đảo tơi xém vàng thơm 5 phút (tránh đọng nước!), nêm muối tiêu, 2 tbsp cà chua cô đặc và 1 tsp cỏ xạ hương.",
+      "fr": "Saisir 600 g de bœuf haché à feu vif 5 min jusqu'à belle coloration, ajouter concentré de tomate, thym, sel et poivre.",
+      "en": "Brown 600 g ground beef briskly 5 min over high heat; stir in tomato paste, thyme, salt, and pepper."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_4.png",
+      "vi": "Rót 180 ml nước hầm bò nâu (có thể thêm 1 tbsp xốt Worcestershire hoặc 50 ml vang đỏ tùy thích) đun cô sệt 8 phút cho nhân bò ẩm đậm nhưng không chảy nước…",
+      "fr": "Mouiller de 180 ml de fond brun, réduire 8 min en farce juteuse mais liée ; ajouter persil plat ciselé.",
+      "en": "Add 180 ml beef stock and reduce 8 min until rich and moist without runny liquid; stir in fresh parsley."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "11'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng lò 200°C. Dàn chặt lớp nhân thịt bò xuống đáy khay gốm phết bơ (26×20 cm), phủ kín lớp khoai tây nghiền lên trên, dùng nĩa kẻ đường sóng nghệ thuật.",
+      "fr": "Étaler la viande en plat beurré, couvrir de purée lisse et dessiner de belles stries à la fourchette.",
+      "en": "Preheat oven to 200°C; spread savory beef in a buttered baking dish, top with mash, and rake decorative fork ridges."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "11'",
+      "image": "steps/step_6.png",
+      "vi": "Rắc đều 90 g phô mai Comté bào + 2 tbsp vụn bánh mì khô và vài chấm bơ nhỏ lên đỉnh; nướng 200°C trong 22–25 phút tới lớp mặt vàng sậm giòn rụm! Nghỉ 8 phút…",
+      "fr": "Parsemer de Comté râpé et chapelure, gratiner 22–25 min à 200 °C jusqu'à croûte dorée ; reposer 8 min.",
+      "en": "Top with grated Comté, fine breadcrumbs, and dots of butter; bake 22–25 min at 200°C until bubbling crisp gold!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Luôn nấu cô lớp nhân bò cho sệt ráo vừa phải trước khi phủ khoai nghiền — nhân quá lỏng sẽ đẩy phọt lên mặt khoai khi sôi trong lò!",
+    "fr": "Réduisez bien le jus de la viande avant d'étaler la purée pour garder deux belles couches bien nettes.",
+    "en": "Reduce the savory beef layer until thick before topping with mash so the two strata stay sharp!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Múc sâu từ đỉnh khoai giòn xuyên xuống lớp thịt bò thảo mộc ấm nóng, ăn kèm đĩa salad xanh giấm hành tím chua thanh!",
+      "fr": "Plonger la cuillère du gratin doré jusqu'au bœuf parfumé, avec une salade verte bien vinaigrée.",
+      "en": "Scoop from crisp golden mash straight down through savory herb beef alongside tangy green salad!"
+    },
+    {
+      "vi": "Món ăn gia đình số 1 khiến trẻ em lẫn người lớn mê tít — nấu sẵn nguyên khay cất mát rồi đút lò trước bữa tối cực…",
+      "fr": "Le plat familial adoré de tous, parfait préparé d'avance et réchauffé au four.",
+      "en": "Beloved family comfort bake—assemble hours ahead and pop into the oven right before dinner."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Tầng đáy thịt bò băm xào hành tím cà chua thảo mộc đậm đà, phủ chăn khoai tây nghiền bơ sữa mịn mướt nướng vàng giòn phô mai Comté",
+    "fr": "Effiloché de bœuf parfumé aux échalotes et herbes sous une purée maison au beurre gratinée dorée au Comté",
+    "en": "Savory herb-and-shallot beef layer tucked beneath silky buttered mashed potatoes baked crisp with Comté cheese"
+  },
+  "story": {
+    "vi": "Mang tên nhà nông học Antoine-Augustin Parmentier — người đã thuyết phục cả nước Pháp (và Vua Louis XVI) ăn củ khoai tây vào cuối thế kỷ 18, cứu hàng triệu người qua nạn đói!",
+    "fr": "Hommage à Antoine-Augustin Parmentier qui popularisa la pomme de terre en France au XVIIIe siècle !",
+    "en": "Named after Antoine-Augustin Parmentier, who famously convinced 18th-century France to embrace the humble potato!"
+  }
+}

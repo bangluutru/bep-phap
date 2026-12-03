@@ -1,0 +1,231 @@
+{
+  "id": "pate-en-croute-bistro",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Patê Bọc Vỏ Ngàn Lớp (Pâté en Croûte)",
+    "fr": "Pâté en Croûte Feuilleté (Pâté Chaud)",
+    "en": "Crisp Puff-Pastry Meat Pie (Pâté en Croûte)"
+  },
+  "phonetic": {
+    "ipa": "/pa.te ɑ̃ kʁut/",
+    "vi_read": "Pa-tê ăng Cờ-rút",
+    "search_ascii": "pate en croute pate chaud puff pastry pork liver pie vietnam bridge"
+  },
+  "time": "77'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.65,
+      "label": {
+        "vi": "Hai Ống Khói Giữ Vỏ Ngàn Lớp Giòn Rụm",
+        "fr": "Cheminées à Vapeur & Feuilletage Sec",
+        "en": "Steam Chimneys Preserve Flaky Layers"
+      },
+      "note": {
+        "vi": "Hai ống khói giấy bạc nhỏ thoát toàn bộ hơi nước từ nhân thịt lên trên, bảo vệ hàng trăm lớp bơ vàng phồng giòn tuyệt đối.",
+        "fr": "Les cheminées évacuent la vapeur de la viande pour un feuilletage léger et jamais détrempé.",
+        "en": "Tiny foil vents channel meat steam straight out the top so butter puff layers bake sky-high and dry."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ ngàn lớp bơ nguyên chất (Pâte Feuilletée)",
+      "fr": "Pâte feuilletée pur beurre (2 rouleaux)",
+      "en": "All-butter puff pastry sheets",
+      "amount": "500 g (2 tấm)"
+    },
+    {
+      "vi": "Thịt nạc vai heo xay + 80 g patê gan (hoặc gan gà)",
+      "fr": "Porc haché + 80 g pâté de foie",
+      "en": "Ground pork + 80 g liver pâté",
+      "amount": "450 g + 80 g"
+    },
+    {
+      "vi": "Nấm mỡ băm xào khô & hành tím phi thơm",
+      "fr": "Champignons hachés & échalotes",
+      "en": "Sautéed mushrooms & shallots",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Hạt dẻ cười xanh (Pistaches) & ngò tây băm",
+      "fr": "Pistaches vertes & persil plat",
+      "en": "Shelled pistachios & flat parsley",
+      "amount": "35 g"
+    },
+    {
+      "vi": "Trứng gà (1 quả trộn nhân + 1 lòng đỏ quét mặt)",
+      "fr": "1 œuf + 1 jaune (dorure)",
+      "en": "1 egg + 1 yolk for glaze",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Cỏ xạ hương, nhục đậu khấu, vụn bánh mì & tiêu",
+      "fr": "Thym, muscade, chapelure & poivre",
+      "en": "Thyme, nutmeg, crumbs & pepper",
+      "amount": "2 tbsp vụn bánh"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tạo hình 2 kiểu tùy ý: Ổ Pâté en Croûte dài (dùng tiệc) HOẶC 8 chiếc Pâté Chaud vuông/tròn kiểu Sài Gòn (nướng chỉ 24 phút ở 200°C…",
+      "fr": "Deux formats → En grande tourte feuilletée (42 min) ou en 8 pâtés chauds individuels (24 min à 200 °C) !",
+      "en": "Two shapes → Bake as one showstopping loaf (42 min) or 8 flaky handheld Pâté Chaud pies (24 min at 200°C)!"
+    },
+    {
+      "vi": "Chống ướt đáy vỏ 100% → Trộn 2 tbsp vụn bánh mì khô vào nhân + xào nấm thật ráo nước và đặt luôn 2 ống khói giấy bạc nhỏ trên nắp cho…",
+      "fr": "Fond croquant → 2 c. à s. de chapelure absorbent le jus et deux petites cheminées laissent fuir la vapeur.",
+      "en": "Crisp base guarantee → 2 tbsp breadcrumbs absorb meat juice while two foil steam chimneys keep crust dry!"
+    },
+    {
+      "vi": "Nhân chuẩn Pâté Chaud Việt Nam → Dùng 80 g Patê gan gà/heo trộn thẳng vào thịt xay cùng tiêu đen giã và hành tím phi — hương vị vừa…",
+      "fr": "Secret moelleux → Incorporer 80 g de pâté de foie dans la farce apporte fondant et profondeur.",
+      "en": "Savory depth → Folding 80 g smooth liver pâté into ground pork guarantees rich flavor and juicy bite."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "13'",
+      "image": "steps/step_1.png",
+      "vi": "Xào khô nước 150 g nấm mỡ băm nhỏ cùng 3 củ hành tím băm và 15 g bơ trong 6 phút tới thơm ráo, để nguội hoàn toàn.",
+      "fr": "Faire sauter champignons et échalotes hachés 6 min au beurre jusqu'à sec ; refroidir complètement.",
+      "en": "Sauté minced mushrooms and shallots 6 min in butter until moisture evaporates; cool completely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn đều 450 g thịt nạc vai heo xay, 80 g patê gan, nấm hành nguội, 1 quả trứng, 2 tbsp vụn bánh mì khô, 35 g hạt dẻ cười, ngò tây, xạ hương, nhục đậu khấu…",
+      "fr": "Mélanger porc, pâté de foie, champignons refroidis, œuf, chapelure, pistaches, herbes, sel et poivre.",
+      "en": "Mix ground pork, liver pâté, cooled mushrooms, egg, breadcrumbs, pistachios, herbs, spices, salt, and pepper."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "13'",
+      "image": "steps/step_3.png",
+      "vi": "Cán tấm vỏ ngàn lớp bơ thứ 1 thành hình chữ nhật (32×22 cm) đặt trên khay lót giấy nến; nặn khối nhân thịt thành trụ dài gọn đặt giữa tâm (chừa viền 4 cm…",
+      "fr": "Déposer la pâte sur papier cuisson et façonner la farce en beau boudin centré en laissant 4 cm de bord.",
+      "en": "Roll first puff pastry sheet (32×22 cm) on parchment; shape filling into a compact loaf down the center."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_4.png",
+      "vi": "Phết nước lạnh quanh viền, phủ tấm vỏ ngàn lớp thứ 2 lên ôm gọn khối nhân, ép kín mép bằng sống dao và cất lạnh 20 phút cho bơ cứng giữ vân đẹp.",
+      "fr": "Humidifier les bords, poser la 2e pâte, souder fermement tout autour et réfrigérer 20 min.",
+      "en": "Moisten rim with water, drape second pastry sheet snugly over filling, crimp edges shut, and chill 20 min."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "13'",
+      "image": "steps/step_5.png",
+      "vi": "Quét lòng đỏ trứng pha chút sữa phủ kín mặt bánh, dùng mũi dao khứa hoa văn chiếc lá nhẹ (không rách vỏ!) rồi chọc 2 lỗ tròn 1 cm trên lưng cắm 2 ống giấy…",
+      "fr": "Dorer au jaune d'œuf, dessiner des feuilles au dos d'un couteau et percer deux cheminées en papier alu.",
+      "en": "Brush with egg wash, lightly score decorative leaf lines, and insert 2 tiny foil steam vents on top."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "13'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở 200°C trong 20 phút cho vỏ nở ngàn lớp vàng bóng, rồi hạ 180°C nướng tiếp 20–22 phút (nhiệt tâm 72°C); nghỉ 15 phút trước khi cắt lát khoe sắc nhân…",
+      "fr": "Cuire 20 min à 200 °C puis 20–22 min à 180 °C ; laisser reposer 15 min avant de trancher au couteau-scie.",
+      "en": "Bake 20 min at 200°C, then 20–22 min at 180°C until golden and 72°C inside; rest 15 min before slicing!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Quét trứng LẦN 1, cất lạnh 10 phút rồi quét LẦN 2 trước khi khứa hoa văn — chiếc bánh nướng ra sẽ có màu vàng đồng bóng đẹp như tạp chí Pháp!",
+    "fr": "Une double dorure à 10 minutes d'intervalle au frais donne une brillance ambrée de vitrine parisienne !",
+    "en": "Double egg-wash with a 10-minute chill between coats gives a burnished Parisian bakery gleam!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng ấm ngay sau khi nghỉ 15 phút để nghe vỏ ngàn lớp vỡ giòn rụm kèm đĩa salad xanh giấm hành tím và dưa chuột…",
+      "fr": "Délicieux tiède avec une salade frisée bien vinaigrée et des cornichons croquants.",
+      "en": "Enjoy warm so puff layers shatter crisply beside sharp vinegared frisée salad and cornichons!"
+    },
+    {
+      "vi": "Ăn nguội ngày hôm sau cũng cực kỳ chắc lát — hoặc hâm nóng lại bằng nồi chiên không dầu 170°C đúng 5 phút vỏ giòn…",
+      "fr": "Parfait réchauffé 5 min au four à 170 °C ou dégusté froid en pique-nique chic.",
+      "en": "Re-crisps miraculously in 5 minutes at 170°C, or packs cleanly cold for gourmet picnics."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vỏ ngàn lớp bơ nướng phồng vàng bóng khứa vân sắc nét ôm khối nhân thịt heo, gan gà, hạt dẻ cười và nấm thơm lừng — cội nguồn Bánh Pâté Chaud Việt!",
+    "fr": "Feuilleté pur beurre doré et rayé renfermant une farce parfumée de porc, volaille, champignons et pistaches",
+    "en": "Scored golden butter puff pastry baked crisp around savory spiced pork, mushroom, and pistachio filling"
+  },
+  "story": {
+    "vi": "Tác phẩm biểu tượng của nghệ thuật bánh mặn Pháp (có cả Giải Vô Địch Thế Giới Pâté-Croûte tại Lyon!). Phiên bản nướng vỏ ngàn lớp ăn nóng chính là nguồn gốc chiếc Bánh Pâté Chaud tuổi thơ khắp tiệm bánh Việt Nam!",
+    "fr": "Joyau de la charcuterie pâtissière française, dont la version feuilletée servie chaude est devenue le célèbre Pâté Chaud au Vietnam !",
+    "en": "A crowning classic of French savory baking—whose warm puff-pastry cousin became Vietnam's iconic bakery Pâté Chaud!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Đây chính là 'tổ tiên' của Bánh Pâté Chaud (Pa-tê Sô) vỏ ngàn lớp thơm bơ nổi tiếng tại Sài Gòn và Hà Nội — công thức này giúp bạn nướng cả ổ lớn tiệc hay chia 8 chiếc Pâté Chaud giòn rụm!",
+    "fr": "Pont Vietnam–France : ancêtre direct du célèbre Pâté Chaud des boulangeries de Saïgon et Hanoï !",
+    "en": "Franco-Vietnamese bridge: Direct ancestor of beloved Vietnamese Pâté Chaud—bake as one grand festive loaf or 8 flaky handheld pies!"
+  }
+}

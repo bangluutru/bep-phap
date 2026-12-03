@@ -1,0 +1,231 @@
+{
+  "id": "steak-au-poivre-cognac",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bít-tết Tiêu Đập Xốt Kem (Steak au Poivre)",
+    "fr": "Steak au Poivre Concassé & Crème",
+    "en": "Classic Cracked-Pepper Steak au Poivre"
+  },
+  "phonetic": {
+    "ipa": "/stɛk o pwavʁ/",
+    "vi_read": "Xờ-tếch ô Poa-vờ",
+    "search_ascii": "steak au poivre cracked black peppercorn cream cognac paris brasserie"
+  },
+  "time": "22'",
+  "servings": "2",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.7,
+      "label": {
+        "vi": "Áp Chảo Làm Tiêu Thơm Dịu Không Cay Xé",
+        "fr": "Torréfaction Douce du Poivre Concassé",
+        "en": "Toasted Cracked Pepper Turns Sweet & Warm"
+      },
+      "note": {
+        "vi": "Sàng bỏ bụi tiêu mịn giúp lớp tiêu lớn áp chảo tỏa hương gỗ thông ấm áp, quyện kem tươi thành xốt mềm mượt quý tộc.",
+        "fr": "Tamiser la poudre fine laisse les éclats de poivre torréfier sans âcreté dans la crème veloutée.",
+        "en": "Sifting out powdery dust lets coarse pepper chunks toast woody and aromatic inside velvety cream."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thăn nội (Filet) hoặc thăn ngoại bò dày 2.5 cm",
+      "fr": "Pavés de filet ou faux-filet (2,5 cm)",
+      "en": "Thick beef tenderloin or strip (2.5 cm)",
+      "amount": "2 miếng (450 g)"
+    },
+    {
+      "vi": "Hạt tiêu đen nguyên Phú Quốc đập dập thô",
+      "fr": "Poivre noir en grains concassé gros",
+      "en": "Coarsely cracked black peppercorns",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream 35%)",
+      "fr": "Crème liquide entière 35 %",
+      "en": "Heavy cream (35%)",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Nước hầm bò nâu đậm (Fond brun)",
+      "fr": "Fond brun de bœuf",
+      "en": "Rich brown beef stock",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Hành tím băm nhỏ, bơ lạt (25 g) & dầu hạt",
+      "fr": "Échalote, beurre & huile neutre",
+      "en": "Minced shallot, butter & oil",
+      "amount": "1 củ + 25 g"
+    },
+    {
+      "vi": "Cognac 30 ml (hoặc nước táo + giấm bản 0%)",
+      "fr": "Cognac (ou jus pomme + vinaigre)",
+      "en": "Cognac (or 0% apple-vinegar)",
+      "amount": "30 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Đập tiêu bằng đáy chảo, KHÔNG xay bột mịn! → Rải hạt tiêu trên thớt, dùng đáy chảo nặng ấn nghiến vỡ làm 3–4 mảnh thô — tiêu bột sẽ…",
+      "fr": "Poivre concassé uniquement → Écraser grossièrement au fond d'une casserole ; le poivre moulu brûle et pique.",
+      "en": "Never use ground pepper → Crush whole peppercorns coarsely under a heavy pan so they toast sweetly without burning!"
+    },
+    {
+      "vi": "Phiên bản 0% cồn hoàn hảo → Thay 30 ml rượu Cognac bằng 30 ml nước ép táo không đường + 1 tsp giấm vang đỏ (hoặc nước hầm bò) cạo sạch…",
+      "fr": "Sans alcool → Remplacer le Cognac par 30 ml de jus de pomme non sucré + 1 c. à c. de vinaigre de vin.",
+      "en": "0% alcohol swap → Deglaze with 30 ml unsweetened apple juice plus 1 tsp red-wine vinegar instead of Cognac."
+    },
+    {
+      "vi": "Dùng thịt thăn heo dày hoặc ức vịt thay bò → Áp dụng lớp áo tiêu đập dập + xốt kem cạo chảo lên thăn heo dày 2 cm hay ức gà vẫn cực kỳ…",
+      "fr": "Alternatives → Superbe aussi sur un pavé de veau, magret de canard ou filet mignon de porc.",
+      "en": "Meat variations → Equally terrific on thick pork tenderloin medallions or seared duck breast!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Để 2 miếng bò ra ngoài 30 phút cho hết lạnh, thấm khô bong và rắc muối đều hai mặt. Đập vỡ thô 2 tbsp hạt tiêu đen nguyên hạt bằng đáy nồi nặng (sàng bỏ…",
+      "fr": "Tempérer et sécher les steaks, saler ; concasser grossièrement 2 c. à s. de grains de poivre (tamiser la poudre).",
+      "en": "Temper and pat steaks dry; salt generously. Coarsely crack 2 tbsp black peppercorns (sift out fine dust)."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Ấn mạnh hai mặt miếng thịt bò vào đĩa tiêu đập dập sao cho các mảnh tiêu bám đều tạo lớp vỏ thơm chắc chắn.",
+      "fr": "Presser fermement les deux faces de la viande dans le poivre concassé pour former une croûte adhérente.",
+      "en": "Press both sides of each steak firmly into cracked peppercorns so a bold crust adheres tightly."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đun nóng chảo gang với 1 tbsp dầu + 15 g bơ ở lửa vừa (tránh quá nóng cháy tiêu!); áp chảo thịt 3–3.5 phút mỗi mặt cho lớp tiêu nướng thơm và lòng hồng vừa…",
+      "fr": "Saisir 3–3,5 min par face dans huile + 15 g beurre à feu moyen-vif sans brûler le poivre (saignant/à point).",
+      "en": "Sear steaks 3–3.5 min per side in oil + 15 g butter over medium-high heat until fragrant and rosy inside."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Gắp 2 miếng bò ra đĩa ấm bọc hờ giấy bạc nghỉ 6 phút (để giữ trọn nước ngọt).",
+      "fr": "Réserver les steaks au chaud sous aluminium lâche pendant 6 min.",
+      "en": "Transfer steaks to a warm plate tented loosely with foil to rest 6 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Bỏ bớt mỡ thừa trong chảo, phi nhanh 1 củ hành tím băm 45 giây; tắt bếp rót 30 ml Cognac (hoặc nước táo + giấm 0% cồn) cạo sạch hết tinh chất tiêu cháy đáy…",
+      "fr": "Suer l'échalote 45 s, déglacer hors du feu au Cognac (ou jus pomme-vinaigre) en grattant bien les sucs.",
+      "en": "Pour off excess fat, soften minced shallot 45 sec, and deglaze off heat scraping every peppercorn bit from pan."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Thêm 100 ml nước hầm bò nâu + nước tiết đĩa thịt + 120 ml kem tươi đun sôi cô sánh 3–4 phút; tắt bếp đánh 10 g bơ lạnh tạo bóng rồi rưới xốt kem quanh miếng…",
+      "fr": "Ajouter fond brun, jus de repos et 120 ml de crème ; réduire 3–4 min, monter de 10 g beurre et napper !",
+      "en": "Add stock, resting juices, and 120 ml cream; boil down 3–4 min until glossy, swirl in 10 g cold butter, and spoon around steaks!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Sàng nhẹ 2 tbsp tiêu vừa đập qua rây lọc trà để bỏ lớp bột tiêu mịn — đó là bí mật giúp Steak au Poivre thơm lừng mà không hề cay rát lưỡi!",
+    "fr": "Passez le poivre concassé au petit tamis pour ôter la poussière piquante : secret de grand chef !",
+    "en": "Shake cracked peppercorns through a tea strainer to discard spicy dust—pure Parisian chef secret!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chuẩn Brasserie Paris không thể thiếu khoai tây chiên giòn rụm (Pommes Frites) chấm ngập dòng xốt kem tiêu thơm nồng!",
+      "fr": "Indissociable des frites croustillantes maison et d'une belle salade verte croquante.",
+      "en": "Inseparable from crisp French fries dunked into the warm peppercorn cream sauce!"
+    },
+    {
+      "vi": "Ăn kèm đậu ve Pháp xào bơ tỏi (Haricots verts) xanh giòn cân bằng độ béo tuyệt hảo.",
+      "fr": "Superbe également avec des haricots verts fins sautés au beurre.",
+      "en": "Equally sublime alongside crisp buttered French green beans."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Miếng thăn bò áo kín lớp hạt tiêu đen Phú Quốc đập dập áp chảo giòn thơm, rưới dòng xốt kem béo cạo đáy chảo bùng nổ hương vị!",
+    "fr": "Pavé de bœuf en croûte de poivre noir concassé saisi au beurre, nappé d'une sauce crémée déglacée minute",
+    "en": "Thick steak encrusted in coarsely cracked black pepper seared golden and glazed in rich pan-deglazed cream sauce"
+  },
+  "story": {
+    "vi": "Vua của các tiệm Brasserie Paris từ thế kỷ 19: hạt tiêu đen đập dập nướng trực tiếp trên chảo gang mất đi độ cay sốc mà chuyển thành lớp vỏ thơm nồng quyến rũ hòa cùng kem tươi béo!",
+    "fr": "Roi absolu des grandes brasseries parisiennes : le poivre torréfié sur fonte devient rond, chaud et irrésistible dans la crème.",
+    "en": "King of classic Paris brasseries: pan-toasted cracked peppercorns mellow from fiery heat into warm, aromatic crunch!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Hạt tiêu đen chín đỏ Phú Quốc hoặc tiêu Chư Sê (Gia Lai) đập dập thô chính là nguyên liệu hảo hạng số 1 thế giới để làm nên chiếc Steak au Poivre chuẩn Paris!",
+    "fr": "Pont Vietnam–France : le poivre noir de Phú Quốc fraîchement concassé sublime ce grand classique parisien !",
+    "en": "Franco-Vietnamese bridge: Coarsely cracked Vietnamese Phu Quoc peppercorns elevate this Paris brasserie legend to world-class aroma!"
+  }
+}

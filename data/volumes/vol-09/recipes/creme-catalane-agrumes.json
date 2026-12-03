@@ -1,0 +1,225 @@
+{
+  "id": "creme-catalane-agrumes",
+  "chapter_id": "ch03",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Kem Trứng Cam Quế Khò (Crème Catalane)",
+    "fr": "Crème Catalane au Citron & Cannelle",
+    "en": "Roussillon Citrus-Cinnamon Crème Catalane"
+  },
+  "phonetic": {
+    "ipa": "/kʁɛm ka.ta.lan/",
+    "vi_read": "Crem Ca-ta-lan",
+    "search_ascii": "creme catalane roussillon perpignan citrus cinnamon custard brulee"
+  },
+  "time": "27'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 3,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.35,
+      "label": {
+        "vi": "Khác Biệt Crème Brûlée vs Crème Catalane",
+        "fr": "Lait + Agrumes vs Crème + Vanille",
+        "en": "Stovetop Milk-Citrus vs Baked Cream-Vanilla"
+      },
+      "note": {
+        "vi": "Brûlée dùng kem tươi 35% + vani nướng lò; Catalane dùng sữa tươi + vỏ cam chanh quế + bột bắp nấu bếp — thanh nhẹ mà giòn rụm ngang tài!",
+        "fr": "La catalane troque la crème et la vanille contre lait entier, agrumes et cannelle, sans même allumer le four.",
+        "en": "Where Brûlée relies on baked cream and vanilla, Catalane shines with stovetop milk, bright citrus, and cinnamon."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Sữa tươi nguyên kem không đường",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "600 ml"
+    },
+    {
+      "vi": "Lòng đỏ trứng gà tươi",
+      "fr": "Jaunes d'œufs frais",
+      "en": "Fresh egg yolks",
+      "amount": "5 lòng đỏ"
+    },
+    {
+      "vi": "Đường cát (85 g kem + 50 g rắc khò mặt)",
+      "fr": "Sucre semoule (crème + caramel)",
+      "en": "Sugar (custard + crust)",
+      "amount": "135 g"
+    },
+    {
+      "vi": "Bột bắp (Maïzena — nấu sánh nhanh trên bếp)",
+      "fr": "Fécule de maïs (Maïzena)",
+      "en": "Cornstarch",
+      "amount": "28 g"
+    },
+    {
+      "vi": "Vỏ 1/2 quả cam vàng & 1/2 quả chanh vàng (bào dải)",
+      "fr": "Zestes d'orange et de citron bio",
+      "en": "Orange & lemon zest strips",
+      "amount": "1 phần"
+    },
+    {
+      "vi": "Quế thanh thơm (1 thanh)",
+      "fr": "Bâton de cannelle",
+      "en": "Cinnamon stick",
+      "amount": "1 thanh"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "KHÔNG CẦN LÒ NƯỚNG — 100% nấu trên bếp 12 phút! → Rất hợp căn bếp gia đình Việt chưa có lò nướng vẫn làm được lớp vỏ caramen gõ kêu…",
+      "fr": "Zéro four requis → Entièrement cuite à la casserole en 12 min : idéale pour toutes les cuisines !",
+      "en": "Zero oven needed → Cooked completely on the stovetop in 12 minutes—any home kitchen can nail it!"
+    },
+    {
+      "vi": "Khò mặt đường không cần đèn khò gas → Đun nóng đỏ lưng 1 chiếc thìa inox cũ trên bếp lửa rồi áp trực tiếp lên lớp đường rắc mặt (hoặc…",
+      "fr": "Sans chalumeau → Utiliser un fer à caraméliser (ou dos de cuillère chauffé) ou 2 min sous le gril.",
+      "en": "No kitchen torch → Press the red-hot back of a metal spoon onto the sugared top, or broil 2 minutes!"
+    },
+    {
+      "vi": "Mật nhẹ ít béo ngấy → Vì dùng 100% sữa tươi thay vì kem 35%, Crème Catalane thơm mùi cam chanh và quế dịu cực hợp ăn sau bữa tối mùa hè!",
+      "fr": "Légèreté estivale → Sans crème liquide, les agrumes et la cannelle offrent une fraîcheur incomparable.",
+      "en": "Lighter finish → All whole milk plus citrus and cinnamon make it refreshingly light after rich meals."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Cho 550 ml sữa tươi, dải vỏ cam vàng, vỏ chanh vàng (bỏ cùi trắng) và 1 thanh quế vào nồi đun vừa sôi lăn tăn; tắt bếp đậy nắp ủ thơm 15 phút rồi lọc sạch…",
+      "fr": "Infuser 550 ml de lait avec zestes d'orange, citron et bâton de cannelle 15 min à couvert ; filtrer.",
+      "en": "Scald 550 ml milk with orange peel, lemon peel, and cinnamon stick; cover, steep 15 min, and strain."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Hòa tan 28 g bột bắp với 50 ml sữa lạnh còn lại trong tô lớn rồi đánh quyện cùng 5 lòng đỏ trứng và 85 g đường cát cho mịn mượt.",
+      "fr": "Délayer 28 g de Maïzena dans 50 ml de lait froid puis fouetter avec les 5 jaunes et 85 g de sucre.",
+      "en": "Dissolve 28 g cornstarch in remaining 50 ml cold milk, then whisk smooth with 5 yolks and 85 g sugar."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Rót từ từ sữa cam quế ấm vào hỗn hợp lòng đỏ vừa rót vừa khuấy đều tay.",
+      "fr": "Verser le lait infusé tiède en filet sur les jaunes en fouettant doucement.",
+      "en": "Stream warm citrus-cinnamon milk slowly into the yolk mixture while whisking continuously."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ lại nồi đun trên lửa vừa nhỏ, khuấy liên tục bằng phới lồng khoảng 4–5 phút đến khi kem sánh đặc bóng mịn và vừa nổi 1–2 bọt sôi nhẹ thì tắt bếp ngay!",
+      "fr": "Cuire à feu moyen-doux en fouettant 4–5 min jusqu'à épaississement soyeux aux premiers frémissements.",
+      "en": "Cook over medium-low heat whisking constantly 4–5 min until velvety thick and just bubbling; pull off heat!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Rót ngay vào 6 đĩa đất nung nông lòng (hoặc hũ ramekin), để nguội rồi bọc cất tủ lạnh ít nhất 3 giờ cho thật lạnh sâu.",
+      "fr": "Répartir dans 6 cassolettes plates, refroidir et réfrigérer au moins 3 heures.",
+      "en": "Divide into 6 shallow ceramic ramekins; cool and chill thoroughly for at least 3 hours."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Ngay trước khi ăn, rắc kín lớp mỏng 50 g đường cát (hoặc đường vàng) lên mặt 6 hũ kem lạnh rồi dùng khò lửa khò cháy thành lớp kính hổ phách giòn rụm!",
+      "fr": "Au moment de servir, saupoudrer de sucre et caraméliser au chalumeau jusqu'à fine croûte craquante !",
+      "en": "Right before serving, dust tops evenly with sugar and torch into a glassy crackling amber shell!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Dùng hũ nông rộng miệng (sâu chỉ 2.5 cm) để mỗi muỗng đều có tỷ lệ lớp vỏ đường giòn và kem mát cân đối nhất!",
+    "fr": "Préférez des plats peu profonds : la proportion caramel croquant / crème fraîche n'en est que meilleure !",
+    "en": "Choose wide shallow ramekins so every spoonful captures maximum crackly caramel over cool custard!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Nghỉ đúng 2 phút sau khi khò cho lớp kính caramen cứng giòn rồi dùng thìa gõ vỡ cái 'cốp' thưởng thức kem cam quế…",
+      "fr": "Attendre 2 min que le caramel durcisse et briser la croûte chaude sur la crème glacée aux agrumes.",
+      "en": "Wait 2 minutes for the molten sugar to harden, then crack through into icy citrus-cinnamon silk!"
+    },
+    {
+      "vi": "Dùng kèm vài chiếc bánh quy giòn Canistrelli hoặc lát cam tươi cắt múi.",
+      "fr": "Irrésistible avec un biscuit sec canistrelli ou un café espresso.",
+      "en": "Wonderful alongside crisp Corsican Canistrelli cookies or an espresso."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Phiên bản nhẹ thanh vùng nắng Roussillon của Crème Brûlée: nấu trên bếp bằng sữa tươi, vỏ cam chanh, thanh quế — không cần lò nướng!",
+    "fr": "Sœur légère de la crème brûlée : cuite à la casserole au lait entier, zestes d'agrumes et cannelle, caramélisée minute",
+    "en": "Lighter southern cousin to Crème Brûlée: stovetop milk custard infused with citrus zest & cinnamon under crackled caramel"
+  },
+  "story": {
+    "vi": "Di sản vùng đất nắng Roussillon (Perpignan, Nam Occitanie giáp Catalonia) từ thế kỷ 14 — thanh nhẹ hơn hẳn Crème Brûlée vì nấu bằng sữa tươi nguyên kem (không dùng kem nặng) và KHÔNG cần lò nướng!",
+    "fr": "Fierté du Roussillon et de Perpignan depuis le Moyen Âge : plus légère qu'une crème brûlée car préparée au lait entier !",
+    "en": "Cherished in sunny Roussillon since medieval times—lighter than Crème Brûlée because it uses whole milk and needs zero oven!"
+  }
+}

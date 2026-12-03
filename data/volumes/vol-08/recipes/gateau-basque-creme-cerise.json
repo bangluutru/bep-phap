@@ -1,0 +1,225 @@
+{
+  "id": "gateau-basque-creme-cerise",
+  "chapter_id": "ch03",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Nướng Xứ Basque (Gâteau Basque)",
+    "fr": "Gâteau Basque à la Crème Pâtissière",
+    "en": "Traditional Basque Vanilla-Custard Cake"
+  },
+  "phonetic": {
+    "ipa": "/ɡa.to bask/",
+    "vi_read": "Ga-tô Bát-cơ",
+    "search_ascii": "gateau basque creme patissiere cerise noire patisserie biarritz"
+  },
+  "time": "78'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Nhân Kem Đủ Đặc Không Chảy Nứt Vỏ",
+        "fr": "Crème Bien Liée & Pâte Sablée Épaisse",
+        "en": "Thick Custard Inside Thick Shortbread"
+      },
+      "note": {
+        "vi": "Chừa sạch viền 1.5 cm và nấu kem trứng đủ đặc giúp nhân nằm gọn trong lòng vỏ bơ hạnh nhân mà không làm nứt phì khi nướng.",
+        "fr": "Un bord bien scellé et une crème ferme empêchent toute fuite pendant la cuisson au four.",
+        "en": "A clean sealed rim and sturdy pastry cream keep the molten heart neatly enclosed inside golden crust."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bơ mặn nhẹ (hoặc bơ lạt + 1/4 tsp muối) mềm",
+      "fr": "Beurre demi-sel pommade",
+      "en": "Softened salted butter",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Đường cát (130 g vỏ + 55 g nhân kem)",
+      "fr": "Sucre semoule (pâte + crème)",
+      "en": "Sugar (dough + custard)",
+      "amount": "185 g"
+    },
+    {
+      "vi": "Bột mì T55 (260 g) + bột hạnh nhân (50 g) + 4 g…",
+      "fr": "Farine, poudre d'amande & levure",
+      "en": "Flour, almond flour & baking powder",
+      "amount": "310 g"
+    },
+    {
+      "vi": "Trứng (1 quả + 1 đỏ cho vỏ; 3 đỏ cho nhân kem)",
+      "fr": "Œufs & jaunes (pâte + crème)",
+      "en": "1 egg + 4 yolks total",
+      "amount": "5 phần"
+    },
+    {
+      "vi": "Sữa tươi (300 ml) + 30 g bột bắp + vani (nhân)",
+      "fr": "Lait entier, Maïzena & vanille",
+      "en": "Whole milk, cornstarch & vanilla",
+      "amount": "300 ml"
+    },
+    {
+      "vi": "Vỏ chanh vàng bào + 1 lòng đỏ quét mặt bóng",
+      "fr": "Zeste de citron & dorure œuf",
+      "en": "Lemon zest & egg wash",
+      "amount": "1 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Hai kiểu nhân Basque chuẩn truyền thống → Dùng nhân kem trứng vani như công thức, HOẶC thay bằng 250 g mứt anh đào đen / mứt dâu tằm…",
+      "fr": "Version cerise noire → Remplacer la crème par 250 g de confiture de cerises noires bien épaisse.",
+      "en": "Black cherry version → Swap pastry cream for 250 g thick dark cherry or blackberry jam!"
+    },
+    {
+      "vi": "Bí quyết cán bột bơ mềm không dính tay → Bột Gâteau Basque giàu bơ rất mềm: hãy kẹp bột giữa 2 tờ giấy nến để cán tròn rồi cất lạnh 20…",
+      "fr": "Pâte très souple → Étaler entre deux feuilles de papier cuisson puis raffermir 20 min au frais.",
+      "en": "Easy rolling trick → Roll soft buttery dough between two parchment sheets and chill 20 min before molding."
+    },
+    {
+      "vi": "Phiên bản 0% cồn hoàn hảo → Thay 1 tbsp rượu Rhum truyền thống trong kem trứng bằng 1/2 tsp vỏ chanh vàng bào + hạt vani Bourbon thơm…",
+      "fr": "Sans rhum → Zeste de citron bio et gousse de vanille Bourbon parfument divinement la crème.",
+      "en": "0% alcohol swap → Perfume the custard with fresh grated lemon zest and Bourbon vanilla instead of rum."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "13'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu nhân kem trứng trước: đun sôi 300 ml sữa với vani và vỏ chanh; đánh 3 lòng đỏ + 55 g đường + 30 g bột bắp; nấu sánh đặc 2 phút, bọc sát mặt làm nguội…",
+      "fr": "Cuire la crème pâtissière vanille-citron bien épaisse, filmer au contact et refroidir totalement.",
+      "en": "Cook thick vanilla-lemon pastry cream, cover surface directly with wrap, and chill completely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_2.png",
+      "vi": "Làm vỏ bánh: đánh mịn 150 g bơ mềm với 130 g đường, thêm 1 quả trứng + 1 lòng đỏ đánh quyện; trộn nhẹ 260 g bột mì + 50 g bột hạnh nhân + 4 g bột nở + muối…",
+      "fr": "Crémer beurre et sucre, ajouter œuf et jaune, puis incorporer farines, amande et levure sans trop travailler.",
+      "en": "Cream butter and sugar, beat in 1 egg + 1 yolk, and fold in flour, almond meal, baking powder, and salt."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "13'",
+      "image": "steps/step_3.png",
+      "vi": "Chia bột làm 2 phần (60% đáy, 40% nắp), cán dẹt giữa 2 tờ giấy nến thành 2 đĩa tròn dày 5 mm rồi ủ tủ lạnh 30 phút cho cứng dễ tạo hình.",
+      "fr": "Diviser la pâte (60 % / 40 %), étaler entre deux papiers à 5 mm et réfrigérer 30 min.",
+      "en": "Divide dough 60/40, roll into two 5 mm rounds between parchment sheets, and chill 30 minutes until firm."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_4.png",
+      "vi": "Lót đĩa bột lớn vào khuôn tròn đế rời 22 cm (ép cao lên thành 3.5 cm); dàn kín nhân kem trứng lạnh vào giữa (chừa viền 1.5 cm sạch không dính kem).",
+      "fr": "Foncer un moule de 22 cm avec le grand disque et garnir de crème froide en laissant 1,5 cm de bord libre.",
+      "en": "Press larger dough round up sides of a 22 cm pan; spread chilled custard inside leaving a clean 1.5 cm rim."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "13'",
+      "image": "steps/step_5.png",
+      "vi": "Phết chút nước lên viền bột, phủ đĩa bột nắp lên ép kín mép; quét lòng đỏ trứng pha chút sữa lên mặt rồi dùng sống nĩa kẻ đường ca-rô (hoặc chữ thập Basque…",
+      "fr": "Sceller avec le second disque, dorer au jaune d'œuf et tracer le quadrillage traditionnel à la fourchette.",
+      "en": "Seal with top dough round, brush with egg wash, and score the classic diamond crosshatch with fork tines."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "13'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 180°C trong 35–40 phút tới mặt bánh vàng nâu bóng rực rỡ; để nguội hẳn trên rack rồi chờ ít nhất 2 giờ (ngon nhất hôm sau!) mới cắt lát đẹp!",
+      "fr": "Cuire 35–40 min à 180 °C jusqu'à croûte ambrée ; refroidir complètement avant de déguster (meilleur le lendemain).",
+      "en": "Bake 35–40 min at 180°C until gleaming amber-brown; cool thoroughly (tastes even better next day!)."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Hãy kiên nhẫn chờ bánh nguội hoàn toàn mới mở khuôn đế rời — khi còn nóng lớp vỏ bơ hạnh nhân rất giòn mềm dễ vỡ!",
+    "fr": "Attendez le refroidissement complet avant de démouler : chaude, la pâte sablée est très fragile.",
+    "en": "Wait until fully cooled before releasing the springform rim—hot almond shortbread is wonderfully fragile!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt lát ở nhiệt độ phòng — cảm nhận lớp vỏ bơ hạnh nhân bùi giòn ôm nhân kem vani mềm mịn như nhung bên trong!",
+      "fr": "À savourer à température ambiante au goûter ou en dessert, avec un café ou un thé.",
+      "en": "Enjoy at room temperature for afternoon tea or dessert—crisp almond biscuit shell around cool creamy custard!"
+    },
+    {
+      "vi": "Giữ độ ngon tuyệt vời trong 3 ngày ở nơi mát thoáng (chỉ cất tủ lạnh nếu trời quá nóng, nhớ lấy ra ngoài 20 phút…",
+      "fr": "Se garde 3 jours sans perdre sa texture fondante-sablée caractéristique.",
+      "en": "Keeps wonderfully for 3 days—temper 20 minutes from the fridge so the buttery crust stays tender."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lớp vỏ bơ hạnh nhân dày mềm giòn như bánh quy khổng lồ khứa hoa văn vàng bóng, ẩn giấu nhân kem trứng vani (hoặc mứt anh đào đen)",
+    "fr": "Pâte sablée dorée et fondante aux amandes renfermant une onctueuse crème pâtissière vanille-citron",
+    "en": "Thick, tender almond butter-cookie crust scored golden-brown around a lush Bourbon vanilla pastry-cream heart"
+  },
+  "story": {
+    "vi": "Ra đời tại Cambo-les-Bains (xứ Basque) đầu thế kỷ 19, chiếc bánh trứ danh với hai 'phe' nhân kinh điển: nhân kem trứng vani thơm vỏ chanh (Crème Pâtissière) và nhân mứt anh đào đen Itxassou!",
+    "fr": "Né à Cambo-les-Bains au XIXe siècle, éternel débat gourmand entre cœur crème pâtissière et confiture de cerises noires !",
+    "en": "Born in 19th-century Cambo-les-Bains—sparking a joyful Basque debate between silky vanilla custard and black cherry jam!"
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 10",
+      "fr": "Sommaire Tome 10",
+      "en": "Volume 10 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "pate-de-campagne-maison",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Patê Thịt Heo Đồng Quê (Pâté de Campagne)",
+        "fr": "Pâté de Campagne Maison aux Herbes",
+        "en": "Rustic Homemade French Country Pâté"
+      }
+    },
+    {
+      "id": "terrine-de-foies-de-volaille",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Patê Gan Gà Bơ Mịn (Terrine de Foies)",
+        "fr": "Mousse & Terrine de Foies de Volaille",
+        "en": "Silky French Chicken Liver Pâté"
+      }
+    },
+    {
+      "id": "pate-en-croute-bistro",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Patê Bọc Vỏ Ngàn Lớp (Pâté en Croûte)",
+        "fr": "Pâté en Croûte Feuilleté (Pâté Chaud)",
+        "en": "Crisp Puff-Pastry Meat Pie (Pâté en Croûte)"
+      }
+    },
+    {
+      "id": "saucisson-brioche-lyonnais",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Xúc Xích Bọc Bánh Brioche (Saucisson)",
+        "fr": "Saucisson Brioché Lyonnais aux Pistaches",
+        "en": "Lyon Brioche-Baked Pistachio Sausage"
+      }
+    },
+    {
+      "id": "steak-au-poivre-cognac",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bít-tết Tiêu Đập Xốt Kem (Steak au Poivre)",
+        "fr": "Steak au Poivre Concassé & Crème",
+        "en": "Classic Cracked-Pepper Steak au Poivre"
+      }
+    },
+    {
+      "id": "hachis-parmentier-gratin",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Thịt Bò Hầm Phủ Khoai Nướng (Parmentier)",
+        "fr": "Hachis Parmentier Gratiné au Comté",
+        "en": "French Braised Beef & Mash (Hachis Parmentier)"
+      }
+    },
+    {
+      "id": "vol-au-vent-bouchee-reine",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Vỏ Ngàn Lớp Nhân Gà Kem (Vol-au-Vent)",
+        "fr": "Bouchée à la Reine & Vol-au-Vent Volaille",
+        "en": "Queen's Puff-Pastry Chicken Vol-au-Vent"
+      }
+    },
+    {
+      "id": "cordon-bleu-escalope-fromage",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Thịt Cuộn Phô Mai Giòn (Cordon Bleu)",
+        "fr": "Cordon Bleu Maison au Comté & Jambon",
+        "en": "Crispy French Homemade Cordon Bleu"
+      }
+    },
+    {
+      "id": "jambon-beurre-parisien",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mì Bơ & Giăm Bông (Jambon-Beurre)",
+        "fr": "Le Vrai Jambon-Beurre Parisien",
+        "en": "Authentic Parisian Jambon-Beurre Baguette"
+      }
+    },
+    {
+      "id": "steak-tartare-au-couteau",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Bò Tái Chanh Thái Tay (Steak Tartare)",
+        "fr": "Steak Tartare au Couteau de Brasserie",
+        "en": "Hand-Cut Paris Bistro Steak Tartare"
+      }
+    },
+    {
+      "id": "oeufs-mayonnaise-bistro",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Trứng Lòng Đào Mayonnaise (Œufs Mayo)",
+        "fr": "Œufs Mayonnaise de Bistro Parisien",
+        "en": "Paris Bistro Soft-Boiled Œufs Mayonnaise"
+      }
+    },
+    {
+      "id": "croque-madame-oeuf-cheval",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mì Nướng Ốp-la (Croque-Madame)",
+        "fr": "Croque-Madame Gratiné & Œuf au Plat",
+        "en": "Golden Parisian Croque-Madame with Fried Egg"
+      }
+    },
+    {
+      "id": "ragout-de-boeuf-carottes",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bò Hầm Cà Rốt Khoai Tây (Bœuf Carottes)",
+        "fr": "Bœuf aux Carottes Fondantes Grand-Mère",
+        "en": "Grandmother's French Beef & Carrot Stew"
+      }
+    },
+    {
+      "id": "langue-de-boeuf-sauce-piquante",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Lưỡi Bò Hầm Xốt Dưa Chua (Sauce Piquante)",
+        "fr": "Langue de Bœuf Sauce Piquante aux Cornichons",
+        "en": "Braised Beef Tongue in Tangy Cornichon Sauce"
+      }
+    },
+    {
+      "id": "baba-au-rhum-chantilly",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Nấm Bơ Thấm Xirô Kem (Baba Chantilly)",
+        "fr": "Baba au Rhum (ou Agrumes) & Chantilly",
+        "en": "Syrup-Soaked French Baba with Chantilly"
+      }
+    },
+    {
+      "id": "pain-perdu-brioche-caramel",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mì Brioche Chiên Bơ Sữa (Pain Perdu)",
+        "fr": "Pain Perdu Brioché Caramélisé au Beurre",
+        "en": "Caramelized French Brioche Pain Perdu"
+      }
+    }
+  ]
+}

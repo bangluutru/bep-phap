@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 2 · Xứ Nice & Duyên Hải Côte d'Azur Rực Nắng",
+    "fr": "Chap. 2 · Nice & Côte d'Azur : Cuisine du Soleil",
+    "en": "Ch.2 · Nice & Riviera Coastal Classics"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Xứ Nice & Duyên Hải Côte d'Azur Rực Nắng",
+    "fr": "CH.2 · Nice & Côte d'Azur : Cuisine du Soleil",
+    "en": "CH.2 · Nice & Riviera Coastal Classics"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Xứ Nice & Duyên…",
+    "fr": "Ch.2 · Nice & Côte…",
+    "en": "Ch.2 · Nice & Riviera…"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "socca-de-nice-pois-chiches",
+    "pan-bagnat-nicois-thon",
+    "petits-farcis-nicois-legumes",
+    "tarte-tropezienne-brioche"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · NAM ĐỊA TRUNG HẢI & CORSE",
+      "fr": "CHAPITRE 2 · MIDI MÉDITERRANÉEN & CORSE",
+      "en": "CHAPTER 2 · MEDITERRANEAN SOUTH & CORSICA"
+    },
+    "title": {
+      "vi": "Xứ Nice & Duyên Hải Côte d'Azur Rực Nắng",
+      "fr": "Nice & Côte d'Azur : Cuisine du Soleil",
+      "en": "Nice & Riviera Coastal Classics"
+    },
+    "lead": {
+      "vi": "Bánh đậu gà Socca, bánh mì bãi biển Pan Bagnat, rau củ nhồi Petits Farcis và bánh kem hoa cam Tropézienne",
+      "fr": "Socca niçoise, Pan Bagnat, Petits Farcis du jardin et Tarte Tropézienne",
+      "en": "Crisp chickpea Socca, olive-oil Pan Bagnat, stuffed Petits Farcis, and Saint-Tropez Tarte Tropézienne"
+    },
+    "landmark_name": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "landmark_place": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "story": {
+      "vi": "Ẩm thực Nice mộc mạc nhưng rực rỡ sắc màu mùa hè — hoàn hảo cho khí hậu nắng ấm nhiệt đới Việt Nam.",
+      "fr": "La cuisine niçoise, légère et solaire, s'accorde merveilleusement aux climats chauds.",
+      "en": "Vibrant, sun-kissed Niçoise cooking shines especially bright in warm climates like Vietnam."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bột đậu gà nguyên chất (Farine de pois chiches)",
+        "Bánh mì tròn vỏ mỏng giòn (hoặc ổ Baguette lớn)",
+        "Rau củ nhồi nhỏ: 4 cà chua, 3 bí ngòi, 2 ớt chuông"
+      ],
+      "fr": [
+        "Farine de pois chiches fine",
+        "4 pains ronds fermes (pains bagnats)",
+        "Tomates, courgettes & poivrons moyens"
+      ],
+      "en": [
+        "Fine chickpea (gram) flour",
+        "4 crusty round sandwich rolls",
+        "Tomatoes, zucchini & bell peppers"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Ẩm thực Nice mộc mạc nhưng rực rỡ sắc màu mùa hè — hoàn hảo cho khí hậu nắng ấm nhiệt đới Việt Nam.</span>",
+      "fr": "<b>Note chap. 2 :</b><span>La cuisine niçoise, légère et solaire, s'accorde merveilleusement aux climats chauds.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>Vibrant, sun-kissed Niçoise cooking shines especially bright in warm climates like Vietnam.</span>"
+    },
+    "card_descs": {
+      "socca-de-nice-pois-chiches": {
+        "vi": "Món ăn đường phố huyền thoại phố cổ Nice: bánh bột đậu gà mỏng nướng cháy xém giòn rụm ngoài, mềm bùi trong…",
+        "fr": "Star des rues du Vieux-Nice : fine galette de farine de pois chiches dorée et craquante à l'huile d'olive, 100 % sans…",
+        "en": "Old Nice's iconic street-food flatbread: blistered, crispy-edged chickpea crêpe with tender nutty interior (vegan & GF!)"
+      },
+      "pan-bagnat-nicois-thon": {
+        "vi": "'Bánh mì tắm dầu' trứ danh bãi biển Nice: ổ bánh tròn chà tỏi thấm dầu olive giấm vang, kẹp trọn Salade…",
+        "fr": "Le « pain baigné » des plages de Nice : pain rond frotté à l'ail et imbibé d'huile d'olive, garni de thon, tomates…",
+        "en": "Nice's pressed 'bathed bread' beach sandwich: garlic-rubbed round roll soaked in olive oil & stacked with tuna, egg &…"
+      },
+      "petits-farcis-nicois-legumes": {
+        "vi": "Rau củ mùa hè khoét ruột (cà chua, bí ngòi tròn, hành tây, ớt chuông) nhồi thịt băm thảo mộc phô mai, nướng…",
+        "fr": "Tomates, courgettes, poivrons et oignons garnis d'une farce fine aux herbes, ail et parmesan, dorés à l'huile d'olive",
+        "en": "Hollowed tomatoes, zucchini, peppers, and onions stuffed with garlicky herb-cheese filling and roasted golden"
+      },
+      "tarte-tropezienne-brioche": {
+        "vi": "Ổ bánh Brioche mềm xốp rắc đường hạt ngọc trắng giòn, xẻ ngang kẹp lớp kem Diplomate vani hương hoa cam dày…",
+        "fr": "Brioche moelleuse au sucre perlé garnie d'une généreuse crème légère vanille et eau de fleur d'oranger",
+        "en": "Pearl-sugar studded buttery brioche split and filled tall with cloud-light vanilla & orange-blossom cream"
+      }
+    }
+  }
+}

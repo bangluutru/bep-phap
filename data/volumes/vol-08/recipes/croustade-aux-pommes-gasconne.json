@@ -1,0 +1,216 @@
+{
+  "id": "croustade-aux-pommes-gasconne",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Bánh Táo Vỏ Lụa Giòn (Croustade Gasconne)",
+    "fr": "Croustade aux Pommes de Gascogne",
+    "en": "Gascon Crispy Phyllo Apple Pastry"
+  },
+  "phonetic": {
+    "ipa": "/kʁus.tad o pɔm/",
+    "vi_read": "Cờ-rút-tát ô Pom",
+    "search_ascii": "croustade aux pommes gascogne pastis gascon phyllo filo apple pie"
+  },
+  "time": "60'",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.1,
+      "label": {
+        "vi": "Vò Sóng Mây Cho Độ Giòn Đa Chiều",
+        "fr": "Voiles Froissés Caramélisés au Beurre",
+        "en": "Crinkled Layers Maximize Crisp Caramel"
+      },
+      "note": {
+        "vi": "Vò nhẹ 4 lá trên cùng tạo hàng chục khoảng khí nóng luồn qua từng lớp bơ–đường, nướng lên đẹp như điêu khắc và giòn tan cực nhẹ.",
+        "fr": "Froisser les feuilles supérieures laisse circuler l'air chaud pour un croquant léger sans lourdeur.",
+        "en": "Loosely crinkling the top sheets lets oven heat caramelize every butter-sugar fold into featherlight crunch."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Táo giòn chua ngọt (Fuji/Granny Smith) thái lát",
+      "fr": "Pommes acidulées en fines tranches",
+      "en": "Crisp apples, thinly sliced",
+      "amount": "750 g (5 quả)"
+    },
+    {
+      "vi": "Vỏ bánh siêu mỏng Phyllo / Filo (10 lá)",
+      "fr": "Feuilles de pâte filo (10 feuilles)",
+      "en": "Phyllo / filo pastry sheets",
+      "amount": "10 lá"
+    },
+    {
+      "vi": "Bơ lạt đun chảy (phết từng lớp lá siêu giòn)",
+      "fr": "Beurre doux fondu",
+      "en": "Melted unsalted butter",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Đường vàng/đường cát (ướp táo + rắc giữa lá)",
+      "fr": "Cassonade ou sucre semoule",
+      "en": "Brown or granulated sugar",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Nước hoa cam (hoặc vani) & nước cốt 1/2 quả chanh",
+      "fr": "Fleur d'oranger, vanille & citron",
+      "en": "Orange blossom, vanilla & lemon",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Rượu Armagnac (tùy chọn — xem bản 0% bên dưới)",
+      "fr": "Armagnac (facultatif)",
+      "en": "Armagnac brandy (optional)",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mua vỏ Phyllo (Filo) hoặc dùng vỏ bánh tráng bía (Spring roll wrapper) → Vỏ Phyllo đông lạnh bán sẵn tại Annam/AEON/Baker's Mart; nếu…",
+      "fr": "Pâte filo → La pâte filo (ou feuilles de brick) offre le même feuilletage aérien en 20 minutes chrono.",
+      "en": "Phyllo / Brick swap → Frozen phyllo or crisp French brick sheets deliver authentic lacy crunch in 20 minutes!"
+    },
+    {
+      "vi": "Phiên bản 0% cồn thơm ngất ngây → Thay 2 tbsp rượu Armagnac bằng 2 tbsp nước ép táo + 1 tsp nước hoa cam (hoặc 1/2 tsp vỏ cam bào +…",
+      "fr": "Sans alcool → Remplacer l'Armagnac par 2 c. à s. de jus de pomme + 1 c. à c. d'eau de fleur d'oranger.",
+      "en": "0% alcohol swap → Replace Armagnac with 2 tbsp apple juice plus 1 tsp orange blossom water and vanilla."
+    },
+    {
+      "vi": "Lớp vụn bánh mì hoặc bột hạnh nhân hút nước táo → Rắc 2 tbsp bột hạnh nhân lên lớp vỏ đáy trước khi xếp táo giúp đáy bánh giòn khô ráo…",
+      "fr": "Fond bien sec → Saupoudrer 2 c. à s. de poudre d'amande sous les pommes pour absorber leur jus.",
+      "en": "Soggy-bottom shield → Dust 2 tbsp almond flour onto the pastry base before adding apples to soak up juice."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ, bỏ lõi và thái lát mỏng 750 g táo; trộn đều với 45 g đường, nước 1/2 quả chanh, vani, nước hoa cam (và 2 tbsp Armagnac nếu dùng), ướp thơm 15 phút…",
+      "fr": "Trancher finement les pommes et macérer 15 min avec 45 g de sucre, citron, vanille et fleur d'oranger ; égoutter.",
+      "en": "Peel and thinly slice 750 g apples; toss 15 min with 45 g sugar, lemon, vanilla, and orange blossom, then drain."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Làm nóng lò 185°C. Phết bơ khuôn tròn 24 cm; trải lần lượt 6 lá Phyllo xếp chồng xoay góc hoa thị — giữa MỖI lá phết bơ chảy và rắc 1 tsp đường vàng (để mép…",
+      "fr": "Superposer 6 feuilles filo en étoile dans un moule de 24 cm en beurrant et sucrant chaque feuille.",
+      "en": "Layer 6 phyllo sheets in a buttered 24 cm pan rotated like petals, brushing melted butter and sprinkling sugar on every sheet."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Rắc 2 tbsp bột hạnh nhân lên đáy vỏ rồi xếp toàn bộ lát táo đã ướp ráo nước vào gọn gàng phẳng đẹp.",
+      "fr": "Saupoudrer de 2 c. à s. de poudre d'amande et garnir harmonieusement de toutes les pommes égouttées.",
+      "en": "Scatter 2 tbsp almond flour across the bottom and pile all drained fragrant apple slices evenly inside."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Gấp các mép lá Phyllo thừa bên ngoài ôm gọn vào trên mặt táo, phết thêm lớp bơ chảy mỏng.",
+      "fr": "Rabattre les bords qui dépassent sur les pommes et badigeonner de beurre fondu.",
+      "en": "Fold overhanging phyllo edges gently inward over the apples and brush lightly with melted butter."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Phết bơ rắc đường từng lá trong 4 lá Phyllo còn lại, VÒ NHẸ NHÀNG thành từng dải gợn sóng mây bồng bềnh xếp kín trên đỉnh tạo chiếc vương miện nghệ thuật!",
+      "fr": "Beurrer, sucrer puis froisser souplement les 4 dernières feuilles en voiles aériens sur le dessus.",
+      "en": "Butter and sugar the remaining 4 phyllo sheets, loosely crinkle them into airy waves, and crown the top!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 185°C trong 32–36 phút đến khi vương miện vỏ bánh phồng vàng hổ phách giòn tan; rắc chút đường bột ăn ấm (ngon nhất trong ngày!).",
+      "fr": "Cuire 32–36 min à 185 °C jusqu'à couronne dorée et croustillante ; poudrer de sucre glace et servir tiède.",
+      "en": "Bake 32–36 min at 185°C until deeply amber and shattering crisp; dust with icing sugar and serve warm!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Luôn đậy khăn ẩm nhẹ lên xấp lá Phyllo chưa dùng tới trong lúc phết bơ — lá siêu mỏng khô rất nhanh chỉ sau 3 phút ra gió!",
+    "fr": "Couvrez toujours les feuilles filo en attente d'un torchon légèrement humide pour éviter qu'elles ne cassent.",
+    "en": "Keep unused phyllo sheets under a barely damp towel as you work so they never dry brittle!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng dao răng cưa cắt nhẹ khi bánh còn ấm nóng, đặt bên cạnh 1 viên kem vani lạnh tan chảy vào từng nếp vỏ giòn tan!",
+      "fr": "Trancher délicatement tiède au couteau-scie avec une boule de glace vanille ou crème fraîche.",
+      "en": "Saw gently warm with a serrated blade alongside melting vanilla ice cream or cold crème fraîche."
+    },
+    {
+      "vi": "Nên thưởng thức ngay trong ngày để cảm nhận âm thanh vỡ giòn rụm lừng danh của bánh Croustade Gascogne!",
+      "fr": "À savourer le jour même pour profiter de son croquant aérien inimitable.",
+      "en": "Enjoy same-day while the butter-sugar phyllo crown shatters like caramelized spun glass!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hàng chục lớp vỏ mỏng tang như cánh ve phết bơ đường nướng vàng rụm, vò gợn sóng nghệ thuật trên nhân táo thơm vani hoa cam",
+    "fr": "Voiles de pâte ultra-fine beurrées et sucrées, froissées en couronne dorée sur des pommes parfumées à la vanille",
+    "en": "Whisper-thin buttered and sugared pastry sheets crinkled into a shattering golden crown over vanilla-scented apples"
+  },
+  "story": {
+    "vi": "Còn gọi là 'Pastis Gascon' (vùng Gers & Occitanie), xưa kia các bà nội trợ kéo căng tấm bột trên cả mặt bàn ăn mỏng tới mức đọc được chữ xuyên qua — nay dùng vỏ Phyllo/Filo tái hiện chuẩn 100% chỉ trong 25 phút!",
+    "fr": "Aussi appelée Pastis gascon : autrefois étirée sur toute la table familiale jusqu'à transparence, sublime aujourd'hui en pâte filo !",
+    "en": "Also called Pastis Gascon—historically hand-stretched across the entire dining table until translucent; effortlessly made today with phyllo!"
+  }
+}

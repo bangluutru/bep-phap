@@ -1,0 +1,216 @@
+{
+  "id": "soupe-au-pistou-basilic",
+  "chapter_id": "ch01",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Súp Rau Mùa Hè Xốt Húng Quế (Pistou)",
+    "fr": "Soupe au Pistou Provençale au Basilic",
+    "en": "Provence Summer Vegetable Soup with Pistou"
+  },
+  "phonetic": {
+    "ipa": "/sup o pis.tu/",
+    "vi_read": "Xúp ô Pít-tu",
+    "search_ascii": "soupe au pistou provence basil garlic olive oil summer bean soup"
+  },
+  "time": "65'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.65,
+      "label": {
+        "vi": "Súp Nóng Gặp Xốt Thảo Mộc Sống",
+        "fr": "Bouillon Chaud & Pistou Cru",
+        "en": "Hot Broth Meets Raw Herb Pistou"
+      },
+      "note": {
+        "vi": "Nhiệt độ của bát súp làm bung tinh dầu tươi của lá húng quế sống mà không nấu thâm hay phá hủy hương thơm tinh khiết.",
+        "fr": "La chaleur de la soupe libère les huiles essentielles du basilic cru sans jamais le noircir.",
+        "en": "Hot soup gently blooms raw basil oils right under your nose without ever dulling its emerald freshness."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đậu ve Pháp cắt khúc + bí ngòi cắt hạt lựu",
+      "fr": "Haricots verts & courgettes en dés",
+      "en": "Green beans & diced zucchini",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Đậu trắng & đậu đỏ đóng hộp (hoặc nấu sẵn)",
+      "fr": "Haricots blancs & rouges cuits",
+      "en": "Cooked white & red beans",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Khoai tây, cà rốt, hành tây & cà chua cắt lựu",
+      "fr": "Pommes de terre, carottes & tomates",
+      "en": "Potato, carrot, onion & tomato",
+      "amount": "600 g tổng"
+    },
+    {
+      "vi": "Mì ống tí hon (Coquillettes / Ditalini)",
+      "fr": "Petites pâtes (coquillettes)",
+      "en": "Tiny soup pasta",
+      "amount": "90 g"
+    },
+    {
+      "vi": "Xốt Pistou: 2 bó húng quế Tây tươi (60 g) + 3…",
+      "fr": "Pistou : 2 bouquets basilic + 3 ail",
+      "en": "Pistou: 60 g sweet basil + 3 garlic",
+      "amount": "60 g lá"
+    },
+    {
+      "vi": "Dầu olive EVOO (90 ml) + phô mai Parmesan/Comté",
+      "fr": "Huile d'olive EVOO & fromage râpé",
+      "en": "Olive oil & grated Parmesan/Comté",
+      "amount": "90 ml + 50 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Húng quế Tây (Sweet Basil) tại VN → Có bán rất nhiều tại siêu thị Đà Lạt Hasfarm, Annam, AEON, chợ rau sạch; tránh dùng 100% húng quế…",
+      "fr": "Basilic frais → Choisir du grand basilic vert doux de Provence aux feuilles bien parfumées.",
+      "en": "Basil tip → Use sweet Italian/French Genovese basil rather than anise-heavy Thai basil for true Provence aroma."
+    },
+    {
+      "vi": "Bản 100% Thuần Chay (Vegan) → Bỏ phô mai bào trong xốt Pistou (đúng chuẩn cổ điển Provence ngày xưa chỉ có húng quế + tỏi + dầu olive…",
+      "fr": "100 % végétal → Le pistou originel se fait sans fromage : uniquement basilic, ail, huile d'olive et sel !",
+      "en": "100% Vegan authentic → Classic historic Provence pistou omits cheese—just basil, garlic, olive oil & salt!"
+    },
+    {
+      "vi": "Giữ màu xanh ngọc bích cho Pistou → KHÔNG BAO GIỜ đun sôi xốt Pistou trong nồi súp! Chỉ múc từng muỗng khuấy thẳng vào bát súp nóng…",
+      "fr": "Pistou cru à table → Ne jamais cuire le pistou : servir froid à incorporer dans chaque bol brûlant.",
+      "en": "Serve pistou raw → Never cook basil pistou in the pot—swirl cool spoonfuls straight into hot bowls!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "11'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt hạt lựu đều 1 cm cà rốt, khoai tây, hành tây, bí ngòi, cà chua chín và cắt khúc 2 cm đậu ve xanh.",
+      "fr": "Tailler en petits dés réguliers de 1 cm carottes, pommes de terre, oignon, courgettes, tomates et haricots verts.",
+      "en": "Cut carrots, potatoes, onion, zucchini, tomatoes, and green beans into neat uniform 1 cm dice."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_2.png",
+      "vi": "Phi mềm hành tây với 2 tbsp dầu olive trong nồi lớn 4 phút; thêm cà rốt, khoai tây, cà chua, 2 nhánh xạ hương và 1.6 L nước hầm rau củ (hoặc nước lọc) đun…",
+      "fr": "Suer l'oignon 4 min à l'huile d'olive, ajouter carottes, pommes de terre, tomates, thym et 1,6 L de bouillon ; cuire 15 min.",
+      "en": "Soften onion 4 min in olive oil; add carrots, potatoes, tomatoes, thyme, and 1.6 L vegetable broth; simmer 15 min."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "11'",
+      "image": "steps/step_3.png",
+      "vi": "Thả đậu ve xanh, bí ngòi và 400 g đậu trắng–đỏ đã chín xả ráo vào nồi tiếp tục ninh liu riu 12 phút.",
+      "fr": "Ajouter haricots verts, courgettes et haricots en grains cuits ; mijoter doucement 12 min.",
+      "en": "Add green beans, diced zucchini, and cooked drained white & red beans; simmer gently 12 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_4.png",
+      "vi": "Cho 90 g mì ống tí hon vào nấu thêm 8 phút tới mì chín vừa mềm (nhớ nêm muối tiêu vừa miệng và vớt bỏ cành xạ hương).",
+      "fr": "Verser les petites pâtes et cuire 8 min al dente ; ajuster sel et poivre.",
+      "en": "Stir in 90 g tiny soup pasta and cook 8 min until tender; remove thyme stems and adjust salt and pepper."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "11'",
+      "image": "steps/step_5.png",
+      "vi": "Trong lúc ninh súp, làm xốt Pistou: giã nhuyễn bằng cối (hoặc xay nhanh vài nhịp) 60 g lá húng quế Tây tươi, 3 tép tỏi, 1/2 tsp muối biển, từ từ rưới 90 ml…",
+      "fr": "Piler au mortier basilic frais, 3 gousses d'ail et sel ; monter progressivement avec 90 ml d'huile d'olive et le fromage.",
+      "en": "Pound or pulse fresh sweet basil, 3 garlic cloves, and salt, streaming in 90 ml olive oil and grated cheese into bright emerald paste."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "11'",
+      "image": "steps/step_6.png",
+      "vi": "Múc súp rau củ nóng hổi ra từng tô, đặt một thìa đầy xốt Pistou xanh ngọc lên giữa bát (và đặt cả chén Pistou giữa bàn) để mọi người tự khuấy tỏa hương ngất…",
+      "fr": "Servir la soupe bien chaude couronnée d'une belle cuillerée de pistou cru à mélanger au dernier moment !",
+      "en": "Ladle steaming soup into bowls and float a vibrant spoonful of raw emerald pistou on top to swirl in tableside!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Nhớ cắt tất cả các loại rau củ cùng kích cỡ 1 cm (Brunoise) để mỗi muỗng súp múc lên đều đủ sắc xanh, đỏ, trắng, vàng hài hòa!",
+    "fr": "Coupez tous les légumes en dés identiques de 1 cm pour que chaque cuillerée soit un arc-en-ciel.",
+    "en": "Dice every vegetable to the same 1 cm size so each spoonful holds a colorful symphony of summer!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Khuấy tan thìa xốt Pistou vào bát súp nóng — lập tức cả bàn ăn bừng lên hương húng quế tỏi và dầu olive mùa hè…",
+      "fr": "Mélanger le pistou dans le bol brûlant pour libérer instantanément tout le parfum du basilic.",
+      "en": "Swirl the raw basil pistou into your hot bowl to release an instant cloud of summer garden perfume!"
+    },
+    {
+      "vi": "Ngon không kém khi ăn ở nhiệt độ ấm mát vào chiều hè nóng nực kèm lát bánh mì nướng chà tỏi.",
+      "fr": "Délicieuse aussi tiède les soirs d'été avec une tranche de pain de campagne grillé.",
+      "en": "Equally delightful enjoyed warm on hot summer evenings alongside crisp country toast."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nồi súp rau củ rực rỡ sắc hè (đậu ve, bí ngòi, đậu trắng, cà chua, mì nhỏ), khuấy ngay 1 muỗng xốt Pistou húng quế tỏi xanh ngọc",
+    "fr": "Mijoté de légumes d'été (haricots, courgettes, tomates, pâtes fines) couronné de pistou frais au basilic et ail",
+    "en": "Vibrant summer soup of beans, zucchini, tomatoes, and tiny pasta swirled tableside with emerald garlic-basil pistou"
+  },
+  "story": {
+    "vi": "Chị em họ của Pesto xứ Genoa nước Ý nhưng Pistou vùng Provence (từ chữ 'pistar' = giã cối) thuần khiết không dùng hạt thông — chỉ giã tươi lá húng quế Tây, tỏi, dầu olive và phô mai bào!",
+    "fr": "Cousin du pesto génois sans pignons : le pistou provençal marie basilic frais, ail, huile d'olive fruitée et fromage.",
+    "en": "Provence's pine-nut-free cousin to pesto: freshly pounded sweet basil, garlic, fruity olive oil, and hard cheese."
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "vol-au-vent-bouchee-reine",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Vỏ Ngàn Lớp Nhân Gà Kem (Vol-au-Vent)",
+    "fr": "Bouchée à la Reine & Vol-au-Vent Volaille",
+    "en": "Queen's Puff-Pastry Chicken Vol-au-Vent"
+  },
+  "phonetic": {
+    "ipa": "/vɔ.lo.vɑ̃ bu.ʃe a la ʁɛn/",
+    "vi_read": "Vôn-ô-văng / Bu-sê a la Ren",
+    "search_ascii": "vol au vent bouchee a la reine puff pastry chicken mushroom veloute"
+  },
+  "time": "58'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Ứng Dụng Xốt Mẹ #2 Velouté Suprême",
+        "fr": "Pâte Feuilletée & Sauce Suprême",
+        "en": "Crisp Feuilletage Meets Velouté Suprême"
+      },
+      "note": {
+        "vi": "Kết hợp vỏ ngàn lớp bơ giòn rụm với Xốt Mẹ #2 Velouté đánh kem tươi tạo thành bài học thực hành tuyệt đẹp của Bếp Pháp.",
+        "fr": "La rencontre d'un feuilletage parfait et de la sauce Suprême dérivée du Velouté classique.",
+        "en": "Flaky butter pastry filled with cream-enriched Mother Sauce #2 Velouté—textbook French craft."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ ngàn lớp bơ nguyên chất (dày ~3 mm)",
+      "fr": "Pâte feuilletée pur beurre (2 plaques)",
+      "en": "All-butter puff pastry sheets",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Thịt ức/má đùi gà cắt hạt lựu 1.5 cm",
+      "fr": "Blancs/cuisses de volaille en dés",
+      "en": "Chicken breast/thighs, 1.5 cm dice",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Nấm mỡ Paris cắt lát mỏng & 2 củ hành tím",
+      "fr": "Champignons émincés & échalotes",
+      "en": "Sliced button mushrooms & shallots",
+      "amount": "220 g"
+    },
+    {
+      "vi": "Bơ lạt (35 g) + Bột mì (30 g) làm Roux vàng",
+      "fr": "Beurre (35 g) + farine (30 g)",
+      "en": "Butter & flour (blond roux)",
+      "amount": "35 g + 30 g"
+    },
+    {
+      "vi": "Nước hầm gà (350 ml) + Kem tươi (120 ml)",
+      "fr": "Fond blanc (350 ml) + crème (120 ml)",
+      "en": "Chicken stock + heavy cream",
+      "amount": "470 ml"
+    },
+    {
+      "vi": "1 lòng đỏ trứng (quét vỏ), chanh, nhục khấu &…",
+      "fr": "Jaune d'œuf, citron, muscade & persil",
+      "en": "Egg yolk, lemon, nutmeg & parsley",
+      "amount": "1 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết dựng tháp vỏ Vol-au-Vent cao vút tại nhà → Cắt 12 khoanh tròn đường kính 9 cm từ vỏ Puff Pastry lạnh; khoét rỗng tâm 8 khoanh…",
+      "fr": "Montage facile → Empiler 2 anneaux évidés sur un disque plein (sans dorer les tranches !) pour une montée droite.",
+      "en": "Sky-high tower trick → Stack 2 hollow pastry rings atop each solid base circle—NEVER get egg wash on cut edges!"
+    },
+    {
+      "vi": "Phiên bản Hải sản cao cấp (Vol-au-Vent aux Fruits de Mer) → Thay gà bằng 200 g tôm sú + 150 g cồi sò điệp áp chảo nhanh nấu cùng xốt…",
+      "fr": "Version marine → Remplacer la volaille par crevettes, noix de Saint-Jacques et moules en sauce fumet-crème !",
+      "en": "Seafood upgrade → Swap chicken for seared shrimp and scallops in silky fish-fumet cream sauce!"
+    },
+    {
+      "vi": "Chống nghiêng đổ khi nướng → Quét lòng đỏ trứng CHỈ lên bề mặt trên cùng, tránh để trứng chảy xuống cạnh cắt vì trứng chín sẽ dán dính…",
+      "fr": "Zéro dorure sur les bords → L'œuf sur les coupes colle les feuillets et empêche la poussée verticale.",
+      "en": "Clean vertical rise → Keep egg wash strictly on top surfaces—drips on cut edges glue puff layers shut!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt 12 đĩa tròn 9 cm từ vỏ Puff Pastry thật lạnh; giữ 4 đĩa nguyên làm đáy (châm lỗ nĩa giữa), dùng khuôn nhỏ 6 cm khoét rỗng tâm 8 đĩa còn lại thành 8…",
+      "fr": "Découper 12 disques de 9 cm très froids : 4 fonds piqués, 8 anneaux évidés (garder 4 petits chapeaux).",
+      "en": "Cut twelve 9 cm circles from icy-cold puff pastry: 4 docked bases plus 8 hollowed 6 cm rings (save 4 center caps!)."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Phết thật ít nước lạnh dính 2 chiếc nhẫn chồng thẳng lên mỗi đĩa đáy thành 4 tháp vỏ; cất lạnh 15 phút rồi quét lòng đỏ trứng lên mặt trên (KHÔNG để chảy…",
+      "fr": "Souder 2 anneaux par fond à l'eau froide, réfrigérer 15 min et dorer uniquement le dessus.",
+      "en": "Glue 2 rings atop each base with water, chill 15 min, and brush egg wash strictly on top faces (never sides!)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Nướng 200°C trong 18–22 phút (kèm 4 nắp tròn nhỏ) đến khi 4 tháp Vol-au-Vent nở phồng cao vàng óng giòn rụm; lấy ra ấn nhẹ phần lòng giữa tạo khoang sâu giữ…",
+      "fr": "Cuire 18–22 min à 200 °C jusqu'à croûtes hautes et dorées ; réserver au chaud.",
+      "en": "Bake 18–22 min at 200°C alongside the 4 little caps until puffed sky-high and golden; keep warm."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Làm nhân Suprême: áp chảo 350 g thịt gà cắt hạt lựu với 15 g bơ trong 4 phút vừa chín tới (gắp ra đĩa), rồi xào vàng 220 g nấm mỡ lát và hành tím 5 phút.",
+      "fr": "Saisir les dés de volaille 4 min au beurre (réserver), puis dorer champignons et échalotes 5 min.",
+      "en": "Sauté diced chicken 4 min in butter until just cooked (set aside), then brown sliced mushrooms & shallots 5 min."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Nấu Xốt Mẹ #2 Velouté: đun 35 g bơ + 30 g bột mì 2 phút thành Roux vàng nhạt, rót từ từ 350 ml nước hầm gà ấm đánh tan không vón rồi nấu sánh 5 phút; thêm…",
+      "fr": "Cuire un roux blond (35 g beurre + 30 g farine), mouiller de 350 ml fond blanc 5 min puis lier avec 120 ml crème, muscade et citron.",
+      "en": "Cook blond roux, whisk in 350 ml hot stock 5 min until velvety, then stir in 120 ml cream, nutmeg, lemon, salt & pepper."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Trộn thịt gà, nấm xào và ngò tây vào xốt kem nóng 2 phút; đặt 4 tháp vỏ ngàn lớp nóng lên đĩa, múc ngập nhân gà kem tràn nhẹ ra mép rồi đội chiếc nắp tròn…",
+      "fr": "Réunir volaille, champignons et persil dans la sauce ; garnir généreusement les 4 croûtes chaudes et poser le chapeau !",
+      "en": "Fold chicken, mushrooms, and parsley into hot Velouté; overflow warm pastry towers and perch golden caps jauntily!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Có thể nướng sẵn 4 vỏ Vol-au-Vent từ sáng; trước khi ăn chỉ cần sấy nóng vỏ 3 phút ở 175°C rồi múc nhân kem nóng vào là giòn rụm!",
+    "fr": "Cuisez les croûtes le matin et réchauffez-les 3 min à 175 °C avant de garnir au tout dernier moment.",
+    "en": "Bake pastry shells hours ahead, re-crisp 3 minutes at 175°C, and fill right at the last second!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn ngay lập tức để cảm nhận lớp vỏ ngàn lớp vỡ tan thấm đẫm xốt kem gà nấm nóng hổi cùng đĩa salad xanh thanh mát!",
+      "fr": "Servir sans attendre afin que le feuilletage croustille sous la sauce suprême brûlante.",
+      "en": "Serve immediately while featherlight puff layers crackle beneath hot velvety chicken-mushroom cream!"
+    },
+    {
+      "vi": "Món khai vị hoàng gia đỉnh cao cho các bữa tiệc cuối tuần hoặc lễ Noël — nhìn cực kỳ công phu nhưng dễ bất ngờ!",
+      "fr": "Entrée de fête royale d'un effet spectaculaire sur toute table de réception.",
+      "en": "A regal holiday starter that looks five-star yet comes together effortlessly at home."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Tháp bánh ngàn lớp bơ nướng phồng cao nhẹ tênh như bay trong gió, tràn ngập nhân thịt gà nấm mỡ và xốt nhung Velouté Suprême!",
+    "fr": "Écrin feuilleté pur beurre garni de volaille tendre, champignons sautés et sauce suprême veloutée",
+    "en": "Towering flaky butter pastry cups overflowing with tender chicken, sautéed mushrooms & silky Velouté cream sauce"
+  },
+  "story": {
+    "vi": "Gắn với Hoàng hậu Marie Leszczyńska (vợ Vua Louis XV, công chúa vùng Lorraine) và tên gọi 'Vol-au-Vent' (Bay trong gió) do đại sư Antonin Carême đặt để ca ngợi độ xốp nhẹ diệu kỳ của vỏ ngàn lớp!",
+    "fr": "Baptisée en l'honneur de la reine Marie Leszczyńska et nommée « Vol-au-Vent » par Carême pour son feuilletage aérien !",
+    "en": "Honoring Queen Marie Leszczyńska and dubbed 'Vol-au-Vent' ('flight in the wind') by Carême for its featherlight puff layers!"
+  }
+}

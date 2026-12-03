@@ -1,0 +1,231 @@
+{
+  "id": "pate-de-campagne-maison",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Patê Thịt Heo Đồng Quê (Pâté de Campagne)",
+    "fr": "Pâté de Campagne Maison aux Herbes",
+    "en": "Rustic Homemade French Country Pâté"
+  },
+  "phonetic": {
+    "ipa": "/pa.te də kɑ̃.paɲ/",
+    "vi_read": "Pa-tê đơ Căng-pa-nhơ",
+    "search_ascii": "pate de campagne terrine country pork liver pate banh mi"
+  },
+  "time": "110'",
+  "servings": "12",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.7,
+      "label": {
+        "vi": "Nướng Cách Thủy & Ép Lạnh 48 Giờ",
+        "fr": "Bain-Marie Doux & Pressage au Froid",
+        "en": "Gentle Water-Bath & Cold Pressing"
+      },
+      "note": {
+        "vi": "Nhiệt cách thủy dịu nhẹ giữ chất béo không chảy tách rời, còn ép lạnh 48 giờ giúp các lát patê mịn chặt và dậy trọn hương thảo mộc.",
+        "fr": "Le bain-marie préserve le juteux et le pressage à froid soude parfaitement les saveurs.",
+        "en": "Water-bath baking keeps juices locked in while cold pressing marries herbs and spices cleanly."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt nạc vai heo + Ba chỉ heo (xay thô vừa)",
+      "fr": "Échine & poitrine fraîche hachées gros",
+      "en": "Coarse-ground pork shoulder & belly",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Gan heo hoặc gan gà tươi (ngâm sữa khử mùi)",
+      "fr": "Foie de porc ou volaille",
+      "en": "Fresh pork or chicken liver",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Hành tím Échalote băm nhỏ & 3 tép tỏi băm",
+      "fr": "Échalotes & ail finement hachés",
+      "en": "Minced shallots & garlic",
+      "amount": "3 củ"
+    },
+    {
+      "vi": "Trứng gà tươi + 1/4 tsp bột ngũ vị Quatre-épices",
+      "fr": "1 œuf + quatre-épices",
+      "en": "1 egg + warm spices",
+      "amount": "1 quả"
+    },
+    {
+      "vi": "Muối biển tinh (16 g), tiêu đen giã & cỏ xạ hương",
+      "fr": "Sel fin (16 g), poivre & thym",
+      "en": "Fine sea salt (16 g), pepper & thyme",
+      "amount": "16 g muối"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói thái lát mỏng (lót khuôn)…",
+      "fr": "Bardes de lard fin & laurier",
+      "en": "Thin bacon strips & bay leaves",
+      "amount": "6 lát + 2 lá"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản 0% cồn vẫn thơm nức → Bỏ 2 tbsp rượu Cognac truyền thống, thay bằng 2 tbsp nước hầm gà + 1/4 tsp bột nhục đậu khấu + tiêu đen đập…",
+      "fr": "Sans alcool → Remplacer le Cognac par 2 c. à s. de bouillon et une pointe de quatre-épices.",
+      "en": "0% alcohol swap → Skip Cognac and season with 2 tbsp stock plus aromatic quatre-épices."
+    },
+    {
+      "vi": "Mẹo thử độ mặn CHUẨN 100% trước khi nướng → Lấy 1 viên thịt nhỏ bằng đồng xu áp chảo chín ăn thử — vừa miệng (hơi đậm nhẹ) thì mới đổ…",
+      "fr": "Test d'assaisonnement → Poêler une petite noisette de farce pour vérifier sel et poivre avant cuisson.",
+      "en": "Foolproof seasoning test → Fry a tiny coin-sized patty of raw mix and taste before baking the whole loaf!"
+    },
+    {
+      "vi": "Ủ lạnh 48 giờ sau khi nướng → Ép nhẹ khuôn patê trong tủ lạnh 1–2 ngày để mỡ đông kết mịn và gia vị ngấm đều — cắt lát sẽ mượt không…",
+      "fr": "Maturation 48 h → Laisser reposer 2 jours au frais sous poids léger pour une tenue et un parfum parfaits.",
+      "en": "48-hour chill rule → Weight and chill the baked terrine 1–2 days so slices cut cleanly and flavor blossoms."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "18'",
+      "image": "steps/step_1.png",
+      "vi": "Ngâm 200 g gan trong sữa tươi 20 phút rồi xả thấm khô, thái băm nhỏ. Phi mềm 3 củ hành tím và 3 tép tỏi với 15 g bơ trong 4 phút để nguội hoàn toàn.",
+      "fr": "Dégorger le foie 20 min dans le lait, hacher ; faire suer échalotes et ail 4 min au beurre et refroidir.",
+      "en": "Soak 200 g liver in milk 20 min, drain and chop; sauté minced shallots & garlic 4 min in butter and cool."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "18'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn đều 750 g thịt heo xay thô, 200 g gan băm, hành tỏi nguội, 1 quả trứng, 16 g muối, 1.5 tsp tiêu đen giã, 1 tsp cỏ xạ hương, 1/4 tsp Quatre-épices và 2…",
+      "fr": "Mélanger viandes, foie, échalotes, œuf, 16 g sel, poivre, thym et épices ; tester une boulette à la poêle.",
+      "en": "Mix ground pork, liver, cooled shallots, egg, 16 g salt, cracked pepper, thyme, spices & liquid; fry a tiny test patty."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "18'",
+      "image": "steps/step_3.png",
+      "vi": "Lót 6 lát ba chỉ xông khói mỏng dọc theo lòng khuôn chữ nhật Terrine (22×10 cm — để thừa hai mép); ép chặt nhân patê vào khuôn tránh bọt khí, gấp mép ba chỉ…",
+      "fr": "Chemiser la terrine de fines tranches de lard, tasser la farce sans bulles, rabattre et poser 2 feuilles de laurier.",
+      "en": "Line a 22×10 cm terrine pan with thin bacon, pack filling tightly, fold bacon over top, and lay 2 bay leaves on top."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "18'",
+      "image": "steps/step_4.png",
+      "vi": "Làm nóng lò 165°C. Đậy nắp khuôn (hoặc bọc giấy bạc kín), đặt vào khay sâu rót nước nóng ngập 1/2 thân khuôn nướng cách thủy (Bain-Marie) trong 75–85 phút…",
+      "fr": "Cuire au bain-marie couvert 75–85 min à 165 °C jusqu'à 72 °C à cœur (15 min découvert à la fin pour dorer).",
+      "en": "Bake covered in a hot water bath at 165°C for 75–85 min until center hits 72°C (uncover last 15 min to brown)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "18'",
+      "image": "steps/step_5.png",
+      "vi": "Lấy khuôn ra để nguội 30 phút, đặt 1 tấm bìa bọc giấy bạc cùng 2 hộp sữa/đồ hộp đè nhẹ lên mặt khuôn rồi cất tủ lạnh tối thiểu 24–48 giờ cho kết khối chắc…",
+      "fr": "Tiédir 30 min, poser une planchette lestée dessus et réfrigérer 24 à 48 h pour une coupe parfaite.",
+      "en": "Cool 30 min, weight top gently with two cans over foil, and chill 24–48 hours until firmly set."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "18'",
+      "image": "steps/step_6.png",
+      "vi": "Cắt lát dày 1.5 cm dọn lạnh trên thớt gỗ cùng dưa chuột bao tử Cornichons, hành muối, mù tạt hạt Dijon và bánh mì đồng quê nướng giòn!",
+      "fr": "Trancher épais et servir frais avec cornichons, moutarde à l'ancienne et pain de campagne toasté !",
+      "en": "Slice thick and serve chilled on a wooden board with crunchy cornichons, grainy Dijon, and grilled country bread!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Tỷ lệ vàng muối của nghệ nhân Charcuterie Pháp là đúng 16 g muối cho mỗi 1 kg tổng thịt & gan — không bao giờ bị nhạt hay quá mặn!",
+    "fr": "La règle d'or des charcutiers : exactement 16 g de sel fin par kilo de viande pour un équilibre parfait.",
+    "en": "French charcutiers' golden rule: exactly 16 g fine salt per 1 kg total meat & liver—fail-proof every time!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn lạnh kiểu Pháp kèm bánh mì đồng quê & Cornichons — HOẶC kẹp vào ổ bánh mì nóng cùng đồ chua và ngò rí kiểu Việt…",
+      "fr": "Sur pain de campagne aux cornichons à la française — ou dans un bánh mì croustillant aux pickles !",
+      "en": "Serve cold French-style with cornichons—or tuck into a warm Vietnamese bánh mì with pickled carrots!"
+    },
+    {
+      "vi": "Bảo quản trong tủ lạnh bọc kín dùng ngon suốt 7 ngày (hoặc cắt lát cấp đông tiện dùng cả tháng).",
+      "fr": "Se garde 7 jours bien filmé au réfrigérateur ou congelé en tranches individuelles.",
+      "en": "Keeps 7 days tightly wrapped in the fridge, or freeze individual slices for instant lunches."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Khuôn patê nướng cách thủy chắc thịt thơm tiêu đen, cỏ xạ hương, hành tím và lá nguyệt quế — cội nguồn patê bánh mì Việt!",
+    "fr": "Terrine rustique de porc et foie cuite au bain-marie, parfumée aux échalotes, thym, laurier et quatre-épices",
+    "en": "Water-bath baked country pork-and-liver terrine scented with shallots, thyme, bay leaf, and warm spices"
+  },
+  "story": {
+    "vi": "Món khai vị không thể thiếu trên mọi bàn ăn đồng quê Pháp suốt hàng trăm năm — khi đến Việt Nam đã hòa nhập thành nhân patê nóng béo ngậy bên trong chiếc bánh mì giòn trứ danh!",
+    "fr": "Indispensable de toute table campagnarde française, parent direct du célèbre pâté garnissant le bánh mì vietnamien.",
+    "en": "A centuries-old French farmhouse staple—and direct inspiration behind the savory pâté inside Vietnamese bánh mì!"
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Tiền thân trực tiếp của Patê bánh mì Việt Nam! Bản Pháp cắt lát dày ăn lạnh kèm dưa chuột Cornichons; bản Việt hấp mềm để phết nóng lên ổ bánh mì giòn!",
+    "fr": "Pont Vietnam–France : ancêtre direct du pâté de bánh mì, ici cuit au four en terrine pour une coupe nette.",
+    "en": "Franco-Vietnamese bridge: Direct ancestor of Vietnamese bánh mì pâté—baked here in a terrine for clean slicing!"
+  }
+}

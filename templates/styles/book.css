@@ -533,17 +533,17 @@ html, body {
 }
 
 .swap-item {
-  font-size: 7.8pt;
+  font-size: 7.1pt;
   font-weight: 600;
-  line-height: 1.24;
+  line-height: 1.18;
   color: var(--ink-primary);
 }
 .lang-fr .swap-item {
-  font-size: 7.3pt;
+  font-size: 6.9pt;
   font-weight: 500;
 }
 .lang-en .swap-item {
-  font-size: 7.5pt;
+  font-size: 7.0pt;
 }
 
 /* ===== 7. Mentor Bubble & How to Eat (Right Bottom) ===== */

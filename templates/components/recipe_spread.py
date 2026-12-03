@@ -117,12 +117,66 @@ def render_recipe_canvas(
                 f'</div>'
             )
 
+    def _localize_amount(amount: str, lang: str) -> str:
+        if lang == "vi" or not amount:
+            return amount
+        pairs = [
+            ("vừa đủ", "à goût", "to taste"),
+            ("tùy thích", "au choix", "to taste"),
+            ("lòng đỏ", "jaunes", "yolks"),
+            ("bó lớn", "grands bouquets", "large bunches"),
+            ("củ lớn", "gros", "large"),
+            ("ổ lớn", "grand pain", "large loaf"),
+            ("bánh mì", "pain", "bread"),
+            ("mỗi loại", "chacun", "each"),
+            ("hỗn hợp", "mélange", "mixed"),
+            ("nhúm", "pincée", "pinch"),
+            ("nhánh", "brins", "sprigs"),
+            ("miếng", "morceaux", "pcs"),
+            ("phần", "portions", "parts"),
+            ("tổng", "total", "total"),
+            ("trái", "pièces", "pcs"),
+            ("quả", "pièces", "pcs"),
+            ("tép", "gousses", "cloves"),
+            ("cây", "tiges", "stalks"),
+            ("củ", "pièces", "pcs"),
+            ("bó", "bouquet", "bunch"),
+            ("lát", "tranches", "slices"),
+            ("lá", "feuilles", "sheets"),
+            ("hộp", "boîte", "box"),
+            ("đùi", "cuisses", "legs"),
+            ("búp", "pièces", "heads"),
+            ("bắp", "chou", "head"),
+            ("ổ", "pain", "loaf"),
+            ("đế", "fond", "shell"),
+            ("mẻ", "lot", "batch"),
+            ("hạt", "grains", "whole"),
+            ("viên", "pièces", "pcs"),
+            ("giọt", "gouttes", "drops"),
+            ("khô", "sec", "dry"),
+            ("sữa", "lait", "milk"),
+            ("khoai", "p.d.t", "potatoes"),
+            ("vang", "vin", "wine"),
+            ("giấm", "vinaigre", "vinegar"),
+            ("dầu", "huile", "oil"),
+            ("bơ", "beurre", "butter"),
+            ("tấm", "pâte", "sheet"),
+            ("khuôn", "moule", "pan"),
+        ]
+        out = amount
+        idx = 1 if lang == "fr" else 2
+        for vi_tok, fr_tok, en_tok in pairs:
+            if vi_tok in out:
+                out = out.replace(vi_tok, fr_tok if idx == 1 else en_tok)
+        return out
+
+
     ing_html = []
     for item in recipe["ingredients"]:
         ing_html.append(
             f'<div class="ing-row">'
             f'  <span class="ing-name">{_esc(item.get(lang, item["vi"]))}</span>'
-            f'  <span class="ing-amt">{_esc(item["amount"])}</span>'
+            f'  <span class="ing-amt">{_esc(_localize_amount(item["amount"], lang))}</span>'
             f'</div>'
         )
 
@@ -157,7 +211,11 @@ def render_recipe_canvas(
     ft = recipe.get("french_table") or {}
     aop = ", ".join(ft.get("aop_igp") or [])
     if isinstance(vb, dict) and vb.get(lang):
-        hero_badge_text = vb[lang][:46]
+        hero_badge_text = {
+            "vi": "Giao Thoa Bếp Việt ↔ Pháp",
+            "fr": "Passerelle France ↔ Vietnam",
+            "en": "France ↔ Vietnam Bridge",
+        }.get(lang, "Giao Thoa Bếp Việt ↔ Pháp")
     elif aop and len(aop) <= 44:
         hero_badge_text = aop
     else:

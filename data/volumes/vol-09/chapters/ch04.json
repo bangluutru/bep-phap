@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 4 · Đảo Ngọc Corse: Rừng Maquis & Brocciu",
+    "fr": "Chap. 4 · Île de Beauté : Corse, Maquis & Brocciu",
+    "en": "Ch.4 · Corsica: Wild Maquis & Island Cheese"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Đảo Ngọc Corse: Rừng Maquis & Brocciu",
+    "fr": "CH.4 · Île de Beauté : Corse, Maquis & Brocciu",
+    "en": "CH.4 · Corsica: Wild Maquis & Island Cheese"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Đảo Ngọc Corse…",
+    "fr": "Ch.4 · Île de Beauté …",
+    "en": "Ch.4 · Corsica: Wild…"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "cannelloni-au-brocciu-corse",
+    "soupe-corse-haricots-herbes",
+    "beignets-au-brocciu-corse",
+    "canistrelli-corse-citron"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · NAM ĐỊA TRUNG HẢI & CORSE",
+      "fr": "CHAPITRE 4 · MIDI MÉDITERRANÉEN & CORSE",
+      "en": "CHAPTER 4 · MEDITERRANEAN SOUTH & CORSICA"
+    },
+    "title": {
+      "vi": "Đảo Ngọc Corse: Rừng Maquis & Brocciu",
+      "fr": "Île de Beauté : Corse, Maquis & Brocciu",
+      "en": "Corsica: Wild Maquis & Island Cheese"
+    },
+    "lead": {
+      "vi": "Mì ống nhồi phô mai bạc hà, súp đậu đảo Corse, bánh rán phồng Beignets Brocciu và bánh quy giòn Canistrelli",
+      "fr": "Cannelloni au brocciu et menthe, Soupe corse, Beignets au brocciu et Canistrelli au citron",
+      "en": "Minty cheese Cannelloni, Corsican bean soup, fluffy lemon-cheese Beignets, and crisp Canistrelli biscuits"
+    },
+    "landmark_name": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "landmark_place": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "story": {
+      "vi": "Đảo Corse có bản sắc ẩm thực riêng biệt giữa Địa Trung Hải: lá bạc hà tươi, phô mai cừu Brocciu, chanh vàng và hạt dẻ.",
+      "fr": "La Corse marie montagne et mer autour du brocciu frais, de la menthe sauvage, du citron et de la châtaigne.",
+      "en": "Corsica weaves mountain and sea together with fresh sheep cheese, wild mint, bright lemon, and crisp cookies."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Ống mì Cannelloni khô (12–16 ống)",
+        "Đậu trắng ngâm qua đêm (hoặc 2 lon đậu chín)",
+        "Phô mai tươi Brocciu hoặc Ricotta (ráo nước)"
+      ],
+      "fr": [
+        "Tubes de cannelloni secs",
+        "Haricots blancs secs (ou en boîte)",
+        "Brocciu frais ou Ricotta égouttée"
+      ],
+      "en": [
+        "Dry cannelloni pasta tubes",
+        "Soaked white beans (or 2 cans)",
+        "Drained Brocciu or Ricotta"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Đảo Corse có bản sắc ẩm thực riêng biệt giữa Địa Trung Hải: lá bạc hà tươi, phô mai cừu Brocciu, chanh vàng và…</span>",
+      "fr": "<b>Note chap. 4 :</b><span>La Corse marie montagne et mer autour du brocciu frais, de la menthe sauvage, du citron et de la châtaigne.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>Corsica weaves mountain and sea together with fresh sheep cheese, wild mint, bright lemon, and crisp cookies.</span>"
+    },
+    "card_descs": {
+      "cannelloni-au-brocciu-corse": {
+        "vi": "Những ống mì lớn nhồi phô mai tươi Brocciu (hoặc Ricotta) thơm lá bạc hà tươi, phủ xốt cà chua thảo mộc…",
+        "fr": "Tubes de pâtes garnis de brocciu frais parfumé à la menthe, nappés de sauce tomate corse et gratinés dorés",
+        "en": "Baked pasta tubes filled with fresh mint-scented island ricotta beneath herb-simmered tomato sauce and golden cheese"
+      },
+      "soupe-corse-haricots-herbes": {
+        "vi": "Nồi súp làng núi đảo Corse ấm áp: đậu trắng bùi mềm, khoai tây, cà rốt, bắp cải, bí đỏ, chút thịt muối xông…",
+        "fr": "Grande marmite des villages corses : haricots blancs, légumes de saison, herbes du maquis et une touche de jambon cru",
+        "en": "Hearty Corsican mountain-village pot of white beans, seasonal vegetables, smoky cured pork, and wild Mediterranean herbs"
+      },
+      "beignets-au-brocciu-corse": {
+        "vi": "Những viên bánh rán tròn căng vàng ươm nhẹ như mây: vỏ giòn mỏng rắc đường cát, ruột phô mai tươi béo dịu…",
+        "fr": "Frittelle dorées et aériennes : fine croûte sucrée et cœur nuageux de brocciu frais au zeste de citron",
+        "en": "Cloud-light golden island fritters with crisp sugar-dusted shells and warm, lemon-scented fresh cheese interiors"
+      },
+      "canistrelli-corse-citron": {
+        "vi": "Bánh quy hình thoi mộc mạc không trứng không bơ của đảo Corse: làm bằng dầu olive, vỏ chanh vàng, hạnh nhân…",
+        "fr": "Biscuits corses rustiques en losanges sans œufs ni beurre : huile d'olive, vin blanc (ou jus), citron et amandes",
+        "en": "Egg-free, butter-free Corsican diamond biscuits baked crisp with fruity olive oil, bright lemon zest & toasted almonds"
+      }
+    }
+  }
+}

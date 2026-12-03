@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#6D462F",
+  "title": {
+    "vi": "Chương 1 · Périgord: Ức Vịt, Khoai Mỡ Vịt & Nấm Rừng",
+    "fr": "Chap. 1 · Périgord : Canard, Noix & Cèpes",
+    "en": "Ch.1 · Périgord: Duck Magret, Walnuts & Ceps"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Périgord: Ức Vịt, Khoai Mỡ Vịt & Nấm Rừng",
+    "fr": "CH.1 · Périgord : Canard, Noix & Cèpes",
+    "en": "CH.1 · Périgord: Duck Magret, Walnuts & Ceps"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Périgord: Ức…",
+    "fr": "Ch.1 · Périgord …",
+    "en": "Ch.1 · Périgord: Duck…"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "mentor_id": "tante_margaux_bordeaux",
+  "recipes": [
+    "magret-de-canard-sauce-cerise",
+    "pommes-de-terre-sarladaises",
+    "salade-perigourdine-gesiers",
+    "omelette-aux-cepes-perigord"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bordeaux_perigord.png",
+    "mentor_id": "tante_margaux_bordeaux",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · TÂY NAM · BORDEAUX & BASQUE",
+      "fr": "CHAPITRE 1 · SUD-OUEST · BORDEAUX & BASQUE",
+      "en": "CHAPTER 1 · SOUTHWEST · BORDEAUX & BASQUE"
+    },
+    "title": {
+      "vi": "Périgord: Ức Vịt, Khoai Mỡ Vịt & Nấm Rừng",
+      "fr": "Périgord : Canard, Noix & Cèpes",
+      "en": "Périgord: Duck Magret, Walnuts & Ceps"
+    },
+    "lead": {
+      "vi": "Ức vịt áp chảo da giòn xốt quả đỏ, khoai Sarladaise tỏi ngò, salad Périgord hạt óc chó và trứng cuộn nấm rừng",
+      "fr": "Magret rôti, pommes sarladaises, salade périgourdine aux noix et omelette baveuse aux cèpes",
+      "en": "Crisp-skinned duck breast, garlic duck-fat potatoes, walnut Périgord salad, and tender mushroom omelette"
+    },
+    "landmark_name": {
+      "vi": "Tây Nam · Bordeaux & Basque",
+      "fr": "Sud-Ouest · Bordeaux & Basque",
+      "en": "Southwest · Bordeaux & Basque"
+    },
+    "landmark_place": {
+      "vi": "Tây Nam · Bordeaux & Basque",
+      "fr": "Sud-Ouest · Bordeaux & Basque",
+      "en": "Southwest · Bordeaux & Basque"
+    },
+    "story": {
+      "vi": "Chìa khóa của bếp Périgord là áp chảo da vịt từ chảo nguội để mỡ tự tứa vàng giòn, rồi dùng ngay mỡ vàng đó xào khoai và nấm!",
+      "fr": "Démarrer le magret à froid côté peau libère une graisse dorée qui sublime aussitôt pommes de terre et cèpes.",
+      "en": "Starting duck breast skin-down in a cold pan renders golden fat that instantly elevates potatoes and mushrooms."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Ức vịt dày có da (Magret) tươi hoặc rã đông kỹ",
+        "Khoai tây ruột vàng (cắt lát dày 4–5 mm)",
+        "Xà lách giòn hỗn hợp (Mesclun / Frisée / Lolo)"
+      ],
+      "fr": [
+        "Magrets de canard avec peau",
+        "Pommes de terre fermes en rondelles",
+        "Mesclun et jeunes pousses croquantes"
+      ],
+      "en": [
+        "Skin-on duck breasts",
+        "Waxy potatoes, 4–5 mm rounds",
+        "Mixed crisp salad greens"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Chìa khóa của bếp Périgord là áp chảo da vịt từ chảo nguội để mỡ tự tứa vàng giòn, rồi dùng ngay mỡ vàng đó xào…</span>",
+      "fr": "<b>Note chap. 1 :</b><span>Démarrer le magret à froid côté peau libère une graisse dorée qui sublime aussitôt pommes de terre et cèpes.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Starting duck breast skin-down in a cold pan renders golden fat that instantly elevates potatoes and mushrooms.</span>"
+    },
+    "card_descs": {
+      "magret-de-canard-sauce-cerise": {
+        "vi": "Miếng ức vịt khứa ca-rô áp chảo từ chảo nguội da giòn tan vàng ươm, lòng thịt hồng mọng quyện xốt mật ong…",
+        "fr": "Peau quadrillée ultra-croustillante démarrée à froid, chair rosée juteuse et glaçage miel-vinaigre aux fruits rouges",
+        "en": "Cold-pan rendered duck breast with shattering amber skin, rosy juicy center, and tangy honey-berry pan reduction"
+      },
+      "pommes-de-terre-sarladaises": {
+        "vi": "Từng lát khoai tây áp chảo mỡ vịt vàng ruộm ngoài giòn rụm trong mềm bùi, xóc ngập tỏi băm và ngò tây xanh…",
+        "fr": "Rondelles de pommes de terre dorées à la graisse de canard, croustillantes dehors, fondantes dedans, persillade à l'ail",
+        "en": "Thick golden potato rounds crisped in savory duck fat—crunchy outside, creamy inside—tossed in fragrant garlic parsley"
+      },
+      "salade-perigourdine-gesiers": {
+        "vi": "Rau xanh giòn trộn dầu hạt óc chó Périgord thơm bùi, phủ thịt vịt áp chảo ấm (hoặc mề vịt Confit), khoai…",
+        "fr": "Mesclun à l'huile de noix du Périgord, effiloché de canard tiède, tomates cerises, croûtons et noix grillées",
+        "en": "Crisp greens dressed in Périgord walnut oil topped with warm seared duck, golden croutons, tomatoes & toasted walnuts"
+      },
+      "omelette-aux-cepes-perigord": {
+        "vi": "Vỏ trứng vàng mịn không một vết cháy nâu, cuộn lòng trứng mềm ẩm mượt (Baveuse) ôm trọn nấm rừng xào tỏi ngò…",
+        "fr": "Omelette roulée toute dorée au cœur moelleux baveux, garnie de cèpes poêlés à l'ail et au persil plat",
+        "en": "Pale golden rolled French omelette with a creamy custard-soft center wrapped around garlicky seared mushrooms"
+      }
+    }
+  }
+}

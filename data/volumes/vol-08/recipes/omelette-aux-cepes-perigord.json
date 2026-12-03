@@ -1,0 +1,216 @@
+{
+  "id": "omelette-aux-cepes-perigord",
+  "chapter_id": "ch01",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Trứng Cuộn Mềm Nấm Rừng (Omelette Cèpes)",
+    "fr": "Omelette Baveuse aux Cèpes & Persillade",
+    "en": "French Soft-Folded Wild Mushroom Omelette"
+  },
+  "phonetic": {
+    "ipa": "/ɔm.lɛt o sɛp/",
+    "vi_read": "Ôm-lét ô Xép",
+    "search_ascii": "omelette aux cepes baveuse porcini mushroom persillade french eggs"
+  },
+  "time": "22'",
+  "servings": "2",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Nhiệt Vừa & Lắc Chảo Tạo Kem Trứng",
+        "fr": "L'Art de l'Omelette Baveuse Sans Coloration",
+        "en": "Zero-Browning Custard Omelette"
+      },
+      "note": {
+        "vi": "Giữ vỏ trứng vàng tươi không cháy nâu giúp giữ nguyên hương bơ tươi thanh khiết và độ mềm tan độc đáo của trứng Pháp.",
+        "fr": "Sans aucune brûlure, l'omelette révèle la pureté du beurre doux et le fondant velouté des œufs.",
+        "en": "Preventing browning preserves pure sweet butter flavor and France's famously velvety interior."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Trứng gà tươi ngon (3 quả/người)",
+      "fr": "Œufs fermiers extra-frais",
+      "en": "Extra-fresh farm eggs",
+      "amount": "6 quả"
+    },
+    {
+      "vi": "Nấm thông Cèpes (hoặc nấm đùi gà + nấm hương tươi)",
+      "fr": "Cèpes frais (ou pleurotes/champignons)",
+      "en": "Porcini or mixed fresh mushrooms",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Bơ lạt lên men (xào nấm + rán trứng + quét bóng)",
+      "fr": "Beurre doux (en 3 temps)",
+      "en": "Cultured butter (divided)",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Tỏi tươi băm nhỏ & hành tím băm",
+      "fr": "Ail & échalote finement hachés",
+      "en": "Finely minced garlic & shallot",
+      "amount": "2 tép + 1 củ"
+    },
+    {
+      "vi": "Ngò tây lá dẹp & hành tăm thái nhỏ",
+      "fr": "Persil plat & ciboulette ciselés",
+      "en": "Flat parsley & snipped chives",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Muối biển tinh & tiêu trắng",
+      "fr": "Sel fin & poivre blanc",
+      "en": "Fine sea salt & white pepper",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Nấm Việt Nam tạo hương nấm thông Cèpes → Phối 180 g nấm đùi gà thái lát dày + 100 g nấm hương tươi (hoặc 10 g nấm Porcini khô ngâm nở…",
+      "fr": "Mélange de champignons → Cèpes frais l'automne, sinon pleurotes, shiitakés et champignons bruns.",
+      "en": "Vietnam mushroom blend → Combine thick-sliced king oyster mushrooms with fresh shiitake for deep woodland aroma!"
+    },
+    {
+      "vi": "Tuyệt kỹ đảo trứng Baveuse không cháy → Dùng chảo chống dính 22 cm lửa vừa, vừa lắc tròn chảo vừa khuấy nhanh bằng đũa/nĩa 30 giây tới…",
+      "fr": "Technique baveuse → Remuer vivement à la fourchette en secouant la poêle 30 s, puis rouler hors du feu.",
+      "en": "Custard-soft technique → Shake pan while stirring eggs briskly with chopsticks/fork 30 sec, then fold off heat!"
+    },
+    {
+      "vi": "Muốn trứng chín kỹ hơn cho trẻ nhỏ → Đậy vung tắt bếp ủ thêm đúng 45 giây sau khi cuộn trứng để lòng trứng chín dịu mà vẫn mềm mướt…",
+      "fr": "Cuisson plus ferme → Couvrir 45 secondes hors du feu pour raffermir doucement le cœur sans dessécher.",
+      "en": "Firmer center option → Rest rolled omelette covered off-heat 45 seconds so it sets gently without drying."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Lau sạch (tránh ngâm nước) 280 g nấm rồi thái lát vừa ăn; băm nhỏ tỏi, hành tím, ngò tây và hành tăm để sẵn.",
+      "fr": "Brosser les champignons sans les laver longuement, les émincer ; hacher ail, échalote et herbes.",
+      "en": "Wipe mushrooms clean (never soak) and slice; finely mince garlic, shallot, parsley, and chives."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Xào nấm trên chảo rộng lửa lớn với 20 g bơ trong 5–6 phút tới xém vàng thơm lừng; hạ lửa cho hành tím, tỏi và 2 tbsp ngò tây đảo 1 phút, nêm muối tiêu rồi…",
+      "fr": "Poêler les champignons 5–6 min à feu vif dans 20 g de beurre, finir avec ail, échalote et persil ; réserver.",
+      "en": "Sauté mushrooms briskly 5–6 min in 20 g butter until browned; toss with garlic, shallot, and parsley 1 min; set aside."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh đều 3 quả trứng mỗi mẻ (làm 2 chiếc Omelette riêng cho dễ cuộn đẹp!) với 1 nhúm muối, tiêu trắng và 1 tsp hành tăm cho tan hoàn toàn lòng trắng (không…",
+      "fr": "Battre 3 œufs par omelette avec sel, poivre et ciboulette jusqu'à mélange parfaitement homogène.",
+      "en": "Beat 3 eggs per omelette with salt, white pepper, and chives until whites and yolks are completely unified."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Đặt chảo chống dính 20–22 cm lửa vừa làm chảy 10 g bơ vừa sủi bọt (không để bơ chuyển nâu!); đổ 3 quả trứng vào chảo.",
+      "fr": "Faire mousser 10 g de beurre dans une poêle antiadhésive de 20–22 cm sans colorer ; verser 3 œufs.",
+      "en": "Melt 10 g butter in a 20–22 cm nonstick skillet until foaming (never brown!); pour in 3 beaten eggs."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Một tay lắc mạnh chảo tới lui, một tay dùng phới silicon/đũa khuấy liên tục khắp đáy 25–30 giây tạo những vảy trứng mịn như kem; dàn phẳng rồi rải 1/2 phần…",
+      "fr": "Secouer la poêle tout en remuant 25–30 s pour créer de fins grumeaux crémeux ; déposer les champignons au centre.",
+      "en": "Shake pan while scrambling briskly 25–30 sec into fine creamy curds; level out and spoon half the mushrooms down the center."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Nghiêng chảo 45°, cuộn gọn 3 nếp thành hình điếu xì gà thanh lịch lăn trượt lên đĩa ấm; xoa 1 mẩu nhỏ bơ lạnh lên lưng trứng cho bóng mượt và rắc hành tăm!",
+      "fr": "Incliner la poêle, rouler l'omelette en cigare sur assiette chaude, lustrer d'une noisette de beurre et ciboulette.",
+      "en": "Tilt pan 45°, roll snugly into a seamless oval onto a warm plate, rub top with cold butter for sheen, and top with chives!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Chà nhẹ 1 viên bơ lạnh lên mặt trên chiếc Omelette vừa trượt ra đĩa — mẹo cổ điển tạo lớp ánh vàng bóng đẹp như nhà hàng 3 sao!",
+    "fr": "Passez une noisette de beurre froid sur l'omelette chaude pour lui donner le brillant des grands bistros.",
+    "en": "Swipe a tiny pat of cold butter across the finished omelette for an instant 3-star glossy sheen!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn ngay lập tức trong vòng 1 phút kèm bánh mì đồng quê nướng giòn và salad xanh trộn giấm hành tím.",
+      "fr": "Servir dans la minute avec du bon pain grillé et une salade verte vinaigrée.",
+      "en": "Serve within 60 seconds alongside toasted country bread and a crisp vinegared green salad."
+    },
+    {
+      "vi": "Làm lần lượt từng chiếc 3 trứng để cả hai đĩa đều đạt độ mềm ẩm vàng bóng chuẩn bistro Paris.",
+      "fr": "Cuisez toujours chaque omelette individuellement (3 œufs) pour une maîtrise parfaite.",
+      "en": "Cook each 3-egg omelette individually for total control over silky rolled perfection."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vỏ trứng vàng mịn không một vết cháy nâu, cuộn lòng trứng mềm ẩm mượt (Baveuse) ôm trọn nấm rừng xào tỏi ngò thơm ngát",
+    "fr": "Omelette roulée toute dorée au cœur moelleux baveux, garnie de cèpes poêlés à l'ail et au persil plat",
+    "en": "Pale golden rolled French omelette with a creamy custard-soft center wrapped around garlicky seared mushrooms"
+  },
+  "story": {
+    "vi": "Bài thi nhập môn trứ danh của mọi đầu bếp Pháp: chiếc Omelette đúng chuẩn không bao giờ khô cứng cháy cạnh mà mịn mượt như lụa, ôm lấy món nấm thông Cèpes thu hoạch mùa thu Périgord.",
+    "fr": "Test ultime du savoir-faire en cuisine française : zéro coloration brune, cœur soyeux et parfum profond de cèpes.",
+    "en": "The classic proving ground of French chefs: zero browning outside, custard-soft inside, perfumed with autumn forest mushrooms."
+  }
+}

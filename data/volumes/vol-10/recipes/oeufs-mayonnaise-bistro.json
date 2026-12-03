@@ -1,0 +1,225 @@
+{
+  "id": "oeufs-mayonnaise-bistro",
+  "chapter_id": "ch03",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Trứng Lòng Đào Mayonnaise (Œufs Mayo)",
+    "fr": "Œufs Mayonnaise de Bistro Parisien",
+    "en": "Paris Bistro Soft-Boiled Œufs Mayonnaise"
+  },
+  "phonetic": {
+    "ipa": "/œf ma.jɔ.nɛz/",
+    "vi_read": "Ớp Ma-dô-ne-dơ",
+    "search_ascii": "oeufs mayonnaise bistro paris soft boiled egg dijon mayo appetizer"
+  },
+  "time": "20'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Quy Chuẩn 8 Phút 30 Giây Của Paris",
+        "fr": "Cuisson 8 Min 30 & Mayonnaise Minute",
+        "en": "Paris's Sacred 8m30s Jammy Yolk"
+      },
+      "note": {
+        "vi": "Chênh 2 phút luộc làm đổi hẳn đẳng cấp món ăn: lòng đỏ dẻo cam hòa cùng vị cay sắc của mù tạt Dijon trong Mayonnaise tự đánh.",
+        "fr": "À 8 min 30, le jaune reste fondant et soyeux : tout le contraire d'un œuf dur farineux.",
+        "en": "At 8 min 30 sec the yolk stays custard-jammy, turning the humblest ingredient into Parisian perfection."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Trứng gà tươi cỡ vừa (nhiệt độ phòng 20°C)",
+      "fr": "Œufs fermiers calibre moyen (20 °C)",
+      "en": "Room-temp medium farm eggs",
+      "amount": "6 quả"
+    },
+    {
+      "vi": "1 lòng đỏ trứng thanh trùng (làm Mayonnaise)",
+      "fr": "1 jaune d'œuf (pour mayonnaise)",
+      "en": "1 pasteurized yolk (for mayo)",
+      "amount": "1 lòng đỏ"
+    },
+    {
+      "vi": "Mù tạt Dijon nguyên vị (1 tbsp đầy)",
+      "fr": "Moutarde forte de Dijon",
+      "en": "Strong Dijon mustard",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Dầu hướng dương (130 ml) + dầu olive dịu (20 ml)",
+      "fr": "Huile neutre + touche d'huile d'olive",
+      "en": "Sunflower oil + mild olive oil",
+      "amount": "150 ml dầu"
+    },
+    {
+      "vi": "Giấm vang trắng hoặc nước cốt chanh vàng",
+      "fr": "Vinaigre de vin ou jus de citron",
+      "en": "White wine vinegar or lemon",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Hành tăm thái nhỏ, hoa muối, tiêu & rau diếp giòn",
+      "fr": "Ciboulette, fleur de sel & salade",
+      "en": "Chives, flaky salt & crisp greens",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Đếm đúng 8 phút 30 giây từ NƯỚC SÔI → Thả trứng nhiệt độ phòng vào nồi nước ĐANG SÔI LĂN TĂN đúng 8 phút 30 giây rồi ngâm nước đá lạnh…",
+      "fr": "Minuteur exact : 8 min 30 → Plonger dans l'eau bouillante puis glacer aussitôt pour un jaune juste confit.",
+      "en": "Exact 8m30s timer → Lower room-temp eggs into boiling water for 8 min 30 sec, then ice-bath immediately!"
+    },
+    {
+      "vi": "Đánh Mayonnaise siêu tốc 30 giây không bao giờ tách → Dùng máy xay cầm tay (Immersion blender) hoặc đánh phới lồng nhỏ giọt dầu từng…",
+      "fr": "Mayo inratable → Monter le jaune et la moutarde au fouet en versant l'huile en très mince filet régulier.",
+      "en": "Foolproof mayo → Whisk room-temp yolk and Dijon while dribbling oil in a tiny steady thread until thick."
+    },
+    {
+      "vi": "Biến tấu 3 kiểu bistro Paris → Rắc thêm chút bột ớt Espelette đỏ đẹp, đặt thêm 1 lát cá cơm Anchovy cuộn nụ bạch hoa, hoặc vài lát củ…",
+      "fr": "Garnitures bistrot → Touche de piment d'Espelette, ciboulette fraîche ou croûtons dorés à l'ail.",
+      "en": "Bistro flourishes → Dust with red Espelette pepper, crisp garlic croutons, or capers and fresh chives!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Để 6 quả trứng ra nhiệt độ phòng trước 20 phút. Đun sôi nồi nước có chút giấm, nhẹ nhàng thả trứng vào bằng muôi và bấm đồng hồ ĐÚNG 8 phút 30 giây (giữ sôi…",
+      "fr": "Plonger délicatement 6 œufs tempérés dans l'eau frémissante et cuire exactement 8 min 30.",
+      "en": "Lower 6 room-temp eggs gently into gently boiling water and set a timer for exactly 8 minutes 30 seconds."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Chuẩn bị sẵn tô lớn đầy nước đá lạnh; vừa hết 8 phút 30 giây vớt trứng thả ngay vào tô đá ngâm 8 phút để dừng chín hoàn toàn và dễ bóc vỏ bóng đẹp.",
+      "fr": "Plonger aussitôt 8 min dans un bain d'eau glacée pour stopper la cuisson et écaler sans accroc.",
+      "en": "Plunge eggs immediately into an ice-water bath for 8 min to halt cooking and make shells slip right off."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh Mayonnaise tươi: khuấy quyện 1 lòng đỏ trứng thanh trùng, 1 tbsp mù tạt Dijon, 1/2 tbsp giấm/chanh và 1 nhúm muối trong tô khô.",
+      "fr": "Dans un bol sec, mélanger 1 jaune d'œuf tempéré, 1 c. à s. de moutarde de Dijon, vinaigre et sel.",
+      "en": "Whisk 1 pasteurized yolk, 1 tbsp Dijon mustard, 1/2 tbsp vinegar/lemon, and salt in a dry bowl."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Rót từng giọt dầu ăn vào đánh mạnh tay đến khi bắt đầu sánh sệt, rồi rót thành dòng mảnh cho hết 150 ml dầu tới khi Mayonnaise đặc bóng mượt; nêm nốt 1/2…",
+      "fr": "Verser les 150 ml d'huile d'abord goutte à goutte puis en filet tout en fouettant ferme ; ajuster citron et poivre.",
+      "en": "Drizzle in 150 ml oil drop by drop at first, then in a steady stream while whisking thick; finish with lemon & white pepper."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Bóc vỏ 6 quả trứng, lau sạch dao rồi bổ đôi dọc khoe lòng đỏ cam dẻo ươm như mật ong; xếp lót trên vài lá xà lách giòn trộn nhẹ giấm.",
+      "fr": "Écaler les œufs, les couper net en deux sur un lit de salade croquante légèrement vinaigrée.",
+      "en": "Peel eggs, halve cleanly lengthwise to reveal glossy jammy yolks, and arrange over lightly dressed greens."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Múc hoặc bắt từng dải Mayonnaise tươi mượt phủ kín mặt mỗi nửa trứng (không quá 1 lớp mỏng thanh lịch!), rắc thật nhiều hành tăm thái nhỏ, hoa muối và chút…",
+      "fr": "Napper généreusement chaque demi-œuf de mayonnaise maison, ciboulette ciselée, fleur de sel et Espelette.",
+      "en": "Spoon silky homemade Dijon mayo generously over each egg half; finish with chives, flaky salt & Espelette!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Đừng bao giờ dùng Mayonnaise đóng chai ngọt công nghiệp cho món này — tự đánh mất đúng 3 phút mà vị mù tạt Dijon tươi ngon khác biệt một trời một vực!",
+    "fr": "Ne remplacez jamais par une mayonnaise industrielle sucrée : trois minutes au fouet changent tout !",
+    "en": "Never substitute sweet jarred mayo—3 minutes of hand whisking with sharp Dijon makes the whole dish!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng kèm bánh mì Baguette tươi để chấm sạch phần xốt Mayonnaise mù tạt Dijon thơm béo trên đĩa!",
+      "fr": "À déguster avec du bon pain frais pour saucer jusqu'à la dernière cuillerée de mayonnaise !",
+      "en": "Serve with crusty fresh baguette to mop up every silky swirl of tangy Dijon mayonnaise!"
+    },
+    {
+      "vi": "Ăn ở nhiệt độ mát dịu (không lạnh buốt tủ lạnh) để hương trứng tươi và dầu hạt tỏa tròn nhất.",
+      "fr": "Servir frais mais jamais glacé afin que la mayonnaise garde tout son velouté.",
+      "en": "Serve cool rather than fridge-cold so the homemade mayo tastes rich and velvety."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món khai vị huyền thoại có cả Hiệp Hội Bảo Vệ riêng tại Paris: trứng luộc đúng 8 phút lòng đỏ dẻo cam phủ Mayonnaise đánh tay mù tạt Dijon!",
+    "fr": "Icône des bistrots parisiens (défendue par l'ASOM !) : œuf cuit 8 min au jaune confit sous mayonnaise maison moutardée",
+    "en": "Paris's cult bistro starter with its own official guild: 8-minute jammy eggs blanketed in hand-whisked Dijon mayonnaise"
+  },
+  "story": {
+    "vi": "Được Hiệp hội Bảo vệ Œuf Mayonnaise (ASOM) tôn vinh bằng giải Vô địch Thế giới tại Paris mỗi năm — tiêu chuẩn vàng: lòng đỏ KHÔNG bao giờ bở khô viền xanh mà phải dẻo ươm như mật ong!",
+    "fr": "Honoré chaque année par un championnat du monde à Paris : zéro jaune sec, mayonnaise fraîche maison et ciboulette !",
+    "en": "Honored by its own Paris World Championship every year—strictly jammy golden yolks beneath fresh homemade mayo!"
+  }
+}

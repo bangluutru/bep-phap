@@ -1,0 +1,216 @@
+{
+  "id": "brandade-de-morue-nimes",
+  "chapter_id": "ch03",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Cá Tuyết Đánh Kem Dầu Olive (Brandade)",
+    "fr": "Brandade de Morue de Nîmes Gratinée",
+    "en": "Nîmes Whipped Cod & Garlic Olive-Oil Purée"
+  },
+  "phonetic": {
+    "ipa": "/bʁɑ̃.dad də mɔ.ʁy/",
+    "vi_read": "Bờ-răng-đát đơ Mô-ruy",
+    "search_ascii": "brandade de morue nimes salt cod whipped olive oil garlic gratin"
+  },
+  "time": "48'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.3,
+      "label": {
+        "vi": "Nhũ Tương Cá Trắng & Dầu Olive Ấm",
+        "fr": "Émulsion Chaude Huile d'Olive & Lait",
+        "en": "Warm Olive-Oil & Fish Emulsion"
+      },
+      "note": {
+        "vi": "Đạm tự nhiên trong thịt cá đóng vai trò như chất nhũ hóa giữ dầu olive và sữa quyện thành lớp kem bông nhẹ không cần bơ.",
+        "fr": "Les protéines du poisson émulsionnent huile d'olive et lait en un nuage velouté sans le moindre beurre.",
+        "en": "Natural fish proteins emulsify warm olive oil and milk into airy velvet with zero butter needed."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá tuyết (hoặc cá chẽm/cá basa tươi sạch)",
+      "fr": "Morue dessalée ou cabillaud frais",
+      "en": "Desalted salt cod or fresh cod",
+      "amount": "550 g"
+    },
+    {
+      "vi": "Khoai tây ruột bở luộc chín (tùy chọn chuẩn…",
+      "fr": "Pommes de terre farineuses",
+      "en": "Floury potatoes",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Dầu olive nguyên chất EVOO (làm ấm 50°C)",
+      "fr": "Huile d'olive EVOO tiédie",
+      "en": "Warmed extra-virgin olive oil",
+      "amount": "110 ml"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem (chần cá & đánh kem)",
+      "fr": "Lait entier (pochage & liant)",
+      "en": "Whole milk (poaching & blending)",
+      "amount": "300 ml"
+    },
+    {
+      "vi": "Tỏi tươi (4 tép luộc mềm), lá nguyệt quế & xạ…",
+      "fr": "4 gousses d'ail, laurier & thym",
+      "en": "4 garlic cloves, bay & thyme",
+      "amount": "4 tép"
+    },
+    {
+      "vi": "Nước cốt 1/2 quả chanh, vụn bánh mì & ngò tây",
+      "fr": "Citron, chapelure & persil plat",
+      "en": "Lemon, breadcrumbs & parsley",
+      "amount": "1/2 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Dùng phi-lê cá tuyết TƯƠI (Cabillaud) hoặc cá chẽm tại VN → Thay vì phải ngâm xả cá tuyết muối 24 giờ, dùng cá tuyết tươi (hoặc cá…",
+      "fr": "Cabillaud frais → Utiliser du cabillaud frais poché dans le lait salé économise 24 h de dessalage !",
+      "en": "Fresh cod shortcut → Poaching fresh cod or sea bass in salted milk skips 24-hour desalting with silky results!"
+    },
+    {
+      "vi": "Phiên bản truyền thống Nîmes KHÔNG khoai tây → Bỏ hoàn toàn 350 g khoai tây, đánh riêng cá tuyết + dầu olive ấm + chút sữa thành hũ…",
+      "fr": "Pur Nîmes → Sans pomme de terre, 100 % morue émulsionnée à l'huile d'olive pour tartiner à l'apéritif.",
+      "en": "Purist Nîmes style → Omit potatoes entirely and whip pure fish with warm olive oil for intense spreadable richness."
+    },
+    {
+      "vi": "Nhiệt độ đồng đều chống tách dầu → Làm ấm cả dầu olive và sữa ở 50°C rồi rót xen kẽ từ từ vào cá nóng đánh mạnh tay — hỗn hợp sẽ bông…",
+      "fr": "Émulsion tiède → Huile et lait tièdes à 50 °C s'émulsionnent instantanément avec le poisson chaud.",
+      "en": "Warm emulsion secret → Warm olive oil and milk to 50°C and alternate splashes into hot flaked fish for cloud-like silk!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Luộc chín 350 g khoai tây cắt miếng cùng 2 tép tỏi trong nước muối 18 phút; vớt ráo nghiền mịn để ấm.",
+      "fr": "Cuire 350 g de pommes de terre avec 2 gousses d'ail 18 min ; égoutter et écraser finement.",
+      "en": "Boil 350 g peeled potatoes with 2 garlic cloves 18 min until tender; drain dry and mash smoothly."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Đặt 550 g phi-lê cá tuyết (hoặc cá trắng tươi) vào chảo sâu cùng 300 ml sữa tươi, 2 tép tỏi, lá nguyệt quế, xạ hương và 1 tsp muối (bỏ muối nếu dùng cá…",
+      "fr": "Pocher le poisson 8–10 min dans 300 ml de lait frémissant avec ail, laurier et thym.",
+      "en": "Poach fish 8–10 min in gently simmering milk with 2 garlic cloves, bay leaf, thyme, and salt until flaky."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Vớt cá và 2 tép tỏi mềm ra tô ấm (giữ lại 120 ml sữa chần nóng lọc sạch!), gỡ sạch hết da và xương rồi dùng nĩa xé tơi mịn.",
+      "fr": "Égoutter le poisson (garder 120 ml de lait chaud filtré), ôter peau/arêtes et effilocher à la fourchette.",
+      "en": "Lift fish and soft garlic into a warm bowl (reserve 120 ml strained hot milk), remove skin/bones, and flake finely."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Làm ấm 110 ml dầu olive (50°C). Dùng thìa gỗ (hoặc máy đánh tốc độ thấp) đánh cá nóng cùng khoai nghiền, rót XEN KẼ từng chút dầu olive ấm và sữa nóng đến…",
+      "fr": "Incorporer purée, puis en alternance huile d'olive tiède et lait chaud en travaillant vigoureusement en crème légère.",
+      "en": "Beat flaked hot fish with mashed potato, alternating thin streams of warm olive oil and hot milk until cloud-creamy!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Nêm tiêu trắng, 1/4 tsp nhục đậu khấu, nước cốt 1/2 quả chanh vàng và muối vừa ăn; múc dàn vào đĩa gốm chịu nhiệt, dùng nĩa tạo sóng vân trên mặt rồi rắc 2…",
+      "fr": "Assaisonner de poivre blanc, muscade et citron ; dresser en plat, rayer à la fourchette et poudrer de chapelure.",
+      "en": "Season with white pepper, nutmeg, and lemon; spread in a baking dish, score waves with a fork, and dust with crumbs."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Đút lò 210°C trong 12–15 phút tới mặt vàng xém giòn thơm nức; rắc ngò tây băm và dọn nóng hổi cùng bánh mì nướng giòn chà tỏi!",
+      "fr": "Gratiner 12–15 min à 210 °C jusqu'à croûte dorée ; parsemer de persil et servir brûlant avec croûtons aillés !",
+      "en": "Bake 12–15 min at 210°C until golden and crisp on top; scatter flat parsley and serve bubbling with garlic toast!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Chần thêm 1 lát gừng hoặc vỏ chanh vàng trong sữa luộc cá giúp thịt cá trắng thơm tinh khiết, hoàn toàn không tanh!",
+    "fr": "Un ruban de zeste de citron dans le lait de pochage parfume délicatement le poisson blanc.",
+    "en": "Tuck a strip of lemon peel into the poaching milk for remarkably clean, bright white-fish flavor!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Quết Brandade nóng bóng lên lát Baguette nướng giòn chà tỏi, ăn kèm đĩa salad rau xanh giấm chanh chua thanh!",
+      "fr": "Tartinée sur pain grillé aillé ou dégustée en plat chaud avec une salade verte citronnée.",
+      "en": "Scoop hot onto garlic-rubbed baguette crostini or eat as a cozy main beside lemony green salad."
+    },
+    {
+      "vi": "Trẻ em cực kỳ thích vì cá gỡ sạch 100% xương, mềm béo thơm nhẹ mùi tỏi ngọt không hề tanh!",
+      "fr": "Adorée des enfants : zéro arête, texture fondante et goût délicat d'ail doux.",
+      "en": "Kid-favorite seafood dish—100% boneless, creamy, and delicately fragrant with sweet boiled garlic."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cá tuyết trắng đánh tơi nhũ tương với dầu olive ấm, tỏi ngọt, sữa tươi và khoai tây thành món phết kem mặn mà đút lò vàng mặt",
+    "fr": "Émulsion onctueuse de cabillaud ou morue effilochée à l'huile d'olive, ail doux et lait, dorée au four",
+    "en": "Velvety emulsion of flaked white cod whipped with fruity olive oil, sweet garlic, milk & potato, baked bubbling gold"
+  },
+  "story": {
+    "vi": "Biểu tượng thế kỷ 18 của thành phố La Mã cổ Nîmes (Occitanie): tên gọi từ tiếng Occitan 'brandar' (khuấy mạnh tay) biến thịt cá trắng mộc mạc thành thứ kem béo mượt sang trọng phết bánh mì nướng!",
+    "fr": "Née à Nîmes au XVIIIe siècle (de l'occitan brandar, remuer), transformant la morue en velours d'huile d'olive.",
+    "en": "Born in ancient Nîmes in the 1700s (from Occitan 'brandar', to whip), elevating humble cod into luxurious garlicky cream!"
+  }
+}

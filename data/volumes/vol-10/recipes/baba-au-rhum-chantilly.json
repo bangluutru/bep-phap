@@ -1,0 +1,225 @@
+{
+  "id": "baba-au-rhum-chantilly",
+  "chapter_id": "ch04",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Nấm Bơ Thấm Xirô Kem (Baba Chantilly)",
+    "fr": "Baba au Rhum (ou Agrumes) & Chantilly",
+    "en": "Syrup-Soaked French Baba with Chantilly"
+  },
+  "phonetic": {
+    "ipa": "/ba.ba o ʁɔm/",
+    "vi_read": "Ba-ba ô Rôm",
+    "search_ascii": "baba au rhum savarin chantilly syrup soaked brioche paris patisserie"
+  },
+  "time": "53'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.3,
+      "label": {
+        "vi": "Nhiệt Xirô 50°C & Bánh Khô Ráo",
+        "fr": "Imbibage à 50 °C sur Baba Sec",
+        "en": "50°C Syrup Meets Dry Sponge Structure"
+      },
+      "note": {
+        "vi": "Xirô nóng sôi sẽ làm nhũn bánh, còn xirô lạnh lại thấm chậm — đúng 50°C xirô thẩm thấu tận tâm bánh giữ trọn hình dáng thanh lịch.",
+        "fr": "À 50 °C précis, le sirop pénètre au cœur du baba sec tout en conservant sa tenue impeccable.",
+        "en": "At 50°C, warm syrup penetrates to the very core of dry brioche babas while preserving graceful shape."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì T55 (160 g) + 5 g men khô + 20 g đường",
+      "fr": "Farine, levure & sucre (pâte)",
+      "en": "Flour, dry yeast & 20 g sugar",
+      "amount": "160 g bột"
+    },
+    {
+      "vi": "Trứng gà tươi (2 quả) + 50 ml sữa ấm + 50 g bơ…",
+      "fr": "2 œufs, lait tiède & beurre fondu",
+      "en": "2 eggs, warm milk & butter",
+      "amount": "2 quả + 50 g"
+    },
+    {
+      "vi": "Xirô ngâm: 500 ml nước + 180 g đường + vỏ cam…",
+      "fr": "Sirop : eau, sucre & agrumes",
+      "en": "Syrup: 500 ml water, sugar & citrus",
+      "amount": "500 ml nước"
+    },
+    {
+      "vi": "Quả vani Bourbon & 1 thanh quế (hoặc 1 túi trà…",
+      "fr": "Vanille Bourbon & cannelle/thé",
+      "en": "Vanilla bean & spice/tea",
+      "amount": "1 quả vani"
+    },
+    {
+      "vi": "Rhum hổ phách 60 ml (tùy chọn — xem bản 0% cồn!)",
+      "fr": "Rhum ambré (facultatif)",
+      "en": "Amber rum (optional)",
+      "amount": "60 ml"
+    },
+    {
+      "vi": "Kem tươi béo (250 ml) + 25 g đường bột (Chantilly)",
+      "fr": "Crème entière & sucre (Chantilly)",
+      "en": "Heavy cream & icing sugar",
+      "amount": "250 ml kem"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản 0% cồn siêu thơm thanh (Baba aux Agrumes & Thé) → Thay 60 ml Rhum bằng nước cốt 1 quả cam tươi + 1 túi trà Earl Grey ủ trong xirô…",
+      "fr": "Version 0 % alcool → Infuser 1 sachet de thé Earl Grey et le jus d'une orange fraîche dans le sirop vanillé !",
+      "en": "0% alcohol masterpiece → Steep Earl Grey tea and fresh orange juice in the vanilla syrup instead of rum!"
+    },
+    {
+      "vi": "Bí quyết bánh hút xirô KHÔNG BỊ NHÃO NÁT → Để bánh nướng xong PHƠI KHÔ qua 1 đêm (hoặc sấy lò 100°C 15 phút) cho cấu trúc cứng ráo như…",
+      "fr": "Babas bien secs avant trempage → Laisser rassir 12 h (ou sécher 15 min à 100 °C) : ils boivent le sirop sans s'effondrer !",
+      "en": "Dry before soaking → Bake babas ahead or dry 15 min at 100°C so they sponge up syrup without falling apart!"
+    },
+    {
+      "vi": "Không có khuôn hình nấm Baba → Dùng khay 8 khuôn Muffin kim loại (hoặc 1 khuôn bánh vòng Savarin 22 cm) phết bơ kỹ nướng nở đẹp hoàn…",
+      "fr": "Moules adaptés → Un moule à 8 muffins métalliques ou un moule couronne (Savarin) fonctionne à merveille.",
+      "en": "Pan swap → Bake in 8 buttered metal muffin tins or one 22 cm ring Bundt pan (Classic Savarin)!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Hòa 5 g men khô trong 50 ml sữa ấm; đánh mạnh tay (hoặc máy) 160 g bột mì, 20 g đường, 1/4 tsp muối, sữa men và 2 quả trứng 5 phút rồi đánh tan 50 g bơ chảy…",
+      "fr": "Battre farine, levure, lait tiède, sucre, sel et 2 œufs 5 min puis incorporer 50 g de beurre fondu tiède.",
+      "en": "Beat flour, yeast, warm milk, sugar, salt, and 2 eggs 5 min; beat in 50 g cooled melted butter until elastic."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Múc/bắt bột chỉ đầy ĐÚNG 1/2 chiều cao 8 khuôn Baba/Muffin đã phết bơ kỹ (bột sẽ nở rất mạnh!); ủ nơi ấm 45 phút tới khi bột dâng phồng ngang miệng khuôn.",
+      "fr": "Garnir 8 moules beurrés à mi-hauteur seulement ; laisser pousser 45 min jusqu'au bord.",
+      "en": "Pipe batter ONLY halfway up 8 buttered muffin/baba molds; proof 45 min until domed to the rims."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Nướng ở 180°C trong 16–18 phút tới màu vàng nâu đẹp mắt; gỡ bánh ra rack để nguội khô hẳn (sấy thêm 10 phút ở 100°C nếu làm ăn ngay trong ngày!).",
+      "fr": "Cuire 16–18 min à 180 °C jusqu'à belle dorure ; démouler et laisser sécher (ou 10 min à 100 °C).",
+      "en": "Bake 16–18 min at 180°C until deeply golden; unmold and let dry completely (or dry 10 min at 100°C)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Nấu xirô ngâm: đun sôi 500 ml nước, 180 g đường, vỏ bào 1 quả cam + 1 quả chanh vàng, 1 quả vani tách hạt và quế/trà Earl Grey trong 5 phút; tắt bếp lọc xác…",
+      "fr": "Faire bouillir eau, sucre, zestes d'agrumes et vanille 5 min ; filtrer, tiédir à 50 °C (ajouter jus d'orange ou rhum).",
+      "en": "Simmer water, 180 g sugar, orange & lemon zest, vanilla, and spice 5 min; strain, cool to 50°C, add citrus/rum."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Thả từng chiếc bánh Baba khô vào nồi xirô ấm 50°C, lật nhẹ 2–3 phút đến khi bánh hút đẫm nước nặng tay và nở to mềm mọng; gắp nhẹ đặt lên đĩa lạnh.",
+      "fr": "Imbiber les babas secs 2–3 min dans le sirop tiède à 50 °C en les retournant jusqu'à ce qu'ils soient lourds et juteux.",
+      "en": "Bathe dry babas 2–3 min in warm 50°C syrup, turning gently until heavy, plump, and saturated; lift onto rack."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Đánh bông cứng 250 ml kem tươi lạnh với 25 g đường bột và vani (Chantilly); xẻ dọc nhẹ bụng bánh hoặc bắt hoa hồng kem tươi cao bồng bềnh lên đỉnh, thêm vài…",
+      "fr": "Monter la chantilly vanillée bien froide ; pocher généreusement sur les babas et décorer de fruits frais !",
+      "en": "Whip cold vanilla Chantilly stiff; pipe lush swirls over or inside split chilled babas with fresh berries or citrus!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Chỉ đổ bột 1/2 khuôn Muffin thôi nhé — bột men nở bơ này bồng lên rất mạnh, đổ đầy sẽ tràn mất dáng nấm xinh xắn!",
+    "fr": "Ne remplissez les moules qu'à moitié : la pâte à baba triple presque de volume entre pousse et cuisson !",
+    "en": "Fill molds only halfway—rich yeasted baba dough nearly triples between proofing and baking!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn thật mát lạnh — cảm giác miếng bánh mềm ẩm bùng nước xirô cam vani dịu ngọt gặp lớp kem Chantilly mát buốt thật…",
+      "fr": "Servir bien frais avec un petit pot de sirop supplémentaire à table pour les plus gourmands.",
+      "en": "Serve deeply chilled with a tiny pitcher of extra citrus-vanilla syrup at the table!"
+    },
+    {
+      "vi": "Rất hợp ăn kèm xoài chín cắt hạt lựu, chanh dây hoặc dâu tây tươi tạo món tráng miệng nhiệt đới cực thanh!",
+      "fr": "Magnifié par quelques dés de mangue fraîche, fruit de la passion ou fraises de saison.",
+      "en": "Pairs gloriously with diced ripe mango, passionfruit, or strawberries for vibrant freshness."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chiếc bánh Brioche nấm nở xốp nhẹ như bọt biển, tắm đẫm xirô cam chanh vani (kèm tùy chọn Rhum hổ phách) và vòng kem tươi Chantilly mát lạnh!",
+    "fr": "Bouchon de brioche légère imbibé d'un sirop aux agrumes et vanille (avec ou sans rhum), couronné de chantilly",
+    "en": "Featherlight yeasted brioche babas soaked juicy in citrus-vanilla syrup (0% or amber rum) crowned with cold Chantilly"
+  },
+  "story": {
+    "vi": "Sáng tạo đầu thế kỷ 18 bởi đầu bếp Nicolas Stohrer tại vùng Lorraine rồi mở tiệm bánh lâu đời nhất Paris năm 1730 (phố Montorgueil, vẫn hoạt động đến hôm nay!) — tên 'Baba' lấy từ truyện 'Ali Baba'!",
+    "fr": "Inventé par Nicolas Stohrer (fondateur de la plus ancienne pâtisserie de Paris en 1730, rue Montorgueil !).",
+    "en": "Created by Nicolas Stohrer—founder of Paris's oldest surviving patisserie (1730, Rue Montorgueil)—and named after Ali Baba!"
+  }
+}

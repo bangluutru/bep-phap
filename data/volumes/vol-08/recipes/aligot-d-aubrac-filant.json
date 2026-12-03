@@ -1,0 +1,216 @@
+{
+  "id": "aligot-d-aubrac-filant",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Khoai Nghiền Phô Mai Kéo Dải (Aligot)",
+    "fr": "Aligot Filant de l'Aubrac à l'Ail",
+    "en": "Stretchy Aubrac Garlic-Cheese Potatoes"
+  },
+  "phonetic": {
+    "ipa": "/a.li.ɡɔ do.bʁak/",
+    "vi_read": "A-li-gô Đô-bờ-rắc",
+    "search_ascii": "aligot d aubrac tomme fraiche stretchy cheesy mashed potatoes occitanie"
+  },
+  "time": "50'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": 0.9,
+      "label": {
+        "vi": "Nhấc Kéo Liên Tục Tạo Dải Lụa",
+        "fr": "Travail à la Cuillère en Bois & Feu Doux",
+        "en": "Low-Heat Stretching Creates Silk"
+      },
+      "note": {
+        "vi": "Cơ bắp cánh tay đánh đều trên lửa nhỏ kéo giãn chuỗi đạm phô mai hòa cùng tinh bột khoai tạo hiệu ứng 'thác lụa' có một không hai.",
+        "fr": "L'étirement patient à la spatule aligne les protéines du fromage en un ruban aérien incomparable.",
+        "en": "Patient wooden-spoon stretching aligns melted cheese proteins with potato starch into flowing silk."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Khoai tây ruột bở (loại làm nghiền, gọt vỏ)",
+      "fr": "Pommes de terre farineuses (Bintje)",
+      "en": "Floury russet/Yukon potatoes",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Phô mai Tomme tươi (hoặc Mozzarella + Cantal)",
+      "fr": "Tomme fraîche d'Aubrac/Laguiole",
+      "en": "Fresh Tomme (or Mozz + Cantal)",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Kem tươi béo Crème fraîche đặc",
+      "fr": "Crème fraîche épaisse entière",
+      "en": "Thick crème fraîche",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men",
+      "fr": "Beurre doux",
+      "en": "Unsalted cultured butter",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Tỏi tươi băm thật mịn (hoặc luộc cùng khoai)",
+      "fr": "Gousses d'ail finement écrasées",
+      "en": "Finely crushed garlic cloves",
+      "amount": "2 tép"
+    },
+    {
+      "vi": "Muối biển tinh & tiêu trắng",
+      "fr": "Sel fin & poivre blanc",
+      "en": "Fine sea salt & white pepper",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết kéo sợi dài 1 mét tại Việt Nam → Phối 300 g phô mai Mozzarella khối khô thái lát thật mỏng (kéo sợi siêu đỉnh!) + 150 g…",
+      "fr": "Sans tomme fraîche → 300 g de mozzarella ferme en fines lamelles + 150 g de Cantal jeune ou Comté !",
+      "en": "Tomme fraîche swap → Combine 300 g low-moisture block Mozzarella (epic stretch!) with 150 g young Cantal or Comté!"
+    },
+    {
+      "vi": "Tuyệt đối KHÔNG dùng máy xay sinh tố xay khoai → Máy xay cắt đứt tinh bột biến khoai thành hồ dán cao su; luôn dùng dụng cụ nghiền…",
+      "fr": "Jamais au mixeur → Toujours presser au moulin à légumes ou presse-purée manuel pour une purée soyeuse.",
+      "en": "Never use a blender → Always pass potatoes through a ricer or hand masher so starch stays velvety, never gluey."
+    },
+    {
+      "vi": "Làm nóng lại Aligot vẫn kéo sợi → Cho nồi Aligot hấp cách thủy lửa nhỏ thêm 2 tbsp sữa ấm đảo chậm hình số 8 là dải phô mai kéo mượt…",
+      "fr": "Réchauffage doux → Réchauffer au bain-marie avec 2 c. à s. de lait en tournant en 8.",
+      "en": "Gentle reheating → Warm gently over a water bath with 2 tbsp milk stirring figure-eights to restore silk."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ 1 kg khoai tây cắt miếng đều nhau, cho vào nồi nước lạnh pha muối cùng 2 tép tỏi nguyên vỏ đun sôi 22–25 phút tới chín bở hoàn toàn; chắt thật khô…",
+      "fr": "Cuire les pommes de terre départ eau froide salée avec 2 gousses d'ail 22–25 min ; bien égoutter.",
+      "en": "Simmer peeled potatoes from cold salted water with 2 garlic cloves 22–25 min until totally tender; drain dry."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Sấy khoai trên bếp lửa nhỏ 1 phút cho bốc hết hơi ẩm, rồi nghiền thật mịn bằng dụng cụ ép khoai (hoặc rây lọc) cùng 2 tép tỏi đã luộc mềm.",
+      "fr": "Dessécher 1 min sur feu doux puis passer pommes de terre et ail cuit au presse-purée fin.",
+      "en": "Steam potatoes dry 1 min over low heat, then rice or mash finely together with the soft boiled garlic."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Đặt nồi khoai nghiền trên lửa thật nhỏ; đánh quyện 60 g bơ lạt và 200 ml kem Crème fraîche ấm thành khoai nghiền mịn mượt bốc khói.",
+      "fr": "Sur feu très doux, incorporer 60 g de beurre et 200 ml de crème fraîche tiède en purée lisse.",
+      "en": "Over very low heat, beat 60 g butter and 200 ml warm crème fraîche into velvety, steaming mashed potatoes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Thả từ từ từng nắm trong 450 g phô mai đã thái lát thật mỏng vào nồi, dùng thìa gỗ chắc khỏe đánh mạnh tay liên tục theo hình số 8 và nhấc kéo cao lên!",
+      "fr": "Ajouter le fromage en lamelles fines peu à peu en battant vigoureusement à la spatule en bois en étirant vers le haut.",
+      "en": "Add thinly sliced cheese handful by handful, beating vigorously with a sturdy wooden spoon and lifting high!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Đánh liên tục 4–5 phút trên lửa thật nhỏ đến khi toàn bộ khoai và phô mai hòa thành một khối lụa bóng mướt kéo nâng cao khỏi nồi thành dải băng liền mạch…",
+      "fr": "Travailler 4–5 min à feu très doux jusqu'à ce que l'aligot forme un long ruban élastique et brillant.",
+      "en": "Work continuously 4–5 min on low heat until potatoes and cheese fuse into a glossy unbroken stretchy ribbon!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Nêm muối và tiêu trắng vừa miệng; mang thẳng nồi ra bàn nhấc cao thìa gỗ kéo dải Aligot rơi mềm vào từng đĩa nóng của khách!",
+      "fr": "Rectifier sel et poivre blanc ; servir immédiatement à la table en faisant filer le ruban d'aligot !",
+      "en": "Adjust salt and white pepper; carry the pot tableside and dramatically ribbon steaming Aligot onto hot plates!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Luôn giữ lửa THẬT NHỎ khi đánh phô mai — nóng quá 65°C chất béo phô mai sẽ tách dầu mất khả năng kéo sợi dài!",
+    "fr": "Feu ultra-doux obligatoire : au-delà de 65 °C, le fromage tranche et cesse de filer.",
+    "en": "Keep heat whisper-low when working the cheese—above 65°C the fat separates and kills the stretch!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cặp đôi kinh điển 100% đất Occitanie: Aligot nóng kéo sợi đặt cạnh Xúc xích Toulouse áp chảo vàng ruộm rưới xốt hành…",
+      "fr": "Mariage mythique de l'Aveyron : aligot brûlant accompagné d'une saucisse de Toulouse grillée !",
+      "en": "The legendary Aveyron duo: ribbons of molten Aligot beside sizzling grilled Toulouse sausage!"
+    },
+    {
+      "vi": "Cân bằng bằng đĩa salad xanh giòn trộn giấm vang đỏ chua thanh để ăn mãi không thấy ngấy.",
+      "fr": "Une salade verte bien vinaigrée apporte la touche fraîche idéale.",
+      "en": "Pair with crisp red-wine vinegared salad greens to balance the luxurious Alpine creaminess."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món khoai tây nghiền trình diễn ngoạn mục nhất nước Pháp: bơ, kem, tỏi và phô mai đánh quánh kéo thành dải lụa dài cả mét!",
+    "fr": "Purée spectaculaire de l'Aubrac battue au beurre, crème, ail et tomme fraîche jusqu'à former un ruban soyeux infini",
+    "en": "France's most theatrical mashed potatoes: whipped with butter, cream, garlic & melted cheese into meter-long silky ribbons"
+  },
+  "story": {
+    "vi": "Khai sinh thế kỷ 12 bởi các tu sĩ trên cao nguyên Aubrac (Occitanie) để sưởi ấm khách hành hương đường Santiago de Compostela — tên gốc tiếng Latin 'aliquid' nghĩa là 'một chút gì đó ấm lòng'!",
+    "fr": "Né au XIIe siècle chez les moines de l'Aubrac pour réchauffer les pèlerins de Saint-Jacques-de-Compostelle !",
+    "en": "Created in the 12th century by Aubrac plateau monks to warm pilgrims walking to Santiago de Compostela!"
+  }
+}

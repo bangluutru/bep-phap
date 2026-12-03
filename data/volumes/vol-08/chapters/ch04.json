@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 4 · Toulouse, Gascogne & Cao Nguyên Aubrac",
+    "fr": "Chap. 4 · Toulouse, Gascogne & Plateau de l'Aubrac",
+    "en": "Ch.4 · Toulouse, Gascony & Aubrac Highlands"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Toulouse, Gascogne & Cao Nguyên Aubrac",
+    "fr": "CH.4 · Toulouse, Gascogne & Plateau de l'Aubrac",
+    "en": "CH.4 · Toulouse, Gascony & Aubrac Highlands"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Toulouse…",
+    "fr": "Ch.4 · Toulouse…",
+    "en": "Ch.4 · Toulouse…"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "mentor_id": "tante_margaux_bordeaux",
+  "recipes": [
+    "aligot-d-aubrac-filant",
+    "saucisse-de-toulouse-lentilles",
+    "croustade-aux-pommes-gasconne",
+    "tarte-aux-noix-du-perigord"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "tante_margaux_bordeaux",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · NAM ĐỊA TRUNG HẢI & CORSE",
+      "fr": "CHAPITRE 4 · MIDI MÉDITERRANÉEN & CORSE",
+      "en": "CHAPTER 4 · MEDITERRANEAN SOUTH & CORSICA"
+    },
+    "title": {
+      "vi": "Toulouse, Gascogne & Cao Nguyên Aubrac",
+      "fr": "Toulouse, Gascogne & Plateau de l'Aubrac",
+      "en": "Toulouse, Gascony & Aubrac Highlands"
+    },
+    "lead": {
+      "vi": "Khoai nghiền phô mai kéo sợi Aligot, xúc xích Toulouse hầm đậu lăng, bánh táo giòn Croustade và tart hạt óc chó",
+      "fr": "Aligot filant d'Aubrac, Saucisse de Toulouse aux lentilles, Croustade aux pommes et Tarte aux noix",
+      "en": "Stretchy Aubrac Aligot, Toulouse sausage with lentils, wispy apple Croustade, and Périgord walnut tart"
+    },
+    "landmark_name": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "landmark_place": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "story": {
+      "vi": "Từ những dải phô mai Aligot kéo cao 1 mét đến lớp vỏ Croustade mỏng như lụa, bếp Tây Nam luôn khiến thực khách mỉm cười.",
+      "fr": "De l'aligot rubané à la croustade aussi fine qu'un voile, le Sud-Ouest régale les yeux autant que le palais.",
+      "en": "From meter-long ribbons of Aligot to whisper-thin pastry Croustade, Gascony delights every sense."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Khoai tây ruột bở (loại làm nghiền, gọt vỏ)",
+        "Xúc xích heo tươi (Toulouse / kiểu Đức tươi)",
+        "Táo giòn chua ngọt (Fuji/Granny Smith) thái lát"
+      ],
+      "fr": [
+        "Pommes de terre farineuses (Bintje)",
+        "Saucisses de Toulouse fraîches",
+        "Pommes acidulées en fines tranches"
+      ],
+      "en": [
+        "Floury russet/Yukon potatoes",
+        "Fresh Toulouse pork sausages",
+        "Crisp apples, thinly sliced"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Từ những dải phô mai Aligot kéo cao 1 mét đến lớp vỏ Croustade mỏng như lụa, bếp Tây Nam luôn khiến thực khách…</span>",
+      "fr": "<b>Note chap. 4 :</b><span>De l'aligot rubané à la croustade aussi fine qu'un voile, le Sud-Ouest régale les yeux autant que le palais.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>From meter-long ribbons of Aligot to whisper-thin pastry Croustade, Gascony delights every sense.</span>"
+    },
+    "card_descs": {
+      "aligot-d-aubrac-filant": {
+        "vi": "Món khoai tây nghiền trình diễn ngoạn mục nhất nước Pháp: bơ, kem, tỏi và phô mai đánh quánh kéo thành dải…",
+        "fr": "Purée spectaculaire de l'Aubrac battue au beurre, crème, ail et tomme fraîche jusqu'à former un ruban soyeux infini",
+        "en": "France's most theatrical mashed potatoes: whipped with butter, cream, garlic & melted cheese into meter-long silky…"
+      },
+      "saucisse-de-toulouse-lentilles": {
+        "vi": "Xúc xích tươi áp chảo vàng cạnh nằm trên thảm đậu lăng xanh hầm mềm bùi với cà rốt, hành tây đinh hương và…",
+        "fr": "Saucisse fraîche dorée sur un lit de lentilles vertes mijotées aux carottes, oignon clouté et moutarde à l'ancienne",
+        "en": "Golden pan-seared fresh pork sausage nestled over savory green lentils braised with carrots, herbs & whole-grain Dijon"
+      },
+      "croustade-aux-pommes-gasconne": {
+        "vi": "Hàng chục lớp vỏ mỏng tang như cánh ve phết bơ đường nướng vàng rụm, vò gợn sóng nghệ thuật trên nhân táo…",
+        "fr": "Voiles de pâte ultra-fine beurrées et sucrées, froissées en couronne dorée sur des pommes parfumées à la vanille",
+        "en": "Whisper-thin buttered and sugared pastry sheets crinkled into a shattering golden crown over vanilla-scented apples"
+      },
+      "tarte-aux-noix-du-perigord": {
+        "vi": "Vỏ Pâte Sucrée giòn thơm nâng trọn 250 g nhân hạt óc chó rang đẫm xốt caramen bơ muối mật ong béo bùi sang…",
+        "fr": "Pâte sucrée dorée garnie d'une généreuse couche de noix du Périgord enrobées de caramel doux au beurre salé",
+        "en": "Crisp butter pastry packed with toasted Périgord walnuts bathed in glossy salted-butter honey caramel"
+      }
+    }
+  }
+}

@@ -122,7 +122,10 @@
     {
       "id": "paris-loire",
       "color": "#233D5E",
-      "map_pin": [179.1, 98.0],
+      "map_pin": [
+        179.1,
+        98.0
+      ],
       "name": {
         "vi": "Paris & Thung Lũng Hoàng Gia",
         "fr": "Paris & Val de Loire",
@@ -153,7 +156,10 @@
     {
       "id": "nord-ouest",
       "color": "#3B6282",
-      "map_pin": [144.2, 77.8],
+      "map_pin": [
+        144.2,
+        77.8
+      ],
       "name": {
         "vi": "Bắc & Tây Bắc Bơ – Táo – Biển",
         "fr": "Nord & Ouest Beurre–Cidre",
@@ -184,7 +190,10 @@
     {
       "id": "est-centre",
       "color": "#7F2232",
-      "map_pin": [214.0, 141.2],
+      "map_pin": [
+        214.0,
+        141.2
+      ],
       "name": {
         "vi": "Đông – Trung: Vang, Lyon & Alps",
         "fr": "Est, Bourgogne & Alpes",
@@ -215,7 +224,10 @@
     {
       "id": "sud-ouest",
       "color": "#9C4A2D",
-      "map_pin": [127.3, 204.5],
+      "map_pin": [
+        127.3,
+        204.5
+      ],
       "name": {
         "vi": "Tây Nam: Vịt, Nấm Cục & Bordeaux",
         "fr": "Sud-Ouest Terroir & Canard",
@@ -246,7 +258,10 @@
     {
       "id": "mediterranee",
       "color": "#4A6B54",
-      "map_pin": [258.0, 243.3],
+      "map_pin": [
+        258.0,
+        243.3
+      ],
       "name": {
         "vi": "Nam Địa Trung Hải & Đảo Corse",
         "fr": "Midi Méditerranéen & Corse",
@@ -302,7 +317,11 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "est-centre", "mediterranee"]
+      "regions_covered": [
+        "paris-loire",
+        "est-centre",
+        "mediterranee"
+      ]
     },
     {
       "id": "vol-02",
@@ -330,12 +349,18 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "nord-ouest", "est-centre", "sud-ouest", "mediterranee"]
+      "regions_covered": [
+        "paris-loire",
+        "nord-ouest",
+        "est-centre",
+        "sud-ouest",
+        "mediterranee"
+      ]
     },
     {
       "id": "vol-03",
       "number": 3,
-      "status": "planned",
+      "status": "ready",
       "data_root": "data/volumes/vol-03",
       "assets_root": "assets/volumes/vol-03",
       "pdf_prefix": "bep_phap_vol03",
@@ -358,12 +383,18 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "nord-ouest", "est-centre", "sud-ouest", "mediterranee"]
+      "regions_covered": [
+        "paris-loire",
+        "nord-ouest",
+        "est-centre",
+        "sud-ouest",
+        "mediterranee"
+      ]
     },
     {
       "id": "vol-04",
       "number": 4,
-      "status": "planned",
+      "status": "ready",
       "data_root": "data/volumes/vol-04",
       "assets_root": "assets/volumes/vol-04",
       "pdf_prefix": "bep_phap_vol04",
@@ -386,7 +417,12 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "nord-ouest", "est-centre", "mediterranee"]
+      "regions_covered": [
+        "paris-loire",
+        "nord-ouest",
+        "est-centre",
+        "mediterranee"
+      ]
     },
     {
       "id": "vol-05",
@@ -414,7 +450,13 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "nord-ouest", "est-centre", "sud-ouest", "mediterranee"]
+      "regions_covered": [
+        "paris-loire",
+        "nord-ouest",
+        "est-centre",
+        "sud-ouest",
+        "mediterranee"
+      ]
     },
     {
       "id": "vol-06",
@@ -442,7 +484,10 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["nord-ouest", "paris-loire"]
+      "regions_covered": [
+        "nord-ouest",
+        "paris-loire"
+      ]
     },
     {
       "id": "vol-07",
@@ -470,7 +515,9 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["est-centre"]
+      "regions_covered": [
+        "est-centre"
+      ]
     },
     {
       "id": "vol-08",
@@ -498,7 +545,10 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["sud-ouest", "mediterranee"]
+      "regions_covered": [
+        "sud-ouest",
+        "mediterranee"
+      ]
     },
     {
       "id": "vol-09",
@@ -526,7 +576,9 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["mediterranee"]
+      "regions_covered": [
+        "mediterranee"
+      ]
     },
     {
       "id": "vol-10",
@@ -554,7 +606,11 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "est-centre", "nord-ouest"]
+      "regions_covered": [
+        "paris-loire",
+        "est-centre",
+        "nord-ouest"
+      ]
     },
     {
       "id": "vol-11",
@@ -582,7 +638,12 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "est-centre", "mediterranee", "nord-ouest"]
+      "regions_covered": [
+        "paris-loire",
+        "est-centre",
+        "mediterranee",
+        "nord-ouest"
+      ]
     },
     {
       "id": "vol-12",
@@ -610,7 +671,12 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "est-centre", "sud-ouest", "nord-ouest"]
+      "regions_covered": [
+        "paris-loire",
+        "est-centre",
+        "sud-ouest",
+        "nord-ouest"
+      ]
     },
     {
       "id": "vol-13",
@@ -638,7 +704,12 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["nord-ouest", "mediterranee", "sud-ouest", "est-centre"]
+      "regions_covered": [
+        "nord-ouest",
+        "mediterranee",
+        "sud-ouest",
+        "est-centre"
+      ]
     },
     {
       "id": "vol-14",
@@ -666,7 +737,12 @@
       },
       "pages_count": 50,
       "recipe_count": 16,
-      "regions_covered": ["paris-loire", "nord-ouest", "mediterranee", "est-centre"]
+      "regions_covered": [
+        "paris-loire",
+        "nord-ouest",
+        "mediterranee",
+        "est-centre"
+      ]
     }
   ]
 }

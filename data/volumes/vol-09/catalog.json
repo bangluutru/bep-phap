@@ -1,0 +1,508 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 9",
+      "fr": "Sommaire Tome 9",
+      "en": "Volume 9 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "daube-provencale-olives",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bò Hầm Vang Đỏ Vỏ Cam (Daube Provençale)",
+        "fr": "Daube Provençale aux Olives & Orange",
+        "en": "Provence Red-Wine Beef Daube with Olives"
+      }
+    },
+    {
+      "id": "tian-de-legumes-provence",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Rau Củ Xếp Quạt Nướng (Tian Provençal)",
+        "fr": "Tian de Légumes du Soleil au Thym",
+        "en": "Provence Roasted Vegetable Tian"
+      }
+    },
+    {
+      "id": "soupe-au-pistou-basilic",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Súp Rau Mùa Hè Xốt Húng Quế (Pistou)",
+        "fr": "Soupe au Pistou Provençale au Basilic",
+        "en": "Provence Summer Vegetable Soup with Pistou"
+      }
+    },
+    {
+      "id": "tapenade-olives-noires-capres",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Xốt Ô-liu Đen Nụ Bạch Hoa (Tapenade)",
+        "fr": "Tapenade Provençale aux Olives Noires",
+        "en": "Provence Black Olive & Caper Tapenade"
+      }
+    },
+    {
+      "id": "socca-de-nice-pois-chiches",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Đậu Gà Chảo Gang Nice (Socca)",
+        "fr": "Socca de Nice Croustillante aux Pois Chiches",
+        "en": "Nice Crispy Chickpea Flatbread (Socca)"
+      }
+    },
+    {
+      "id": "pan-bagnat-nicois-thon",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Bánh Mì Dầu Olive Cá Ngừ Nice (Pan Bagnat)",
+        "fr": "Pan Bagnat Niçois Authentique au Thon",
+        "en": "Authentic Nice Olive-Oil Tuna Pan Bagnat"
+      }
+    },
+    {
+      "id": "petits-farcis-nicois-legumes",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Rau Củ Nhồi Thịt Thảo Mộc (Petits Farcis)",
+        "fr": "Petits Farcis Niçois aux Herbes & Huile",
+        "en": "Nice Herb-Stuffed Summer Vegetables"
+      }
+    },
+    {
+      "id": "tarte-tropezienne-brioche",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Bánh Kem Hoa Cam Saint-Tropez (Tropézienne)",
+        "fr": "Tarte Tropézienne à la Fleur d'Oranger",
+        "en": "Saint-Tropez Orange-Blossom Brioche Tart"
+      }
+    },
+    {
+      "id": "tielle-setoise-calamar",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Bánh Nướng Nhân Mực Cay Sète (Tielle)",
+        "fr": "Tielle Sétoise au Poulpe & Calamar",
+        "en": "Sète Spicy Octopus & Squid Tomato Pie"
+      }
+    },
+    {
+      "id": "brandade-de-morue-nimes",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Cá Tuyết Đánh Kem Dầu Olive (Brandade)",
+        "fr": "Brandade de Morue de Nîmes Gratinée",
+        "en": "Nîmes Whipped Cod & Garlic Olive-Oil Purée"
+      }
+    },
+    {
+      "id": "gardiane-de-taureau-camargue",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bò Hầm Vang Cơm Đỏ (Gardiane Camargue)",
+        "fr": "Gardiane de Camargue au Riz Rouge",
+        "en": "Camargue Red-Wine Beef Stew & Red Rice"
+      }
+    },
+    {
+      "id": "creme-catalane-agrumes",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Kem Trứng Cam Quế Khò (Crème Catalane)",
+        "fr": "Crème Catalane au Citron & Cannelle",
+        "en": "Roussillon Citrus-Cinnamon Crème Catalane"
+      }
+    },
+    {
+      "id": "cannelloni-au-brocciu-corse",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Mì Ống Phô Mai Bạc Hà (Cannelloni Corse)",
+        "fr": "Cannelloni Corses au Brocciu & Menthe",
+        "en": "Corsican Cheese & Fresh Mint Cannelloni"
+      }
+    },
+    {
+      "id": "soupe-corse-haricots-herbes",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Súp Đậu Trắng Thảo Mộc Đảo (Soupe Corse)",
+        "fr": "Soupe Paysanne Corse aux Haricots & Herbes",
+        "en": "Corsican Country Bean, Herb & Vegetable Soup"
+      }
+    },
+    {
+      "id": "beignets-au-brocciu-corse",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Bánh Rán Phô Mai Chanh Corse (Beignets)",
+        "fr": "Beignets Corses au Brocciu & Citron",
+        "en": "Corsican Lemon-Ricotta Puffs (Frittelle)"
+      }
+    },
+    {
+      "id": "canistrelli-corse-citron",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Quy Giòn Chanh Đảo (Canistrelli)",
+        "fr": "Canistrelli Corses Croquants au Citron",
+        "en": "Corsican Crisp Lemon & Almond Canistrelli"
+      }
+    }
+  ]
+}

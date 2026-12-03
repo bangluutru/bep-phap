@@ -1,0 +1,216 @@
+{
+  "id": "pommes-de-terre-sarladaises",
+  "chapter_id": "ch01",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Khoai Tây Mỡ Vịt Tỏi Ngò (Sarladaises)",
+    "fr": "Pommes de Terre Sarladaises à l'Ail",
+    "en": "Périgord Garlic Duck-Fat Potatoes"
+  },
+  "phonetic": {
+    "ipa": "/pɔm saʁ.la.dɛz/",
+    "vi_read": "Pom Xác-la-de-dơ",
+    "search_ascii": "pommes de terre sarladaises duck fat garlic parsley sarlat perigord"
+  },
+  "time": "43'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.5,
+      "label": {
+        "vi": "Rắc Muối & Persillade Phút Cuối",
+        "fr": "Sel & Persillade en Fin de Cuisson",
+        "en": "Late Salting & Last-Minute Persillade"
+      },
+      "note": {
+        "vi": "Ướp muối sớm làm khoai tiết nước bị mềm ỉu; chờ vàng giòn mới thêm tỏi ngò và hoa muối giữ trọn độ giòn rụm.",
+        "fr": "Saler trop tôt fait rendre l'eau aux pommes de terre : la fleur de sel finale préserve tout le croquant.",
+        "en": "Salting early draws out moisture—saving flaky salt and garlic-parsley for the finish locks in crunch."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Khoai tây ruột vàng (cắt lát dày 4–5 mm)",
+      "fr": "Pommes de terre fermes en rondelles",
+      "en": "Waxy potatoes, 4–5 mm rounds",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Mỡ vịt trong (hoặc 3 tbsp dầu + 25 g bơ)",
+      "fr": "Graisse de canard (ou huile + beurre)",
+      "en": "Duck fat (or oil + butter)",
+      "amount": "4 tbsp (60 g)"
+    },
+    {
+      "vi": "Tỏi tươi băm thật nhỏ (cho ở 2 phút cuối!)",
+      "fr": "Gousses d'ail finement hachées",
+      "en": "Finely minced fresh garlic",
+      "amount": "4 tép"
+    },
+    {
+      "vi": "Ngò tây lá dẹp tươi băm nhỏ",
+      "fr": "Persil plat frais ciselé",
+      "en": "Chopped flat-leaf parsley",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Nấm đùi gà/nấm mỡ thái lát (tùy chọn chuẩn Sarlat)",
+      "fr": "Cèpes ou champignons (facultatif)",
+      "en": "Wild or button mushrooms (optional)",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Hoa muối biển (Fleur de sel) & tiêu đen",
+      "fr": "Fleur de sel & poivre noir",
+      "en": "Flaky sea salt & black pepper",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có mỡ vịt sẵn → Dùng 3 tbsp dầu hướng dương (hoặc dầu olive nhẹ) phi thơm rồi thêm 25 g bơ ở 5 phút cuối — khoai vẫn giòn vàng…",
+      "fr": "Sans graisse de canard → 3 c. à s. d'huile neutre puis 25 g de beurre en fin de cuisson.",
+      "en": "No duck fat swap → Pan-fry in 3 tbsp neutral oil and finish the final 5 minutes with 25 g butter."
+    },
+    {
+      "vi": "Bí quyết khoai GIÒN KHÔNG DÍNH CHẢO → Rửa sạch tinh bột bề mặt lát khoai rồi thấm KHÔ BONG bằng khăn sạch trước khi thả vào chảo mỡ…",
+      "fr": "Croquant garanti → Rincer puis sécher parfaitement les rondelles au torchon avant de les saisir.",
+      "en": "Stick-free crispness → Rinse cut slices briefly and blot bone-dry in a clean kitchen towel before frying."
+    },
+    {
+      "vi": "Phiên bản lễ hội thêm nấm cục → Nhỏ vài giọt dầu nấm cục đen (Huile de truffe) ngay trước khi dọn mang trọn linh hồn lễ hội Périgord!",
+      "fr": "Version fête → Quelques gouttes d'huile de truffe noire du Périgord juste avant de servir.",
+      "en": "Festive upgrade → A whisper of black truffle oil at the table evokes authentic Périgord winter markets."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ 1 kg khoai tây ruột vàng, thái lát tròn đều dày 4–5 mm; rửa nhanh qua nước mát rồi trải lên khăn sạch thấm thật khô hoàn toàn.",
+      "fr": "Peler et trancher les pommes de terre à 4–5 mm ; rincer vite puis essuyer parfaitement au torchon.",
+      "en": "Peel and slice waxy potatoes into even 4–5 mm rounds; rinse briefly and pat completely dry on a towel."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Đun nóng 4 tbsp mỡ vịt trong chiếc chảo rộng (30 cm) trên lửa vừa lớn; thả khoai tây vào xóc đều phủ mỡ và áp chảo không đảo quá nhiều trong 6 phút đầu cho…",
+      "fr": "Saisir les rondelles 6 min à feu vif dans 4 c. à s. de graisse de canard chaude pour dorer les bords.",
+      "en": "Heat 4 tbsp duck fat in a wide 30 cm skillet; fry potatoes 6 min undisturbed-ish to start golden edges."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Hạ lửa vừa, đậy hé nắp om áp chảo thêm 12 phút (thi thoảng lắc đảo nhẹ tay) cho ruột khoai chín mềm dẻo mà không bị vỡ lát.",
+      "fr": "Baisser à feu moyen, cuire 12 min à demi-couvert en retournant délicatement jusqu'à cœur tendre.",
+      "en": "Reduce to medium, cook partially covered 12 min tossing gently until centers turn tender without breaking."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Mở nắp tăng lửa vừa lớn thêm 6 phút (nếu có nấm, cho 150 g nấm thái lát vào lúc này) để cả hai mặt lát khoai giòn rụm vàng ruộm.",
+      "fr": "Découvrir à feu vif 6 min (avec les champignons si souhaité) pour rendre toutes les tranches dorées et croquantes.",
+      "en": "Uncover over medium-high heat 6 min (tossing in sliced mushrooms if using) until richly golden and crisp."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Chắt bớt mỡ thừa trong chảo, hạ lửa nhỏ thả 4 tép tỏi băm nhỏ và 4 tbsp ngò tây băm (Persillade) vào đảo nhanh đúng 1–2 phút cho tỏa hương thơm lừng (không…",
+      "fr": "Égoutter l'excès de gras, baisser le feu et jeter ail et persil (persillade) 1–2 min sans brûler l'ail.",
+      "en": "Drain excess fat, lower heat, and toss minced garlic and parsley (persillade) 1–2 min until wildly fragrant."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Rắc hoa muối biển (Fleur de sel) và tiêu đen mới xay ngay phút cuối cùng rồi trút ra đĩa ấm thưởng thức nóng giòn!",
+      "fr": "Assaisonner de fleur de sel et poivre noir au tout dernier instant et servir bien chaud.",
+      "en": "Season with flaky sea salt and black pepper at the very last second and serve piping hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Dùng chiếc chảo thật rộng (hoặc chia 2 mẻ) để lát khoai tiếp xúc trực tiếp đáy chảo thay vì hấp hơi chồng đống!",
+    "fr": "Utilisez une très grande poêle pour que les rondelles dorent à plat au lieu d'étuver en tas.",
+    "en": "Use your widest skillet so potato rounds sear flat instead of steaming in a crowded pile!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cặp bài trùng bất bại cùng Đùi vịt Confit, Ức vịt áp chảo Magret, bít-tết bò hay gà nướng bơ tỏi!",
+      "fr": "Compagnes indissociables du confit de canard, du magret rosé ou d'une belle entrecôte.",
+      "en": "Unrivaled sidekick for Duck Confit, seared Magret, ribeye steak, or herb-roasted chicken."
+    },
+    {
+      "vi": "Ăn riêng với 2 quả trứng ốp-la lòng đào và salad xanh giấm óc chó tạo bữa tối Périgord đơn giản mà đỉnh cao.",
+      "fr": "Délicieuses aussi seules avec un œuf au plat et une salade verte à l'huile de noix.",
+      "en": "Sublime solo beneath a runny fried egg with walnut-oil green salad."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Từng lát khoai tây áp chảo mỡ vịt vàng ruộm ngoài giòn rụm trong mềm bùi, xóc ngập tỏi băm và ngò tây xanh thơm nức mũi",
+    "fr": "Rondelles de pommes de terre dorées à la graisse de canard, croustillantes dehors, fondantes dedans, persillade à l'ail",
+    "en": "Thick golden potato rounds crisped in savory duck fat—crunchy outside, creamy inside—tossed in fragrant garlic parsley"
+  },
+  "story": {
+    "vi": "Mang tên thị trấn cổ Sarlat-la-Canéda rực rỡ đá vàng vùng Périgord (Nouvelle-Aquitaine): món khoai tây ngon nhất thế giới chỉ gồm 4 nguyên liệu nhưng đòi hỏi đúng nhịp lửa!",
+    "fr": "Nommées d'après la cité médiévale de Sarlat en Périgord : quatre ingrédients simples élevés au rang d'icône.",
+    "en": "Named for golden medieval Sarlat in Périgord—arguably the world's finest potato dish built from just four ingredients."
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "pan-bagnat-nicois-thon",
+  "chapter_id": "ch02",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Bánh Mì Dầu Olive Cá Ngừ Nice (Pan Bagnat)",
+    "fr": "Pan Bagnat Niçois Authentique au Thon",
+    "en": "Authentic Nice Olive-Oil Tuna Pan Bagnat"
+  },
+  "phonetic": {
+    "ipa": "/pɑ̃ ba.ɲa/",
+    "vi_read": "Păng Ba-nha",
+    "search_ascii": "pan bagnat nicois nice tuna olive oil sandwich salad nicoise"
+  },
+  "time": "30'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Ép Nhẹ Cho Bánh Hút Tinh Chất",
+        "fr": "Pain Baigné & Pressage Doux",
+        "en": "Pressed Infusion Without Mayo"
+      },
+      "note": {
+        "vi": "Lớp dầu olive thấm qua ruột bánh mì giữ bánh ẩm ngon nhưng vỏ ngoài vẫn giòn dai, hoàn toàn thanh mát không ngấy mayo.",
+        "fr": "L'huile d'olive et le jus de tomate nourrissent la mie tout en laissant la croûte ferme et parfumée.",
+        "en": "Olive oil and ripe tomato juices saturate the interior crumb while keeping the sunny sandwich refreshingly light."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bánh mì tròn vỏ mỏng giòn (hoặc ổ Baguette lớn)",
+      "fr": "4 pains ronds fermes (pains bagnats)",
+      "en": "4 crusty round sandwich rolls",
+      "amount": "4 ổ"
+    },
+    {
+      "vi": "Cá ngừ ngâm dầu olive (xé miếng lớn)",
+      "fr": "Thon à l'huile d'olive de qualité",
+      "en": "Olive-oil packed tuna",
+      "amount": "240 g"
+    },
+    {
+      "vi": "Trứng gà luộc chín vừa (8 phút) thái lát",
+      "fr": "Œufs durs en rondelles",
+      "en": "Hard-boiled eggs, sliced",
+      "amount": "3 quả"
+    },
+    {
+      "vi": "Cà chua chín đỏ, củ cải đỏ Radish & ớt chuông xanh",
+      "fr": "Tomates, radis & poivron vert fins",
+      "en": "Ripe tomatoes, radishes & pepper",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Ô-liu đen tách hạt, hành tím mỏng & lá húng quế",
+      "fr": "Olives noires, cébette & basilic",
+      "en": "Black olives, scallion & basil",
+      "amount": "1 nắm"
+    },
+    {
+      "vi": "Dầu olive EVOO (6 tbsp), giấm vang đỏ & 1 tép tỏi",
+      "fr": "Huile d'olive EVOO, vinaigre & ail",
+      "en": "Olive oil, red-wine vinegar & garlic",
+      "amount": "6 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết chuẩn Nice: KHÔNG BAO GIỜ dùng sốt Mayonnaise! → Linh hồn Pan Bagnat là dầu olive nguyên chất + giấm vang đỏ + nước cà chua…",
+      "fr": "Règle d'or niçoise → Zéro mayonnaise ! Uniquement huile d'olive fruitée, vinaigre de vin et jus de tomate.",
+      "en": "Strict Nice rule → ZERO mayonnaise! Pure fruity olive oil, red-wine vinegar, and ripe tomato juice only."
+    },
+    {
+      "vi": "Ép nhẹ bánh 45 phút trước khi ăn → Quấn chặt từng ổ bánh bằng giấy nến đặt 1 chiếc thớt nhẹ đè lên 45 phút — các tầng nhân dính khít…",
+      "fr": "Pressage magique → Emballer et presser 45 min sous une planche : la mie s'imprègne sans jamais s'effriter.",
+      "en": "Pressed picnic magic → Wrap tightly and weight under a cutting board 45 min so juices infuse evenly!"
+    },
+    {
+      "vi": "Bánh mì Việt Nam dùng cực kỳ hợp → Dùng 4 ổ bánh mì tròn vỏ giòn (hoặc ổ bánh mì Sài Gòn ruột đặc cắt đôi 15 cm), moi bớt 1 chút ruột…",
+      "fr": "Choix du pain → Un pain rond à croûte fine et mie aérée (légèrement évidé) tient parfaitement au jus.",
+      "en": "Bread tip → Scoop a tiny bit of soft crumb from crusty rolls so every colorful Niçoise layer fits cleanly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Luộc 3 quả trứng đúng 8.5 phút rồi thả nước đá bóc vỏ thái lát tròn; thái lát mỏng cà chua chín, củ cải đỏ (hoặc dưa leo), ớt chuông xanh và hành tím.",
+      "fr": "Cuire les œufs 8,5 min, refroidir et trancher ; émincer tomates, radis, poivron vert et oignon nouveau.",
+      "en": "Hard-boil 3 eggs 8.5 min, cool and slice; thinly slice ripe tomatoes, radishes, green bell pepper, and scallion."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Cắt ngang đôi 4 ổ bánh mì tròn (moi bớt chút ruột mềm tạo lòng trũng); chà nửa tép tỏi tươi và một lát cà chua chín trực tiếp lên cả hai mặt ruột bánh!",
+      "fr": "Ouvrir les 4 pains en deux, frotter la mie d'ail cru puis d'une demi-tomate juteuse.",
+      "en": "Halve 4 crusty rolls horizontally, hollow slightly, and rub raw cut garlic plus juicy cut tomato into both halves!"
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Rưới hào phóng 6 tbsp dầu olive nguyên chất EVOO và 2 tbsp giấm vang đỏ đều lên cả 8 mặt ruột bánh mì, rắc muối biển và tiêu đen.",
+      "fr": "Arroser généreusement les deux faces de 6 c. à s. d'huile d'olive et 2 c. à s. de vinaigre de vin ; saler, poivrer.",
+      "en": "Drizzle all 8 bread halves generously with 6 tbsp olive oil and 2 tbsp red-wine vinegar; season with salt & pepper."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Xếp lần lượt lớp cà chua chín, ớt chuông xanh, củ cải đỏ và hành tím mỏng vào mặt đáy bánh mì.",
+      "fr": "Garnir de rondelles de tomates, fines lamelles de poivron vert, radis croquants et cébette.",
+      "en": "Layer ripe tomato slices, crisp green pepper, sliced radishes, and sweet scallions over the bottom halves."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Tách miếng lớn 240 g cá ngừ ngâm dầu xếp đều lên rau, thêm lát trứng luộc, ô-liu đen tách hạt, vài lát cá cơm (tùy chọn) và thật nhiều lá húng quế Tây tươi!",
+      "fr": "Ajouter le thon émietté en gros morceaux, œufs durs, olives noires, anchois (facultatif) et feuilles de basilic.",
+      "en": "Pile on flaked olive-oil tuna, sliced eggs, black olives, optional anchovies, and abundant fresh basil leaves!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Úp nắp bánh mì lại, gói thật chặt từng ổ trong giấy nến rồi đặt một chiếc đĩa/thớt đè nhẹ trong 30–60 phút (nhiệt độ mát) trước khi cắt đôi thưởng thức!",
+      "fr": "Refermer, emballer serré dans du papier cuisson et presser 30–60 min avant de couper en deux et savourer !",
+      "en": "Close rolls, wrap tightly in parchment, weight gently 30–60 min so flavors soak into the crumb, then halve and eat!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Luôn dùng cà chua thật chín đỏ mọng nước và chà trực tiếp mặt cắt cà chua lên ruột bánh trước khi rưới dầu olive — chuẩn 100% dân gốc Nice!",
+    "fr": "Frotter la demi-tomate sur la mie avant l'huile d'olive est le geste sacré des vrais Niçois !",
+    "en": "Rubbing a juicy cut tomato directly into the bread before olive oil is the authentic Nice secret!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt phẩm cho chuyến dã ngoại, đi biển hay hộp cơm văn phòng vì càng để thấm 1–2 giờ lại càng ngon không bị khô!",
+      "fr": "Le roi absolu des pique-niques et journées plage : il gagne en saveur après 1 à 2 heures de repos !",
+      "en": "The ultimate beach, picnic, or office-lunch sandwich—it actually gets better after resting 1–2 hours!"
+    },
+    {
+      "vi": "Dọn kèm ly nước chanh tươi bạc hà hoặc rượu vang hồng Côtes de Provence mát lạnh.",
+      "fr": "Parfait avec une citronnade à la menthe ou un rosé bien frais de Provence.",
+      "en": "Ideal alongside iced mint lemonade or chilled crisp Provence rosé."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "'Bánh mì tắm dầu' trứ danh bãi biển Nice: ổ bánh tròn chà tỏi thấm dầu olive giấm vang, kẹp trọn Salade Niçoise cá ngừ, trứng luộc, ô-liu và húng quế",
+    "fr": "Le « pain baigné » des plages de Nice : pain rond frotté à l'ail et imbibé d'huile d'olive, garni de thon, tomates, œufs et basilic",
+    "en": "Nice's pressed 'bathed bread' beach sandwich: garlic-rubbed round roll soaked in olive oil & stacked with tuna, egg & basil"
+  },
+  "story": {
+    "vi": "Tên tiếng địa phương 'Pan Bagnat' nghĩa là 'bánh mì được tắm đẫm' — toàn bộ tinh hoa Salade Niçoise được kẹp chặt và ép nặng 1 giờ để ruột bánh hút trọn nước cà chua chín, dầu olive và hương húng quế!",
+    "fr": "Toute la salade niçoise enfermée dans un pain rond pressé pour que la mie boive huile d'olive, jus de tomate et basilic.",
+    "en": "An entire Salade Niçoise tucked inside a crusty round loaf and gently pressed so the crumb drinks up olive oil and tomato juice!"
+  }
+}

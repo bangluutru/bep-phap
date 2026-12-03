@@ -1,0 +1,216 @@
+{
+  "id": "saucisson-brioche-lyonnais",
+  "chapter_id": "ch01",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Xúc Xích Bọc Bánh Brioche (Saucisson)",
+    "fr": "Saucisson Brioché Lyonnais aux Pistaches",
+    "en": "Lyon Brioche-Baked Pistachio Sausage"
+  },
+  "phonetic": {
+    "ipa": "/so.si.sɔ̃ bʁi.jɔ.ʃe/",
+    "vi_read": "Xô-xi-xông Bơ-ri-ô-sê",
+    "search_ascii": "saucisson brioche lyon bouchon pistachio sausage baked brioche"
+  },
+  "time": "75'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Luộc Nguội & Áo Bột Chống Tách Vỏ",
+        "fr": "Saucisson Refroidi & Fariné",
+        "en": "Chilled Flour-Dusted Sausage"
+      },
+      "note": {
+        "vi": "Chỉ bọc xúc xích đã luộc chín nguội và áo bụi bột mì để bột Brioche bám chặt quanh thịt mà không tạo lỗ hổng khi cắt lát.",
+        "fr": "Le saucisson froid et fariné adhère parfaitement à la mie de brioche sans jamais se décoller à la découpe.",
+        "en": "Dusting the cool poached sausage with flour makes the brioche hug every curve seamlessly with zero air gap."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Xúc xích heo tươi cỡ lớn (hoặc 2 cây chập dài)",
+      "fr": "1 saucisson à cuire lyonnais (400 g)",
+      "en": "1 large cooking pork sausage (400 g)",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55) + 5 g men nở khô",
+      "fr": "Farine T55 + levure sèche",
+      "en": "All-purpose flour + dry yeast",
+      "amount": "260 g"
+    },
+    {
+      "vi": "Trứng gà tươi (3 quả bột + 1 lòng đỏ quét mặt)",
+      "fr": "3 œufs + 1 jaune dorure",
+      "en": "3 eggs + 1 yolk glaze",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Bơ lạt lên men mềm (cho bột Brioche mặn)",
+      "fr": "Beurre doux mou",
+      "en": "Soft unsalted butter",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Sữa tươi ấm (30 ml), 10 g đường & 5 g muối",
+      "fr": "Lait tiède, 10 g sucre & 5 g sel",
+      "en": "Warm milk, 10 g sugar & 5 g salt",
+      "amount": "30 ml sữa"
+    },
+    {
+      "vi": "Hạt dẻ cười (tùy chọn) & mù tạt Dijon ăn kèm",
+      "fr": "Pistaches & moutarde de Dijon",
+      "en": "Pistachios & Dijon mustard",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Xúc xích tại VN thay Saucisson de Lyon → Mua cây xúc xích tươi nguyên khối kiểu Đức/Ý hoặc cây giò sống thịt heo băm trộn hạt dẻ cười…",
+      "fr": "Saucisson à cuire → Un saucisson lyonnais pistaché, ou une belle saucisse de Morteau pochée et pelée.",
+      "en": "Sausage swap → Use a thick fresh smoked or raw garlic/pistachio pork sausage (Morteau/Kielbasa), poached and peeled!"
+    },
+    {
+      "vi": "Bí quyết xúc xích KHÔNG BỊ TỤT XUỐNG ĐÁY → Áo đều cây xúc xích đã luộc nguội qua 1 lớp mỏng bột mì và đổ sẵn 1/3 bột Brioche xuống đáy…",
+      "fr": "Anti-chute → Rouler le saucisson refroidi et séché dans la farine avant de le poser sur un tiers de pâte.",
+      "en": "Centering secret → Dry and dust the cooled poached sausage with flour before laying it atop 1/3 of the brioche dough!"
+    },
+    {
+      "vi": "Làm nhanh không cần nhồi lâu → Bột Brioche mặn hơi ướt mềm (dùng thìa gỗ hoặc máy đánh trứng que xoắn 8 phút), không cần cán mà chỉ…",
+      "fr": "Brioche sans pétrissage difficile → Une pâte à brioche souple déposée à la cuillère enveloppe aisément le saucisson.",
+      "en": "Easy spoon-in brioche → Slightly soft brioche batter scoops cleanly over the sausage with zero rolling needed."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Luộc liu riu cây xúc xích tươi 400 g trong nồi nước sôi lăn tăn (KHÔNG châm thủng vỏ!) khoảng 25 phút tới chín tới; vớt ra để nguội hẳn rồi lột bỏ lớp vỏ…",
+      "fr": "Pocher le saucisson 25 min à l'eau frémissante sans le piquer ; refroidir, peler et sécher parfaitement.",
+      "en": "Poach the 400 g cooking sausage gently 25 min (never prick!); cool completely, peel off casing, and blot dry."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Làm bột Brioche mặn: nhồi 260 g bột mì, 5 g men khô, 10 g đường, 5 g muối, 30 ml sữa ấm và 3 quả trứng 6 phút rồi thêm dần 110 g bơ mềm nhồi thêm 6 phút tới…",
+      "fr": "Pétrir farine, levure, sucre, sel, lait et 3 œufs, puis incorporer 110 g de beurre mou en pâte brillante.",
+      "en": "Knead flour, yeast, 10 g sugar, 5 g salt, warm milk, and 3 eggs 6 min; work in 110 g soft butter until glossy."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Đậy khăn ủ khối bột ở nơi ấm khoảng 1 giờ cho nở gấp đôi (có thể trộn thêm 2 tbsp hạt dẻ cười vào bột nếu xúc xích không có hạt).",
+      "fr": "Laisser lever la pâte 1 heure à couvert jusqu'à doublement de volume.",
+      "en": "Cover dough and proof 1 hour in a warm spot until doubled in volume."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Phết bơ lót giấy khuôn bánh mì chữ nhật (24×11 cm). Dàn 1/3 bột xuống đáy khuôn, áo mỏng bột mì lên cây xúc xích nguội đặt ngay giữa rồi phủ kín 2/3 bột còn…",
+      "fr": "Étaler un tiers de pâte au fond d'un moule à cake beurré, poser le saucisson fariné et couvrir du reste.",
+      "en": "Spread 1/3 dough into a buttered 24×11 cm loaf pan, lay flour-dusted sausage centered on top, and cover with remaining dough."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Ủ nở lần 2 khoảng 35–40 phút đến khi bột phồng gần chạm miệng khuôn; quét nhẹ lòng đỏ trứng pha sữa lên đỉnh bánh.",
+      "fr": "Laisser pousser 35–40 min jusqu'au bord du moule et dorer au jaune d'œuf détendu de lait.",
+      "en": "Proof a second time 35–40 min until risen to the rim; brush gently with egg wash."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở 180°C trong 35–40 phút tới vỏ bánh vàng nâu bóng rực rỡ (che giấy bạc 10 phút cuối nếu sậm sớm); nghỉ 15 phút rồi cắt lát dày dọn ấm!",
+      "fr": "Cuire 35–40 min à 180 °C jusqu'à croûte dorée ; reposer 15 min avant de trancher épais et servir tiède.",
+      "en": "Bake 35–40 min at 180°C until burnished golden (tent foil if needed); rest 15 min and slice thick warm!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Nhớ lột sạch lớp vỏ màng ngoài của xúc xích sau khi luộc — khi cắt từng lát bánh mì hoa cúc sẽ mềm mịn ăn trọn miếng không dai vỏ!",
+    "fr": "Pelez toujours le saucisson après pochage : chaque tranche fond ainsi harmonieusement avec la brioche.",
+    "en": "Always peel the casing off after poaching so each warm slice cuts cleanly through tender brioche and pork!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn ấm từng lát dày khoe khoanh xúc xích nằm chính giữa ổ bánh bơ mềm, kèm mù tạt Dijon và đĩa salad rau diếp giòn…",
+      "fr": "Servir tiède en belles tranches avec salade frisée vinaigrée et moutarde de Dijon (ou sauce Beaujolais !).",
+      "en": "Serve thick warm slices with crisp vinegared frisée salad and sharp Dijon mustard!"
+    },
+    {
+      "vi": "Rất hợp cắt lát nướng giòn áp chảo bơ cho bữa sáng cuối tuần sang trọng kiểu Lyon.",
+      "fr": "Délicieux aussi tranché et légèrement toasté le lendemain matin.",
+      "en": "Leftover slices lightly griddled in butter make an unforgettable weekend brunch!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cây xúc xích thịt tươi hạt dẻ cười luộc thơm nằm gọn trong ổ bánh mì bơ Brioche nở phồng vàng ươm cắt lát ăn ấm!",
+    "fr": "Saucisson à cuire pistaché lové au cœur d'une brioche maison dorée et filante, tranché tiède en entrée",
+    "en": "Poached pistachio pork sausage encased inside a tall, tender golden butter brioche loaf sliced warm at the table"
+  },
+  "story": {
+    "vi": "Ngôi sao kiêu hãnh trên bàn ăn mọi tiệm Bouchon tại Lyon: lát bánh mì hoa cúc Brioche vàng ươm mềm bông ôm trọn khoanh xúc xích đậm đà màu hồng điểm hạt dẻ cười xanh ngọc!",
+    "fr": "Star absolue des bouchons lyonnais : le mariage réconfortant d'une brioche moelleuse et d'un saucisson chaud pistaché.",
+    "en": "A proud centerpiece of Lyon's bouchons—pillowy golden brioche framing rosy slices of herb-and-pistachio sausage!"
+  }
+}
