@@ -492,7 +492,7 @@
     {
       "id": "vol-07",
       "number": 7,
-      "status": "planned",
+      "status": "ready",
       "data_root": "data/volumes/vol-07",
       "assets_root": "assets/volumes/vol-07",
       "pdf_prefix": "bep_phap_vol07",
@@ -522,7 +522,7 @@
     {
       "id": "vol-08",
       "number": 8,
-      "status": "planned",
+      "status": "ready",
       "data_root": "data/volumes/vol-08",
       "assets_root": "assets/volumes/vol-08",
       "pdf_prefix": "bep_phap_vol08",
