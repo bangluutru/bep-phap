@@ -1,0 +1,216 @@
+{
+  "id": "cailles-roties-aux-raisins",
+  "chapter_id": "ch02",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Chim Cút Nướng Nho Tươi Vang Trắng",
+    "fr": "Cailles Rôties aux Raisins & Thym",
+    "en": "Roast Quail with Grapes & White Wine"
+  },
+  "phonetic": {
+    "ipa": "/kaj ʁo.ti o ʁɛ.zɛ̃/",
+    "vi_read": "Cai Rô-ti ô Rê-danh",
+    "search_ascii": "cailles roties aux raisins roast quail grapes white wine thyme autumn"
+  },
+  "time": "40'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.3,
+      "label": {
+        "vi": "Monter au Beurre & Nho Chỉ Nấu 3 Phút",
+        "fr": "Raisins Cuits 3 Min & Sauce Montée au Beurre",
+        "en": "3-Minute Grapes & Cold-Butter Glaze"
+      },
+      "note": {
+        "vi": "Cho nho vào 3 phút cuối giữ trọn độ mọng nước tươi tắn; đánh tan bơ lạnh tắt bếp giúp xốt tự sánh mượt mà không cần bột mì!",
+        "fr": "Les raisins ajoutés en toute fin restent juteux et le beurre froid hors du feu lustre naturellement le jus.",
+        "en": "Adding grapes in the final 3 minutes keeps them juicy while swirling cold butter off-heat yields effortless gloss."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Chim cút tươi làm sạch (hoặc 4 đùi gà ta nhỏ)",
+      "fr": "Cailles fermières prêtes à cuire",
+      "en": "Whole cleaned quail (or 4 chicken thighs)",
+      "amount": "6–8 con"
+    },
+    {
+      "vi": "Nho xanh hoặc nho đen không hạt rửa sạch tách trái",
+      "fr": "Raisins blancs ou noirs sans pépins",
+      "en": "Seedless green or red grapes",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Bơ lạt Pháp, 1 tbsp dầu olive & 4 củ hành tím bổ…",
+      "fr": "Beurre doux, huile d'olive & échalotes",
+      "en": "Unsalted butter, olive oil & halved shallots",
+      "amount": "45 g + 4 củ"
+    },
+    {
+      "vi": "Rượu vang trắng khô (hoặc nước ép nho trắng +…",
+      "fr": "Vin blanc sec (ou jus de raisin citronné)",
+      "en": "Dry white wine (or 0% grape juice+lemon)",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Nước hầm gà đậm đặc (hoặc nước hầm xương)",
+      "fr": "Fond de volaille corsé",
+      "en": "Rich chicken stock",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Cỏ xạ hương tươi, vài lát thịt xông khói mỏng…",
+      "fr": "Thym frais & fines bardes de lard (facultatif)",
+      "en": "Fresh thyme & thin bacon strips (opt.)",
+      "amount": "4 nhánh"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Chim cút tươi tại Việt Nam → Rất dễ mua và giá mềm tại chợ/siêu thị! Chọn con béo tròn, nhồi 1 nhánh cỏ xạ hương + 2 trái nho vào bụng…",
+      "fr": "Cailles farcies → Glisser 1 brin de thym et 2 grains de raisin dans chaque caille pour parfumer la chair à cœur.",
+      "en": "Aromatic cavity → Tuck a thyme sprig and two grapes inside each quail so it steams fragrant from within."
+    },
+    {
+      "vi": "0% Cồn → Thay 150 ml vang trắng bằng 135 ml nước hầm gà + 15 ml nước ép nho trắng + 1 tsp nước cốt chanh vàng!",
+      "fr": "Sans alcool → Remplacer le vin blanc par 135 ml de bouillon, 15 ml de jus de raisin blanc et 1 c. à c. de citron.",
+      "en": "0% Alcohol → Swap white wine for 135 ml stock, 15 ml white grape juice, and 1 tsp lemon juice."
+    },
+    {
+      "vi": "Thay chim cút bằng gà/bồ câu → Công thức xốt nho vang trắng này cực kỳ hợp với chim bồ câu non hoặc ức gà có da áp chảo!",
+      "fr": "Variante → Délicieux également avec des pigeonneaux ou des suprêmes de volaille fermière.",
+      "en": "Poultry swap → Equally dazzling with squab or skin-on bone-in chicken thighs!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm thật khô 6–8 con chim cút, ướp muối tiêu trong lẫn ngoài, nhồi 1 nhánh nhỏ xạ hương vào bụng mỗi con và buộc gọn 2 chân (nếu thích quấn thêm 1 lát mỏng…",
+      "fr": "Sécher les cailles, saler, poivrer, glisser un brin de thym dans chacune et ficeler proprement.",
+      "en": "Pat quail dry, season inside and out, tuck thyme into each cavity, and tie legs neatly."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Đun nóng 30 g bơ + 1 tbsp dầu olive trong chảo gang/nồi Cocotte lửa vừa-lớn; áp chảo đều các mặt chim cút 6–7 phút đến khi da vàng óng giòn rực rỡ, rồi gắp…",
+      "fr": "Dorer les cailles sur toutes leurs faces 6–7 min dans 30 g de beurre et l'huile ; réserver sur assiette.",
+      "en": "Brown quail thoroughly on all sides (6–7 min) in 30 g butter and oil until golden; transfer to a plate."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Hạ lửa vừa, cho 4 củ hành tím bổ đôi vào xào vàng thơm 3 phút, rồi đổ 150 ml vang trắng (hoặc bản 0% cồn) cạo sạch lớp cháy đáy chảo đun sôi rút một nửa.",
+      "fr": "Faire dorer les échalotes 3 min, déglacer au vin blanc et laisser réduire de moitié en grattant les sucs.",
+      "en": "Brown halved shallots 3 minutes, deglaze with wine, scrape browned bits, and reduce by half."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Rót 150 ml nước hầm gà vào chảo, xếp chim cút trở lại (mặt ức hướng lên), đậy nắp om nhỏ lửa trên bếp (hoặc cho vào lò 180°C) khoảng 12–14 phút.",
+      "fr": "Verser le fond de volaille, replacer les cailles poitrine vers le haut et cuire 12–14 min à couvert ou au four à 180 °C.",
+      "en": "Pour in chicken stock, nestle quail breast-up, cover, and braise gently (or roast at 180°C) for 12–14 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Gắp chim cút ra đĩa ấm đậy nhẹ; thả 250 g nho tươi vào nồi xốt đun sôi nhanh 3 phút cho vỏ nho vừa căng mọng nứt nhẹ mà không nát.",
+      "fr": "Réserver les cailles au chaud ; jeter les raisins dans la sauce et cuire 3 min jusqu'à ce qu'ils gonflent légèrement.",
+      "en": "Keep quail warm; toss grapes into the simmering pan sauce for 3 minutes until plump and just barely bursting."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Tắt bếp, lắc tròn 15 g bơ lạnh vào xốt (Monter au beurre) cho sánh bóng như gương, rưới ngập xốt và nho nóng lên đĩa chim cút dọn ngay!",
+      "fr": "Hors du feu, monter la sauce avec 15 g de beurre froid, napper les cailles avec raisins et échalotes !",
+      "en": "Off heat, swirl in 15 g cold butter for mirror-gloss jus; spoon grapes, shallots, and sauce over quail to serve!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Chim cút rất nhỏ nên chín cực nhanh — tổng thời gian áp chảo + om chỉ 18–20 phút là thịt mềm mọng; nấu quá lửa thịt ức sẽ khô ngay!",
+    "fr": "Ne dépassez jamais 20 min de cuisson totale : une caille bien rosée reste infiniment plus juteuse.",
+    "en": "Never overcook tiny quail—20 minutes total keeps breast meat juicy and tender!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn mỗi phần 1.5–2 con chim cút trên lớp khoai tây nghiền mịn hoặc bánh mì nướng bơ thấm đẫm xốt nho ngọt dịu!",
+      "fr": "Présenter les cailles sur un croûton de pain doré ou une purée fine qui absorbe le jus aux raisins.",
+      "en": "Serve quail perched on butter-toasted brioche rounds or creamy mash to catch every drop of grape jus."
+    },
+    {
+      "vi": "Vị chua ngọt tự nhiên của quả nho nóng mọng nước làm thịt chim cút dậy hương thơm thanh thoát khó cưỡng.",
+      "fr": "Les raisins chauds éclatent en bouche et équilibrent à merveille la chair fine des cailles.",
+      "en": "Warm bursting grapes balance the savory browned poultry skin in every forkful."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chim cút nướng bơ vàng giòn da, om bóng cùng chùm nho tươi mọng nước, hành tím và xốt vang trắng thanh lịch — tinh tế bậc nhất mùa thu đông!",
+    "fr": "Petites cailles dorées au beurre et rôties avec grains de raisin juteux, échalotes et jus réduit au vin blanc",
+    "en": "Butter-browned tender quail glazed with bursting sweet grapes, golden shallots, and fragrant white-wine jus"
+  },
+  "story": {
+    "vi": "Món đặc sản mùa thu hoạch nho (Vendanges) khắp các vườn nho Bordeaux, Bourgogne và Alsace — chim cút nhỏ xinh vừa đủ 1–2 con mỗi thực khách, sang trọng như nhà hàng sao Michelin mà chỉ nấu trong 35 phút!",
+    "fr": "Grand classique des vendanges en Bordelais et Bourgogne : un plat de fête raffiné prêt en 35 minutes chrono !",
+    "en": "A classic French grape-harvest delicacy from Bordeaux and Burgundy—Michelin-worthy elegance ready in 35 minutes!"
+  }
+}

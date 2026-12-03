@@ -1,0 +1,216 @@
+{
+  "id": "rougets-grilles-sauce-vierge",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "corse",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Cá Phèn Áp Chảo Xốt Cà Tươi (Sauce Vierge)",
+    "fr": "Rougets Grillés à la Sauce Vierge",
+    "en": "Seared Red Mullet with Sauce Vierge"
+  },
+  "phonetic": {
+    "ipa": "/ʁu.ʒɛ ɡʁi.je sos vjɛʁʒ/",
+    "vi_read": "Ru-gie Gri-dê Xốt Vi-éc-giơ",
+    "search_ascii": "rougets grilles sauce vierge red mullet tomato olive oil basil lemon coriander"
+  },
+  "time": "23'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 5,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.9,
+      "label": {
+        "vi": "Làm Ấm 50°C Không Nấu Chín Cà Chua",
+        "fr": "Infusion Tiède 50 °C = Fraîcheur Intacte",
+        "en": "50°C Warm Infusion Preserves Raw Tomato Vibrancy"
+      },
+      "note": {
+        "vi": "Chỉ làm ấm dầu olive 50°C vừa đủ đánh thức tinh dầu hạt ngò và húng quế mà vẫn giữ hạt lựu cà chua giòn mọng tươi sống!",
+        "fr": "L'huile juste tiédie libère les huiles essentielles sans cuire les tomates ni faner le basilic frais.",
+        "en": "Barely warming the oil blooms coriander and basil aromas while keeping raw tomatoes crisp and electric!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá phèn đỏ/cá hồng/cá chẽm còn da (thấm…",
+      "fr": "8 filets de rouget barbet (ou dorade/bar)",
+      "en": "8 skin-on red mullet or snapper fillets",
+      "amount": "600 g (8 miếng)"
+    },
+    {
+      "vi": "Cà chua chín đỏ (bỏ hạt, cắt hạt lựu nhỏ đều 5…",
+      "fr": "Tomates mûres épépinées en petits dés",
+      "en": "Ripe tomatoes, seeded & finely diced",
+      "amount": "250 g (3 quả)"
+    },
+    {
+      "vi": "Dầu olive nguyên chất thượng hạng (chỉ làm ấm…",
+      "fr": "Huile d'olive vierge extra fruitée",
+      "en": "Fruity extra-virgin olive oil",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Hành tím thái siêu nhỏ, 1 tép tỏi nghiền nhẹ &…",
+      "fr": "Échalote, ail & graines de coriandre concassées",
+      "en": "Minced shallot, garlic & crushed coriander seed",
+      "amount": "1 củ + 1/2 tsp"
+    },
+    {
+      "vi": "Lá húng quế Tây (hoặc húng quế Việt) + hành tăm…",
+      "fr": "Basilic frais, ciboulette & persil plat",
+      "en": "Fresh basil, chives & flat-leaf parsley",
+      "amount": "4 tbsp hỗn hợp"
+    },
+    {
+      "vi": "Nước cốt 1/2 quả chanh vàng, 1 tbsp dầu áp chảo…",
+      "fr": "Jus de demi-citron jaune & fleur de sel",
+      "en": "Juice of 1/2 lemon & flaky sea salt",
+      "amount": "1.5 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá phèn đỏ / Cá hồng / Cá ngân tại chợ biển Việt Nam → Chính là loài cá phèn Rouget (Red Mullet) trứ danh vùng Địa Trung Hải! Cá hồng…",
+      "fr": "Alternatives → Si les rougets sont introuvables, des filets de dorade royale, pageot ou bar sur peau sont merveilleux !",
+      "en": "Easy fish swaps → Skin-on red snapper, sea bream, or striped bass fillets shine identically under crisp-skin searing!"
+    },
+    {
+      "vi": "Hạt ngò (Coriander seeds) → Chính là hạt rau mùi khô cực dễ mua ở chợ Việt! Giã dập 1/2 tsp thả vào dầu olive ấm tỏa mùi cam chanh…",
+      "fr": "Graines de coriandre → L'épice signature de la vraie sauce vierge : notes d'agrumes subtiles irrésistibles !",
+      "en": "Coriander seed magic → Crushed coriander seeds release delicate citrus notes—the authentic hallmark of true Sauce Vierge!"
+    },
+    {
+      "vi": "100% Không Bơ Sữa (Dairy-Free) & Siêu Lành Mạnh → Xốt Sauce Vierge dùng được cho cả cá nướng, tôm hấp, ức gà hay đậu phụ chiên giòn!",
+      "fr": "Polyvalente → Sublime aussi sur cabillaud vapeur, légumes grillés d'été ou volaille pochée.",
+      "en": "Versatile gem → Also sensational spooned over steamed fish, grilled summer squash, or poached chicken!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Làm xốt Sauce Vierge trước 20 phút: bỏ hạt 3 quả cà chua chín (có thể chần lột vỏ nếu thích siêu mịn) rồi thái hạt lựu nhỏ đều 5 mm; băm thật mịn hành tím…",
+      "fr": "Épépiner et couper les tomates en petits dés réguliers ; ciseler l'échalote et concasser les graines de coriandre.",
+      "en": "Seed and finely dice ripe tomatoes (5 mm); finely mince shallot and lightly crush coriander seeds."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Cho 100 ml dầu olive ngon, hành tím, 1 tép tỏi đập nhẹ (lát gắp bỏ) và hạt ngò vào chảo nhỏ đun lửa NHỎ NHẤT 3 phút cho dầu chỉ ấm khoảng 50°C (tuyệt đối…",
+      "fr": "Tiédir 100 ml d'huile d'olive 3 min à feu très doux (50 °C) avec échalote, ail écrasé et coriandre ; ôter l'ail hors du feu.",
+      "en": "Gently warm olive oil 3 min over lowest heat (~50°C, never frying!) with shallot, smashed garlic, and coriander; discard garlic."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn cà chua hạt lựu, 1.5 tbsp nước cốt chanh vàng, 4 tbsp thảo mộc băm (húng quế, hành tăm, ngò tây), muối hoa và tiêu đen vào bát dầu ấm; để nghỉ 15 phút…",
+      "fr": "Ajouter dés de tomate, jus de citron, herbes fraîches ciselées, sel et poivre dans l'huile tiède ; laisser infuser 15 min.",
+      "en": "Fold diced tomatoes, lemon juice, chopped herbs, salt, and pepper into the warm fragrant oil; let infuse 15 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Thấm thật khô 8 miếng phi-lê cá phèn/cá hồng; khứa nhẹ 2 đường nông trên mặt da (chống cong miếng cá khi gặp nóng!) và rắc muối tiêu hai mặt.",
+      "fr": "Sécher les filets de rouget, inciser légèrement la peau pour éviter qu'ils ne se recroquevillent, saler et poivrer.",
+      "en": "Pat fillets dry, lightly score skin twice (prevents curling!), and season both sides with salt and pepper."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Đun nóng 1 tbsp dầu trên chảo chống dính lửa vừa-lớn; đặt mặt DA cá xuống trước, dùng xẻng ép nhẹ 15 giây đầu cho da phẳng đẹp rồi áp chảo 2.5–3 phút đến…",
+      "fr": "Saisir côté peau 2 min 30 à 3 min dans 1 c. à s. d'huile chaude en pressant 15 s au début pour une peau bien plate et dorée.",
+      "en": "Lay fillets skin-side down in hot oil, press flat 15 seconds, and sear 2.5–3 minutes until skin turns shatteringly crisp!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Lật mặt thịt cá áp chảo thêm CHỈ 30–45 giây (cá mỏng chín cực nhanh!), nhấc ra xếp mặt DA GIÒN HƯỚNG LÊN trên đĩa ấm, rưới 2 thìa đầy xốt Sauce Vierge quanh…",
+      "fr": "Retourner 30 s côté chair à peine, dresser peau croustillante vers le haut et entourer généreusement de sauce vierge !",
+      "en": "Flip onto flesh side for just 30–45 seconds; plate crisp-skin-up and spoon jewel-bright Sauce Vierge around the edges!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "LUÔN rưới Sauce Vierge XUNG QUANH đĩa hoặc 1 nửa miếng cá thay vì đổ ngập lên lớp da cá — giữ nguyên tiếng 'rắc' giòn tan suốt cả bữa ăn!",
+    "fr": "Nappez toujours autour du filet et jamais directement sur la peau : son croustillant restera intact jusqu'au bout !",
+    "en": "Spoon Sauce Vierge around the fish rather than directly over the skin so every forkful stays crackling crisp!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chấm miếng cá da giòn tan vào vũng xốt cà chua dầu olive ấm hương húng quế & hạt ngò — tươi sáng như ánh nắng Địa…",
+      "fr": "Déguster aussitôt pour le contraste entre la peau croquante brûlante et la fraîcheur parfumée de la sauce vierge.",
+      "en": "Dip crisp hot fish into warm jewel-like tomato-herb oil—pure sunshine on a plate!"
+    },
+    {
+      "vi": "Dọn kèm bí ngòi áp chảo, cơm trắng hoặc khoai tây nghiền dầu olive kiểu Provence.",
+      "fr": "Parfait avec une purée à l'huile d'olive ou une poêlée de courgettes du jardin.",
+      "en": "Serve beside olive-oil mashed potatoes or lightly charred summer zucchini."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Phi-lê cá phèn hồng áp chảo da giòn như bánh quy, chan xốt lạnh ấm 'Sauce Vierge' Địa Trung Hải từ cà chua tươi cắt hạt lựu, dầu olive, húng quế và hạt ngò thơm!",
+    "fr": "Filets de rouget barbet saisis côté peau croustillante, nappés d'une sauce vierge tiédie aux tomates, basilic, citron et coriandre",
+    "en": "Crisp-skinned red mullet fillets drizzled with warm Provençal Sauce Vierge of diced tomatoes, olive oil, basil & coriander seed"
+  },
+  "story": {
+    "vi": "Xốt 'Sauce Vierge' (Xốt Tinh Khôi) do đại đầu bếp Michel Guérard sáng tạo thập niên 1970 đã mở ra cuộc cách mạng Nouvelle Cuisine: thay hoàn toàn bơ kem nặng nề bằng dầu olive hảo hạng làm ấm nhẹ cùng cà chua tươi, nước chanh và thảo mộc Địa Trung Hải!",
+    "fr": "Créée par Michel Guérard dans les années 1970, la sauce vierge a révolutionné la cuisine française par sa fraîcheur solaire !",
+    "en": "Invented by Michel Guérard in the 1970s, luminous Sauce Vierge revolutionized French seafood by swapping heavy butter for bright warm olive oil!"
+  }
+}

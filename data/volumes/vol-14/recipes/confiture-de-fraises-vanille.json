@@ -1,0 +1,216 @@
+{
+  "id": "confiture-de-fraises-vanille",
+  "chapter_id": "ch03",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Mứt Dâu Tây Vani Hũ Thủy Tinh (Confiture)",
+    "fr": "Confiture de Fraises à la Vanille Bourbon",
+    "en": "Vanilla-Bean Strawberry Confiture"
+  },
+  "phonetic": {
+    "ipa": "/kɔ̃.fi.tyʁ də fʁɛz/",
+    "vi_read": "Công-phi-tuya đơ Phrê-dơ",
+    "search_ascii": "confiture de fraises vanille french strawberry jam preserve maceration"
+  },
+  "time": "38'",
+  "servings": "12",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.3,
+      "label": {
+        "vi": "Cô Riêng Siro Trước & Nồi Rộng Miệng",
+        "fr": "Réduction du Sirop Seul = Fruits Intacts",
+        "en": "Reduce Syrup First for Plump Intact Fruit"
+      },
+      "note": {
+        "vi": "Đun sôi cô đặc riêng nước siro 6 phút trước khi thả quả dâu vào giúp thời gian đun dâu giảm một nửa — giữ trọn sắc đỏ ruby tươi sáng và từng miếng dâu dẻo mọng!",
+        "fr": "Concentrer le sirop avant d'y plonger les fraises divise par deux leur cuisson : couleur rubis éclatante et goût de fruit frais !",
+        "en": "Boiling the syrup down before returning berries halves fruit cook time—preserving jewel-red color and fresh-picked flavor!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Dâu tây tươi chín đỏ ngọt (rửa nhanh trước khi…",
+      "fr": "Fraises fraîches mûres et parfumées",
+      "en": "Ripe fragrant strawberries, hulled",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Đường cát trắng (tỷ lệ 70% chuẩn mứt Pháp ít…",
+      "fr": "Sucre cristallisé (ratio fruité 70 %)",
+      "en": "Granulated sugar (fruit-forward 70% ratio)",
+      "amount": "700 g"
+    },
+    {
+      "vi": "Nước cốt chanh vàng tươi (cung cấp Pectin tự…",
+      "fr": "Jus de citron jaune fraîchement pressé",
+      "en": "Fresh lemon juice (natural pectin boost)",
+      "amount": "1 quả (3 tbsp)"
+    },
+    {
+      "vi": "1/2 quả vani Bourbon bổ dọc nạo hạt (hoặc 1.5…",
+      "fr": "1/2 gousse de vanille Bourbon fendue",
+      "en": "1/2 split vanilla bean (or 1.5 tsp extract)",
+      "amount": "1/2 quả"
+    },
+    {
+      "vi": "1 miếng bơ nhỏ 5 g (bí quyết bà ngoại Pháp: làm…",
+      "fr": "1 noisette de beurre (anti-écume magique)",
+      "en": "Tiny 5 g dot of butter (dissolves foam!)",
+      "amount": "5 g"
+    },
+    {
+      "vi": "3–4 hũ thủy tinh nắp vặn kín đã tiệt trùng nước…",
+      "fr": "3–4 bocaux en verre stérilisés",
+      "en": "3–4 sterilized glass jam jars",
+      "amount": "3–4 hũ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Dâu tây Đà Lạt / Mộc Châu nhỏ quả → Cực kỳ thơm và ít nước hơn dâu công nghiệp to; nếu quả nhỏ có thể để NGUYÊN QUẢ nấu mứt tuyệt đẹp!",
+      "fr": "Petites fraises → Si les fraises sont petites (Gariguette, Mara des bois), les laisser entièrement intactes !",
+      "en": "Small fragrant berries → Leave small sweet strawberries completely whole for artisan luxury!"
+    },
+    {
+      "vi": "Tăng độ đông tự nhiên không cần bột Pectin mua sẵn → Thả 1 miếng vỏ/lõi táo xanh (hoặc 1/2 quả táo xanh bào nhuyễn!) vào nồi mứt: táo…",
+      "fr": "Pectine 100 % naturelle → Ajouter une demi-pomme verte râpée (riche en pectine) pour une prise parfaite sans additif !",
+      "en": "100% natural pectin → Grate half a tart green apple into the pot—its natural pectin sets strawberry jam effortlessly!"
+    },
+    {
+      "vi": "Kiểm tra độ đông 'Đĩa Sứ Lạnh' (Test de l'assiette) → Đặt sẵn 1 chiếc đĩa nhỏ vào ngăn đá; nhỏ 1 giọt mứt lên đĩa lạnh chờ 20 giây…",
+      "fr": "Test de l'assiette glacée → Une goutte sur assiette sortie du congélateur doit se plisser légèrement sous le doigt !",
+      "en": "Frozen-plate test → Drop warm jam onto a freezer-chilled saucer; wait 20 sec and nudge—when it softly wrinkles, stop cooking!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa nhẹ dâu tây dưới vòi nước TRƯỚC khi ngắt cuống (để nước không thấm vào ruột dâu!), để thật ráo rồi bỏ cuống, bổ đôi những quả lớn (giữ nguyên quả nhỏ).",
+      "fr": "Rincer rapidement les fraises avant d'équeuter, bien égoutter puis couper les grosses en deux.",
+      "en": "Rinse strawberries briefly before hulling (stops waterlogging!), drain thoroughly, hull, and halve large berries."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Ướp Macération: cho 1 kg dâu, 700 g đường, nước cốt 1 quả chanh vàng và hạt + vỏ quả vani vào tô lớn trộn thật nhẹ tay, đậy kín ủ trong tủ lạnh 8–12 giờ…",
+      "fr": "Mélanger délicatement fraises, 700 g sucre, jus de citron et vanille ; couvrir et laisser macérer 8–12 h au frais.",
+      "en": "Gently toss berries, sugar, lemon juice, and split vanilla bean; cover and chill 8–12 hours until glossy ruby syrup forms."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Đặt 1 chiếc đĩa sứ nhỏ vào ngăn đá (để thử mứt); lọc vớt phần quả dâu để riêng, trút phần nước siro đỏ vào chảo rộng miệng (hoặc nồi đồng) đun sôi mạnh 6…",
+      "fr": "Filtrer les fruits à part ; porter le seul sirop rubis à vive ébullition 6 min dans une bassine large pour le concentrer.",
+      "en": "Chill a small saucer in the freezer; lift berries out and boil only the ruby syrup briskly 6 minutes in a wide pan."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Thả toàn bộ quả dâu tây trở lại nồi siro đang sôi, đun sôi mạnh đều tay thêm 8–12 phút (không đậy vung, đảo nhẹ bằng muôi gỗ tránh nát dâu!) đến khi đạt…",
+      "fr": "Remettre les fraises dans le sirop et cuire vivement 8–12 min à découvert (105 °C ou test de l'assiette plissée).",
+      "en": "Return strawberries to the bubbling syrup and boil briskly uncovered 8–12 min until 105°C or chilled-plate test wrinkles!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp, vớt bỏ vỏ vani, thả đúng 5 g bơ nhỏ vào khuấy nhẹ 1 vòng — kỳ diệu thay toàn bộ bọt hồng sẽ tan biến sạch trơn cho mặt mứt bóng gương!",
+      "fr": "Hors du feu, ôter la gousse et ajouter une noisette de 5 g de beurre qui fait disparaître toute l'écume !",
+      "en": "Off heat, pull vanilla pod and swirl in a tiny 5 g dot of butter—watch stubborn surface foam vanish instantly!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Múc ngay mứt nóng vào các hũ thủy tinh đã tiệt trùng (cách miệng 5 mm), vặn thật chặt nắp và ÚP NGƯỢC HŨ 5 phút để tự rút chân không; bảo quản nơi mát (mở…",
+      "fr": "Mettre en pots stérilisés brûlants, visser fort et retourner les pots 5 min pour assurer le vide d'air naturel !",
+      "en": "Ladle hot preserve into sterilized jars, seal tight, and invert 5 minutes for a natural vacuum seal!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Luôn nấu mứt bằng nồi/chảo ĐÁY RỘNG MIỆNG (đừng dùng nồi sâu hẹp!) để hơi nước bay đi nhanh gấp đôi, giúp mứt chín sáng màu đỏ tươi thay vì nâu sậm!",
+    "fr": "Utilisez une grande sauteuse ou bassine très large : l'évaporation rapide évite de caraméliser et préserve la teinte rubis !",
+    "en": "Always cook jam in a wide, shallow pan—fast evaporation prevents dark caramelization and keeps strawberry jam ruby-bright!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết đầy lên lát bánh mì Baguette nướng bơ ấm (Tartine sáng chuẩn Pháp!), bánh kếp Crêpes hoặc sữa chua Hy Lạp!",
+      "fr": "Irrésistible au petit-déjeuner sur tartine beurrée, brioche grillée, crêpe chaude ou fromage blanc !",
+      "en": "Spoon generously over buttered morning baguette tartines, warm crêpes, brioche, or thick yogurt!"
+    },
+    {
+      "vi": "Thử chấm 1 thìa mứt dâu tây vani bên cạnh phô mai tươi dê Chèvre hoặc Brie trên khay phô mai tiệc!",
+      "fr": "Accord surprenant et délicieux avec un chèvre frais ou un yaourt fermier.",
+      "en": "Try a spoonful beside fresh goat cheese or Brie for an effortless sweet-savory treat."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hũ mứt dâu tây đỏ ruby trong vắt hương vani Bourbon và chanh vàng — nguyên từng nửa quả dâu mọng dẻo không hề bị nát nhừ như mứt công nghiệp!",
+    "fr": "Confiture rubis brillante aux demi-fraises entières confites, parfumées à la gousse de vanille Bourbon et citron jaune",
+    "en": "Jewel-bright ruby preserve with plump intact strawberry halves infused with fragrant Bourbon vanilla bean & lemon"
+  },
+  "story": {
+    "vi": "Nghệ thuật nấu mứt của 'Nữ hoàng mứt Pháp' Christine Ferber (Alsace) & các bà ngoại vùng Périgord: ướp dâu tây với đường và nước chanh QUA ĐÊM (Macération) rồi đun rút nhanh giúp trái dâu giữ trọn hình hài mọng đỏ và hương nắng mùa hè!",
+    "fr": "Inspirée des confitures artisanales de grand-mère : la macération nocturne fixe la couleur rubis et garde les fruits entiers !",
+    "en": "Inspired by France's legendary jam-makers—overnight sugar maceration locks in ruby brilliance and plump whole berries!"
+  }
+}

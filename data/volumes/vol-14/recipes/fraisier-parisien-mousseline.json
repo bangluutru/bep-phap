@@ -1,0 +1,216 @@
+{
+  "id": "fraisier-parisien-mousseline",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Bánh Kem Dâu Tây Paris (Fraisier)",
+    "fr": "Fraisier Parisien à la Crème Mousseline",
+    "en": "Parisian Strawberry Fraisier Cake"
+  },
+  "phonetic": {
+    "ipa": "/fʁɛ.zje/",
+    "vi_read": "Phrê-di-ê",
+    "search_ascii": "fraisier parisien creme mousseline strawberry cake genoise vanilla french"
+  },
+  "time": "72'",
+  "servings": "8",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Quy Tắc Đồng Nhiệt 21°C Cho Kem Mousseline",
+        "fr": "Même Température (21 °C) = Zéro Grain",
+        "en": "Matching 21°C Temperatures Prevents Curdling"
+      },
+      "note": {
+        "vi": "Kem trứng và bơ PHẢI cùng ở nhiệt độ phòng (20–22°C) trước khi đánh chung — nếu kem còn lạnh tủ lạnh, bơ sẽ đông vón hạt ngay lập tức!",
+        "fr": "Beurre pommade et crème pâtissière exactement à 21 °C garantissent une émulsion mousseline lisse comme la soie !",
+        "en": "Both butter and pastry cream must sit at 21°C before whipping together—cold custard breaks the emulsion instantly!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Dâu tây tươi ngọt chín đều (chọn cỡ bằng nhau để…",
+      "fr": "Fraises fraîches fermes et parfumées",
+      "en": "Fresh sweet strawberries (uniform size)",
+      "amount": "550 g"
+    },
+    {
+      "vi": "Bông lan Génoise: 3 trứng gà, 90 g đường, 90 g…",
+      "fr": "Génoise : 3 œufs, 90 g sucre, 90 g farine",
+      "en": "Génoise sponge: 3 eggs, 90 g sugar & flour",
+      "amount": "1 khuôn 18–20 cm"
+    },
+    {
+      "vi": "Kem Mousseline: 400 ml sữa, 4 lòng đỏ, 90 g…",
+      "fr": "Crème pâtissière base : lait, 4 jaunes, sucre",
+      "en": "Pastry cream base: milk, 4 yolks, cornstarch",
+      "amount": "550 g"
+    },
+    {
+      "vi": "Bơ lạt mềm đánh mịn (đánh vào kem trứng tạo…",
+      "fr": "Beurre doux pommade (à température ambiante !)",
+      "en": "Room-temperature unsalted butter (soft)",
+      "amount": "160 g"
+    },
+    {
+      "vi": "Siro chải bánh: 60 ml nước + 45 g đường + 1 tsp…",
+      "fr": "Sirop d'imbibage vanillé (ou eau de fraise)",
+      "en": "Light vanilla soaking syrup",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Trang trí mặt: Mứt dâu tây trong / Đĩa hạnh nhân…",
+      "fr": "Fraises fraîches, pistaches & sucre glace",
+      "en": "Fresh berries, pistachios & powdered sugar",
+      "amount": "Vừa đủ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Dâu tây Đà Lạt / Mộc Châu tại Việt Nam → Rất thơm và có vị chua thanh tự nhiên hoàn hảo để cân bằng lớp kem Mousseline béo ngậy! Nhớ…",
+      "fr": "Fraises fermes → Choisir des fraises bien rouges et sèches de taille régulière pour un tour de gâteau impeccable.",
+      "en": "Dry firm berries → Pat strawberries dry before halving so zero water leaks into the ivory Mousseline!"
+    },
+    {
+      "vi": "Phiên bản nhẹ hơn (Crème Diplomate) → Nếu thích ít bơ hơn Mousseline truyền thống, thay 160 g bơ bằng 200 ml kem tươi lạnh đánh bông +…",
+      "fr": "Alternative légère → Une crème diplomate (crème pâtissière + 200 ml crème montée + gélatine) offre une version plus fraîche !",
+      "en": "Lighter summer swap → Fold 200 ml whipped cream (+ 4 g gelatin) instead of butter into pastry cream for airy Crème Diplomate!"
+    },
+    {
+      "vi": "Khuôn tròn đế rời 18–20 cm + tấm mica bọc thành khuôn (Rhodoïd) → Dùng tấm mica trong (mua dễ ở tiệm làm bánh) lót quanh thành khuôn…",
+      "fr": "Bande rhodoïd → Indispensable le long du cercle pour un démoulage ultra-net révélant chaque demi-fraise !",
+      "en": "Acetate cake collar → Lining a 20 cm springform with clear acetate produces razor-sharp bakery sides!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Nướng bông lan Génoise: đánh bông trắng dày 3 trứng + 90 g đường suốt 7 phút (nhấc que chảy ruy-băng rõ nét), rây gập nhẹ 90 g bột mì + vani; đổ khuôn 20 cm…",
+      "fr": "Monter 3 œufs + 90 g sucre au ruban, incorporer 90 g farine ; cuire 20–22 min à 175 °C en moule 20 cm puis trancher en 2.",
+      "en": "Whip 3 eggs + 90 g sugar to thick ribbons, fold in 90 g sifted flour; bake 20–22 min at 175°C in 20 cm tin, cool, and halve."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Nấu kem trứng vani: đun sôi 400 ml sữa + vani đổ vào 4 lòng đỏ + 90 g đường + 40 g bột bắp, đun khuấy đặc 2 phút; tắt bếp đánh tan 60 g bơ đầu tiên vào kem…",
+      "fr": "Cuire la crème pâtissière, incorporer 60 g de beurre chaud, filmer au contact et ramener exactement à 20–22 °C.",
+      "en": "Cook vanilla pastry cream, stir in first 60 g butter hot, cover directly, and cool strictly to room temp (20–22°C)!"
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Tạo kem Mousseline (BÍ QUYẾT NHIỆT ĐỘ!): Đánh bông mịn 100 g bơ mềm (cùng nhiệt độ 21°C!), rồi cho từng thìa kem trứng vani đã nguội vào đánh tốc độ vừa-cao…",
+      "fr": "Crème mousseline : fouetter 100 g de beurre pommade (21 °C) puis incorporer la crème refroidie peu à peu jusqu'à texture aérienne !",
+      "en": "Mousseline magic: whip remaining 100 g soft butter (21°C) and beat in room-temp pastry cream spoon by spoon until lofty satin!"
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Lót tấm mica quanh thành khuôn tròn 20 cm; đặt đĩa bông lan thứ nhất xuống đáy (cắt bớt viền 5 mm để chừa khe cho dâu tây!), quét ẩm bằng 1/2 siro vani.",
+      "fr": "Chemiser le cercle de 20 cm de rhodoïd, poser le premier disque de génoise légèrement recoupé et imbiber de sirop.",
+      "en": "Line a 20 cm ring with acetate; center first sponge layer (trimmed 5 mm smaller) and brush generously with vanilla syrup."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Chọn 16–18 quả dâu đều cỡ cắt dọc làm đôi, xếp đứng áp mặt cắt đỏ rực SÁT VÀO THÀNH KHUÔN tạo vòng vương miện đều tăm tắp; dùng túi bắt kem bơm kín kem…",
+      "fr": "Plaquer les demi-fraises face coupée contre la paroi, pocher la mousseline entre chaque fruit, garnir le cœur de fraises et recouvrir.",
+      "en": "Stand halved strawberries cut-side flat against the ring, pipe Mousseline firmly into every gap, pack center with diced berries, and cover."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt đĩa bông lan thứ 2 ấn nhẹ cho phẳng, quét nốt siro vani rồi phết 1 lớp mỏng Mousseline láng phẳng đỉnh bánh; ướp lạnh tối thiểu 4–6 giờ (hoặc qua đêm)…",
+      "fr": "Poser le second disque imbibé, lisser d'une fine couche de crème, réfrigérer 4–6 h minimum, décercler et décorer de fraises !",
+      "en": "Press second soaked sponge flat, smooth a thin top coat of cream, chill 4–6 hours, unmold, and crown with berries & pistachios!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nếu lỡ tay đánh Mousseline hơi lạnh bị tách lợn cợn? Dùng máy sấy tóc khò nhẹ bên ngoài thành âu inox 15 giây trong lúc máy vẫn đang đánh — kem sẽ lập tức mịn bóng như phép màu!",
+    "fr": "Si la mousseline semble grainer au frais, réchauffez 15 s l'extérieur du bol au sèche-cheveux tout en fouettant : magie assurée !",
+    "en": "Slightly curdled Mousseline? Warm the outside of the metal mixing bowl 15 seconds with a hairdryer while whipping—instant silk!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Lấy bánh khỏi tủ lạnh 15 phút trước khi cắt để lớp kem bơ Mousseline mềm mượt tan ngay trên lưỡi, hòa quyện vị dâu…",
+      "fr": "Sortir le Fraisier 15 min avant dégustation pour que la crème mousseline retrouve tout son fondant velouté.",
+      "en": "Let the chilled Fraisier sit 15 minutes before slicing so vanilla Mousseline melts silkily against juicy berries!"
+    },
+    {
+      "vi": "Dùng dao dài nhúng nước nóng lau khô trước mỗi nhát cắt để lát bánh hiện rõ từng tầng kem và dâu tây sắc nét.",
+      "fr": "Passer la lame sous l'eau chaude et essuyer entre chaque part pour une coupe de grand pâtissier.",
+      "en": "Dip a long knife in hot water and wipe dry between cuts for flawless pastry-shop slices."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hai tầng bông lan Génoise thấm siro vani ôm kín hàng dâu tây đỏ mọng cắt đôi xếp viền đều tăm tắp trong lớp kem bơ trứng Mousseline mềm mượt!",
+    "fr": "Biscuit génoise léger imbibé de sirop, couronne de fraises fraîches coupées en deux et crème mousseline vanillée soyeuse",
+    "en": "Airy Génoise sponge rings framing ruby halved strawberries encased in silky vanilla butter-custard Mousseline"
+  },
+  "story": {
+    "vi": "Chiếc bánh mùa xuân đẹp hút hồn nhất nước Pháp: khi gỡ đai khuôn tròn (Cercle à pâtisserie), hàng chục nửa quả dâu tây đỏ rực hiện ra như bức tranh khảm ngọc quanh thành bánh kem trắng ngà!",
+    "fr": "Icône absolue du printemps en pâtisserie française : sa couronne visible de fraises fraîches émerveille dès le décerclage !",
+    "en": "France's ultimate spring showstopper—lifting the pastry ring unveils a mosaic ring of fresh ruby strawberries set in ivory cream!"
+  }
+}

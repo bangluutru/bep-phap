@@ -1,0 +1,216 @@
+{
+  "id": "bisque-de-homard-crevettes",
+  "chapter_id": "ch02",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Súp Kem Tôm Hùm & Tôm Sú (Bisque de Homard)",
+    "fr": "Bisque de Homard & Crevettes au Cognac",
+    "en": "Velvety Lobster & Prawn Bisque"
+  },
+  "phonetic": {
+    "ipa": "/bisk də ɔ.maʁ/",
+    "vi_read": "Bít-scơ đơ Ô-ma",
+    "search_ascii": "bisque de homard crevettes lobster prawn creamy soup cognac french"
+  },
+  "time": "60'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Rang Cháy Vỏ Tôm & Ép Lọc Kép Rây Mịn",
+        "fr": "Torréfaction des Carapaces & Filtrage Fin",
+        "en": "Roasted-Shell Extraction & Fine-Mesh Sieving"
+      },
+      "note": {
+        "vi": "Ép nát đầu tôm lúc rang nóng với xốt cà chua kích hoạt phản ứng Maillard tạo sắc cam san hô rực rỡ và độ ngọt umami không cần bột nêm!",
+        "fr": "La torréfaction des carapaces avec la tomate crée la couleur corail et l'umami marin pur sans aucun exhausteur.",
+        "en": "Searing shells with tomato paste unlocks coral color and pure oceanic umami with zero artificial seasoning!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Tôm sú lớn nguyên đầu vỏ (hoặc vỏ 1 con tôm hùm…",
+      "fr": "Grosses crevettes entières (ou carapace homard)",
+      "en": "Whole head-on prawns (or lobster shells + prawns)",
+      "amount": "650 g"
+    },
+    {
+      "vi": "Cà rốt, hành tây, cần tây thái nhỏ & 3 tép tỏi…",
+      "fr": "Carotte, oignon, céleri & ail (mirepoix)",
+      "en": "Diced carrot, onion, celery & garlic",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Xốt cà chua cô đặc (Tomato paste), bơ & 1 tbsp…",
+      "fr": "Concentré de tomate, beurre & huile",
+      "en": "Tomato paste, butter & olive oil",
+      "amount": "2 tbsp + 35 g"
+    },
+    {
+      "vi": "Gạo trắng (làm sánh tự nhiên không gluten!) & cỏ…",
+      "fr": "Riz blanc (liant naturel) & thym",
+      "en": "White rice (classic thickener) & thyme",
+      "amount": "35 g (2 tbsp)"
+    },
+    {
+      "vi": "Vang trắng khô + 2 tbsp Cognac (hoặc nước lọc +…",
+      "fr": "Vin blanc sec & Cognac (ou bouillon 0 %)",
+      "en": "Dry white wine & Cognac (or 0% broth+lemon)",
+      "amount": "120 ml + 2 tbsp"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream), ớt bột Cayenne &…",
+      "fr": "Crème liquide, pointe de Cayenne & ciboulette",
+      "en": "Heavy cream, pinch of Cayenne & chives",
+      "amount": "150 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Dùng 100% Tôm Sú nguyên đầu vỏ tại Việt Nam → Rẻ hơn tôm hùm 5 lần nhưng đầu tôm sú Việt chứa đầy gạch đỏ gạch son, nấu ra bát Bisque…",
+      "fr": "100 % Crevettes entières → Les têtes de grosses crevettes royales riches en corail donnent une bisque digne du homard !",
+      "en": "100% Whole Head-On Prawns → Far more affordable than lobster, yet prawn heads packed with coral create a dazzling bisque!"
+    },
+    {
+      "vi": "0% Cồn → Bỏ Cognac & vang trắng, thay bằng 140 ml nước lọc + 1 tbsp nước cốt chanh vàng + 1/4 tsp bột ớt hun khói Paprika ở bước 3!",
+      "fr": "Sans alcool → Remplacer vin et Cognac par 140 ml d'eau, 1 c. à s. de jus de citron et une pincée de paprika.",
+      "en": "0% Alcohol → Replace wine and Cognac with 140 ml water, 1 tbsp lemon juice, and a pinch of paprika."
+    },
+    {
+      "vi": "Bí quyết không bột mì (100% Gluten-Free) → 2 tbsp gạo trắng ninh chung với vỏ tôm rồi xay ép lọc qua rây tạo độ sánh mịn như nhung …",
+      "fr": "Secret d'Escoffier → Le riz blanc cuit et mixé avec les carapaces crée une texture soyeuse naturellement sans gluten !",
+      "en": "Escoffier's rice secret → Simmering 2 tbsp white rice right in the broth creates naturally gluten-free velvet!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Bóc vỏ 650 g tôm sú (hoặc tôm hùm), GIỮ TOÀN BỘ ĐẦU VÀ VỎ TÔM vào tô riêng; phần thịt tôm ướp nhẹ chút muối tiêu cất ngăn mát lát áp chảo trang trí.",
+      "fr": "Décortiquer les crevettes en gardant précieusement toutes les têtes et carapaces ; réserver les queues au frais.",
+      "en": "Peel prawns, saving ALL heads and shells carefully; chill the peeled prawn meat for final garnish."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Đun nóng 25 g bơ + 1 tbsp dầu trong nồi đáy dày lửa vừa-lớn; trút toàn bộ đầu vỏ tôm vào đảo ép mạnh bằng muôi gỗ suốt 5–6 phút đến khi vỏ chuyển đỏ cam…",
+      "fr": "Faire revenir vivement têtes et carapaces 5–6 min dans beurre et huile en les écrasant au pilon pour libérer le corail.",
+      "en": "Sauté prawn heads and shells over medium-high heat 5–6 minutes, crushing with a wooden spoon to release golden coral!"
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Cho cà rốt, hành tây, cần tây, tỏi băm và 2 tbsp xốt cà chua cô đặc đảo thêm 4 phút; rót 120 ml vang trắng + 2 tbsp Cognac (hoặc bản 0% cồn) cạo sạch cháy…",
+      "fr": "Ajouter mirepoix, ail et concentré de tomate 4 min puis déglacer au vin blanc et Cognac en grattant les sucs.",
+      "en": "Stir in mirepoix, garlic, and tomato paste 4 min; deglaze with wine and Cognac (or 0% swap), scraping browned bits."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ 900 ml nước sôi (hoặc nước hầm cá), 35 g gạo trắng đã vo, xạ hương, lá nguyệt quế và 1 nhúm ớt Cayenne; đậy hé vung ninh nhỏ lửa 25 phút cho gạo nở nhừ…",
+      "fr": "Mouiller de 900 ml d'eau chaude avec le riz, thym, laurier et Cayenne ; mijoter 25 min à frémissement doux.",
+      "en": "Add 900 ml hot water, white rice, thyme, bay leaf, and Cayenne pinch; simmer gently 25 minutes until rice turns ultra-soft."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Vớt bỏ lá nguyệt quế, cho hỗn hợp vào máy xay xay từng đợt ngắn 10–15 giây (đủ vỡ vỏ nhả gạch, không xay quá nát bột vỏ!), rồi ÉP LỌC thật kỹ qua rây lưới…",
+      "fr": "Ôter le laurier, mixer brièvement puis presser énergiquement au chinois très fin pour extraire tout le velouté sans aucun grain !",
+      "en": "Remove bay leaf, pulse briefly in a blender, then press vigorously through a fine-mesh sieve (discard all shell solids!)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Đun nóng lại dòng súp mịn màu cam san hô với 150 ml kem tươi béo 3 phút, nêm lại muối tiêu; áp chảo nhanh phần thịt tôm với 10 g bơ 2 phút rồi đặt lên tâm 4…",
+      "fr": "Réchauffer la bisque filtrée avec 150 ml de crème ; poser les queues poêlées au beurre au centre des bols chauds !",
+      "en": "Simmer strained coral bisque 3 min with heavy cream; crown 4 hot bowls with butter-seared prawns, cream swirl & chives!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Lọc qua rây lưới mịn 2 LẦN (hoặc lót thêm 1 lớp vải màn sạch) sau khi xay nhẹ để đảm bảo 100% không còn bất kỳ mảnh vỏ li ti nào gây nhám miệng!",
+    "fr": "Passez toujours la bisque deux fois au chinois fin (ou étamine) pour un velours absolument irréprochable en bouche !",
+    "en": "Strain twice through a fine-mesh sieve (or cheesecloth) so your bisque glides across the tongue like pure liquid satin!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức nóng hổi kèm bánh mì nướng bơ tỏi giòn (Croûtons) và 1 nhúm phô mai Gruyère bào rắc nhẹ!",
+      "fr": "Délicieuse brûlante avec petits croûtons dorés à l'ail et une touche de crème fraîche ou ciboulette.",
+      "en": "Enjoy piping hot with crisp garlic croutons and a delicate swirl of cream!"
+    },
+    {
+      "vi": "Hoàn hảo làm món khai vị mở màn tiệc tối mùa đông — có thể nấu sẵn từ hôm trước, hôm sau hâm nóng còn đậm hương biển…",
+      "fr": "Idéale préparée la veille : les arômes marins s'arrondissent merveilleusement au repos.",
+      "en": "Make a day ahead for effortless dinner-party hosting—the ocean depth grows even silkier overnight!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bát súp cam san hô sánh nhung dậy hương biển sâu lắng chiết xuất từ đầu vỏ tôm rang cháy cạnh, cà chua, hành tây, gạo tẻ và kem tươi béo!",
+    "fr": "Velouté corail intense extrait des carapaces torréfiées avec tomate, aromates, pointe de riz et crème fraîche",
+    "en": "Coral-hued velvety shellfish soup extracted from roasted shells, ripe tomatoes, aromatics, rice thickener & cream"
+  },
+  "story": {
+    "vi": "Biểu tượng không-lãng-phí vĩ đại nhất của Haute Cuisine Pháp: toàn bộ hương vị nồng nàn của Bisque đến từ đầu và vỏ tôm hùm/tôm sú rang thơm chứ không hề cần nấu nát thịt tôm — và bí quyết làm sánh cổ điển chuẩn Escoffier chính là 2 thìa GẠO TRẮNG ninh nhừ xay lọc!",
+    "fr": "Chef-d'œuvre anti-gaspi d'Escoffier : 2 cuillères de riz cuit dans le bouillon de carapaces donnent ce velouté incomparable !",
+    "en": "Escoffier's zero-waste masterpiece—roasted shells yield electric sea flavor while 2 tablespoons of rice create naturally gluten-free silk!"
+  }
+}

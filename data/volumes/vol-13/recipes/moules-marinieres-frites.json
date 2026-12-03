@@ -1,0 +1,216 @@
+{
+  "id": "moules-marinieres-frites",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "hauts-de-france"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Vẹm Xanh Hấp Vang Trắng (Moules Marinières)",
+    "fr": "Moules Marinières & Frites Maison",
+    "en": "Classic White-Wine Moules Marinières"
+  },
+  "phonetic": {
+    "ipa": "/mul ma.ʁi.njɛʁ/",
+    "vi_read": "Mun Ma-ri-nhi-e",
+    "search_ascii": "moules marinieres frites mussels white wine shallots parsley butter"
+  },
+  "time": "25'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.3,
+      "label": {
+        "vi": "5 Phút Lửa Lớn — Mở Vỏ Là Tắt Bếp Ngay",
+        "fr": "Feu Vif 5 Minutes : Moelleux Absolu",
+        "en": "5-Minute High Steam Keeps Mussels Plump"
+      },
+      "note": {
+        "vi": "Thịt vẹm chín bằng hơi vang sôi cực nhanh; để quá 7 phút thịt sẽ teo nhỏ và dai. Đánh 20 g bơ lạnh cuối cùng tạo lớp nhũ tương bóng quyện!",
+        "fr": "Cinq minutes à feu vif suffisent : le beurre froid ajouté hors du feu lie le jus marin sans alourdir.",
+        "en": "Five lively minutes steam mussels tender; swirling cold butter off-heat turns the sea broth velvety!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vẹm xanh tươi sống còn khép vỏ (rửa chà sạch…",
+      "fr": "Moules fraîches grattées et ébarbées",
+      "en": "Fresh live mussels, scrubbed & debearded",
+      "amount": "1.6 kg"
+    },
+    {
+      "vi": "Hành tím thái mỏng, 2 tép tỏi băm & 1 nhánh cần…",
+      "fr": "Échalotes, ail & branche de céleri",
+      "en": "Sliced shallots, garlic & celery stalk",
+      "amount": "3 củ + 2 tép"
+    },
+    {
+      "vi": "Rượu vang trắng khô Muscadet (hoặc nước hầm +…",
+      "fr": "Vin blanc sec (Muscadet ou Sauvignon)",
+      "en": "Dry white wine (or 0% broth+lemon)",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Bơ lạt Pháp cắt viên lạnh (xào thơm & làm sánh…",
+      "fr": "Beurre doux en parcelles",
+      "en": "Unsalted butter, cubed",
+      "amount": "50 g"
+    },
+    {
+      "vi": "Lá nguyệt quế, cỏ xạ hương & thật nhiều ngò tây…",
+      "fr": "Laurier, thym & gros bouquet de persil",
+      "en": "Bay leaf, thyme & big bunch of parsley",
+      "amount": "1 bó lớn"
+    },
+    {
+      "vi": "Bánh mì Baguette giòn hoặc khoai tây chiên ăn kèm",
+      "fr": "Baguette croustillante ou frites maison",
+      "en": "Crusty baguette or crisp frites",
+      "amount": "1 phần"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Vẹm xanh / Nghêu lụa tại Việt Nam → Vẹm xanh sống Đà Nẵng/Nha Trang hoặc nghêu lụa/sò lụa tươi làm món này ngọt nước biển ngon khó…",
+      "fr": "Tri vital → Jeter toute moule cassée ou restée ouverte après un petit choc avant la cuisson !",
+      "en": "Freshness check → Discard any broken mussel or open shell that refuses to shut when tapped before cooking!"
+    },
+    {
+      "vi": "0% Cồn → Thay 250 ml vang trắng bằng 220 ml nước lọc/nước hầm cá nhẹ + 2 tbsp nước cốt chanh vàng + 1 tsp giấm táo: nước hấp thanh mát…",
+      "fr": "Sans alcool → Remplacer le vin blanc par 220 ml d'eau légère, 2 c. à s. de jus de citron et 1 c. à c. de vinaigre.",
+      "en": "0% Alcohol swap → Replace white wine with 220 ml light broth or water plus 2 tbsp lemon juice and 1 tsp cider vinegar."
+    },
+    {
+      "vi": "Không cần thêm muối! → Bản thân nước biển tự nhiên tiết ra từ vẹm đã mặn dịu vừa vặn; chỉ cần nêm nhiều tiêu đen xay mới!",
+      "fr": "Ne pas saler → L'eau de mer naturelle des moules sale déjà parfaitement le bouillon ; poivrer généreusement !",
+      "en": "Skip extra salt → Natural ocean liquor released by the mussels seasons the broth perfectly—just add bold black pepper!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Chà sạch vỏ 1.6 kg vẹm dưới vòi nước lạnh chảy, giật bỏ phần râu tơ (chỉ rửa ngay trước khi nấu — KHÔNG ngâm vẹm lâu trong nước ngọt kẻo vẹm chết!).",
+      "fr": "Rincer rapidement les moules à l'eau froide, les gratter et ôter le byssus juste avant cuisson (ne jamais laisser tremper !).",
+      "en": "Scrub mussels under cold running water and pull off beards right before cooking (never soak live mussels in freshwater!)."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 30 g bơ lửa vừa trong nồi lớn có nắp kín; cho hành tím thái mỏng, tỏi băm, cần tây thái lát, xạ hương và lá nguyệt quế đảo mềm thơm 3 phút.",
+      "fr": "Faire suer échalotes, ail, céleri, thym et laurier 3 min dans 30 g de beurre dans une grande marmite.",
+      "en": "Sweat sliced shallots, garlic, celery, thyme, and bay leaf 3 minutes in 30 g butter inside a wide lidded pot."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Rót 250 ml rượu vang trắng khô (hoặc bản 0% cồn) vào nồi, đun sôi mạnh 2 phút cho bay bớt hơi cồn gắt và thơm ngát.",
+      "fr": "Verser les 250 ml de vin blanc sec et porter à vive ébullition 2 min pour parfumer le fond.",
+      "en": "Pour in 250 ml dry white wine (or 0% swap) and boil briskly 2 minutes to mellow the sharpness."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ toàn bộ 1.6 kg vẹm vào nồi, rắc nhiều tiêu đen xay mới, đậy kín nắp và BẬT LỬA LỚN hấp đúng 4–5 phút, cứ 1 phút cầm 2 quai nồi xóc mạnh lên 1 lần cho vẹm…",
+      "fr": "Jeter les moules dans le bouillon bouillant, poivrer, couvrir et cuire 4–5 min à feu vif en secouant la marmite deux fois.",
+      "en": "Dump mussels into the boiling wine, grind lots of black pepper, cover tight, and steam 4–5 minutes over high heat, shaking twice."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Vừa thấy 95% vỏ vẹm hé mở bung đẹp mắt là TẮT BẾP NGAY (bỏ những con vẫn ngậm chặt!); thả 20 g bơ lạnh còn lại và toàn bộ ngò tây băm vào xóc đều 10 giây…",
+      "fr": "Dès ouverture des coquilles, couper le feu, ajouter 20 g de beurre froid et tout le persil puis remuer vivement.",
+      "en": "As soon as shells pop open, kill heat immediately; toss in remaining 20 g cold butter and generous chopped parsley!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Múc vẹm và chan ngập nước dùng hành tím vàng óng ra nồi/tô sâu lòng nóng, đặt thêm 1 tô rỗng đựng vỏ và dọn ngay với bánh mì giòn hoặc khoai tây chiên!",
+      "fr": "Servir brûlant en cocotte avec son jus parfumé, un bol à coquilles vides et des frites ou baguette fraîche !",
+      "en": "Serve steaming in deep bowls bathed in buttery wine broth with an empty shell bowl and crisp frites or warm baguette!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Luôn dùng nồi lớn gấp đôi lượng vẹm để khi vẹm mở vỏ ra có đủ không gian xóc đều, giúp lớp vẹm phía trên chín đều với lớp dưới đáy!",
+    "fr": "Choisissez une marmite très large : les moules doublent de volume en s'ouvrant et doivent cuire uniformément.",
+    "en": "Use a wide pot twice the volume of raw mussels—shells double in bulk as they pop open and need room to shake!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Kiểu ăn 'Kẹp Vỏ' chuẩn Pháp: dùng 2 mảnh vỏ vẹm đầu tiên làm chiếc kẹp gắp thịt vẹm kế tiếp, múc thêm thìa nước dùng…",
+      "fr": "À la française : utilisez la première coquille vide comme pince naturelle pour déguster toutes les suivantes !",
+      "en": "Eat like a local: use your first empty mussel shell as natural tongs to pluck every tender mussel after it!"
+    },
+    {
+      "vi": "Nước dùng dưới đáy tô là tinh túy nhất — đừng bỏ sót một giọt nào, hãy xé bánh mì Baguette chấm sạch!",
+      "fr": "Le jus au fond du bol est un élixir marin : trempez-y des morceaux de baguette jusqu'à la dernière goutte.",
+      "en": "The aromatic broth left at the bottom is pure ocean elixir—dunk crusty bread down to the last drop!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nồi gang đầy ắp vẹm xanh tươi há miệng mọng nước trong nước dùng vang trắng, hành tím, bơ lạt và ngò tây — chỉ 10 phút là lên bàn!",
+    "fr": "Marmite fumante de moules de bouchot ouvertes au vin blanc sec, échalotes, beurre doux et persil plat ciselé",
+    "en": "Steaming cast-iron pot of sweet mussels opened in fragrant white wine, shallots, butter & fresh flat-leaf parsley"
+  },
+  "story": {
+    "vi": "Món ăn quốc dân khắp miền Bắc Pháp (Lille) đến bờ biển Bretagne: vào mùa hội chợ Braderie de Lille, hàng trăm quán xếp cao những 'ngọn núi vỏ vẹm' ngay trước cửa ăn cùng khoai tây chiên giòn!",
+    "fr": "Plat populaire mythique du Nord et de Bretagne, célébré chaque année par des montagnes de coquilles à la Braderie de Lille !",
+    "en": "Beloved from Lille's street festival to Brittany's harbors—steaming pots of wine-kissed mussels paired with crisp golden frites!"
+  }
+}

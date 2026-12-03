@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 3 · Mứt Quả, Confit & Tủ Bếp Garde-Manger",
+    "fr": "Chap. 3 · Confitures, Compote & Garde-Manger",
+    "en": "Ch.3 · French Confitures, Onion Confit & Pantry"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Mứt Quả, Confit & Tủ Bếp Garde-Manger",
+    "fr": "CH.3 · Confitures, Compote & Garde-Manger",
+    "en": "CH.3 · French Confitures, Onion Confit & Pantry"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Mứt Quả, Confit…",
+    "fr": "Ch.3 · Confitures…",
+    "en": "Ch.3 · French…"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "mentor_id": "tante_margaux_bordeaux",
+  "recipes": [
+    "confiture-de-fraises-vanille",
+    "marmelade-d-oranges-ameres",
+    "confit-d-oignons-au-vin-rouge",
+    "compote-de-pommes-cannelle-beurre"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bordeaux_perigord.png",
+    "mentor_id": "tante_margaux_bordeaux",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · TÂY NAM · BORDEAUX & BASQUE",
+      "fr": "CHAPITRE 3 · SUD-OUEST · BORDEAUX & BASQUE",
+      "en": "CHAPTER 3 · SOUTHWEST · BORDEAUX & BASQUE"
+    },
+    "title": {
+      "vi": "Mứt Quả, Confit & Tủ Bếp Garde-Manger",
+      "fr": "Confitures, Compote & Garde-Manger",
+      "en": "French Confitures, Onion Confit & Pantry"
+    },
+    "lead": {
+      "vi": "Mứt dâu tây vani Bourbon, mứt vỏ cam sợi óng ánh, mứt hành tây vang đỏ ăn phô mai và táo hầm bơ quế Compote",
+      "fr": "Confiture de fraises vanille, Marmelade d'oranges, Confit d'oignons au vin rouge et Compote aux pommes",
+      "en": "Vanilla strawberry confiture, fine-cut orange marmalade, red-wine onion confit, and warm buttered apple compote"
+    },
+    "landmark_name": {
+      "vi": "Tây Nam · Bordeaux & Basque",
+      "fr": "Sud-Ouest · Bordeaux & Basque",
+      "en": "Southwest · Bordeaux & Basque"
+    },
+    "landmark_place": {
+      "vi": "Tây Nam · Bordeaux & Basque",
+      "fr": "Sud-Ouest · Bordeaux & Basque",
+      "en": "Southwest · Bordeaux & Basque"
+    },
+    "story": {
+      "vi": "Bí quyết nồi đồng nấu mứt Pháp: ướp đường qua đêm (Macération) cho trái cây giữ nguyên hình khối mọng ngọt không bị nát vụn!",
+      "fr": "Le secret des confitures françaises : la macération nocturne au sucre qui préserve l'éclat et la tenue des fruits !",
+      "en": "France's jam secret: overnight sugar maceration locks in ruby color and keeps fruit pieces whole and luminous!"
+    },
+    "local_ingredients": {
+      "vi": [
+        "Dâu tây tươi chín đỏ ngọt (rửa nhanh trước khi…",
+        "Cam vàng tươi vỏ dày sạch (hoặc cam sành/cam…",
+        "Hành tây tím (hoặc 1/2 tím + 1/2 hành tây vàng)…"
+      ],
+      "fr": [
+        "Fraises fraîches mûres et parfumées",
+        "Oranges bio non traitées (ou bigarades)",
+        "Oignons rouges (ou mix jaunes) finement émincés"
+      ],
+      "en": [
+        "Ripe fragrant strawberries, hulled",
+        "Untreated fresh oranges (Seville or navel)",
+        "Red (or yellow) onions, thinly sliced"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Bí quyết nồi đồng nấu mứt Pháp: ướp đường qua đêm (Macération) cho trái cây giữ nguyên hình khối mọng ngọt không…</span>",
+      "fr": "<b>Note chap. 3 :</b><span>Le secret des confitures françaises : la macération nocturne au sucre qui préserve l'éclat et la tenue des fruits !</span>",
+      "en": "<b>Chapter 3 tip:</b><span>France's jam secret: overnight sugar maceration locks in ruby color and keeps fruit pieces whole and luminous!</span>"
+    },
+    "card_descs": {
+      "confiture-de-fraises-vanille": {
+        "vi": "Hũ mứt dâu tây đỏ ruby trong vắt hương vani Bourbon và chanh vàng — nguyên từng nửa quả dâu mọng dẻo không…",
+        "fr": "Confiture rubis brillante aux demi-fraises entières confites, parfumées à la gousse de vanille Bourbon et citron jaune",
+        "en": "Jewel-bright ruby preserve with plump intact strawberry halves infused with fragrant Bourbon vanilla bean & lemon"
+      },
+      "marmelade-d-oranges-ameres": {
+        "vi": "Hũ mứt cam vàng hổ phách trong như mật ong lơ lửng hàng trăm sợi vỏ cam cắt mảnh dẻo thơm vị đắng dịu thanh…",
+        "fr": "Gelée ambrée cristalline constellée de très fines aiguilles d'écorces d'orange confites, subtilement amères et parfumées",
+        "en": "Crystal-amber citrus jelly suspended with paper-thin ribbons of tender candied orange peel—subtle bitter-sweet luxury"
+      },
+      "confit-d-oignons-au-vin-rouge": {
+        "vi": "Hành tây đỏ/vàng thái mỏng rim chậm lửa nhỏ suốt 45 phút cùng bơ, mật ong, giấm Balsamic và vang đỏ Bordeaux…",
+        "fr": "Oignons émincés confits lentement au beurre, miel, vinaigre balsamique et vin rouge : compagnon idéal des terrines et…",
+        "en": "Sweet sliced onions slow-jammed 45 minutes with honey, red wine, and balsamic into ruby chutney for pâté, cheese &…"
+      },
+      "compote-de-pommes-cannelle-beurre": {
+        "vi": "Chén táo tươi hầm chậm với chút bơ mặn Normandie, hạt vani thơm, thanh quế ấm và vỏ chanh — mềm tan nửa mịn…",
+        "fr": "Pommes fondantes mijotées avec une noisette de beurre demi-sel, gousse de vanille et pointe de cannelle — douceur…",
+        "en": "Fragrant orchard apples slow-stewed with salted Normandy butter, vanilla bean & cinnamon—France's beloved cozy bowl"
+      }
+    }
+  }
+}

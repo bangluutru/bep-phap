@@ -1,0 +1,216 @@
+{
+  "id": "veloute-de-potimarron-chataignes",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Súp Kem Bí Đỏ Hạt Dẻ (Velouté Potimarron)",
+    "fr": "Velouté de Potimarron aux Châtaignes",
+    "en": "Velvety Roasted Squash & Chestnut Soup"
+  },
+  "phonetic": {
+    "ipa": "/və.lu.te də pɔ.ti.ma.ʁɔ̃/",
+    "vi_read": "Vơ-lu-tê đơ Pô-ti-ma-rông",
+    "search_ascii": "veloute de potimarron chataignes pumpkin chestnut cream autumn soup"
+  },
+  "time": "50'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.2,
+      "label": {
+        "vi": "Nướng Lò Trước Khi Xay Tăng Gấp Đôi Vị Ngọt",
+        "fr": "Rôtissage au Four Avant Mixage",
+        "en": "Roast First for Caramelized Depth"
+      },
+      "note": {
+        "vi": "Nướng bí đỏ 200°C làm cô đường tự nhiên và tạo hương Maillard thơm nức — vượt trội hoàn toàn so với luộc bí truyền thống.",
+        "fr": "Passer le potimarron au four concentre ses sucres naturels bien mieux qu'une simple cuisson à l'eau.",
+        "en": "Oven-roasting concentrates natural squash sugars far deeper than plain boiling ever could."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bí đỏ hạt đậu / Bí đỏ Nhật (Potimarron) cắt miếng",
+      "fr": "Potimarron ou courge butternut",
+      "en": "Red kuri / kabocha or butternut squash",
+      "amount": "850 g"
+    },
+    {
+      "vi": "Hạt dẻ chín tách vỏ (hoặc hạt điều rang bùi)",
+      "fr": "Châtaignes cuites sous vide",
+      "en": "Cooked peeled chestnuts",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Hành tây, 2 tép tỏi & 25 g bơ (hoặc dầu olive)",
+      "fr": "Oignon, ail & beurre/huile",
+      "en": "Onion, garlic & butter/olive oil",
+      "amount": "1 củ + 25 g"
+    },
+    {
+      "vi": "Nước hầm rau củ chay (hoặc nước hầm gà)",
+      "fr": "Bouillon de légumes chaud",
+      "en": "Hot vegetable broth",
+      "amount": "750 ml"
+    },
+    {
+      "vi": "Kem tươi Crème fraîche (hoặc nước cốt dừa chay)",
+      "fr": "Crème fraîche épaisse",
+      "en": "Crème fraîche (or coconut cream)",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Nhục đậu khấu, cỏ xạ hương & hạt bí xanh rang",
+      "fr": "Muscade, thym & graines de courge",
+      "en": "Nutmeg, thyme & toasted pepitas",
+      "amount": "2 tbsp hạt"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí đỏ Nhật (Kabocha) tại Việt Nam → Giống hệt Potimarron Pháp: vỏ mỏng chín mềm (không cần gọt vỏ cực khổ!) và ruột dẻo ngọt vị hạt dẻ!",
+      "fr": "Sans éplucher → La peau fine du potimarron bio fond totalement au mixeur tout en intensifiant la couleur !",
+      "en": "No peeling needed → Red kuri and kabocha squash skins turn silky soft when roasted and blended!"
+    },
+    {
+      "vi": "Không có hạt dẻ chín sẵn → Mua gói hạt dẻ tách vỏ ăn liền tại siêu thị/cửa hàng tiện lợi (rất phổ biến ở VN!) hoặc thay bằng 60 g hạt…",
+      "fr": "Châtaignes prêtes → Les châtaignes cuites au naturel en bocal/sachet gardent tout leur fondant.",
+      "en": "Easy chestnuts → Vacuum-packed cooked peeled chestnuts save an hour—or swap roasted cashews!"
+    },
+    {
+      "vi": "Phiên bản 100% Thuần Chay → Nướng bí bằng dầu olive, nấu nước rau củ và rưới 2 tbsp nước cốt dừa tươi lên mặt bát súp vàng cam — tuyệt…",
+      "fr": "100 % végétal → Huile d'olive, bouillon de légumes et un tourbillon de crème de coco ou noisette !",
+      "en": "100% Vegan → Roast with olive oil and finish bowls with a velvety swirl of coconut or hazelnut cream!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 200°C. Rửa sạch bí đỏ Nhật/Potimarron, bỏ hạt cắt miếng dày 3 cm (giữ vỏ mỏng nếu bí sạch, hoặc gọt vỏ nếu bí già), xóc đều 2 tbsp dầu olive, xạ…",
+      "fr": "Couper 850 g de potimarron en quartiers, enrober d'huile d'olive, thym, ail en chemise, sel et poivre.",
+      "en": "Preheat oven to 200°C; toss 850 g chunked squash with olive oil, thyme, 2 unpeeled garlic cloves, salt & pepper."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Nướng bí đỏ trong lò 200°C khoảng 25 phút đến khi viền bí xém vàng caramen ngọt thơm và ruột mềm xuyên nĩa.",
+      "fr": "Rôtir 25 min à 200 °C jusqu'à bords légèrement caramélisés et chair fondante.",
+      "en": "Roast 25 minutes at 200°C until edges caramelize sweetly and squash turns completely fork-tender."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Trong lúc nướng bí, phi mềm 1 củ hành tây thái lát trong 25 g bơ lửa nhỏ 6 phút; cho 100 g hạt dẻ chín bẻ vụn (chừa 50 g rang giòn rắc mặt!) vào đảo thơm 2…",
+      "fr": "Faire suer 1 oignon dans 25 g de beurre 6 min puis ajouter 100 g de châtaignes émiettées 2 min.",
+      "en": "Soften sliced onion 6 min in butter; toss in 100 g crumbled chestnuts (saving 50 g for crunchy garnish) 2 min."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Bóp ruột 2 tép tỏi nướng và trút toàn bộ bí đỏ nướng vào nồi cùng 750 ml nước hầm rau củ nóng; đun sôi lăn tăn hòa quyện 8 phút.",
+      "fr": "Presser l'ail rôti et réunir potimarron et 750 ml de bouillon chaud dans la marmite ; frémir 8 min.",
+      "en": "Squeeze sweet roasted garlic and add roasted squash with 750 ml hot broth into pot; simmer 8 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Xay thật nhuyễn mịn như nhung (thêm chút nước nóng nếu quá đặc), khuấy 60 ml kem Crème fraîche, nhục đậu khấu, muối và tiêu đen vừa miệng.",
+      "fr": "Mixer en velouté soyeux, incorporer 60 ml de crème fraîche, une pointe de muscade, sel et poivre.",
+      "en": "Puree until velvet-smooth, stir in 60 ml crème fraîche, grated nutmeg, salt, and freshly cracked black pepper."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Múc ra tô nóng, xoáy tròn 1 thìa kem Crème fraîche trắng nổi bật, rắc 50 g hạt dẻ rang giòn, hạt bí xanh và vài giọt dầu hạt phỉ/olive thưởng thức ấm áp!",
+      "fr": "Servir brûlant avec un tourbillon de crème, les 50 g de châtaignes dorées, graines de courge et filet d'huile !",
+      "en": "Ladle steaming into bowls; swirl white crème fraîche, scatter crisp toasted chestnuts and pepitas, and drizzle oil!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Rang sơ 50 g hạt dẻ vụn còn lại với 1 tsp bơ và 1 nhúm hoa muối biển trên chảo 2 phút — rắc lên bát súp mịn tạo đối lập giòn–tan tuyệt vời!",
+    "fr": "Poêlez les 50 g de châtaignes de garniture 2 min au beurre et fleur de sel pour un croquant irrésistible !",
+    "en": "Toast the garnish chestnuts 2 minutes in butter and flaky salt for sublime crunch atop silky soup!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chấm lát bánh mì Pain de Campagne nướng giòn phết chút phô mai dê hoặc bơ mặn Bretagne!",
+      "fr": "Délicieux avec une tartine de pain de campagne grillé au beurre demi-sel ou fromage de chèvre.",
+      "en": "Pair with crusty country toast spread with salted butter or tangy fresh goat cheese!"
+    },
+    {
+      "vi": "Rắc thêm 1 nhúm bột quế nhẹ hoặc ớt bột Espelette nếu thích hậu vị ấm nồng ngày mưa lạnh.",
+      "fr": "Une pincée de piment d'Espelette ou de cumin torréfié réchauffe merveilleusement les soirs d'automne.",
+      "en": "A tiny pinch of Espelette chili adds gentle autumn warmth to every velvety spoonful."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bí đỏ nướng caramen mật ong xay mịn như nhung cùng hạt dẻ bùi ngọt, điểm kem Crème fraîche, hạt bí rang và chút dầu hạt phỉ!",
+    "fr": "Potimarron rôti au four mixé en velours doré avec châtaignes grillées, crème fraîche et éclats de noisettes",
+    "en": "Oven-roasted sweet squash puréed velvety with nutty chestnuts, swirl of crème fraîche & toasted pumpkin seeds"
+  },
+  "story": {
+    "vi": "Mùa thu nước Pháp mở màn bằng những quả bí đỏ Potimarron ngọt bùi vị hạt dẻ khắp thung lũng Loire và Ardèche — nướng bí trong lò trước khi xay nhân đôi hương vị caramen ấm áp!",
+    "fr": "Symbole réconfortant de l'automne français : le potimarron rôti révèle déjà des notes naturelles de châtaigne.",
+    "en": "France's cozy autumn ritual—roasting sweet squash before blending unlocks deep caramel notes paired with earthy chestnuts."
+  }
+}

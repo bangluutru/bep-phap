@@ -1,0 +1,216 @@
+{
+  "id": "carottes-vichy-glacees",
+  "chapter_id": "ch03",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Cà Rốt Om Bơ Bóng Ngọc (Carottes Vichy)",
+    "fr": "Carottes Vichy Glacées au Beurre & Persil",
+    "en": "Butter-Glazed Vichy Carrots with Parsley"
+  },
+  "phonetic": {
+    "ipa": "/ka.ʁɔt vi.ʃi/",
+    "vi_read": "Ca-rốt Vi-si",
+    "search_ascii": "carottes vichy glazed butter carrots parsley french side technique"
+  },
+  "time": "28'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.35,
+      "label": {
+        "vi": "Nhũ Tương Bơ–Nước Trong Một Chiếc Chảo",
+        "fr": "Glaçage à Blanc par Évaporation",
+        "en": "Single-Pan Evaporation Emulsion"
+      },
+      "note": {
+        "vi": "Đừng chắt bỏ nước luộc cà rốt! Cô cạn chính lượng nước ít ỏi đó cùng bơ tạo lớp men bóng giữ trọn 100% vị ngọt và vitamin.",
+        "fr": "Ne jamais égoutter : l'évaporation transforme eau, sucre naturel et beurre en glaçage brillant sans perte.",
+        "en": "Never drain away carrot flavor—evaporating scant water with butter locks 100% of sweetness onto every slice."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cà rốt tươi ngọt (củ vừa, thái khoanh đều 4 mm)",
+      "fr": "Carottes tendres en rondelles 4 mm",
+      "en": "Sweet carrots, 4 mm coins",
+      "amount": "650 g"
+    },
+    {
+      "vi": "Nước khoáng có ga Vichy/Perrier (hoặc nước lọc +…",
+      "fr": "Eau minérale gazeuse (type Vichy)",
+      "en": "Sparkling mineral water",
+      "amount": "220 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men cắt khối",
+      "fr": "Beurre doux en dés",
+      "en": "Unsalted cultured butter",
+      "amount": "35 g"
+    },
+    {
+      "vi": "Đường cát (1 tsp — giúp bóng lớp men)",
+      "fr": "Sucre semoule (1 c. à c.)",
+      "en": "Granulated sugar (1 tsp)",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "Muối biển tinh & tiêu trắng",
+      "fr": "Sel fin & poivre blanc",
+      "en": "Fine sea salt & white pepper",
+      "amount": "1/2 tsp"
+    },
+    {
+      "vi": "Ngò tây lá dẹp băm nhỏ (hoặc cỏ xạ hương)",
+      "fr": "Persil plat frais ciselé",
+      "en": "Fresh chopped flat parsley",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thay nước khoáng Vichy tại VN → Dùng nước khoáng có ga (Perrier/Đảnh Thạnh/Vĩnh Hảo có ga) HOẶC dùng nước lọc pha 1 nhúm tí xíu (1/8…",
+      "fr": "Eau Vichy → N'importe quelle eau minérale gazeuse bicarbonatée (ou eau + une minuscule pincée de bicarbonate).",
+      "en": "Mineral water swap → Any sparkling mineral water (or tap water + tiny 1/8 tsp pinch baking soda) works identically!"
+    },
+    {
+      "vi": "Áp dụng kỹ thuật Glacer cho 4 loại củ khác → Củ cải trắng bi (Navets), hành tím nguyên củ nhỏ, củ dền baby hoặc bí ngòi đều bóng đẹp…",
+      "fr": "Autres légumes → Même glaçage parfait pour navets nouveaux, petits oignons grelots ou radis !",
+      "en": "Universal French glaze → Use this exact 1-pan method on baby turnips, pearl onions, or radishes!"
+    },
+    {
+      "vi": "Mẹo giấy nến Cartouche đậy sát chảo → Cắt 1 hình tròn giấy nến khoét lỗ nhỏ giữa tâm đậy lên mặt cà rốt giúp hơi nước bốc từ từ đúng…",
+      "fr": "Cartouche papier → Un disque de papier cuisson percé au centre régule idéalement l'évaporation.",
+      "en": "Parchment cartouche → A vented parchment circle regulates evaporation so water vanishes right as carrots turn tender!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ 650 g cà rốt tươi, thái khoanh tròn đều dày đúng 4 mm (cắt đều giúp mọi khoanh chín mềm cùng một lúc!).",
+      "fr": "Peler et tailler 650 g de carottes en rondelles bien régulières de 4 mm d'épaisseur.",
+      "en": "Peel 650 g sweet carrots and slice into uniform 4 mm coins so every piece cooks at the exact same rate."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Xếp cà rốt thành lớp tương đối phẳng trong chảo rộng (26–28 cm); thêm 35 g bơ cắt khối, 1 tsp đường, 1/2 tsp muối và 220 ml nước khoáng có ga (vừa xâm xấp…",
+      "fr": "Disposer à plat en grande sauteuse avec 35 g beurre, 1 c. à c. sucre, sel et 220 ml d'eau gazeuse à hauteur.",
+      "en": "Spread flat in a wide 26–28 cm skillet with 35 g butter, 1 tsp sugar, salt, and 220 ml sparkling water barely covering."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Đậy lên mặt một tờ giấy nến cắt tròn có khoét lỗ 2 cm ở giữa (Cartouche) rồi đun sôi ở lửa vừa.",
+      "fr": "Couvrir d'un disque de papier cuisson percé au centre (cartouche) et porter à ébullition moyenne.",
+      "en": "Lay a vented parchment circle (cartouche) directly over carrots and bring to a lively medium boil."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Om khoảng 14–16 phút đến khi cà rốt chín mềm dẻo xuyên mũi dao và phần nước trong chảo đã rút cạn gần hết chỉ còn khoảng 2 tbsp nước bơ sánh!",
+      "fr": "Cuire 14–16 min jusqu'à carottes tendres et liquide réduit à un fond sirupeux d'environ 2 c. à s.",
+      "en": "Simmer 14–16 min until carrots are tender and liquid has reduced down to just ~2 tbsp of buttery emulsion!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Bỏ tờ giấy nến ra, lắc tròn chảo liên tục trên lửa vừa 1–2 phút cho hỗn hợp bơ – nước ngọt cà rốt tạo nhũ tương sánh bóng áo kín lấp lánh từng khoanh cà rốt!",
+      "fr": "Retirer la cartouche et faire rouler les carottes 1–2 min pour les enrober d'un vernis brillant de beurre.",
+      "en": "Discard parchment and swirl pan briskly 1–2 min until butter and natural carrot sugars coat every coin in glossy sheen!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Tắt bếp rắc tiêu trắng mới xay và 2 tbsp ngò tây lá dẹp băm nhỏ xóc đều (thêm vài giọt chanh nếu thích); dọn nóng hổi óng ánh!",
+      "fr": "Poivrer au poivre blanc, parsemer de persil plat ciselé et servir aussitôt bien brillant !",
+      "en": "Finish with cracked white pepper and 2 tbsp chopped flat parsley; serve gleaming hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nếu nước cạn sớm mà cà rốt vẫn hơi giòn, chỉ cần châm thêm 3 tbsp nước nóng; nếu cà rốt đã mềm mà còn nhiều nước, mở nắp tăng lửa lớn cô nhanh 1 phút!",
+    "fr": "Eau évaporée trop vite ? Ajouter 3 c. à s. d'eau chaude. Trop liquide ? Réduire 1 min à feu vif !",
+    "en": "Pan dry before carrots soften? Add 3 tbsp water. Too soupy when tender? Uncover and boil briskly 1 min!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Món rau ăn kèm hoàn hảo nhất cho Gà nướng bơ tỏi, Bít-tết, Cá hấp bơ hay thịt quay ngày Chủ nhật!",
+      "fr": "Garniture royale de tout poulet rôti, poisson poché ou pièce de bœuf grillée.",
+      "en": "The ultimate jewel-bright side dish for roast chicken, poached fish, or seared steak!"
+    },
+    {
+      "vi": "Trẻ em vốn lười ăn rau củ thường mê tít cà rốt Vichy vì mềm ngọt óng ánh thơm bơ tự nhiên.",
+      "fr": "Fait aimer les carottes à tous les enfants grâce à son fondant doux et beurré !",
+      "en": "Converts even picky veggie eaters thanks to its tender, glossy, naturally sweet butter glaze."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bài học kinh điển trường bếp Pháp (Glacer à blanc): từng khoanh cà rốt om cạn trong nước khoáng, bơ lạt và chút đường hóa bóng sáng như ngọc!",
+    "fr": "Technique reine du glaçage : rondelles de carottes cuites dans un voile d'eau gazeuse et beurre jusqu'à brillance miroir",
+    "en": "Classic French glazing mastery: coin-cut carrots simmered dry in sparkling water, butter & pinch of sugar to mirror shine"
+  },
+  "story": {
+    "vi": "Gắn với suối khoáng nóng Vichy (Auvergne) nổi tiếng nước giàu bicarbonat tự nhiên giúp củ cà rốt mềm ngọt giữ màu cam rực rỡ — kỹ thuật 'Glacer' chuẩn sách giáo khoa ẩm thực Pháp!",
+    "fr": "Célèbre pour sa cuisson à l'eau minérale de Vichy riche en bicarbonate qui attendrit et fait briller les carottes.",
+    "en": "Born in spa town Vichy whose bicarbonate-rich mineral water turns sweet carrots radiant and glossy!"
+  }
+}

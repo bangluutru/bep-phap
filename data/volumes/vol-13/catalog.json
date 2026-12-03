@@ -1,0 +1,490 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 13",
+      "fr": "Sommaire Tome 13",
+      "en": "Volume 13 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "moules-marinieres-frites",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Vẹm Xanh Hấp Vang Trắng (Moules Marinières)",
+        "fr": "Moules Marinières & Frites Maison",
+        "en": "Classic White-Wine Moules Marinières"
+      }
+    },
+    {
+      "id": "moules-a-la-normande-cidre",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Vẹm Hấp Rượu Táo Kem Tươi (Moules Normande)",
+        "fr": "Moules à la Normande au Cidre & Crème",
+        "en": "Normandy Cider & Cream Mussels"
+      }
+    },
+    {
+      "id": "huitres-chaudes-sabayon-champagne",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Hàu Nướng Xốt Kem Sabayon Champagne",
+        "fr": "Huîtres Chaudes au Sabayon de Champagne",
+        "en": "Warm Oysters in Champagne Sabayon"
+      }
+    },
+    {
+      "id": "palourdes-farcies-beurre-ail",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Nghêu Đút Lò Bơ Tỏi Ngò Tây (Palourdes)",
+        "fr": "Palourdes Farcies au Beurre Persillé",
+        "en": "Baked Clams in Garlic-Herb Butter"
+      }
+    },
+    {
+      "id": "homard-thermidor-gratine",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Tôm Hùm Đút Lò Xốt Kem (Homard Thermidor)",
+        "fr": "Homard Thermidor Gratiné au Comté",
+        "en": "Classic Gratinéed Lobster Thermidor"
+      }
+    },
+    {
+      "id": "saint-jacques-a-la-normande",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Sò Điệp Áp Chảo Kem Táo (Saint-Jacques)",
+        "fr": "Saint-Jacques Poêlées à la Normande",
+        "en": "Pan-Seared Normandy Cider Scallops"
+      }
+    },
+    {
+      "id": "bisque-de-homard-crevettes",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Súp Kem Tôm Hùm & Tôm Sú (Bisque de Homard)",
+        "fr": "Bisque de Homard & Crevettes au Cognac",
+        "en": "Velvety Lobster & Prawn Bisque"
+      }
+    },
+    {
+      "id": "crevettes-flambees-pastis-fenouil",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Tôm Sú Áp Chảo Hồi Hương (Crevettes Pastis)",
+        "fr": "Crevettes Flambées au Pastis & Fenouil",
+        "en": "Fennel & Pastis Flambéed Prawns"
+      }
+    },
+    {
+      "id": "bar-en-croute-de-sel",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Cá Vược Nướng Bọc Muối Hạt (Bar en Croûte)",
+        "fr": "Bar de Ligne en Croûte de Sel & Fenouil",
+        "en": "Salt-Crusted Sea Bass with Fennel"
+      }
+    },
+    {
+      "id": "turbot-sauce-hollandaise",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Cá Bơn Hấp Xốt Bơ Trứng (Turbot Hollandaise)",
+        "fr": "Turbot Poché Sauce Hollandaise Citronnée",
+        "en": "Poached Turbot with Lemon Hollandaise"
+      }
+    },
+    {
+      "id": "raie-au-beurre-noir-capres",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Cá Đuối Xốt Bơ Nâu Nụ Bạch Hoa (Raie)",
+        "fr": "Aile de Raie au Beurre Noisette & Câpres",
+        "en": "Skate Wing in Brown Butter & Capers"
+      }
+    },
+    {
+      "id": "cabillaud-en-papillote-legumes",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Cá Tuyết Bọc Giấy Nướng Rau Củ (Papillote)",
+        "fr": "Cabillaud en Papillote aux Petits Légumes",
+        "en": "Herb-Steamed Cod en Papillote"
+      }
+    },
+    {
+      "id": "encornets-farcis-a-la-setoise",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Mực Ống Nhồi Thịt Sốt Cà Sète (Encornets)",
+        "fr": "Encornets Farcis à la Sétoise",
+        "en": "Sète-Style Stuffed Calamari in Tomato"
+      }
+    },
+    {
+      "id": "loup-de-mer-grille-fenouil",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Cá Chẽm Nướng Thì Là Tây Provence (Loup)",
+        "fr": "Loup de Mer Grillé au Fenouil de Provence",
+        "en": "Provençal Grilled Sea Bass & Fennel"
+      }
+    },
+    {
+      "id": "rougets-grilles-sauce-vierge",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Cá Phèn Áp Chảo Xốt Cà Tươi (Sauce Vierge)",
+        "fr": "Rougets Grillés à la Sauce Vierge",
+        "en": "Seared Red Mullet with Sauce Vierge"
+      }
+    },
+    {
+      "id": "truite-aux-amandes-meuniere",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Cá Hồi Suối Áp Chảo Bơ Hạnh Nhân (Truite)",
+        "fr": "Truite Meunière aux Amandes Grillées",
+        "en": "Pan-Fried Trout with Toasted Almonds"
+      }
+    }
+  ]
+}

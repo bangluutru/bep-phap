@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#8C3446",
+  "title": {
+    "vi": "Chương 1 · Tủ Bánh Cao Cấp Salon de Thé Paris",
+    "fr": "Chap. 1 · Grands Gâteaux de Salon de Thé",
+    "en": "Ch.1 · Grand Parisian Salon de Thé Cakes"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Tủ Bánh Cao Cấp Salon de Thé Paris",
+    "fr": "CH.1 · Grands Gâteaux de Salon de Thé",
+    "en": "CH.1 · Grand Parisian Salon de Thé Cakes"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Tủ Bánh Cao Cấp…",
+    "fr": "Ch.1 · Grands Gâteaux…",
+    "en": "Ch.1 · Grand Parisian…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "tarte-bourdaloue-poires-amandes",
+    "saint-honore-caramel-chiboust",
+    "fraisier-parisien-mousseline",
+    "charlotte-aux-fraises-boudoirs"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 1 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 1 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Tủ Bánh Cao Cấp Salon de Thé Paris",
+      "fr": "Grands Gâteaux de Salon de Thé",
+      "en": "Grand Parisian Salon de Thé Cakes"
+    },
+    "lead": {
+      "vi": "Bánh Tart lê hạnh nhân Bourdaloue, bánh xu caramel Saint-Honoré, bánh kem dâu Fraisier và bánh Charlotte dâu tây",
+      "fr": "Tarte Bourdaloue aux poires, Saint-Honoré caramel, Fraisier mousseline et Charlotte aux fraises",
+      "en": "Pear almond Bourdaloue, caramel puff Saint-Honoré, strawberry Fraisier, and ladyfinger Charlotte"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Bốn 'nữ hoàng tủ kính' của các tiệm trà chiều phố Rue de Rivoli và Saint-Germain — phiên bản gia đình cực kỳ dễ làm thành công ngay lần đầu!",
+      "fr": "Quatre reines des vitrines parisiennes adaptées avec précision pour briller facilement dans la cuisine familiale.",
+      "en": "Four Parisian pastry-window legends streamlined for flawless home-kitchen execution."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Đế bánh ngọt Pâte Sucrée: 180 g bột mì, 90 g bơ…",
+        "Đế bánh ngàn lớp sẵn (Puff pastry) cắt tròn…",
+        "Dâu tây tươi ngọt chín đều (chọn cỡ bằng nhau để…"
+      ],
+      "fr": [
+        "Pâte sucrée : farine, beurre, sucre glace, œuf",
+        "1 disque de pâte feuilletée pur beurre (22 cm)",
+        "Fraises fraîches fermes et parfumées"
+      ],
+      "en": [
+        "Sweet tart crust: flour, butter, sugar & egg",
+        "1 chilled all-butter puff pastry round (22 cm)",
+        "Fresh sweet strawberries (uniform size)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Bốn 'nữ hoàng tủ kính' của các tiệm trà chiều phố Rue de Rivoli và Saint-Germain — phiên bản gia đình cực kỳ dễ…</span>",
+      "fr": "<b>Note chap. 1 :</b><span>Quatre reines des vitrines parisiennes adaptées avec précision pour briller facilement dans la cuisine familiale.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Four Parisian pastry-window legends streamlined for flawless home-kitchen execution.</span>"
+    },
+    "card_descs": {
+      "tarte-bourdaloue-poires-amandes": {
+        "vi": "Đế bánh quy bơ giòn tan ôm lớp kem hạnh nhân Frangipane nướng phồng thơm bùi và những nửa quả lê chần vani…",
+        "fr": "Pâte sucrée croustillante garnie de crème d'amande fondante, demi-poires pochées en éventail et amandes effilées",
+        "en": "Crisp sweet butter pastry filled with baked almond cream, fanned poached pears & toasted sliced almonds"
+      },
+      "saint-honore-caramel-chiboust": {
+        "vi": "Vương miện bánh xu nhân kem vani nhúng caramel hổ phách giòn rụm xếp vòng trên đế ngàn lớp, ôm đỉnh kem…",
+        "fr": "Couronne de petits choux caramélisés garnis de vanille posés sur disque feuilleté, cœur de chantilly mascarpone soyeuse",
+        "en": "Crisp puff-pastry base crowned with amber-caramel dipped cream puffs encircling billowy vanilla Chantilly cream"
+      },
+      "fraisier-parisien-mousseline": {
+        "vi": "Hai tầng bông lan Génoise thấm siro vani ôm kín hàng dâu tây đỏ mọng cắt đôi xếp viền đều tăm tắp trong lớp…",
+        "fr": "Biscuit génoise léger imbibé de sirop, couronne de fraises fraîches coupées en deux et crème mousseline vanillée soyeuse",
+        "en": "Airy Génoise sponge rings framing ruby halved strawberries encased in silky vanilla butter-custard Mousseline"
+      },
+      "charlotte-aux-fraises-boudoirs": {
+        "vi": "Hàng rào bánh quy sâm-panh (Ladyfingers) mềm ẩm buộc dải ruy-băng đỏ ôm lấy khối kem mousse dâu tây hồng…",
+        "fr": "Couronne de biscuits à la cuillère moelleux entourant une mousse aérienne aux fraises fraîches — sans aucune cuisson…",
+        "en": "No-bake crown of syrup-kissed ladyfingers tied with ribbon around cloud-light fresh strawberry Bavarian mousse"
+      }
+    }
+  }
+}

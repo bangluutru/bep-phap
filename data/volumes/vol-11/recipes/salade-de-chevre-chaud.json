@@ -1,0 +1,216 @@
+{
+  "id": "salade-de-chevre-chaud",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Salad Phô Mai Dê Nướng (Chèvre Chaud)",
+    "fr": "Salade de Chèvre Chaud au Miel & Noix",
+    "en": "Warm Honeyed Goat-Cheese Bistro Salad"
+  },
+  "phonetic": {
+    "ipa": "/sa.lad də ʃɛvʁ ʃo/",
+    "vi_read": "Xa-lát đơ Sép-vơ Sô",
+    "search_ascii": "salade de chevre chaud warm goat cheese honey walnut toast loire"
+  },
+  "time": "19'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.35,
+      "label": {
+        "vi": "Cân Bằng Chua Dê – Ngọt Mật – Giấm Táo",
+        "fr": "Trio Chèvre–Miel–Thym sur Mesclun",
+        "en": "Tangy Goat Cheese, Floral Honey & Crisp Greens"
+      },
+      "note": {
+        "vi": "Vị béo chua thanh đặc trưng của sữa dê nướng mềm hòa cùng mật ong và giấm táo tạo tam giác hương vị sáng trong tinh tế.",
+        "fr": "L'acidité fine du chèvre tiède appelle naturellement la douceur du miel et le croquant des noix.",
+        "en": "Bright lactic tang in warm goat cheese pairs naturally with floral honey and crisp walnut crunch."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phô mai dê cuộn (Bûche de Chèvre / Crottin)",
+      "fr": "Bûche de chèvre ou 4 crottins",
+      "en": "Goat cheese log or 4 rounds",
+      "amount": "240 g"
+    },
+    {
+      "vi": "Bánh mì Baguette thái lát dày 1.5 cm",
+      "fr": "Baguette en 8 tranches épaisses",
+      "en": "Thick baguette slices",
+      "amount": "8 lát"
+    },
+    {
+      "vi": "Xà lách giòn hỗn hợp (Mesclun / Rocket / Lolo)",
+      "fr": "Mesclun & jeunes pousses",
+      "en": "Crisp mixed salad greens",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Mật ong hoa rừng (2 tbsp) & cỏ xạ hương tươi",
+      "fr": "Miel liquide & thym frais",
+      "en": "Floral honey & fresh thyme",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Hạt óc chó rang (50 g) & cà chua bi/lê thái lát",
+      "fr": "Noix grillées & tomates ou poire",
+      "en": "Toasted walnuts & tomatoes/pear",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Xốt Vinaigrette: dầu olive/óc chó, giấm táo &…",
+      "fr": "Vinaigrette Dijon & vinaigre cidre",
+      "en": "Dijon & cider-vinegar dressing",
+      "amount": "5 tbsp tổng"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mua phô mai dê Pháp tại VN → Chọn cuộn phô mai dê Président / Soignon (Bûche de Chèvre bán tại Annam, AEON, Lotte) thái khoanh dày 1.5…",
+      "fr": "Choix du chèvre → Une bûche affinée ou des crottins de Chavignol tiennent parfaitement sous le gril.",
+      "en": "Goat cheese pick → Choose a rind-on goat log (Bûche de Chèvre) or Crottin rounds so slices hold neat shape."
+    },
+    {
+      "vi": "Nướng siêu tốc bằng Nồi Chiên Không Dầu → Đặt 8 lát Baguette phô mai dê vào nồi chiên 195°C đúng 4–5 phút là bánh mì giòn tan và mặt…",
+      "fr": "Gril ou Air Fryer → 4–5 min à 195 °C suffisent pour faire blondir le fromage sans le faire fondre totalement.",
+      "en": "Air fryer / Broiler → 4–5 min at 195°C melts the goat cheese golden while toasting the baguette crisp!"
+    },
+    {
+      "vi": "Phiên bản Thu–Đông siêu sang → Thay cà chua bi bằng lát lê chín ngọt hoặc vài quả sung tươi bổ tư đi cùng phô mai dê mật ong và hạt óc…",
+      "fr": "Version automne → Remplacer les tomates par de fines tranches de poire fraîche ou figues rôties.",
+      "en": "Autumn café twist → Swap cherry tomatoes for crisp sliced pear or fresh figs with honey and walnuts!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò chế độ lửa trên 210°C (hoặc nồi chiên không dầu 195°C). Rang sơ 50 g hạt óc chó trên chảo khô 3 phút cho thơm giòn.",
+      "fr": "Préchauffer le four à 210 °C ; torréfier 50 g de cerneaux de noix 3 min à sec.",
+      "en": "Preheat oven to 210°C (or air fryer 195°C); dry-toast 50 g walnut halves 3 minutes until fragrant."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh đều xốt Vinaigrette: 1 tsp mù tạt Dijon, 1.5 tbsp giấm táo (hoặc giấm balsamic dịu), 1/2 củ hành tím băm nhỏ, 3.5 tbsp dầu olive/óc chó, muối và tiêu…",
+      "fr": "Fouetter 1 c. à c. de Dijon, 1,5 c. à s. de vinaigre, échalote, 3,5 c. à s. d'huile, sel et poivre.",
+      "en": "Whisk 1 tsp Dijon, 1.5 tbsp cider vinegar, minced shallot, 3.5 tbsp olive/walnut oil, salt, and pepper."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Xếp 8 lát Baguette (chà nhẹ chút tỏi nếu thích) lên khay; đặt mỗi lát 1 khoanh phô mai dê dày 1.5 cm (~30 g/lát), rưới 1/2 tsp mật ong, lá cỏ xạ hương tươi…",
+      "fr": "Poser une rondelle de chèvre sur chaque tranche de baguette, arroser d'un trait de miel, thym frais et poivre.",
+      "en": "Top 8 baguette slices with thick rounds of goat cheese; drizzle with honey, fresh thyme leaves & black pepper."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Nướng ở 210°C trong 6–7 phút (hoặc nồi chiên 4–5 phút) đến khi cạnh bánh mì giòn vàng và mặt phô mai dê mềm chảy sém nhẹ hổ phách!",
+      "fr": "Enfourner 6–7 min à 210 °C jusqu'à pain croustillant et chèvre fondant légèrement doré.",
+      "en": "Bake 6–7 min at 210°C until baguette rims crisp golden and honeyed goat cheese turns molten and lightly blushed!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Trong lúc nướng phô mai, trộn nhẹ 200 g rau xà lách khô ráo và cà chua bi (hoặc lát lê) với xốt Vinaigrette rồi chia cao đẹp mắt ra 4 đĩa.",
+      "fr": "Assaisonner le mesclun bien essoré et les tomates cerises avec la vinaigrette ; dresser dans 4 assiettes.",
+      "en": "Toss dry mixed greens and halved tomatoes (or pear slices) with vinaigrette and mound high on 4 plates."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt ngay 2 miếng bánh mì phô mai dê nóng hổi lên mỗi đĩa salad mát giòn, rắc 50 g hạt óc chó rang và vài giọt mật ong mỏng; thưởng thức ngay lập tức!",
+      "fr": "Déposer aussitôt 2 toasts de chèvre brûlants par assiette, parsemer de noix grillées et servir sans attendre !",
+      "en": "Nestle 2 piping-hot goat-cheese toasts atop each cool salad, scatter toasted walnuts, and serve immediately!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Dùng sợi chỉ nha khoa không mùi (hoặc dao nhúng nước nóng) để cắt cuộn phô mai dê thành từng khoanh tròn sắc nét không bị dính nát!",
+    "fr": "Coupez la bûche de chèvre avec un couteau passé sous l'eau chaude pour des rondelles parfaitement nettes.",
+    "en": "Slice the goat cheese log with a hot wet knife (or unflavored floss) for immaculate round medallions!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn ngay khi lát phô mai dê còn ấm mềm tan chảy quyện mật ong và cỏ xạ hương đối lập cùng xà lách giòn mát!",
+      "fr": "Savourer aussitôt pour le jeu irrésistible entre chèvre chaud coulant et salade fraîche acidulée.",
+      "en": "Eat at once for the classic contrast of molten honeyed cheese against crisp vinegared greens!"
+    },
+    {
+      "vi": "Tuyệt phẩm cho bữa trưa nhanh 15 phút hoặc món khai vị tiệc tối đầy thanh lịch — 100% ăn chay có sữa!",
+      "fr": "L'entrée végétarienne la plus aimée des bistrots français, prête en 15 minutes chrono.",
+      "en": "France's most beloved vegetarian café dish—effortless luxury on the table in 15 minutes."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món salad kinh điển mọi quán café Paris & thung lũng Loire: lát Baguette phô mai dê nướng chảy rưới mật ong cỏ xạ hương trên rau xanh giòn!",
+    "fr": "Toasts dorés de fromage de chèvre chaud au miel et thym posés sur mesclun croquant, tomates et noix grillées",
+    "en": "Golden toasted baguette rounds crowned with melting honey-thyme goat cheese over crisp greens and toasted walnuts"
+  },
+  "story": {
+    "vi": "Tôn vinh những dòng phô mai dê danh tiếng nhất Thung lũng Loire (Crottin de Chavignol, Sainte-Maure-de-Touraine AOP): chỉ mất 12 phút chuẩn bị để có bữa trưa chuẩn vỉa hè Saint-Germain-des-Prés!",
+    "fr": "Célébrant les grands fromages de chèvre de la Loire (Chavignol, Sainte-Maure) : le déjeuner chic des terrasses parisiennes.",
+    "en": "Celebrating Loire Valley's famed goat cheeses—the quintessential 12-minute Paris sidewalk café lunch!"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "crevettes-flambees-pastis-fenouil",
+  "chapter_id": "ch02",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Tôm Sú Áp Chảo Hồi Hương (Crevettes Pastis)",
+    "fr": "Crevettes Flambées au Pastis & Fenouil",
+    "en": "Fennel & Pastis Flambéed Prawns"
+  },
+  "phonetic": {
+    "ipa": "/kʁə.vɛt flɑ̃.be o pas.tis/",
+    "vi_read": "Crơ-vét Flăng-bê ô Pát-tít",
+    "search_ascii": "crevettes flambees au pastis fenouil provence prawns anise garlic olive oil"
+  },
+  "time": "27'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Áp Chảo Nhanh Lửa Lớn & Hương Hồi Cắt Tanh",
+        "fr": "Saisie Vive & Accord Anis–Crustacé",
+        "en": "High-Heat Sear & Anise–Shellfish Affinity"
+      },
+      "note": {
+        "vi": "Tinh dầu anethole trong củ thì là tây và hoa hồi (Pastis) khử sạch vị tanh biển và đẩy vị ngọt tự nhiên của tôm sú lên gấp đôi!",
+        "fr": "L'anéthole du fenouil et du Pastis forme l'un des accords aromatiques les plus célèbres avec les crustacés.",
+        "en": "Natural anethole in fennel and Pastis erases brininess while amplifying sweet caramelized shellfish flavor!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Tôm sú lớn (còn vỏ đuôi, rạch lưng lấy chỉ đen…",
+      "fr": "Grosses crevettes ou gambas décortiquées",
+      "en": "Large raw prawns, deveined & patted dry",
+      "amount": "600 g"
+    },
+    {
+      "vi": "Củ thì là tây (Fennel) thái lát mỏng (hoặc hành…",
+      "fr": "1 bulbe de fenouil finement émincé",
+      "en": "1 fresh fennel bulb, thinly sliced",
+      "amount": "1 củ (220 g)"
+    },
+    {
+      "vi": "Cà chua bi bổ đôi, 3 tép tỏi thái lát & vỏ bào…",
+      "fr": "Tomates cerises, ail & zeste d'orange",
+      "en": "Halved cherry tomatoes, garlic & orange zest",
+      "amount": "200 g + 3 tép"
+    },
+    {
+      "vi": "Rượu hồi hương Pastis (hoặc nước cam + 1 cánh…",
+      "fr": "Pastis de Marseille (ou jus orange + anis 0 %)",
+      "en": "Pastis liqueur (or 0% orange+anise broth)",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Dầu olive nguyên chất Provence & 15 g bơ lạt…",
+      "fr": "Huile d'olive vierge extra & noisette de beurre",
+      "en": "Extra-virgin olive oil & touch of butter",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Ớt bột Espelette/ớt khô nhẹ, lá thì là xanh &…",
+      "fr": "Piment d'Espelette, pluches de fenouil & citron",
+      "en": "Pinch of chili, fennel fronds & lemon",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% Cồn & KHÔNG cần rượu Pastis → Đun sôi 3 phút 80 ml nước lọc + 1 tbsp nước cam vắt + 1/2 tsp hạt thì là tây (Fennel seeds)…",
+      "fr": "Sans alcool ni Pastis → Infuser 3 min 80 ml d'eau avec jus d'orange, 1/2 c. à c. de graines de fenouil et 1 pétale de badiane !",
+      "en": "0% Alcohol Pastis swap → Steep 80 ml water with 1 tbsp orange juice, 1/2 tsp fennel seeds & 1 star-anise petal, then strain!"
+    },
+    {
+      "vi": "Không tìm thấy củ thì là tây (Fennel) → Dùng 1 củ hành tây trắng ngọt + 1 nhánh cần tây non + 1/2 tsp hạt tiểu hồi rang sơ: giòn ngọt…",
+      "fr": "Sans bulbe de fenouil → Remplacer par oignon doux, céleri tendre et 1/2 c. à c. de graines de fenouil concassées.",
+      "en": "No fresh fennel bulb → Substitute crisp celery + sweet onion + 1/2 tsp toasted fennel seeds."
+    },
+    {
+      "vi": "Đốt lửa Flambé an toàn → Nếu dùng Pastis có cồn, LUÔN tắt bếp gas và tắt máy hút mùi trước khi châm lửa đốt nhẹ cho bay cồn (hoặc đơn…",
+      "fr": "Flambage sûr → Couper impérativement la hotte avant de flamber — ou laisser simplement réduire 90 s sans flamme !",
+      "en": "Safe deglaze → Always switch off the range hood before flambéing, or simply simmer 90 seconds without igniting!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch tôm sú, bóc vỏ thân (chừa đuôi cho đẹp!), rạch lưng rút chỉ đen, thấm thật khô bằng giấy bếp và ướp chút muối, tiêu, ớt Espelette.",
+      "fr": "Décortiquer les crevettes en gardant la queue, déveiner, sécher et assaisonner de sel, poivre et piment.",
+      "en": "Peel prawns (leave tails on), devein, pat bone-dry, and season with salt, pepper, and a pinch of Espelette."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Thái thật mỏng 1 củ thì là tây (giữ phần lá tơ xanh để trang trí!), bổ đôi 200 g cà chua bi và thái lát 3 tép tỏi.",
+      "fr": "Émincer finement le fenouil (réserver les pluches vertes), couper les tomates cerises en deux et émincer l'ail.",
+      "en": "Thinly shave fennel bulb (reserve feathery green fronds), halve cherry tomatoes, and thinly slice garlic."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đun nóng 2 tbsp dầu olive trên chảo rộng lửa vừa; xào củ thì là tây thái mỏng 5 phút cho dịu mềm và hơi xém ngọt cạnh rồi trút tạm ra đĩa.",
+      "fr": "Faire revenir le fenouil émincé 5 min dans 2 c. à s. d'huile d'olive jusqu'à tendreté dorée ; réserver.",
+      "en": "Sauté shaved fennel 5 minutes in 2 tbsp olive oil until tender and lightly caramelized; transfer out."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Tăng lửa lớn, thêm 1 tbsp dầu olive vào chảo; xếp tôm sú trải phẳng 1 lớp áp chảo 1.5 phút mỗi mặt cho vỏ xém hồng rực rồi thêm tỏi lát + cà chua bi + vỏ…",
+      "fr": "À feu vif dans 1 c. à s. d'huile, saisir les crevettes 1 min 30 par face puis ajouter ail, tomates cerises et zeste d'orange.",
+      "en": "Over high heat in 1 tbsp oil, sear prawns 90 seconds per side; toss in garlic, cherry tomatoes, and orange zest for 1 min."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Cho củ thì là tây trở lại chảo; rót 3 tbsp Pastis (hoặc nước hồi hương cam 0% cồn) đun sôi mạnh 1 phút (hoặc đốt Flambé an toàn tắt máy hút mùi) cho dậy mùi…",
+      "fr": "Remettre le fenouil, verser le Pastis (ou infusion 0 %) et faire réduire/flamber 1 min hors hotte jusqu'à parfum intense.",
+      "en": "Return fennel to the pan, splash in Pastis (or 0% fennel-orange infusion), and bubble vigorously 1 minute to glaze!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Tắt bếp, đảo tan 15 g bơ (hoặc 1 tbsp dầu olive mới) cùng nước cốt 1/2 quả chanh vàng, rắc lá thì là xanh tươi và bưng thẳng chảo nóng lên bàn ăn cùng bánh…",
+      "fr": "Hors du feu, lier d'une noisette de beurre (ou huile vierge), jus de citron et pluches de fenouil ; servir aussitôt !",
+      "en": "Off heat, swirl in butter or olive oil, lemon juice, and fresh fennel fronds—serve sizzling with crusty bread or rice!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Chỉ áp chảo tôm sú tổng cộng 3 phút! Ngay khi thân tôm vừa uốn chữ C là thịt giòn ngọt đỉnh cao — nấu đến khi cuộn tròn chữ O là tôm đã quá lửa bị khô!",
+    "fr": "Repère infaillible : une crevette en 'C' est juteuse et croquante ; enroulée en 'O', elle est trop cuite !",
+    "en": "Golden visual cue: a 'C'-shaped prawn is juicy and snappy; curled tight into an 'O', it's overcooked!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng kèm cơm trắng dẻo thơm (giống kiểu ăn miền Nam Việt Nam!) hoặc bánh mì Baguette chấm cạn xốt cà chua dầu olive…",
+      "fr": "Irrésistible sur un riz parfumé de Camargue ou avec du pain grillé pour saucer le jus anisé !",
+      "en": "Serve over fluffy Camargue rice or with charred sourdough to soak up every drop of anise-tomato glaze!"
+    },
+    {
+      "vi": "Món hoàn hảo cho tối cuối tuần mùa hè — chỉ tốn đúng 12 phút trên bếp mà thơm ngập không khí biển Provence.",
+      "fr": "Prêt en 12 minutes chrono pour un dîner d'été parfumé aux cigales de Provence.",
+      "en": "Ready in 12 effortless minutes for an instant taste of summer on the Provençal coast."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Tôm sú/tôm càng áp chảo dầu olive tỏi thơm xém vỏ đỏ rực, bùng hương thảo mộc hồi hương Pastis, củ thì là tây giòn ngọt và cà chua bi Địa Trung Hải!",
+    "fr": "Grosses crevettes saisies à l'huile d'olive, ail, tomates cerises et fenouil croquant, parfumées au Pastis de Marseille",
+    "en": "Plump Mediterranean prawns seared with sweet fennel, blistered cherry tomatoes, garlic & fragrant aniseed Pastis"
+  },
+  "story": {
+    "vi": "Món nhậu chiều nắng biển Marseille & Cassis: mùi hoa hồi thanh tao của rượu Pastis (hoặc hạt thì là tây + 1 cánh hoa hồi 0% cồn!) hòa quyện kỳ diệu với vị ngọt sắc của tôm biển và cà chua chín nắng!",
+    "fr": "Classique solaire du Vieux-Port de Marseille : l'anis du Pastis révèle la douceur sucrée des gambas grillées !",
+    "en": "A sunlit Marseille harbor staple—gentle anise notes elevate sweet seared prawns and blistered tomatoes in 15 minutes!"
+  }
+}

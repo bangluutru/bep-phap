@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#3C6B57",
+  "title": {
+    "vi": "Chương 1 · Bốn Nồi Súp Kem Potage & Velouté",
+    "fr": "Chap. 1 · Potages & Veloutés des Quatre Saisons",
+    "en": "Ch.1 · Four-Season Velvety French Potages"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Bốn Nồi Súp Kem Potage & Velouté",
+    "fr": "CH.1 · Potages & Veloutés des Quatre Saisons",
+    "en": "CH.1 · Four-Season Velvety French Potages"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Bốn Nồi Súp Kem…",
+    "fr": "Ch.1 · Potages &…",
+    "en": "Ch.1 · Four-Season…"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "vichyssoise-poireaux-froid",
+    "veloute-de-potimarron-chataignes",
+    "potage-crecy-carottes-orange",
+    "potage-saint-germain-pois"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · ĐÔNG – TRUNG · LYON & ALPS",
+      "fr": "CHAPITRE 1 · EST, BOURGOGNE & ALPES",
+      "en": "CHAPTER 1 · EAST, BURGUNDY, LYON & ALPS"
+    },
+    "title": {
+      "vi": "Bốn Nồi Súp Kem Potage & Velouté",
+      "fr": "Potages & Veloutés des Quatre Saisons",
+      "en": "Four-Season Velvety French Potages"
+    },
+    "lead": {
+      "vi": "Vichyssoise boa-rô lạnh, Velouté bí đỏ hạt dẻ, súp cà rốt Crécy và súp đậu Hà Lan tươi Saint-Germain",
+      "fr": "Vichyssoise glacée, Velouté de potimarron, Potage Crécy aux carottes et Potage Saint-Germain",
+      "en": "Chilled Vichyssoise, chestnut squash Velouté, carrot Potage Crécy, and fresh pea Saint-Germain"
+    },
+    "landmark_name": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "landmark_place": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "story": {
+      "vi": "Xào mềm rau củ với bơ không cháy vàng (Suer) trước khi ninh giúp mọi nồi súp Pháp ngọt sâu tự nhiên.",
+      "fr": "Faire suer doucement les légumes au beurre sans colorer révèle toute leur douceur naturelle.",
+      "en": "Sweating vegetables gently in butter without browning unlocks pure sweetness in every velvet soup."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Hành boa-rô (chỉ lấy phần trắng & xanh nhạt)",
+        "Bí đỏ hạt đậu / Bí đỏ Nhật (Potimarron) cắt miếng",
+        "Cà rốt tươi ngọt thái khoanh mỏng"
+      ],
+      "fr": [
+        "Blancs de poireaux lavés émincés",
+        "Potimarron ou courge butternut",
+        "Carottes douces en rondelles"
+      ],
+      "en": [
+        "White & pale-green leeks, sliced",
+        "Red kuri / kabocha or butternut squash",
+        "Sweet carrots, thinly sliced"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Xào mềm rau củ với bơ không cháy vàng (Suer) trước khi ninh giúp mọi nồi súp Pháp ngọt sâu tự nhiên.</span>",
+      "fr": "<b>Note chap. 1 :</b><span>Faire suer doucement les légumes au beurre sans colorer révèle toute leur douceur naturelle.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Sweating vegetables gently in butter without browning unlocks pure sweetness in every velvet soup.</span>"
+    },
+    "card_descs": {
+      "vichyssoise-poireaux-froid": {
+        "vi": "Bát súp kem trắng ngà mịn như nhung từ phần trắng hành boa-rô và khoai tây, ướp lạnh mát rượi rắc hành tăm…",
+        "fr": "Velouté blanc ivoire de blancs de poireaux et pommes de terre servi glacé avec ciboulette fraîche ciselée",
+        "en": "Ivory-silk purée of sweet white leeks and tender potatoes served deeply chilled with bright snipped chives"
+      },
+      "veloute-de-potimarron-chataignes": {
+        "vi": "Bí đỏ nướng caramen mật ong xay mịn như nhung cùng hạt dẻ bùi ngọt, điểm kem Crème fraîche, hạt bí rang và…",
+        "fr": "Potimarron rôti au four mixé en velours doré avec châtaignes grillées, crème fraîche et éclats de noisettes",
+        "en": "Oven-roasted sweet squash puréed velvety with nutty chestnuts, swirl of crème fraîche & toasted pumpkin seeds"
+      },
+      "potage-crecy-carottes-orange": {
+        "vi": "Món súp hoàng gia màu cam rực rỡ sánh mượt tự nhiên từ 3 tbsp gạo nấu cùng cà rốt non, bơ thơm, chút vỏ cam…",
+        "fr": "Grand classique français d'un orange lumineux, lié naturellement au riz blanc avec carottes douces, beurre et zeste…",
+        "en": "Luminous orange French classic naturally thickened with white rice, sweet carrots, butter & a bright hint of orange"
+      },
+      "potage-saint-germain-pois": {
+        "vi": "Sắc xanh ngọc lục bảo rực rỡ của mùa xuân Paris: đậu Hà Lan ngọt nấu nhanh với rau xà lách, bạc hà tươi và…",
+        "fr": "Velouté vert émeraude printanier aux petits pois doux, cœur de laitue, menthe fraîche et croûtons dorés",
+        "en": "Jewel-green Parisian spring soup of sweet green peas, tender lettuce leaves, fresh mint, and crisp butter croutons"
+      }
+    }
+  }
+}

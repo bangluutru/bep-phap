@@ -1,0 +1,222 @@
+{
+  "id": "encornets-farcis-a-la-setoise",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Mực Ống Nhồi Thịt Sốt Cà Sète (Encornets)",
+    "fr": "Encornets Farcis à la Sétoise",
+    "en": "Sète-Style Stuffed Calamari in Tomato"
+  },
+  "phonetic": {
+    "ipa": "/ɑ̃.kɔʁ.nɛ faʁ.si a la se.twaz/",
+    "vi_read": "Ăng-coóc-ne Phác-xi a la Xê-toa-dơ",
+    "search_ascii": "encornets farcis a la setoise stuffed squid calamari tomato aioli sete occitanie"
+  },
+  "time": "80'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.5,
+      "label": {
+        "vi": "Luật Mực 2 Cực: Hoặc 2 Phút, Hoặc 45 Phút!",
+        "fr": "Règle du Calamar : 2 Min ou 45 Min Jamais Entre",
+        "en": "Two-Minute or 45-Minute Squid Law"
+      },
+      "note": {
+        "vi": "Mực nấu 10–15 phút sẽ dai nhất; hầm kiên nhẫn đủ 40–45 phút lửa riu riu làm toàn bộ mô liên kết mềm tan như nhung, hòa quyện sốt cà chua Aïoli!",
+        "fr": "Le calamar se saisit 2 min ou mijote 45 min : entre les deux il durcit, à 45 min il devient fondant comme du beurre !",
+        "en": "Squid demands either a 2-minute flash sear or a 45-minute gentle braise—at 45 minutes it turns butter-tender!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Mực ống tươi nguyên con cỡ trung (làm sạch giữ…",
+      "fr": "8 encornets/calamars moyens entiers nettoyés",
+      "en": "8 medium whole squid tubes + tentacles",
+      "amount": "800 g (8 con)"
+    },
+    {
+      "vi": "Thịt vai heo xay (hoặc trộn 50% bò/gà) + râu mực…",
+      "fr": "Chair à saucisse/porc haché & tentacules hachés",
+      "en": "Ground pork & finely chopped tentacles",
+      "amount": "280 g + râu mực"
+    },
+    {
+      "vi": "Ruột bánh mì ngâm sữa vắt nhẹ, 1 trứng gà, 2 tép…",
+      "fr": "Mie de pain au lait, 1 œuf, ail & persil",
+      "en": "Milk-soaked bread, 1 egg, garlic & parsley",
+      "amount": "50 g + 1 quả"
+    },
+    {
+      "vi": "Cà chua nghiền chín mọng, hành tây băm & 1 tbsp…",
+      "fr": "Tomates concassées, oignon & concentré",
+      "en": "Crushed ripe tomatoes, onion & tomato paste",
+      "amount": "500 g + 1 củ"
+    },
+    {
+      "vi": "Rượu vang trắng khô (hoặc nước hầm + chanh 0%) &…",
+      "fr": "Vin blanc sec (ou bouillon 0 %) & huile d'olive",
+      "en": "Dry white wine (or 0% broth) & olive oil",
+      "amount": "150 ml + 3 tbsp"
+    },
+    {
+      "vi": "Thảo mộc Provence, vỏ cam khô & 2 tbsp xốt…",
+      "fr": "Herbes de Provence, zeste d'orange & aïoli",
+      "en": "Herbes de Provence, orange peel & 2 tbsp aïoli",
+      "amount": "1 bó + 2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết '1 Thìa Aïoli/Mayonnaise Tỏi' cuối nồi của ngư dân Sète → Hòa 2 tbsp xốt tỏi Aïoli (hoặc Mayonnaise đánh với 1 tép tỏi…",
+      "fr": "Secret des pêcheurs sétois → Lier la sauce tomate hors du feu avec 2 c. à s. d'aïoli maison : velouté garanti !",
+      "en": "Sète fishermen's secret → Whisk 2 tbsp garlic aïoli (or garlic mayo) off-heat into the tomato sauce for unmatched silk!"
+    },
+    {
+      "vi": "Phiên bản không thịt heo → Thay thịt heo xay bằng 250 g phi-lê cá trắng/tôm xay + cơm chín hoặc thịt gà xay: nhân mềm ngọt và 100%…",
+      "fr": "Sans porc → Farcir avec un hachis de poisson blanc, crevettes, tentacules, mie de pain et herbes fraîches !",
+      "en": "Pork-free farce → Stuff squid with minced shrimp, white fish, tentacles, and herb breadcrumbs!"
+    },
+    {
+      "vi": "0% Cồn → Thay 150 ml vang trắng bằng 140 ml nước hầm hải sản/nước lọc + 1 tbsp nước cốt chanh vàng!",
+      "fr": "Sans alcool → Remplacer le vin blanc par 140 ml de bouillon léger et 1 c. à s. de jus de citron.",
+      "en": "0% Alcohol → Swap white wine for 140 ml light stock plus 1 tbsp fresh lemon juice."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "13'",
+      "image": "steps/step_1.png",
+      "vi": "Làm sạch 8 con mực ống (rút nang, lột da tím, giữ nguyên túi ống không rách!); băm thật nhỏ toàn bộ phần râu mực và vây mực.",
+      "fr": "Nettoyer les 8 encornets en gardant les tubes intacts et hacher finement tentacules et ailerons.",
+      "en": "Clean squid tubes intact; finely chop all tentacles and side fins."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn đều nhân nhồi: 280 g thịt heo xay, râu mực băm, 50 g ruột bánh mì ngâm sữa vắt ráo, 1 trứng gà, 2 tép tỏi băm, 3 tbsp ngò tây, muối, tiêu và 1 nhúm ớt…",
+      "fr": "Mélanger viande hachée, tentacules, mie de pain au lait, œuf, ail, persil, sel, poivre et piment.",
+      "en": "Mix ground pork, chopped tentacles, milk-soaked bread, egg, garlic, parsley, salt, pepper, and Espelette."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "13'",
+      "image": "steps/step_3.png",
+      "vi": "Nhồi nhân vào 8 ống mực CHỈ ĐẦY 2/3 CHIỀU DÀI (rất quan trọng vì mực sẽ co lại khi hầm — nhồi quá căng sẽ bị bung vỡ!), rồi ghim kín miệng ống bằng 1 chiếc…",
+      "fr": "Farcir les tubes aux deux tiers seulement (ils rétrécissent à la cuisson !) et fermer d'un cure-dent en bois.",
+      "en": "Stuff tubes only two-thirds full (squid shrinks as it braises!) and pin open ends shut with wooden toothpicks."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_4.png",
+      "vi": "Đun nóng 3 tbsp dầu olive trong nồi gang rộng, áp chảo sơ mực nhồi mỗi mặt 2 phút cho săn trắng thơm rồi gắp tạm ra đĩa.",
+      "fr": "Faire dorer brièvement les encornets farcis 2 min par face dans 3 c. à s. d'huile d'olive ; réserver.",
+      "en": "Lightly sear stuffed squid 2 minutes per side in 3 tbsp olive oil inside a wide Dutch oven; transfer out."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "13'",
+      "image": "steps/step_5.png",
+      "vi": "Xào mềm 1 củ hành tây băm, 2 tép tỏi và 1 tbsp cà chua cô đặc 4 phút; rót 150 ml vang trắng (hoặc bản 0%), 500 g cà chua nghiền, thảo mộc Provence và 1 dải…",
+      "fr": "Suer oignon, ail et concentré de tomate ; déglacer au vin blanc puis ajouter tomates concassées, herbes et zeste d'orange.",
+      "en": "Sauté onion, garlic, and tomato paste 4 min; deglaze with wine, add crushed tomatoes, herbs, and dried orange peel."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "13'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt mực nhồi trở lại nồi sốt, đậy nắp hầm liu riu 40–45 phút đến khi mực mềm tan cắt nĩa dễ dàng! Tắt bếp, hòa 2 tbsp xốt Aïoli/Mayonnaise tỏi vào sốt cho…",
+      "fr": "Replacer les encornets et mijoter doucement 40–45 min à couvert ; lier la sauce hors du feu à l'aïoli et servir avec du riz !",
+      "en": "Return squid to pot, cover, and braise gently 40–45 min until fork-tender; whisk in 2 tbsp garlic aïoli off-heat and serve over rice!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Luôn nhớ quy tắc 'Nhồi 2/3 ống mực' và chọc 2 lỗ kim nhỏ lên lưng mỗi ống mực trước khi hầm để hơi thoát nhẹ mà ống mực không bao giờ bị nứt toác!",
+    "fr": "Ne remplissez les tubes qu'aux 2/3 et piquez-les deux fois d'une aiguille pour éviter qu'ils n'éclatent en mijotant !",
+    "en": "Stuff tubes only two-thirds full and prick twice with a toothpick so steam vents safely without splitting the squid!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Rút bỏ tăm tre, cắt khoanh mực nhồi bày trên cơm trắng dẻo (Riz de Camargue) chan đẫm sốt cà chua Aïoli thơm lừng …",
+      "fr": "Retirer les cure-dents, trancher en médaillons sur du riz blanc arrosé de sauce rouille/aïoli parfumée !",
+      "en": "Pull toothpicks, slice into plump medallions over steaming rice, and ladle glossy aïoli-tomato sauce all over!"
+    },
+    {
+      "vi": "Mực om chậm 45 phút vượt qua giai đoạn dai để chuyển sang độ mềm ngọt kỳ diệu — hôm sau hâm lại ăn càng ngấm!",
+      "fr": "La cuisson longue de 45 min attendrit totalement le calamar — encore meilleur réchauffé le lendemain !",
+      "en": "Slow 45-minute braising moves squid past chewiness into butter-soft tenderness—even tastier the next day!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Mực ống nguyên con nhồi nhân thịt băm, râu mực, tỏi ngò tây thơm nức, om chậm mềm tan trong nồi sốt cà chua vang trắng & điểm 1 thìa xốt tỏi Aïoli!",
+    "fr": "Calamars entiers farcis de chair parfumée aux tentacules et persil, mijotés lentement en sauce tomate-vin blanc et aïoli",
+    "en": "Whole tender squid stuffed with savory pork-tentacle herb farce, slow-braised in Provençal tomato sauce with a swirl of aïoli"
+  },
+  "story": {
+    "vi": "Món đặc sản tự hào số 1 của thành phố cảng Sète (vùng Occitanie) — một sự tương đồng kỳ diệu không thể tin nổi với món 'Mực nhồi thịt sốt cà chua' quen thuộc trên mâm cơm gia đình Việt Nam!",
+    "fr": "Fierté absolue du port de Sète en Languedoc — cousin méditerranéen étonnamment proche du mực nhồi thịt vietnamien !",
+    "en": "Crown jewel of the Mediterranean port of Sète—uncannily mirroring Vietnam's beloved tomato-braised stuffed squid!"
+  },
+  "viet_bridge": {
+    "vi": "Sự đồng điệu đáng kinh ngạc giữa cảng biển Sète (Pháp) và bếp Việt: cả hai cùng làm Mực ống nhồi thịt râu mực sốt cà chua ăn cơm nóng — chỉ khác chút vỏ cam khô và thìa xốt tỏi Aïoli Địa Trung Hải!",
+    "fr": "Écho fascinant entre le port de Sète et la table vietnamienne : même calamar farci en sauce tomate servi sur riz blanc !",
+    "en": "An astonishing coastal parallel: Sète's stuffed calamari mirrors Vietnam's beloved mực nhồi thịt sốt cà, elevated with orange zest and aïoli!"
+  }
+}

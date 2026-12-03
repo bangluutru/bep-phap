@@ -1,0 +1,222 @@
+{
+  "id": "anchoiade-provencale-crudites",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Xốt Chấm Cá Cơm Provence (Anchoïade)",
+    "fr": "Anchoïade Provençale & Crudités Croquantes",
+    "en": "Provençal Anchoïade Dip & Crudités"
+  },
+  "phonetic": {
+    "ipa": "/ɑ̃.ʃwa.jad/",
+    "vi_read": "Ăng-xoa-dát",
+    "search_ascii": "anchoiade provencale crudites anchovy garlic olive oil dip provence aperitif"
+  },
+  "time": "15'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.9,
+      "label": {
+        "vi": "Nhũ Tương Dầu Olive & Ruột Bánh Mì Giấm",
+        "fr": "Émulsion à l'Huile d'Olive & Mie Vinaigrée",
+        "en": "Bread-Stabilized Olive-Oil Umami Emulsion"
+      },
+      "note": {
+        "vi": "Miếng ruột bánh mì nhỏ ngâm giấm vang đỏ kết nối dầu olive và tinh chất cá cơm thành xốt kem mượt bám chặt lên mọi thanh rau củ giòn!",
+        "fr": "La mie vinaigrée stabilise l'émulsion huile-anchois pour qu'elle nappe généreusement chaque bâtonnet de légume.",
+        "en": "Vinegar-soaked bread crumb locks olive oil and anchovy paste into a clingy velvet dip that never separates!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá cơm ngâm dầu olive (Anchovies) chắt…",
+      "fr": "Filets d'anchois à l'huile d'olive égouttés",
+      "en": "Oil-packed anchovy fillets, drained",
+      "amount": "100 g (2 hộp nhỏ)"
+    },
+    {
+      "vi": "Dầu olive nguyên chất Provence hảo hạng",
+      "fr": "Huile d'olive vierge extra fruitée",
+      "en": "Fruity extra-virgin olive oil",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Tỏi tươi bóc sạch mầm xanh (giúp êm dịu không…",
+      "fr": "Gousses d'ail dégermées",
+      "en": "Garlic cloves, green germ removed",
+      "amount": "2 tép"
+    },
+    {
+      "vi": "Nụ bạch hoa (Capers) & giấm vang đỏ ngon",
+      "fr": "Câpres fines & vinaigre de vin rouge",
+      "en": "Capers & good red wine vinegar",
+      "amount": "1 tbsp + 1.5 tbsp"
+    },
+    {
+      "vi": "Tiêu đen xay thô & 1 lát nhỏ ruột bánh mì ngâm…",
+      "fr": "Poivre noir & 15 g mie de pain (pour lier)",
+      "en": "Black pepper & 15 g bread crumb (binder)",
+      "amount": "15 g"
+    },
+    {
+      "vi": "Rổ rau củ giòn Crudités: cà rốt, cần tây, củ cải…",
+      "fr": "Crudités : carottes, radis, céleri, fenouil",
+      "en": "Crisp crudités: carrots, radishes, celery, peppers",
+      "amount": "600 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá cơm hộp ngâm dầu (Anchovies) → Bán sẵn tại mọi siêu thị lớn/Annam Gourmet/TMĐT ở Việt Nam (rất bền, trữ sẵn tủ bếp!). Muốn vị dịu…",
+      "fr": "Version plus douce → Faire tremper les anchois 10 min dans un peu de lait puis égoutter pour adoucir le sel !",
+      "en": "Milder saltiness → Soak anchovies 10 minutes in cold milk and pat dry before pounding for silky gentler umami!"
+    },
+    {
+      "vi": "Phiên bản CHAY (Không cá cơm) → Thay cá cơm bằng 80 g quả ô-liu xanh/đen tách hạt + 2 tbsp nụ bạch hoa + 1 tbsp tương Miso trắng hoặc…",
+      "fr": "Option végétale → Remplacer les anchois par olives vertes, câpres et 1 c. à s. de miso blanc ou levure maltée !",
+      "en": "Vegan umami dip → Swap anchovies for green olives, extra capers, and 1 tbsp white miso paste!"
+    },
+    {
+      "vi": "Bản NÓNG kiểu Bagna Cauda mùa đông → Đun ấm nhẹ bát xốt Anchoïade ở 55°C (không sôi!) chấm bông cải xanh luộc, khoai tây bi và bánh mì…",
+      "fr": "Chaude ou froide → Servie tiède en hiver, elle accompagne merveilleusement brocolis vapeur et pommes grenaille.",
+      "en": "Warm winter dip → Gently warm the Anchoïade to 55°C for dipping steamed cauliflower, potatoes, and crisp bread!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch, gọt và cắt thanh dài vừa tay cầm toàn bộ rau củ tươi (cà rốt, cần tây, dưa leo, ớt chuông, củ cải đỏ, hoa súp lơ non); ngâm nước đá lạnh 15 phút…",
+      "fr": "Tailler carottes, céleri, concombre, poivron et fenouil en bâtonnets ; rafraîchir 15 min en eau glacée pour un croquant parfait.",
+      "en": "Cut carrots, celery, cucumber, peppers, and radishes into neat batons; plunge 15 min in ice water for peak snap, then drain."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Tách đôi 2 tép tỏi bỏ sạch lõi mầm xanh ở giữa (bí quyết chống hăng miệng!).",
+      "fr": "Couper les 2 gousses d'ail en deux et retirer soigneusement le germe vert central.",
+      "en": "Halve garlic cloves and flick out the green center sprout for mellow sweetness."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Ngâm 15 g ruột bánh mì trắng với 1.5 tbsp giấm vang đỏ trong 2 phút cho thấm mềm (bí quyết giúp xốt sánh mượt không bị tách dầu!).",
+      "fr": "Imbiber 15 g de mie de pain dans 1,5 c. à s. de vinaigre de vin rouge (liant naturel anti-séparation).",
+      "en": "Soak 15 g soft white bread crumb in 1.5 tbsp red wine vinegar for 2 minutes (natural emulsion stabilizer!)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Cho 100 g phi-lê cá cơm, 2 tép tỏi, 1 tbsp nụ bạch hoa và phần bánh mì ngâm giấm vào cối đá giã thật nhuyễn (hoặc dùng máy xay mini xay nhuyễn mịn).",
+      "fr": "Piler finement au mortier (ou mixer) anchois égouttés, ail, câpres et mie de pain vinaigrée jusqu'à pâte lisse.",
+      "en": "Pound in a mortar (or blitz in a mini food processor) drained anchovies, garlic, capers, and soaked bread into smooth paste."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Vừa khuấy/xay liên tục vừa rót TỪNG DÒNG MỎNG 120 ml dầu olive nguyên chất (y như đánh Mayonnaise!) đến khi tạo thành hỗn hợp kem xốt màu nâu sáng đặc sánh…",
+      "fr": "Verser 120 ml d'huile d'olive en mince filet sans cesser de piler/mixer jusqu'à émulsion crémeuse ; poivrer (zéro sel !).",
+      "en": "Drizzle in 120 ml olive oil in a thin steady stream while blending until creamy and thick; grind black pepper (no extra salt!)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Múc xốt Anchoïade ra bát gốm nhỏ giữa đĩa lớn, xếp vòng tròn rực rỡ sắc màu rau củ giòn tươi + vài lát bánh mì nướng nóng xung quanh và thưởng thức ngay!",
+      "fr": "Dresser le bol d'anchoïade au centre d'un grand plat entouré des crudités glacées et de toasts de pain grillé !",
+      "en": "Center the stoneware bowl of Anchoïade on a platter ringed with vibrant ice-crisp crudités and toasted baguette!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Ngâm toàn bộ thanh rau củ cắt sẵn trong tô nước đá lạnh 15 phút trước khi bày ra đĩa — tiếng giòn 'rốp rốp' của rau củ lạnh hòa xốt cá cơm ấm mùi tỏi thật sự gây nghiện!",
+    "fr": "Le bain d'eau glacée de 15 minutes rend carottes, radis et céleri incroyablement croquants à l'apéritif !",
+    "en": "An ice-water bath 15 minutes before plating makes every carrot stick, radish, and celery spear snap crisp!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cầm từng thanh cà rốt, cần tây, củ cải đỏ giòn rụm chấm trực tiếp vào bát xốt cá cơm dầu olive béo thơm — tươi mát…",
+      "fr": "Plonger radis, fenouil, carottes et pain grillé dans l'anchoïade à l'heure de l'apéro sous le soleil du Midi !",
+      "en": "Dip crisp chilled market vegetables and warm toast straight into the umami-packed Provençal dip!"
+    },
+    {
+      "vi": "Nếu còn dư xốt, phết vào bánh mì kẹp cà chua hoặc trộn cùng mì ống nóng + tỏi phi là có ngay bữa trưa 5 phút siêu…",
+      "fr": "Reste malin : délicieuse tartinée sur pain grillé frotté de tomate ou fondue dans un plat de pâtes chaudes !",
+      "en": "Leftover magic: toss a spoonful through hot pasta with lemon zest or spread on tomato-rubbed toast!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bát xốt chấm Địa Trung Hải đậm đà umami từ phi-lê cá cơm dầu, tỏi tươi, nụ bạch hoa, dầu olive nguyên chất và giấm vang đỏ — chấm ngập khay rau củ giòn tươi!",
+    "fr": "Sauce provençale intense aux anchois, ail, câpres, vinaigre de vin et huile d'olive, servie avec un grand panier de crudités",
+    "en": "Savory Provençal umami dip emulsified from anchovies, garlic, capers, wine vinegar & olive oil with crisp market crudités"
+  },
+  "story": {
+    "vi": "Biểu tượng giờ Apéritif mùa hè miền Nam Pháp (thậm chí cổ xưa hơn cả Tapenade!) — một cầu nối vị giác bất ngờ tuyệt đẹp với văn hóa NƯỚC MẮM CÁ CƠM Việt Nam vì cả hai cùng tôn vinh tinh hoa umami từ cá cơm ủ muối!",
+    "fr": "Trésor estival de Provence aux filets d'anchois et huile d'olive — cousin méditerranéen du nước mắm vietnamien !",
+    "en": "Provence's ancient summer apéritif dip—sharing pure cured-anchovy umami kinship with Vietnam's iconic nước mắm tradition!"
+  },
+  "viet_bridge": {
+    "vi": "Anchoïade Provence và Nước Mắm Chấm (hay Mắm Nêm/Kho Quẹt rau củ) Việt Nam là hai tuyệt tác phương Tây & phương Đông cùng khai thác độ ngọt sâu umami từ cá cơm ủ muối chấm rau sống!",
+    "fr": "Anchoïade provençale et nước mắm/kho quẹt vietnamien partagent exactement le même génie : l'umami pur d'anchois avec légumes croquants !",
+    "en": "Provençal Anchoïade and Vietnam's fermented-anchovy dipping sauces share the exact same culinary genius: pure anchovy umami with crisp greens!"
+  }
+}

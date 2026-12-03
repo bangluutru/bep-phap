@@ -1,0 +1,216 @@
+{
+  "id": "saint-jacques-a-la-normande",
+  "chapter_id": "ch02",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Sò Điệp Áp Chảo Kem Táo (Saint-Jacques)",
+    "fr": "Saint-Jacques Poêlées à la Normande",
+    "en": "Pan-Seared Normandy Cider Scallops"
+  },
+  "phonetic": {
+    "ipa": "/sɛ̃ ʒak a la nɔʁ.mɑ̃d/",
+    "vi_read": "Xanh Giắc a la Noóc-măng-đơ",
+    "search_ascii": "saint jacques a la normande seared scallops leek fondue cider cream butter"
+  },
+  "time": "33'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "90 Giây Không Đụng Chảo Cho Lớp Caramel Maillard",
+        "fr": "Saisie Vive & Cœur Nacré",
+        "en": "90-Second Hands-Off Sear, Pearly Center"
+      },
+      "note": {
+        "vi": "Đặt sò cách xa nhau trên chảo cực nóng và để yên 90 giây giúp đường tự nhiên trong sò caramel hóa nâu vàng mà phần lõi vẫn mềm mọng!",
+        "fr": "Des noix sèches espacées sur feu vif caramélisent instantanément sans perdre leur eau interne.",
+        "en": "Dry spaced scallops in a scorching pan caramelize instantaneously while keeping centers tender and sweet!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cồi sò điệp lớn tươi hoặc rã đông thấm khô tuyệt…",
+      "fr": "12–16 grosses noix de Saint-Jacques sèches",
+      "en": "12–16 large dry sea scallops",
+      "amount": "12–16 cồi (450 g)"
+    },
+    {
+      "vi": "Hành boa-rô (phần trắng) rửa sạch thái khoanh…",
+      "fr": "Blancs de poireaux finement émincés",
+      "en": "White leeks, thinly sliced",
+      "amount": "3 cây lớn"
+    },
+    {
+      "vi": "Bơ lạt Pháp (chia 2 phần: om boa-rô & áp chảo sò)",
+      "fr": "Beurre doux + beurre demi-sel",
+      "en": "Unsalted butter (divided)",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Rượu táo khô Cidre Brut (hoặc nước táo 0% + chanh)",
+      "fr": "Cidre brut (ou jus de pomme citronné)",
+      "en": "Dry cider (or 0% apple juice + lemon)",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Kem tươi béo Crème fraîche (hoặc Whipping cream)",
+      "fr": "Crème fraîche épaisse normande",
+      "en": "Crème fraîche or heavy cream",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "1 tbsp dầu thực vật chịu nhiệt, muối hoa & tiêu…",
+      "fr": "Huile neutre, fleur de sel & poivre",
+      "en": "Neutral oil, flaky sea salt & pepper",
+      "amount": "1 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "0% Cồn → Thay 120 ml Cidre bằng 110 ml nước ép táo không đường + 1.5 tsp giấm táo/chanh vàng; cô đặc cùng kem tạo vị chua ngọt cực sang!",
+      "fr": "Sans alcool → 110 ml de jus de pomme sec + 1,5 c. à c. de jus de citron donnent une réduction vibrante.",
+      "en": "0% Alcohol → Swap cider for 110 ml dry apple juice + 1.5 tsp lemon juice for bright silky balance."
+    },
+    {
+      "vi": "Không có hành boa-rô (Leeks)? → Thay bằng 2 củ hành tây trắng thái mỏng + 1 quả táo xanh cắt lát mỏng xào mềm bơ — ngọt thơm y như bếp…",
+      "fr": "Variante verger → Remplacer les poireaux par de fines lamelles de pomme acidulée juste dorées au beurre !",
+      "en": "Orchard swap → Swap leeks for thinly sliced tart green apples sautéed tender in Normandy butter!"
+    },
+    {
+      "vi": "Bí quyết cồi sò xém nâu KHÔNG BỊ RA NƯỚC → Bắt buộc thấm khô từng cồi sò trên 2 lớp khăn giấy suốt 10 phút và CHỈ rắc muối ngay giây…",
+      "fr": "Croûte parfaite → Bien sécher les noix sur papier absorbant et ne saler qu'à la toute dernière seconde avant la poêle !",
+      "en": "Golden crust rule → Blot scallops bone-dry and salt only seconds before they hit the smoking-hot pan!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch cát 3 cây boa-rô thái khoanh mỏng 3 mm; đun chảy 25 g bơ trong chảo đậy nắp om nhỏ lửa 12 phút (thêm 2 tbsp nước nếu khô) đến khi boa-rô mềm tan…",
+      "fr": "Étuver les poireaux émincés 12 min à couvert dans 25 g de beurre jusqu'à fondant absolu ; lier de 2 c. à s. de crème.",
+      "en": "Braise thin leek rings covered 12 min in 25 g butter until silky-tender; stir in 2 tbsp cream and keep warm."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Trong nồi nhỏ riêng, đun sôi cô đặc 120 ml rượu táo Cidre (hoặc bản 0% cồn) còn một nửa (khoảng 3 phút), rồi rót phần kem tươi còn lại vào đun sôi nhẹ 4…",
+      "fr": "Réduire le cidre de moitié dans une casserole, ajouter le reste de crème et mijoter 4 min en sauce veloutée.",
+      "en": "Reduce cider by half in a small pan, whisk in remaining cream, simmer 4 min until glossy, and season with lemon & salt."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Thấm thật khô 12–16 cồi sò điệp trên khăn giấy sạch; đun nóng già chảo đáy dày với 1 tbsp dầu thực vật + 10 g bơ (dầu giúp bơ không cháy đen!).",
+      "fr": "Bien éponger les noix ; chauffer très fort une poêle lourde avec 1 c. à s. d'huile et 10 g de beurre.",
+      "en": "Blot scallops completely dry; heat a heavy skillet ripping hot with 1 tbsp neutral oil and 10 g butter."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Rắc muối nhẹ lên sò rồi đặt từng cồi cách nhau 2 cm (chừa chỗ thoáng kẻo hấp hơi!); áp chảo ĐÚNG 1 phút 30 giây KHÔNG ĐỤNG CHẠM để tạo mặt caramel nâu vàng…",
+      "fr": "Déposer les noix bien espacées dans la poêle brûlante et saisir 1 min 30 sans bouger pour une belle croûte dorée !",
+      "en": "Lay scallops spaced wide apart and sear untouched for 90 seconds to forge a deep golden-brown crust!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Lật mặt từng cồi sò, thả 10 g bơ còn lại vào chảo nghiêng múc bơ sôi rưới lên mặt sò thêm CHỈ 45–60 giây (tâm sò vẫn trắng trong óng ngọc trai!) rồi nhấc…",
+      "fr": "Retourner, ajouter 10 g de beurre frais et arroser 45 à 60 s maximum : le cœur doit rester nacré !",
+      "en": "Flip scallops, drop in remaining 10 g butter, baste 45–60 seconds max so centers stay translucent-pearly, and pull off heat!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Múc 1 vòng tròn hành boa-rô mềm mượt giữa 4 đĩa ấm, xếp 3–4 cồi sò vàng óng lên trên, rưới vòng xốt kem rượu táo quanh viền và rắc vài hạt muối hoa thưởng…",
+      "fr": "Dresser la fondue de poireaux au centre, poser 3–4 noix dorées, entourer de sauce au cidre et finir de fleur de sel !",
+      "en": "Mound silky leeks in 4 warm plates, crown with 3–4 golden scallops, spoon cider cream around, and sprinkle flaky salt!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nếu dùng sò điệp đông lạnh, hãy rã đông CHẬM qua đêm trong ngăn mát tủ lạnh trên rổ có lót khăn giấy — tuyệt đối không ngâm nước ấm kẻo mất hết vị ngọt!",
+    "fr": "Décongelez toujours des noix surgelées lentement au réfrigérateur sur papier absorbant (ou dans du lait froid) !",
+    "en": "Always thaw frozen scallops slowly overnight in the fridge on paper towels—never in warm water!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt 1 lát sò điệp mềm ngọt ăn cùng boa-rô tan mịn và xốt kem táo chua dịu — chuẩn đẳng cấp nhà hàng cao cấp Paris…",
+      "fr": "Une assiette digne d'un restaurant gastronomique normand prête en 25 minutes à la maison.",
+      "en": "Every forkful marries crisp seared crust, sweet pearl center, silky leeks, and tangy cider cream!"
+    },
+    {
+      "vi": "Phục vụ trên đĩa đã tráng nước nóng lau khô để lớp xốt kem không bị nguội nhanh.",
+      "fr": "Servez toujours sur assiettes préchauffées pour conserver la température parfaite des noix.",
+      "en": "Always serve on warmed plates so delicate scallops stay hot from first bite to last."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cồi sò điệp áp chảo xém nâu caramel hai mặt giòn thơm, đặt trên nền hành boa-rô xào bơ mềm như lụa và vòng xốt kem rượu táo óng ả!",
+    "fr": "Noix de Saint-Jacques snackées dorées posées sur une fondue de poireaux soyeuse et sauce crémeuse au cidre",
+    "en": "Caramel-seared sea scallops perched over silky butter-braised leeks encircled by velvety Normandy cider cream"
+  },
+  "story": {
+    "vi": "Khác với sò điệp nướng phô mai ở Tập 12, đây là phong cách Bistro hiện đại bờ biển Normandie: khoe trọn lớp vỏ Maillard vàng óng của cồi sò tươi trên nền hành boa-rô (Fondue de Poireaux) ngọt lịm!",
+    "fr": "L'assiette signature des grands bistros de Honfleur et Deauville : noix juste snackées sur fondue de poireaux au beurre !",
+    "en": "Signature plate of Honfleur and Deauville bistros—flash-seared caramelized scallops resting over melting buttered leeks!"
+  }
+}

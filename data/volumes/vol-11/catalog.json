@@ -1,0 +1,481 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 11",
+      "fr": "Sommaire Tome 11",
+      "en": "Volume 11 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "vichyssoise-poireaux-froid",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Súp Kem Boa-rô Khoai Lạnh (Vichyssoise)",
+        "fr": "Crème Vichyssoise Glacée aux Poireaux",
+        "en": "Chilled Leek & Potato Vichyssoise Soup"
+      }
+    },
+    {
+      "id": "veloute-de-potimarron-chataignes",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Súp Kem Bí Đỏ Hạt Dẻ (Velouté Potimarron)",
+        "fr": "Velouté de Potimarron aux Châtaignes",
+        "en": "Velvety Roasted Squash & Chestnut Soup"
+      }
+    },
+    {
+      "id": "potage-crecy-carottes-orange",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Súp Kem Cà Rốt Cam Tươi (Potage Crécy)",
+        "fr": "Potage Crécy aux Carottes & Orange",
+        "en": "Velvety French Carrot Soup (Potage Crécy)"
+      }
+    },
+    {
+      "id": "potage-saint-germain-pois",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Súp Đậu Hà Lan Bạc Hà (Saint-Germain)",
+        "fr": "Potage Saint-Germain aux Petits Pois",
+        "en": "Emerald Pea & Mint Potage Saint-Germain"
+      }
+    },
+    {
+      "id": "poireaux-vinaigrette-bistro",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Tỏi Tây Hấp Xốt Giấm Trứng (Poireaux)",
+        "fr": "Poireaux Vinaigrette & Œuf Mimosa",
+        "en": "Paris Bistro Leeks Vinaigrette & Mimosa Egg"
+      }
+    },
+    {
+      "id": "celeri-remoulade-dijon",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Củ Cần Tây Xốt Mù Tạt (Céleri Rémoulade)",
+        "fr": "Céleri Rémoulade Croquant à la Dijon",
+        "en": "Crisp French Celeriac Rémoulade"
+      }
+    },
+    {
+      "id": "salade-de-lentilles-du-puy",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Salad Đậu Lăng Xanh Puy (Lentilles Puy)",
+        "fr": "Salade Tiède de Lentilles Vertes du Puy",
+        "en": "Warm French Puy Lentil & Herb Salad"
+      }
+    },
+    {
+      "id": "salade-de-chevre-chaud",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Salad Phô Mai Dê Nướng (Chèvre Chaud)",
+        "fr": "Salade de Chèvre Chaud au Miel & Noix",
+        "en": "Warm Honeyed Goat-Cheese Bistro Salad"
+      }
+    },
+    {
+      "id": "carottes-vichy-glacees",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Cà Rốt Om Bơ Bóng Ngọc (Carottes Vichy)",
+        "fr": "Carottes Vichy Glacées au Beurre & Persil",
+        "en": "Butter-Glazed Vichy Carrots with Parsley"
+      }
+    },
+    {
+      "id": "petits-pois-a-la-francaise",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Đậu Hà Lan Om Xà Lách (À la Française)",
+        "fr": "Petits Pois à la Française & Laitue",
+        "en": "French Braised Peas & Pearl Onions"
+      }
+    },
+    {
+      "id": "gratin-de-chou-fleur-mornay",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Súp Lơ Nướng Phô Mai (Gratin Chou-Fleur)",
+        "fr": "Gratin de Chou-Fleur Sauce Mornay",
+        "en": "Golden Cauliflower Gratin in Mornay Sauce"
+      }
+    },
+    {
+      "id": "clafoutis-sale-courgettes-chevre",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Bánh Nướng Bí Ngòi Phô Mai Dê (Clafoutis)",
+        "fr": "Clafoutis Salé aux Courgettes & Chèvre",
+        "en": "Savory Zucchini & Goat-Cheese Clafoutis"
+      }
+    },
+    {
+      "id": "tarte-fine-tomates-moutarde",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Tart Cà Chua Mù Tạt (Tarte Fine Tomates)",
+        "fr": "Tarte Fine aux Tomates & Moutarde Dijon",
+        "en": "Crisp French Tomato & Dijon Puff Tart"
+      }
+    },
+    {
+      "id": "flamiche-aux-poireaux-picarde",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Tart Tỏi Tây Kem (Flamiche Picarde)",
+        "fr": "Flamiche Picarde Fondante aux Poireaux",
+        "en": "Picardy Creamy Leek Tart (Flamiche)"
+      }
+    },
+    {
+      "id": "souffle-au-fromage-comte",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Phồng Phô Mai (Soufflé au Fromage)",
+        "fr": "Soufflé Aérien au Comté & Muscade",
+        "en": "Sky-High French Comté Cheese Soufflé"
+      }
+    },
+    {
+      "id": "champignons-farcis-herbes",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Nấm Mỡ Nhồi Bơ Tỏi (Champignons Farcis)",
+        "fr": "Champignons Farcis au Beurre Persillé",
+        "en": "French Garlic-Herb Stuffed Mushrooms"
+      }
+    }
+  ]
+}

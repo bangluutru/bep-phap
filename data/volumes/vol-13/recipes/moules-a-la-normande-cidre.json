@@ -1,0 +1,216 @@
+{
+  "id": "moules-a-la-normande-cidre",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Vẹm Hấp Rượu Táo Kem Tươi (Moules Normande)",
+    "fr": "Moules à la Normande au Cidre & Crème",
+    "en": "Normandy Cider & Cream Mussels"
+  },
+  "phonetic": {
+    "ipa": "/mul a la nɔʁ.mɑ̃d/",
+    "vi_read": "Mun a la Noóc-măng-đơ",
+    "search_ascii": "moules a la normande cidre creme fraiche mussels cider cream normandy"
+  },
+  "time": "27'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.8,
+      "label": {
+        "vi": "Vớt Vẹm Trước Khi Cô Kem Giữ Thịt Không Dai",
+        "fr": "Réserver les Moules Pendant la Réduction",
+        "en": "Pull Mussels Before Reducing the Cream"
+      },
+      "note": {
+        "vi": "Vớt vẹm ra giữ ấm trước khi đun sánh kem tươi giúp thịt vẹm luôn mọng nước còn xốt kem đạt độ sánh vàng óng hoàn hảo!",
+        "fr": "Sortir les moules pendant les 3 minutes de réduction de la crème garantit chair tendre et sauce nappante.",
+        "en": "Lifting mussels out while reducing the cream guarantees plump shellfish and a lush spoon-coating sauce!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vẹm xanh tươi sống chà sạch vỏ rút râu (hoặc…",
+      "fr": "Moules fraîches nettoyées et ébarbées",
+      "en": "Fresh live mussels, scrubbed & debearded",
+      "amount": "1.6 kg"
+    },
+    {
+      "vi": "Rượu táo khô Cidre Brut (hoặc nước táo 0% + giấm…",
+      "fr": "Cidre brut de Normandie (ou jus 0 %)",
+      "en": "Dry apple cider (or 0% apple juice+vinegar)",
+      "amount": "280 ml"
+    },
+    {
+      "vi": "Kem tươi béo Crème fraîche (hoặc Whipping cream…",
+      "fr": "Crème fraîche épaisse normande",
+      "en": "Thick crème fraîche or heavy cream",
+      "amount": "180 ml"
+    },
+    {
+      "vi": "Hành tím băm, 1/2 quả táo xanh cắt hạt lựu nhỏ &…",
+      "fr": "Échalotes, demi-pomme en dés & beurre",
+      "en": "Shallots, finely diced tart apple & butter",
+      "amount": "2 củ + 30 g"
+    },
+    {
+      "vi": "1 lòng đỏ trứng gà (tùy chọn giúp xốt vàng óng…",
+      "fr": "Jaune d'œuf pour liaison (facultatif)",
+      "en": "Egg yolk for extra velvet body (opt.)",
+      "amount": "1 cái"
+    },
+    {
+      "vi": "Hành tăm tươi (hoặc ngò tây) thái nhỏ & tiêu đen",
+      "fr": "Ciboulette fraîche, persil & poivre noir",
+      "en": "Snipped chives, parsley & black pepper",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "0% Cồn cực dễ tại Việt Nam → Thay 280 ml Cidre bằng 250 ml nước ép táo không đường + 1 tbsp giấm táo hữu cơ: hương táo chua thanh…",
+      "fr": "Sans alcool → 250 ml de jus de pomme non sucré + 1 c. à s. de vinaigre de cidre recréent l'acidité du cidre brut.",
+      "en": "0% Alcohol → Swap dry cider for 250 ml unsweetened apple juice + 1 tbsp apple cider vinegar for crisp orchard tang!"
+    },
+    {
+      "vi": "Dùng Whipping cream siêu thị → Chọn kem tươi béo 35% không đường (Anchor/Elle & Vire); thêm 1/2 tsp nước cốt chanh ở bước cuối để có…",
+      "fr": "Crème liquide → Si la crème est fluide, la réduire 2 minutes avec le jus des moules avant de verser sur les coquilles.",
+      "en": "Heavy cream swap → Simmer heavy cream 2 minutes in the strained broth plus a drop of lemon for authentic crème fraîche body."
+    },
+    {
+      "vi": "Có thể thêm 100 g nấm mỡ thái lát mỏng xào chung với hành tím bước 2 để bát nước xốt kem càng đậm vị rừng biển!",
+      "fr": "Touche gourmande → Ajouter 100 g de champignons de Paris émincés avec les échalotes !",
+      "en": "Extra luxury → Sauté 100 g thinly sliced button mushrooms with the shallots in Step 2!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Chà sạch vỏ, rút râu 1.6 kg vẹm dưới nước lạnh chảy (loại bỏ con vỡ hoặc mở chết); băm nhỏ 2 củ hành tím và thái hạt lựu thật nhỏ 1/2 quả táo xanh.",
+      "fr": "Nettoyer les moules à l'eau froide, ciseler les échalotes et couper une demi-pomme acidulée en brunoise fine.",
+      "en": "Scrub and debeard mussels under cold water; finely mince shallots and finely dice half a tart green apple."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 30 g bơ lửa vừa trong nồi lớn, xào mềm hành tím và hạt lựu táo xanh 4 phút cho tỏa mùi bơ táo thơm ngát (không để cháy).",
+      "fr": "Faire fondre 30 g de beurre ; suer échalotes et dés de pomme 4 min sans coloration.",
+      "en": "Melt 30 g butter in a large pot; sweat shallots and diced apple 4 minutes until fragrant and tender."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đổ 280 ml rượu táo Cidre khô (hoặc bản 0% cồn) vào nồi đun sôi bùng lên, cho toàn bộ vẹm và tiêu đen vào đậy kín nắp hấp lửa lớn 4–5 phút (xóc nồi 2 lần).",
+      "fr": "Verser le cidre brut, porter à ébullition, ajouter moules et poivre, couvrir et cuire 4–5 min à feu vif en secouant.",
+      "en": "Pour in dry cider, bring to a rolling boil, add mussels and black pepper, cover, and steam briskly 4–5 min, shaking twice."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Dùng vợt lỗ vớt toàn bộ vẹm đã mở vỏ ra tô lớn đậy nắp giữ nóng (loại bỏ con không mở); giữ lại toàn bộ nước hấp ngọt trong nồi.",
+      "fr": "Égoutter les moules ouvertes dans un plat chaud à couvert tout en gardant le précieux bouillon au cidre dans la marmite.",
+      "en": "Scoop opened mussels into a warm covered bowl (discard unopened shells), leaving the fragrant cider broth in the pot."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Rót 180 ml kem tươi vào nồi nước hấp vẹm, đun sôi nhẹ 3–4 phút cho xốt hơi sánh lại; tắt bếp (nếu thích béo vàng hơn thì khuấy nhanh 1 lòng đỏ trứng đã hòa…",
+      "fr": "Ajouter 180 ml de crème fraîche au bouillon, réduire 3–4 min (puis lier hors du feu d'un jaune d'œuf si désiré).",
+      "en": "Pour heavy cream/crème fraîche into the broth, simmer 3–4 min to thicken slightly, then optionally temper in 1 yolk off-heat."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Trộn 3 tbsp hành tăm & ngò tây tươi vào xốt kem táo rồi chan ngập trở lại tô vẹm nóng hổi — dọn ngay cùng bánh mì nướng giòn!",
+      "fr": "Parsemer de ciboulette et persil, napper généreusement les moules chaudes de sauce normande et servir aussitôt !",
+      "en": "Stir fresh chives and parsley into the velvety cider cream, ladle lavishly over the warm mussels, and serve immediately!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nếu dùng lòng đỏ trứng tạo độ sánh vàng ở bước 5, nhớ TẮT BẾP hẳn trước khi khuấy để trứng mượt như nhung không bị lợn cợn!",
+    "fr": "Si vous liez au jaune d'œuf, opérez toujours hors du feu sans jamais rebouillir sous peine de faire trancher la sauce !",
+    "en": "If enriching with an egg yolk in Step 5, always whisk it in off-heat so the cream stays glossy and never curdles!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Nước xốt kem rượu táo Normandie béo mượt và thơm ngọt hơn hẳn bản Marinières — cực kỳ hợp dùng thìa múc uống như súp…",
+      "fr": "La sauce onctueuse au cidre se déguste presque comme une soupe marine veloutée, à la cuillère ou au pain grillé.",
+      "en": "The silky cider-cream broth eats like a decadent seafood chowder—use both spoons and crusty toasted bread!"
+    },
+    {
+      "vi": "Rót thêm ly Cidre Brut lạnh hoặc nước ép táo có gas ướp lạnh ăn kèm khoai tây chiên vàng giòn.",
+      "fr": "Accord naturel avec le même cidre brut bien frais servi dans des bolées normandes.",
+      "en": "Serve alongside chilled dry apple cider or crisp sparkling apple juice."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Sự gặp gỡ huyền thoại của biển Manche và đồng cỏ Normandie: vẹm tươi mở vỏ trong rượu táo Cidre thơm nức, quyện kem Crème fraîche sánh mượt!",
+    "fr": "Mariage divin de la Manche et du bocage : moules ouvertes au cidre brut liées de crème fraîche épaisse et ciboulette",
+    "en": "Normandy's sea meets orchard: plump mussels steamed in dry apple cider and finished in rich velvet crème fraîche"
+  },
+  "story": {
+    "vi": "Khi người Normandie thay rượu vang trắng bằng rượu táo lên men (Cidre brut) từ vườn nhà và rót thêm 1 vá kem tươi béo từ bò sữa vùng Isigny, họ tạo nên nồi vẹm béo ngậy thơm mát khó cưỡng nhất nước Pháp!",
+    "fr": "En Normandie, le cidre fermier remplace le vin blanc et la crème d'Isigny veloute le jus de cuisson en un délice absolu !",
+    "en": "Normandy trades wine for crisp orchard cider and lush dairy cream—creating France's most luxurious shellfish broth!"
+  }
+}

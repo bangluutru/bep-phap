@@ -1,0 +1,222 @@
+{
+  "id": "chocolat-chaud-parisien-angelina",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Sô-cô-la Nóng Đặc Sánh Kiểu Paris",
+    "fr": "Chocolat Chaud Parisien à l'Ancienne",
+    "en": "Thick Parisian Salon Hot Chocolate"
+  },
+  "phonetic": {
+    "ipa": "/ʃɔ.kɔ.la ʃo pa.ʁi.zjɛ̃/",
+    "vi_read": "Sô-cô-la Sô Pa-ri-di-ăng",
+    "search_ascii": "chocolat chaud parisien angelina thick french hot chocolate chantilly dark chocolate"
+  },
+  "time": "15'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.9,
+      "label": {
+        "vi": "100% Sô-cô-la Thanh & 1 Nhúm Hoa Muối Biển",
+        "fr": "Vrai Chocolat 70 % + Pointe de Fleur de Sel",
+        "en": "Real 70% Bar Chocolate & Flaky Sea Salt"
+      },
+      "note": {
+        "vi": "Bơ ca cao tự nhiên trong thanh sô-cô-la 70% tự tạo độ sánh nhung (không cần bột bắp!); 1 nhúm muối biển kích hoạt trọn vẹn chiều sâu vị ca cao!",
+        "fr": "Le beurre de cacao naturel épaissit sans fécule tandis que la pincée de fleur de sel exalte toute la profondeur du cacao.",
+        "en": "Natural cocoa butter thickens without cornstarch while a tiny pinch of sea salt makes dark cacao sing!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Sô-cô-la đen nguyên chất 66–72% băm thật nhỏ…",
+      "fr": "Vrai chocolat noir 70 % finement haché",
+      "en": "Fine 70% dark chocolate, finely chopped",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem không đường (Whole milk)",
+      "fr": "Lait entier frais",
+      "en": "Fresh whole milk",
+      "amount": "450 ml"
+    },
+    {
+      "vi": "Kem tươi béo 35% (Whipping cream — cho độ sánh…",
+      "fr": "Crème fraîche liquide entière",
+      "en": "Heavy whipping cream",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Đường nâu nhẹ (hoặc đường trắng — điều chỉnh…",
+      "fr": "Cassonade ou sucre fin (selon goût)",
+      "en": "Light brown or fine sugar (to taste)",
+      "amount": "1.5–2 tbsp"
+    },
+    {
+      "vi": "1 nhúm hoa muối biển, 1/2 tsp vani & 1/4 tsp bột…",
+      "fr": "Pincée de fleur de sel & vanille",
+      "en": "Pinch of flaky sea salt & vanilla",
+      "amount": "1 nhúm"
+    },
+    {
+      "vi": "Kem tươi lạnh đánh bông mềm không ngọt…",
+      "fr": "Chantilly fraîche peu sucrée (à part)",
+      "en": "Lightly sweetened whipped Chantilly (side)",
+      "amount": "120 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Sô-cô-la thủ công Việt Nam (Marou / Alluvia / Legendary 70%) → Ca cao Việt Nam có nốt hương hoa quả và mật ong tự nhiên cực kỳ hợp nấu…",
+      "fr": "Chocolat du Vietnam → Un grand cru noir 70 % du Vietnam offre des notes fruitées et épicées stupéfiantes en chocolat chaud !",
+      "en": "Vietnamese single-origin 70% dark chocolate → Bright fruity notes in Vietnamese cacao make world-class Parisian hot chocolate!"
+    },
+    {
+      "vi": "Phiên bản Thuần Chay (Plant-Based) → Thay sữa bò + kem bằng 500 ml sữa yến mạch barista (Oat milk) + 50 ml nước cốt dừa béo nhẹ: sánh…",
+      "fr": "Version végétale → Lait d'avoine barista bien crémeux + chocolat noir 70 % : velouté parfait !",
+      "en": "Dairy-free silk → Barista oat milk plus 70% dark chocolate yields remarkable velvety richness!"
+    },
+    {
+      "vi": "Thích loãng hơn chút? → Đây là phiên bản đặc sánh kiểu Salon de Thé (uống tách nhỏ 150 ml); nếu muốn uống cốc lớn nhẹ hơn, tăng sữa…",
+      "fr": "Plus léger → Pour de grands bols matinaux, allonger simplement avec 150 ml de lait entier supplémentaire.",
+      "en": "Lighter morning mug → Add 150 ml extra whole milk for a softer breakfast hot cocoa."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Băm thật nhỏ 180 g sô-cô-la đen 70% (càng vụn càng tan đều và không bị cháy đáy!).",
+      "fr": "Hacher très finement 180 g de chocolat noir 70 % pour une fonte instantanée et homogène.",
+      "en": "Finely chop 180 g good 70% dark chocolate so it melts swiftly and evenly into a smooth emulsion."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh bông chóp mềm 120 ml kem tươi lạnh (với 1 tsp đường bột và chút vani) để riêng vào bát nhỏ lạnh (phong cách chuẩn Paris là dọn Chantilly riêng để khách…",
+      "fr": "Monter 120 ml de crème bien froide en chantilly souple peu sucrée ; servir dans un petit bol frais à part.",
+      "en": "Whip 120 ml cold cream gently with 1 tsp sugar and vanilla to soft peaks; chill in a small serving bowl."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Cho 450 ml sữa nguyên kem, 120 ml kem tươi, 1.5–2 tbsp đường nâu, 1 nhúm hoa muối và 1/2 tsp vani vào nồi đáy dày đun lửa vừa đến khi vừa bốc khói và nổi…",
+      "fr": "Chauffer lait entier, 120 ml de crème, sucre, pincée de sel et vanille jusqu'aux premiers frémissements aux bords.",
+      "en": "Heat whole milk, 120 ml heavy cream, brown sugar, flaky salt, and vanilla over medium heat just until steaming at the edges."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Hạ lửa thật nhỏ (hoặc nhấc khỏi bếp), đổ toàn bộ 180 g sô-cô-la đen vụn vào để yên 60 giây cho tan mềm.",
+      "fr": "Hors du feu, verser tout le chocolat haché et laisser fondre calmement 1 minute sans toucher.",
+      "en": "Pull off heat, add all chopped dark chocolate, and let stand untouched 60 seconds to soften."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Đặt lại lên bếp lửa NHỎ NHẤT, đánh mạnh tay liên tục bằng phới lồng trong 2–3 phút (kỹ thuật Émulsion giúp sô-cô-la và sữa quyện thành dòng nhung bóng đặc…",
+      "fr": "Remettre sur feu très doux et fouetter vivement 2–3 min pour émulsionner jusqu'à texture veloutée et brillante.",
+      "en": "Return to lowest heat and whisk vigorously 2–3 minutes to emulsify into thick, glossy, spoon-coating velvet (do not boil!)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Rót nóng vào 4 tách sứ nhỏ hoặc bình gốm Pháp, dọn kèm bát kem Chantilly mát lạnh và đĩa bánh Brioche/Croissant/Sablés để chấm!",
+      "fr": "Verser fumant en tasses chaudes et présenter avec le bol de chantilly fraîche et des biscuits sablés ou brioche !",
+      "en": "Pour steaming into 4 warmed porcelain cups alongside the bowl of cool Chantilly and crisp pastries!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Muốn bọt sô-cô-la mịn xốp hơn nữa như quán Salon de Thé? Đánh nhanh 10 giây bằng máy xay cầm tay (Immersion blender) ngay trước khi rót ra tách!",
+    "fr": "Un coup de mixeur plongeant de 10 secondes juste avant de servir crée une écume soyeuse incomparable !",
+    "en": "Blitz 10 seconds with an immersion blender right before pouring for silky micro-foam like a grand Paris café!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Múc 1 thìa lớn kem Chantilly mát lạnh đặt nổi lên bề mặt sô-cô-la nóng đen bóng — cảm giác lạnh tan vào nóng đắng…",
+      "fr": "Déposer une belle cuillerée de chantilly glacée sur le chocolat brûlant : contraste chaud-froid mythique de Paris !",
+      "en": "Float a generous spoonful of cold Chantilly atop steaming dark chocolate—Paris's legendary hot-cold indulgence!"
+    },
+    {
+      "vi": "Thử nhúng 1 góc bánh Croissant, Brioche hoặc bánh quy Sablé bơ muối vào tách sô-cô-la đặc sánh!",
+      "fr": "Tremper un coin de croissant pur beurre ou de sablé breton : pur instant de bonheur hivernal.",
+      "en": "Dunk the tip of a warm croissant or salted-butter sablé straight into the velvet cup!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Tách sô-cô-la nóng đen bóng sánh mịn như nhung chảy từ sô-cô-la 70% thật đun cùng sữa nguyên kem, chút kem béo và 1 bát kem Chantilly mát lạnh bên cạnh!",
+    "fr": "Chocolat chaud onctueux au vrai chocolat noir 70 % fondu dans le lait entier et la crème, servi avec sa chantilly maison",
+    "en": "Velvety, spoon-coating Parisian dark chocolate melted into whole milk and cream, paired with cold whipped Chantilly"
+  },
+  "story": {
+    "vi": "Lấy cảm hứng từ tách 'L'Africain' trứ danh từ năm 1903 tại tiệm trà huyền thoại Angelina trên phố Rue de Rivoli (Paris): KHÔNG dùng bột ca cao pha nước, mà nấu hoàn toàn từ sô-cô-la đen nguyên thanh 70% hảo hạng!",
+    "fr": "Inspiré du mythique chocolat chaud des grands salons de thé de la rue de Rivoli depuis 1903 : du vrai chocolat fondu !",
+    "en": "Inspired by Rue de Rivoli's legendary 1903 Parisian tea-salon icon—crafted from real melted 70% dark chocolate bars, never cocoa mix!"
+  },
+  "viet_bridge": {
+    "vi": "Sô-cô-la đen 70% từ nguồn ca cao Bến Tre, Tiền Giang hay Đắk Lắk tạo ra tách Chocolat Chaud Paris có hương trái cây nhiệt đới đẳng cấp thế giới!",
+    "fr": "Les chocolats noirs 70 % issus du cacao du delta du Mékong offrent un chocolat chaud parisien d'exception !",
+    "en": "Single-origin 70% dark chocolate from Vietnam's Mekong Delta produces an extraordinary Parisian hot chocolate!"
+  }
+}

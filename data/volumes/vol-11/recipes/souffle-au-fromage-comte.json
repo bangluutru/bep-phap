@@ -1,0 +1,216 @@
+{
+  "id": "souffle-au-fromage-comte",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Phồng Phô Mai (Soufflé au Fromage)",
+    "fr": "Soufflé Aérien au Comté & Muscade",
+    "en": "Sky-High French Comté Cheese Soufflé"
+  },
+  "phonetic": {
+    "ipa": "/su.fle o fʁɔ.maʒ/",
+    "vi_read": "Xu-phờ-lê ô Phờ-rô-mát",
+    "search_ascii": "souffle au fromage comte gruyere bechamel egg whites airy cheese"
+  },
+  "time": "53'",
+  "servings": "4",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Rãnh Ngón Cái & Bọt Khí Lòng Trắng",
+        "fr": "Sillon au Pouce & Blancs Souples",
+        "en": "Thumb Rim Groove & Supple Meringue"
+      },
+      "note": {
+        "vi": "Đường rãnh sát mép giải phóng cạnh bột khỏi thành khuôn, giúp hàng triệu bọt khí nóng nở thẳng đứng thành chiếc mũ đầu bếp hoàn mỹ.",
+        "fr": "Dégager le pourtour au pouce permet au soufflé de monter bien droit en toque dorée majestueuse.",
+        "en": "Running a thumb around the rim frees the edge so heated air expands straight upward into a chef's toque."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phô mai Comté hoặc Gruyère ủ già bào mịn",
+      "fr": "Comté ou Gruyère affiné finement râpé",
+      "en": "Finely grated aged Comté/Gruyère",
+      "amount": "160 g"
+    },
+    {
+      "vi": "Trứng gà tươi (tách riêng 4 đỏ & 5 trắng!)",
+      "fr": "4 jaunes + 5 blancs d'œufs tempérés",
+      "en": "4 yolks + 5 room-temp whites",
+      "amount": "5 quả"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem (cho Béchamel đặc)",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "280 ml"
+    },
+    {
+      "vi": "Bơ lạt (35 g cho Béchamel + 15 g phết khuôn)",
+      "fr": "Beurre doux (roux + moule)",
+      "en": "Butter (35 g roux + 15 g pan)",
+      "amount": "50 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (35 g) + vụn bánh mì/Parmesan áo…",
+      "fr": "Farine T55 (35 g) & chapelure",
+      "en": "35 g flour & fine breadcrumbs",
+      "amount": "35 g bột"
+    },
+    {
+      "vi": "Mù tạt Dijon (1 tsp), nhục đậu khấu & 1 nhúm ớt…",
+      "fr": "Dijon, muscade & pointe Cayenne",
+      "en": "Dijon, nutmeg & pinch cayenne",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết VÀNG giúp Soufflé NỞ THẲNG TẮP CAO VÚT → Dùng chổi quét bơ mềm THEO CHIỀU DỌC TỪ DÁY LÊN MIỆNG khuôn rồi lắc phủ vụn bánh…",
+      "fr": "Beurrage vertical → Toujours beurrer le moule par coups de pinceau verticaux vers le haut puis chemiser de chapelure !",
+      "en": "Straight-up rise trick → Brush softened butter UPWARD in vertical strokes inside the mold, dust with crumbs, and chill!"
+    },
+    {
+      "vi": "Làm 4 khuôn nhỏ cá nhân (dễ thành công 100%) → Nướng trong 4 khuôn ramekin 9 cm chỉ mất 16–18 phút thay vì 1 khuôn lớn 28 phút — nở…",
+      "fr": "4 ramequins individuels → Cuisson rapide en 16–18 min à 195 °C et service individuel sans stress !",
+      "en": "Individual ramekins → Bake in four 9 cm ramekins for 16–18 min—faster, foolproof, and dramatic at every place!"
+    },
+    {
+      "vi": "TUYỆT ĐỐI KHÔNG MỞ CỬA LÒ trong 20 phút đầu → Luồng khí lạnh ùa vào sẽ làm bọt khí nóng trong lòng trắng co rút xẹp ngay lập tức!",
+      "fr": "Four fermé impératif → Ne jamais ouvrir la porte avant la fin sous peine de faire retomber le soufflé !",
+      "en": "Hands off the oven door → Opening the oven early rushes cold air in and collapses delicate air bubbles!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 195°C (rãnh dưới giữa). Phết 15 g bơ mềm THEO CHIỀU THẲNG ĐỨNG từ đáy lên miệng khuôn soufflé 18 cm (hoặc 4 ramekin), lắc đều vụn bánh mì…",
+      "fr": "Préchauffer à 195 °C ; beurrer verticalement un moule à soufflé de 18 cm, chemiser de chapelure et glacer 10 min.",
+      "en": "Preheat oven to 195°C; brush soft butter UPWARD inside an 18 cm soufflé dish, coat with crumbs/Parmesan, and chill."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Nấu Xốt Béchamel ĐẶC: đun 35 g bơ + 35 g bột mì 2 phút, rót từ từ 280 ml sữa khuấy sánh đặc 3 phút; tắt bếp đánh 1 tsp mù tạt Dijon, nhục đậu khấu, chút ớt…",
+      "fr": "Cuire une béchamel bien épaisse, incorporer hors du feu Dijon, muscade, Cayenne et 140 g de Comté râpé.",
+      "en": "Cook thick Béchamel; off heat melt in 140 g grated Comté, 1 tsp Dijon, nutmeg, pinch of cayenne, salt & pepper."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Để nền phô mai hạ ấm 5 phút rồi đánh nhanh 4 lòng đỏ trứng vào thật mượt bóng (tạo nền Appareil à soufflé).",
+      "fr": "Tiédir 5 min puis incorporer vivement les 4 jaunes d'œufs un à un jusqu'à appareil lisse.",
+      "en": "Cool cheese base 5 minutes, then beat in 4 egg yolks one by one until silky and glossy."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh 5 lòng trắng trứng (ở nhiệt độ phòng, trong tô sạch khô không dính dầu!) với 1 nhúm muối tới bông bóng chóp cong mềm vừa đứng (KHÔNG đánh quá khô lợn…",
+      "fr": "Monter les 5 blancs tempérés avec une pincée de sel en neige ferme et brillante (jamais trop sèche).",
+      "en": "Whip 5 room-temp egg whites with a pinch of salt to glossy, firm-but-supple peaks (never dry or grainy!)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Khuấy 1/4 lòng trắng vào nền phô mai cho loãng nhẹ trước, rồi GẤP NHẸ NHÀNG 3/4 lòng trắng còn lại bằng phới dẹt từ đáy hất lên để giữ trọn 100% bọt khí!",
+      "fr": "Détendre avec un quart des blancs puis plier délicatement le reste à la maryse du fond vers le haut.",
+      "en": "Stir 1/4 of whites in to lighten the cheese base, then gently fold remaining whites from bottom up preserving air!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Đổ đầy 4/5 khuôn lạnh, dùng ngón cái miết tạo rãnh tròn 5 mm sát mép khuôn (để bánh nở mũ thẳng đứng!), rắc 20 g phô mai còn lại và nướng 195°C trong 26–28…",
+      "fr": "Remplir aux 4/5, passer le pouce sur le bord, cuire 26–28 min à 195 °C sans ouvrir ; servir dans la seconde !",
+      "en": "Fill 4/5 full, run thumb around inner rim for a clean top-hat rise, bake 26–28 min at 195°C door shut; rush to table!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Bạn có thể làm sẵn phần nền Béchamel phô mai từ chiều cất tủ lạnh; đến bữa chỉ cần hâm ấm nhẹ, đánh 5 lòng trắng trứng gấp vào nướng 25 phút là thành công mỹ mãn!",
+    "fr": "Préparez la base au Comté d'avance : il suffira de monter les blancs au dernier moment avant d'enfourner !",
+    "en": "Make the Comté Béchamel base hours ahead—simply warm slightly, fold in fresh whites, and bake before dinner!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng 2 chiếc thìa lớn tách nhẹ đỉnh bánh vàng rụm để lộ lòng kem phô mai xốp bồng bềnh bốc khói, ăn ngay kèm đĩa…",
+      "fr": "Ouvrir au centre à deux cuillères devant les invités et servir aussitôt avec une salade verte vinaigrée !",
+      "en": "Crack open tableside with two spoons to release fragrant Comté steam alongside crisp vinegared salad!"
+    },
+    {
+      "vi": "Thấy bánh từ từ hạ nhẹ sau 3–4 phút ngoài bàn là điều hoàn toàn tự nhiên của Soufflé thật — hãy gọi mọi người ngồi…",
+      "fr": "Appeler toute la tablée 2 minutes avant la sonnerie du four : moment magique garanti !",
+      "en": "Call everyone to their seats 2 minutes before the timer rings for maximum cloud-high drama!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Kỳ quan ẩm thực khiến cả bàn ăn vỡ òa: chiếc bánh phồng vút cao khỏi miệng khuôn như đám mây vàng rụm thơm lừng phô mai Comté!",
+    "fr": "Nuage doré qui s'élève fièrement hors du moule : béchamel épaisse au Comté affiné allégée de blancs en neige",
+    "en": "Breathtaking golden cloud rising tall above its ramekin: Comté-enriched Béchamel lifted by glossy whipped egg whites"
+  },
+  "story": {
+    "vi": "Câu châm ngôn kinh điển của các đầu bếp Pháp: 'Thực khách có thể chờ Soufflé, chứ Soufflé không bao giờ chờ thực khách!' — chỉ 4 nguyên liệu từ Xốt Mẹ #1 Béchamel và lòng trắng trứng đánh bông!",
+    "fr": "Dicton célèbre : « Les invités attendent le soufflé, le soufflé n'attend jamais les invités ! »",
+    "en": "Classic French maxim: 'Guests wait for the soufflé; a soufflé NEVER waits for guests!'—pure culinary theater!"
+  }
+}

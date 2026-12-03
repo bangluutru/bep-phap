@@ -1,0 +1,216 @@
+{
+  "id": "brie-farci-truffe-noix",
+  "chapter_id": "ch03",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Phô Mai Brie Nhồi Nấm & Óc Chó",
+    "fr": "Brie Farci aux Noix & Crème Truffée",
+    "en": "Truffle & Walnut Stuffed Brie Wheel"
+  },
+  "phonetic": {
+    "ipa": "/bʁi faʁ.si o nwa/",
+    "vi_read": "Bri Phác-xi ô Noa",
+    "search_ascii": "brie farci aux noix truffe stuffed brie wheel mascarpone truffle walnuts"
+  },
+  "time": "20'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.8,
+      "label": {
+        "vi": "Ủ Lạnh 24 Giờ Khuếch Tán Hương Nấm Cục",
+        "fr": "Maturation 24 h : Le Gras Capte les Arômes",
+        "en": "24-Hour Cold Rest Infuses Every Layer"
+      },
+      "note": {
+        "vi": "Chất béo sữa trong Brie và Mascarpone hoạt động như 'miếng bọt biển' hút trọn hương thơm nấm cục và óc chó sau 1 đêm ủ lạnh!",
+        "fr": "La matière grasse laitière agit comme un fixateur naturel des arômes volatils de truffe pendant le repos.",
+        "en": "Dairy fat acts as a natural flavor magnet, capturing volatile truffle and toasted-nut aromas overnight!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "1 miếng lớn hoặc 1 bánh tròn phô mai Brie (dày…",
+      "fr": "1 beau Brie de Meaux (ou roue entière 400 g)",
+      "en": "1 thick Brie wheel or large wedge (400 g)",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Phô mai kem Mascarpone (hoặc Cream cheese mềm)",
+      "fr": "Mascarpone onctueux",
+      "en": "Creamy mascarpone (or cream cheese)",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Xốt nấm cục đen (Truffle paste/dầu nấm cục) HOẶC…",
+      "fr": "Crème/brisures de truffe noire (ou cèpes)",
+      "en": "Black truffle paste/oil (or seared mushrooms)",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Hạt óc chó (hoặc hạt dẻ cười) rang giòn băm hạt…",
+      "fr": "Cerneaux de noix torréfiés concassés",
+      "en": "Toasted walnuts, finely chopped",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Quả nam việt quất sấy (hoặc sung khô) cắt hạt…",
+      "fr": "Figues sèches ou cranberries hachées & poivre",
+      "en": "Diced dried figs/cranberries & black pepper",
+      "amount": "30 g"
+    },
+    {
+      "vi": "Bánh mì nướng lát mỏng & nho tươi ăn kèm",
+      "fr": "Fines tranches de pain grillé & raisin",
+      "en": "Crisp toasted baguette slices & grapes",
+      "amount": "1 đĩa"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 'Nấm Hương Rừng' siêu tiết kiệm tại Việt Nam → Không cần nấm cục đắt tiền! Xào khô 60 g nấm hương/nấm mỡ băm nhuyễn với bơ…",
+      "fr": "Alternative gourmande → Une fine duxelles de cèpes ou shiitakés séchés au beurre parfume divinement le mascarpone !",
+      "en": "Budget gourmet swap → Finely minced butter-seared shiitake or porcini mushrooms rival pricey black truffles!"
+    },
+    {
+      "vi": "Bản NƯỚNG ẤM sang trọng → Có thể ăn lạnh kiểu Paris (chuẩn Brie truffé) HOẶC nướng nhanh 12 phút ở 180°C rưới mật ong để chảy tan ấm áp!",
+      "fr": "Froid ou tiédi → Classique frais après 24 h d'infusion, ou passé 12 min au four à 180 °C avec un filet de miel.",
+      "en": "Chilled OR warm → Enjoy chilled after 24h infusion, or bake 12 minutes at 180°C with a drizzle of honey!"
+    },
+    {
+      "vi": "Mẹo xẻ đôi phô mai Brie không nát → Cắt khi bánh Brie CÒN THẬT LẠNH vừa lấy khỏi tủ lạnh bằng sợi chỉ nha khoa không mùi (hoặc dao bản…",
+      "fr": "Coupe nette → Trancher le Brie bien froid au fil alimentaire tendu ou au grand couteau passé sous l'eau chaude.",
+      "en": "Clean horizontal slice → Slice Brie straight from the fridge using unflavored dental floss or a warm wiped knife!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Rang 45 g hạt óc chó trên chảo khô lửa nhỏ 4 phút cho thơm bùi, để nguội rồi băm hạt lựu nhỏ (chừa 1 tbsp để trang trí mặt).",
+      "fr": "Torréfier 45 g de noix 4 min à sec, laisser refroidir et concasser finement (réserver 1 c. à s. pour le décor).",
+      "en": "Toast walnuts 4 minutes in a dry pan until fragrant; cool and finely chop (reserve 1 tbsp for garnish)."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh mượt 120 g Mascarpone (ở nhiệt độ phòng) với 1.5 tbsp xốt nấm cục đen (hoặc nấm hương xào khô băm mịn), 3/4 chỗ óc chó, quả sung/nam việt quất cắt nhỏ…",
+      "fr": "Travailler le mascarpone avec la truffe (ou champignons), les noix, les fruits secs hachés et du poivre noir.",
+      "en": "Beat room-temperature mascarpone with truffle paste (or dry-seared mushrooms), walnuts, diced dried fruit, and black pepper."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Lấy bánh phô mai Brie CÒN THẬT LẠNH khỏi tủ lạnh; dùng dao bản dài hoặc sợi chỉ mảnh xẻ ngang chính giữa thân bánh thành 2 nửa đều nhau.",
+      "fr": "Sortir le Brie très froid et le trancher proprement en deux disques dans l'épaisseur.",
+      "en": "Slice the ice-cold Brie wheel cleanly in half horizontally into two even disks."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Trải đều toàn bộ lớp nhân kem Mascarpone nấm – óc chó dày khoảng 1 cm lên nửa đáy bánh Brie (cách mép ngoài 4 mm để khi úp không tràn ra ngoài).",
+      "fr": "Étaler uniformément la crème mascarpone-truffe sur la moitié inférieure en laissant 4 mm au bord.",
+      "en": "Spread the truffle-walnut mascarpone evenly across the bottom half, leaving a 4 mm margin at the rim."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Đậy nửa nắp bánh Brie lên trên, ấn thật nhẹ cho phẳng đẹp; bọc kín bằng giấy nến rồi ủ trong tủ lạnh TỐI THIỂU 6–24 giờ để hương nấm thấm sâu vào thịt phô…",
+      "fr": "Reposer le chapeau, presser légèrement, envelopper de papier cuisson et laisser infuser 6 à 24 h au frais.",
+      "en": "Replace the top Brie disk, press gently, wrap in parchment, and chill 6–24 hours so earthy aromas infuse the wheel."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy bánh ra nhiệt độ phòng trước khi ăn 45 phút, rắc óc chó rang và 1 nhúm tiêu đen lên đỉnh rồi cắt miếng tam giác dọn kèm bánh mì nướng giòn!",
+      "fr": "Sortir 45 min avant dégustation, parsemer de noix et servir en belles pointes avec pain de campagne toasté !",
+      "en": "Bring to room temp 45 minutes before serving, scatter toasted walnuts on top, and slice sleek wedges for warm toast!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Bánh Brie càng tươi nhẹ (chưa chín quá nhão) sẽ càng dễ xẻ đôi ngang bụng đẹp mắt mà không bị chảy nát!",
+    "fr": "Choisissez un Brie encore légèrement ferme au centre : il se tranchera net et s'affinera parfaitement pendant l'infusion.",
+    "en": "Choose a slightly young, firm Brie wheel—it slices razor-clean and ripens luxuriously during the overnight chill!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đặt 1 lát Brie nhân nấm – óc chó lên miếng bánh mì Baguette nướng giòn ấm áp để phần kem Mascarpone hơi tan chảy…",
+      "fr": "Poser une pointe de Brie farci sur une tranche de pain encore tiède pour un fondant absolu.",
+      "en": "Lay a wedge across warm toasted baguette so the earthy mascarpone center softens into velvety bliss."
+    },
+    {
+      "vi": "Cực kỳ xứng đôi với Champagne, Crémant trắng hoặc nước ép táo có gas không cồn!",
+      "fr": "Accord de rêve avec un Champagne blanc de blancs ou un cidre poiré raffiné.",
+      "en": "Pairs effortlessly with Champagne, dry pear cider, or chilled sparkling white grape juice."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bánh phô mai Brie de Meaux xẻ đôi ngang bụng, kẹp lớp nhân kem Mascarpone thơm hương nấm cục (hoặc nấm hương xào) cùng óc chó bùi giòn!",
+    "fr": "Brie de Meaux tranché en deux et garni d'une crème mascarpone parfumée à la truffe (ou cèpes) et éclats de noix",
+    "en": "Whole Brie wheel sliced horizontally and layered with earthy truffle-mushroom mascarpone cream & toasted walnuts"
+  },
+  "story": {
+    "vi": "Món 'Brie truffé' trứ danh trong tủ kính mọi tiệm Fromagerie sang trọng ở Paris dịp Giáng Sinh: ủ lạnh 24 giờ cho hương nấm cục đen và kem Mascarpone ngấm sâu vào từng thớ phô mai Brie!",
+    "fr": "Star absolue des fromageries parisiennes à Noël : 24 heures de repos au frais infusent tout le Brie de parfums de truffe !",
+    "en": "Star of every Parisian fromagerie window at Christmas—a 24-hour chill infuses the entire Brie wheel with earthy truffle luxury!"
+  }
+}

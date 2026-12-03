@@ -1,0 +1,216 @@
+{
+  "id": "feuilletes-escargots-champignons",
+  "chapter_id": "ch01",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Bánh Ngàn Lớp Nấm Hương Bơ Tỏi (Feuilletés)",
+    "fr": "Feuilletés aux Champignons & Ail Persillé",
+    "en": "Garlic-Herb Mushroom Puff Pastries"
+  },
+  "phonetic": {
+    "ipa": "/fœj.te o ʃɑ̃.pi.ɲɔ̃/",
+    "vi_read": "Phơi-tê ô Săng-pi-nhông",
+    "search_ascii": "feuilletes aux champignons ail persil puff pastry mushroom garlic butter appetizer"
+  },
+  "time": "40'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Áp Chảo Nấm Chia Mẻ Cho Độ Ngọt Umami",
+        "fr": "Poêler en Deux Fois pour Saisir Sans Bouillir",
+        "en": "Two-Batch Searing Unlocks Deep Mushroom Umami"
+      },
+      "note": {
+        "vi": "Nếu đổ hết 450 g nấm vào chảo 1 lúc, nấm sẽ tiết nước bị luộc nhũn; chia 2 mẻ lửa lớn tạo phản ứng Maillard thơm nức!",
+        "fr": "Ne jamais surcharger la poêle : saisir les champignons en deux fois évite qu'ils ne rendent leur eau.",
+        "en": "Crowding the pan steams mushrooms gray; two hot batches sear golden edges packed with savory umami."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đế bánh ngàn lớp sẵn (Puff pastry) giữ lạnh",
+      "fr": "Pâte feuilletée pur beurre froide",
+      "en": "Chilled all-butter puff pastry sheet",
+      "amount": "1 tấm (250 g)"
+    },
+    {
+      "vi": "Nấm hỗn hợp (nấm mỡ nâu, đùi gà, nấm hương tươi)",
+      "fr": "Mélange champignons (Paris, pleurotes, shiitakés)",
+      "en": "Mixed mushrooms (cremini, king oyster, shiitake)",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Bơ lạt Pháp, 3 tép tỏi băm & 2 củ hành tím băm",
+      "fr": "Beurre doux, ail & échalotes",
+      "en": "Unsalted butter, garlic & shallots",
+      "amount": "55 g + 3 tép"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream) & vang trắng (hoặc…",
+      "fr": "Crème fraîche liquide & vin blanc",
+      "en": "Heavy cream & dry white wine (or stock)",
+      "amount": "120 ml + 50 ml"
+    },
+    {
+      "vi": "Ngò tây lá dẹt tươi băm nhuyễn & cỏ xạ hương",
+      "fr": "Persil plat ciselé & thym frais",
+      "en": "Flat-leaf parsley & fresh thyme",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "1 lòng đỏ trứng + 1 tbsp sữa tươi (phết mặt bánh)",
+      "fr": "Jaune d'œuf + lait pour dorure",
+      "en": "Egg yolk + milk for egg wash",
+      "amount": "1 cái + 1 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Đế bánh ngàn lớp (Puff Pastry) → Có sẵn trong tủ đông mọi siêu thị lớn/tiệm nguyên liệu bánh tại Việt Nam; nhớ chọn loại làm từ bơ…",
+      "fr": "Pâte pur beurre → Vérifier l'étiquette 'pur beurre' pour un feuilletage croustillant et parfumé.",
+      "en": "Store-bought puff pastry → Choose all-butter frozen sheets for towering flaky layers and rich aroma."
+    },
+    {
+      "vi": "Thêm ốc sên hộp hoặc ức vịt xông khói → Nếu thích đúng chất Bourgogne cổ điển, cho thêm 12 con ốc sên nấu sẵn vào chảo nấm bước 4!",
+      "fr": "Version escargots → Ajouter 12 escargots de Bourgogne en fin de poêlée pour un grand classique festif.",
+      "en": "Classic Escargot twist → Fold 12 prepared Burgundy snails into the garlic mushrooms for traditional flair."
+    },
+    {
+      "vi": "0% Cồn → Thay 50 ml vang trắng bằng 50 ml nước hầm rau củ + 1 tsp nước cốt chanh hoặc giấm táo.",
+      "fr": "Sans alcool → Remplacer le vin blanc par 50 ml de bouillon de légumes et 1 c. à c. de jus de citron.",
+      "en": "0% Alcohol → Swap white wine for 50 ml vegetable broth and 1 tsp fresh lemon juice."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 200°C; cắt tấm bột ngàn lớp lạnh thành 4 hình vuông (10×10 cm), khứa nhẹ viền vuông nhỏ hơn bên trong (KHÔNG cắt đứt đáy!), phết lòng đỏ trứng +…",
+      "fr": "Préchauffer à 200 °C ; découper 4 carrés de pâte, tracer un cadre intérieur sans percer et dorer à l'œuf.",
+      "en": "Preheat oven to 200°C; cut cold puff pastry into 4 squares, score an inner border halfway through, and brush with egg wash."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Nướng 15–18 phút đến khi vỏ bánh nở cao vàng óng như mật; lấy ra dùng sống thìa ấn nhẹ phần lõi vuông xuống làm 'ổ bánh'.",
+      "fr": "Cuire 15–18 min jusqu'à beau feuilletage doré puis enfoncer doucement le centre pour former des écrins.",
+      "en": "Bake 15–18 minutes until puffed deep golden; gently press down the inner scored center to form crisp pastry wells."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Lau sạch nấm (không ngâm nước!), thái miếng vừa ăn; áp chảo nấm với 30 g bơ trên lửa lớn thành 2 mẻ cho nấm xém nâu thơm mùi hạt dẻ.",
+      "fr": "Essuyer et tailler les champignons ; les saisir à feu vif en deux fois dans 30 g de beurre jusqu'à coloration dorée.",
+      "en": "Wipe mushrooms clean (never soak) and sauté over high heat in 2 batches with 30 g butter until deeply browned."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Hạ lửa vừa, cho thêm 25 g bơ, hành tím băm, 3 tép tỏi băm và xạ hương đảo thơm 2 phút (không để cháy tỏi!).",
+      "fr": "Ajouter 25 g de beurre, échalotes, ail et thym ; faire revenir 2 min sans brûler l'ail.",
+      "en": "Lower heat, add remaining 25 g butter, shallots, garlic, and thyme; cook 2 minutes until fragrant."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Rót 50 ml vang trắng (hoặc nước hầm + chanh) cạo sạch cháy đáy chảo, đổ 120 ml kem tươi đun sôi nhẹ 3–4 phút cho xốt bám bóng từng miếng nấm, tắt bếp trộn…",
+      "fr": "Déglacer au vin blanc, verser la crème, réduire 3–4 min puis ajouter le persil plat hors du feu.",
+      "en": "Deglaze with wine, add cream, reduce 3–4 minutes until glossy and coating, then toss off-heat with abundant parsley."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Múc đầy nấm kem bơ tỏi vào giữa 4 ổ bánh ngàn lớp giòn nóng, đặt nắp vỏ bánh nghiêng lên trên và dọn ngay kẻo nguội!",
+      "fr": "Garnir généreusement les feuilletés chauds de champignons crémeux, chapeauter et servir immédiatement !",
+      "en": "Spoon hot garlic-cream mushrooms into the crisp pastry shells, perch the pastry lids on top, and serve immediately!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Luôn giữ bột ngàn lớp thật LẠNH trước khi vào lò 200°C — chính sự chênh nhiệt giữa bơ lạnh và lò nóng mới làm 729 lớp bánh phồng cao gấp 4 lần!",
+    "fr": "Enfournez la pâte bien froide dans un four très chaud : ce choc thermique garantit un feuilletage vertigineux !",
+    "en": "Slide ice-cold puff pastry into a blazing 200°C oven—that thermal shock lifts every flaky layer sky-high!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng dao nĩa cắt xuống nghe tiếng 'rắc' giòn rụm hòa quyện xốt nấm bơ tỏi nóng hổi béo thơm — khai vị số 1 mùa lễ!",
+      "fr": "Le craquant du feuilletage chaud mêlé à la crème forestière au beurre persillé enchante dès la première bouchée.",
+      "en": "Cut through crisp shattering pastry into molten garlicky mushroom cream—an instant dinner-party favorite."
+    },
+    {
+      "vi": "Dọn kèm vài lá xà lách xanh trộn dầu giấm mù tạt Dijon để cân bằng độ giòn béo.",
+      "fr": "Accompagner d'un petit bouquet de mesclun assaisonné d'une vinaigrette vive à la moutarde.",
+      "en": "Pair beside a crisp bouquet of baby greens tossed in bright Dijon vinaigrette."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vỏ bánh ngàn lớp nở giòn tan vàng rực như nắng, ôm trọn nhân nấm rừng xào bơ tỏi ngò tây Bourgogne thơm lừng cả gian phòng!",
+    "fr": "Pâte feuilletée dorée et croustillante garnie d'une poêlée forestière au beurre d'ail et persil façon Bourgogne",
+    "en": "Crisp golden puff-pastry pillows overflowing with Burgundy garlic-parsley buttered forest mushrooms"
+  },
+  "story": {
+    "vi": "Lấy cảm hứng trực tiếp từ hương bơ tỏi ngò tây huyền thoại của ốc sên Bourgogne (Beurre Persillé), nhưng dùng nấm mỡ, nấm hương và nấm đùi gà để 100% thực khách (kể cả ăn chay!) đều mê mẩn!",
+    "fr": "Toute la magie du célèbre beurre persillé bourguignon appliquée à une poêlée généreuse de champignons forestiers !",
+    "en": "All the intoxicating magic of Burgundy's iconic garlic-parsley butter paired with meaty mushrooms everyone loves!"
+  }
+}

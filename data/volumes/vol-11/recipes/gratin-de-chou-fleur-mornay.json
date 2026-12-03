@@ -1,0 +1,216 @@
+{
+  "id": "gratin-de-chou-fleur-mornay",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Súp Lơ Nướng Phô Mai (Gratin Chou-Fleur)",
+    "fr": "Gratin de Chou-Fleur Sauce Mornay",
+    "en": "Golden Cauliflower Gratin in Mornay Sauce"
+  },
+  "phonetic": {
+    "ipa": "/ɡʁa.tɛ̃ də ʃu flœʁ/",
+    "vi_read": "Gờ-ra-tanh đơ Su Phờ-lơ",
+    "search_ascii": "gratin de chou fleur mornay bechamel comte gruyere cauliflower bretagne"
+  },
+  "time": "47'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.55,
+      "label": {
+        "vi": "Xốt Mẹ #1 Béchamel → Xốt Con Mornay",
+        "fr": "Sauce Mère Béchamel → Sauce Mornay",
+        "en": "Mother Béchamel Becomes Rich Mornay"
+      },
+      "note": {
+        "vi": "Hấp khô bông súp lơ trước giữ độ giòn ngọt và giúp Xốt Mornay bám dày quyến rũ thay vì bị pha loãng.",
+        "fr": "Des fleurettes bien sèches permettent à la sauce Mornay de napper généreusement sans jamais rendre d'eau.",
+        "en": "Dry steamed florets hold thick cheese Mornay tightly with zero watery dilution in the dish."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Súp lơ trắng tươi tách bông đều nhau",
+      "fr": "1 beau chou-fleur en fleurettes",
+      "en": "1 large white cauliflower, florets",
+      "amount": "850 g"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem (cho xốt Mornay)",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Bơ lạt (40 g) + Bột mì đa dụng (40 g)",
+      "fr": "Beurre (40 g) + farine (40 g)",
+      "en": "40 g butter + 40 g flour",
+      "amount": "40 g + 40 g"
+    },
+    {
+      "vi": "Phô mai Comté / Gruyère bào sợi (chia 2 lần)",
+      "fr": "Comté ou Gruyère râpé",
+      "en": "Grated Comté or Gruyère",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Mù tạt Dijon (1 tsp — bí quyết nâng vị phô mai!)",
+      "fr": "Moutarde de Dijon (1 c. à c.)",
+      "en": "Dijon mustard (1 tsp)",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, vụn bánh mì (2 tbsp) & tiêu…",
+      "fr": "Muscade, chapelure & poivre blanc",
+      "en": "Nutmeg, breadcrumbs & pepper",
+      "amount": "2 tbsp vụn"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tuyệt kỹ CHỐNG SŨNG NƯỚC khay Gratin → Luôn HẤP cách thủy súp lơ đúng 7–8 phút (hoặc nướng sơ lò 210°C 15 phút cho bốc hết nước!) thay…",
+      "fr": "Zéro eau au fond → Cuire les fleurettes à la vapeur (7–8 min al dente) ou rôties au four plutôt que bouillies !",
+      "en": "Zero watery sauce → Steam florets al dente (7–8 min) or roast briefly instead of boiling waterlogged!"
+    },
+    {
+      "vi": "Bí quyết thêm 1 tsp mù tạt Dijon vào Xốt Mornay → Không hề cay mà khuếch đại hương thơm đậm đà của phô mai Comté lên gấp đôi!",
+      "fr": "Secret de sauce Mornay → 1 c. à c. de moutarde de Dijon décuple le goût du fromage sans piquer.",
+      "en": "Chef cheese booster → 1 tsp Dijon mustard amplifies savory cheese flavor dramatically without tasting sharp!"
+    },
+    {
+      "vi": "Phối đôi Súp lơ trắng & Bông cải xanh (Broccoli) → Dùng nửa trắng nửa xanh cho khay Gratin hai sắc đẹp mắt giàu dinh dưỡng hơn nữa!",
+      "fr": "Duo coloré → Marier moitié chou-fleur, moitié brocoli pour un gratin bicolore magnifique.",
+      "en": "Two-tone upgrade → Split half white cauliflower and half green broccoli florets for vibrant color!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Tách 850 g súp lơ trắng thành những bông vừa ăn đều nhau; hấp cách thủy 7–8 phút tới vừa chín giòn nhẹ (al dente, KHÔNG mềm nát!), trải ra khăn sạch cho bốc…",
+      "fr": "Cuire les fleurettes 7–8 min à la vapeur (encore fermes) puis laisser sécher quelques minutes à l'air libre.",
+      "en": "Steam uniform cauliflower florets 7–8 min until just tender-crisp; spread out briefly so steam evaporates dry."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Nấu Xốt Mẹ Béchamel: đun chảy 40 g bơ lửa vừa, rắc 40 g bột mì khuấy đều 2 phút tạo Roux trắng thơm mùi bánh quy (không cháy nâu).",
+      "fr": "Fondre 40 g de beurre, incorporer 40 g de farine et cuire le roux blanc 2 min en remuant.",
+      "en": "Melt 40 g butter, whisk in 40 g flour, and cook white roux 2 minutes without browning."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Rót từ từ 500 ml sữa tươi vào khuấy liên tục bằng phới lồng không vón cục; đun sôi liu riu 5 phút cho xốt sánh mượt bám lưng muỗng.",
+      "fr": "Verser 500 ml de lait progressivement au fouet sans grumeaux ; cuire 5 min à frémissement doux.",
+      "en": "Stream in 500 ml milk whisking constantly until lump-free; simmer gently 5 minutes until thick and glossy."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Tắt bếp khuấy tan 90 g phô mai Comté/Gruyère bào, 1 tsp mù tạt Dijon, 1/4 tsp nhục đậu khấu, muối và tiêu trắng thành Xốt Mornay béo mịn!",
+      "fr": "Hors du feu fondre 90 g de Comté râpé, 1 c. à c. de Dijon, muscade, sel et poivre blanc (Sauce Mornay).",
+      "en": "Off heat, melt in 90 g grated Comté, 1 tsp Dijon, nutmeg, salt, and white pepper into silky Mornay sauce!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng lò 200°C. Xếp bông súp lơ ráo nước vào khay gốm phết bơ (26×18 cm), chan ngập Xốt Mornay kín khắp bông rồi rắc 60 g phô mai còn lại trộn 2 tbsp vụn…",
+      "fr": "Ranger le chou-fleur en plat beurré, couvrir de sauce Mornay puis du reste de Comté mêlé de chapelure.",
+      "en": "Arrange dry florets in a buttered dish, pour Mornay all over, and scatter remaining 60 g cheese + 2 tbsp breadcrumbs."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Đút lò 200°C trong 22–25 phút đến khi mặt phô mai sôi sục vàng ruộm giòn cạnh; nghỉ 6 phút, rắc ngò tây băm và múc nóng hổi!",
+      "fr": "Gratiner 22–25 min à 200 °C jusqu'à croûte dorée et bouillonnante ; reposer 6 min et servir !",
+      "en": "Bake 22–25 min at 200°C until bubbling golden-brown and crisp; rest 6 min, scatter parsley, and serve hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Trộn 2 tbsp vụn bánh mì khô với 60 g phô mai rắc mặt — lớp vỏ Gratin sẽ giòn lách tách vàng đều hơn gấp đôi chỉ rắc phô mai không!",
+    "fr": "Mêler 2 c. à s. de chapelure au fromage de surface crée un gratiné croustillant incomparable !",
+    "en": "Tossing 2 tbsp breadcrumbs with the topping cheese doubles the crisp golden crunch on top!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn làm món chính chay ấm áp cùng bánh mì đồng quê nướng giòn và salad rau xanh trộn giấm chua sắc!",
+      "fr": "Délicieux en plat végétarien complet avec une salade verte croquante, ou en garniture de rôti.",
+      "en": "Serves wonderfully as a cozy vegetarian main with sharp green salad, or alongside roast chicken!"
+    },
+    {
+      "vi": "Múc kèm chút tiêu đen mới xay khi vừa rời lò — hương bơ nhục đậu khấu và phô mai nướng thơm nức gian bếp!",
+      "fr": "Un tour de moulin à poivre à table révèle tout le parfum de muscade et Comté rôti.",
+      "en": "Add fresh cracked pepper at the table to highlight roasted Comté and warm nutmeg."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những bông súp lơ trắng Bretagne hấp vừa giòn ngọt, phủ ngập xốt phô mai Mornay (từ Xốt Mẹ Béchamel!) nướng vàng sủi bọt thơm nhục đậu khấu",
+    "fr": "Fleurettes de chou-fleur croquantes nappées de sauce Mornay au Comté et gratinées dorées au four",
+    "en": "Tender-crisp white cauliflower florets bathed in velvety Comté Mornay sauce beneath a bubbling golden-brown crust"
+  },
+  "story": {
+    "vi": "Bretagne là vựa súp lơ trắng lớn nhất châu Âu! Khi biến tấu Xốt Mẹ #1 Béchamel thêm phô mai Comté/Gruyère (Xốt Mornay), súp lơ mộc mạc hóa thành khay Gratin ấm áp cả nhà tranh nhau ăn!",
+    "fr": "Fierté maraîchère de Bretagne : la sauce Mornay au Comté transforme le chou-fleur en gratin irrésistible.",
+    "en": "Celebrating Brittany's famed cauliflower harvests—Mother Sauce #1 Béchamel enriched with Comté makes pure comfort!"
+  }
+}

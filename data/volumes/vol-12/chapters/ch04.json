@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#8C3446",
+  "title": {
+    "vi": "Chương 4 · Tráng Miệng Noël & Thức Uống Ấm Đêm Đông",
+    "fr": "Chap. 4 · Desserts de Noël & Vin Chaud",
+    "en": "Ch.4 · Noël Desserts & Spiced Mulled Wine"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Tráng Miệng Noël & Thức Uống Ấm Đêm Đông",
+    "fr": "CH.4 · Desserts de Noël & Vin Chaud",
+    "en": "CH.4 · Noël Desserts & Spiced Mulled Wine"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Tráng Miệng Noël…",
+    "fr": "Ch.4 · Desserts de Noël…",
+    "en": "Ch.4 · Noël Desserts &…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "buche-de-noel-chocolat-marrons",
+    "couronne-des-rois-brioche-provence",
+    "vin-chaud-aux-epices-alsace",
+    "mendiants-chocolat-provence"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 4 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 4 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Tráng Miệng Noël & Thức Uống Ấm Đêm Đông",
+      "fr": "Desserts de Noël & Vin Chaud",
+      "en": "Noël Desserts & Spiced Mulled Wine"
+    },
+    "lead": {
+      "vi": "Bánh khúc cây Bûche de Noël sô-cô-la hạt dẻ, bánh vương miện hoa cam Provence, vang nóng quế hồi và sô-cô-la Mendiants",
+      "fr": "Bûche de Noël chocolat-marrons, Couronne des Rois briochée, Vin chaud d'Alsace et Mendiants aux fruits secs",
+      "en": "Chocolate-chestnut Bûche de Noël, Provence King Crown brioche, Alsace spiced mulled wine, and Mendiants"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Từ chợ Giáng Sinh Strasbourg đến 13 món tráng miệng vùng Provence, vị sô-cô-la đắng, quế hồi và cam hoa mở ra không khí lễ hội.",
+      "fr": "Des marchés de Noël alsaciens aux Treize Desserts de Provence, chocolat, agrumes et épices enchantent l'hiver.",
+      "en": "From Alsace Christmas markets to Provence's Thirteen Desserts, dark chocolate, citrus, and warm spices close the feast."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bánh cuộn (Biscuit roulé): 4 trứng gà, 100 g…",
+        "Bột mì số 11/13 (Bột làm bánh mì) & men khô…",
+        "Rượu vang đỏ vị quả chín dịu (Merlot/Pinot Noir)…"
+      ],
+      "fr": [
+        "4 œufs, 100 g sucre, 75 g farine & 25 g cacao",
+        "Farine T45/T55 & levure boulangère sèche",
+        "Vin rouge fruité (ou jus de raisin/pomme 0 %)"
+      ],
+      "en": [
+        "4 eggs, 100 g sugar, 75 g flour & 25 g cocoa",
+        "Bread/all-purpose flour & instant yeast",
+        "Fruity red wine (or 0% red grape/apple juice)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Từ chợ Giáng Sinh Strasbourg đến 13 món tráng miệng vùng Provence, vị sô-cô-la đắng, quế hồi và cam hoa mở ra…</span>",
+      "fr": "<b>Note chap. 4 :</b><span>Des marchés de Noël alsaciens aux Treize Desserts de Provence, chocolat, agrumes et épices enchantent l'hiver.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>From Alsace Christmas markets to Provence's Thirteen Desserts, dark chocolate, citrus, and warm spices close the…</span>"
+    },
+    "card_descs": {
+      "buche-de-noel-chocolat-marrons": {
+        "vi": "Bánh bông lan cuộn ca cao mềm như mây ôm lớp kem hạt dẻ béo thơm, phủ áo Ganache sô-cô-la đen kẻ vân vỏ cây…",
+        "fr": "Biscuit roulé au cacao ultra-moelleux garni de chantilly aux marrons, nappé de ganache chocolat striée façon écorce",
+        "en": "Feather-light cocoa sponge rolled around whipped chestnut cream and cloaked in bark-textured dark chocolate ganache"
+      },
+      "couronne-des-rois-brioche-provence": {
+        "vi": "Vòng bánh Brioche bơ mềm tơi hương nước hoa cam và vỏ chanh vàng, đính ngọc mứt quả sên rực rỡ và đường hạt…",
+        "fr": "Grande couronne briochée moelleuse à la fleur d'oranger, parée de sucre perlé et de fruits confits étincelants",
+        "en": "Fluffy orange-blossom butter brioche crown studded with sparkling pearl sugar and jewel-like candied citrus"
+      },
+      "vin-chaud-aux-epices-alsace": {
+        "vi": "Ly thức uống đỏ ruby bốc khói thơm ngào ngạt vỏ cam vàng, quế thanh, hoa hồi, đinh hương và mật ong — linh…",
+        "fr": "Breuvage rubis fumant aux agrumes, cannelle, badiane, clous de girofle et miel : le parfum des marchés de Noël d'Alsace",
+        "en": "Steaming ruby-red spiced mulled wine infused with fresh orange, cinnamon, star anise, cloves & honey"
+      },
+      "mendiants-chocolat-provence": {
+        "vi": "Những đồng xu sô-cô-la đen 70% bóng mịn giòn tách đính 4 loại hạt & quả khô tượng trưng (hạnh nhân, hạt phỉ…",
+        "fr": "Palets fins de chocolat noir brillant couronnés des quatre fruits secs traditionnels de Provence — élégants et croquants",
+        "en": "Glossy snappy 70% dark chocolate medallions crowned with toasted nuts and dried fruits—Provence's edible holiday jewels"
+      }
+    }
+  }
+}

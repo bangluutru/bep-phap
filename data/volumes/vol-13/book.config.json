@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 13 — Hải Sản Bờ Biển Pháp & Cá Hai Miền Biển",
+    "fr": "Bếp Pháp Vol. 13 — Fruits de Mer & Poissons des Côtes",
+    "en": "Bếp Pháp Vol. 13 — French Coastal Seafood & Fine Fish"
+  },
+  "subtitle": {
+    "vi": "16 tinh hoa biển Pháp: Moules Marinières, Homard Thermidor, Bisque tôm hùm, Cá vược nướng muối, Encornets Sète & Truite hạnh nhân",
+    "fr": "16 recettes marines : Moules marinières, Homard Thermidor, Bisque, Bar en croûte de sel, Encornets sétois & Truite amandine",
+    "en": "16 coastal classics: Moules Marinières, Lobster Thermidor, Bisque, Salt-Crusted Sea Bass, Stuffed Squid & Trout Amandine"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-marseille",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#245B6E",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 13 · Hải Sản Bờ Biển Pháp & Cá Hai Miền Biển",
+    "badge": {
+      "vi": "TẬP 13 · HẢI SẢN HAI BỜ BIỂN PHÁP",
+      "fr": "TOME 13 · FRUITS DE MER & POISSONS",
+      "en": "VOL. 13 · ATLANTIC & MEDITERRANEAN SEAFOOD"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 13",
+      "fr": "Bếp Pháp · Volume 13",
+      "en": "Bếp Pháp · Volume 13"
+    },
+    "title_sub": {
+      "vi": "Hải Sản Bờ Biển Pháp & Cá Hai Miền Biển",
+      "fr": "Fruits de Mer & Poissons des Côtes",
+      "en": "French Coastal Seafood & Fine Fish"
+    },
+    "subtitle": {
+      "vi": "16 tinh hoa biển Pháp: Moules Marinières, Homard Thermidor, Bisque tôm hùm, Cá vược nướng muối, Encornets Sète & Truite hạnh nhân",
+      "fr": "16 recettes marines : Moules marinières, Homard Thermidor, Bisque, Bar en croûte de sel, Encornets sétois & Truite amandine",
+      "en": "16 coastal classics: Moules Marinières, Lobster Thermidor, Bisque, Salt-Crusted Sea Bass, Stuffed Squid & Trout Amandine"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 CÔNG THỨC TẬP 13",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES VOL. 13",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES VOL. 13"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Chào mừng bạn mở trang sách Bếp Pháp!",
+      "fr": "<b>Bon appétit !</b> Bienvenue dans ce carnet de cuisine française !",
+      "en": "<b>Bon appétit!</b> Welcome into this chapter of French home cooking!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 13 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 13",
+      "en": "bếp pháp culinary handbook · volume 13"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "madame_claire_normandie",
+      "chef_henri_paris",
+      "mamie_solange_provence"
+    ],
+    "mentor_colors": [
+      "#245B6E",
+      "#233D5E",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#245B6E",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 13 · HẢI SẢN BỜ BIỂN PHÁP & CÁ HAI MIỀN BIỂN",
+      "q": "Từ Đại Tây Dương Mát Lạnh Đến Nắng Vàng Địa Trung Hải",
+      "story": "Sở hữu hơn 3.400 km đường bờ biển ôm trọn Kênh Manche, Đại Tây Dương và Địa Trung Hải, nước Pháp nâng hải sản lên tầm nghệ thuật: vẹm hấp vang trắng, tôm hùm Thermidor, súp kem Bisque, cá nướng muối giữ mọng nước và xốt Sauce Vierge dầu olive cà chua tươi mát!",
+      "mentors_head": "3 CỐ VẤN ĐỒNG HÀNH TẬP 13",
+      "mentors": [
+        [
+          "Bà Claire · Normandie",
+          "Dẫn dắt kỹ thuật cốt lõi và chuẩn vị vùng miền của tập sách."
+        ],
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Gợi ý chọn bơ, gia vị và mẹo thay thế nguyên liệu thực tế tại nhà."
+        ],
+        [
+          "Bà Nội Solange · Marseille",
+          "Khóa nhịp lửa, thời gian nướng–hầm và cách bày biện bàn ăn Pháp."
+        ]
+      ],
+      "b_right": "NGUYÊN TẮC VÀNG KHI THỰC HÀNH",
+      "w_title": "1. Chuẩn Bị Sẵn Sàng (Mise en Place)",
+      "w_rules_title": "3 Bí quyết thành công ngay lần đầu",
+      "w_r1": [
+        "Cân đong chính xác nguyên liệu",
+        "Đọc trọn 6 bước và cân sẵn bơ, bột, gia vị trước khi bật bếp"
+      ],
+      "w_r2": [
+        "Tôn trọng nhiệt độ và thời gian nghỉ",
+        "Nhiệt độ phòng, ủ lạnh hay hầm lửa nhỏ quyết định 80% độ ngon"
+      ],
+      "w_r3": [
+        "Linh hoạt nguyên liệu Việt Nam",
+        "Tận dụng bảng gợi ý thay thế và phiên bản 0% cồn cuối mỗi trang"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Mỗi món đều có phiên âm IPA & cách đọc ngắn để bạn gọi tên chuẩn như người Paris!"
+    },
+    "fr": {
+      "b_left": "VOL. 13 · FRUITS DE MER & POISSONS DES CÔTES",
+      "q": "De l'Atlantique Nord aux Criques Méditerranéennes",
+      "story": "Entre Manche, Atlantique et Méditerranée, la cuisine marine française célèbre la fraîcheur pure : moules marinières, homard Thermidor, bisque, bar au sel et sauce vierge.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 13",
+      "mentors": [
+        [
+          "Madame Claire · Normandie",
+          "Guide les gestes clés et l'équilibre des saveurs."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Partage ses astuces d'ingrédients et d'équivalences maison."
+        ],
+        [
+          "Mamie Solange · Marseille",
+          "Veille aux cuissons justes et à l'art de la table française."
+        ]
+      ],
+      "b_right": "RÈGLES D'OR EN CUISINE",
+      "w_title": "1. La Mise en Place avant tout",
+      "w_rules_title": "3 Clés pour réussir dès la première fois",
+      "w_r1": [
+        "Peser avec précision",
+        "Préparer chaque ingrédient avant d'allumer le feu"
+      ],
+      "w_r2": [
+        "Respecter températures et repos",
+        "Chaleur douce ou repos au frais font la texture"
+      ],
+      "w_r3": [
+        "Adapter avec justesse",
+        "Chaque fiche propose des alternatives pratiques sans alcool"
+      ],
+      "an_tip": "<b>Astuce :</b> Chaque recette inclut sa prononciation IPA et son équilibre des 5 notes."
+    },
+    "en": {
+      "b_left": "VOL. 13 · FRENCH COASTAL SEAFOOD & FINE FISH",
+      "q": "From Bracing Atlantic Tides to Sunlit Mediterranean Coves",
+      "story": "Blessed with Channel, Atlantic, and Mediterranean coastlines, French seafood celebrates ocean sweetness—from crisp Moules Marinières and Lobster Thermidor to vibrant Provençal Sauce Vierge.",
+      "mentors_head": "YOUR VOLUME 13 MENTORS",
+      "mentors": [
+        [
+          "Madame Claire · Normandy",
+          "Guides the core French techniques and flavor balance."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Shares practical ingredient tips and home-cook swaps."
+        ],
+        [
+          "Mamie Solange · Marseille",
+          "Masters heat timing, finishing touches, and French table craft."
+        ]
+      ],
+      "b_right": "GOLDEN HOME-KITCHEN RULES",
+      "w_title": "1. Start with Calm Mise en Place",
+      "w_rules_title": "Three keys to first-try success",
+      "w_r1": [
+        "Weigh ingredients upfront",
+        "Measure butter, flour, and aromatics before heating the pan"
+      ],
+      "w_r2": [
+        "Honor temperature & resting",
+        "Gentle heat and proper chilling create authentic French texture"
+      ],
+      "w_r3": [
+        "Use practical local swaps",
+        "Every spread includes real Vietnam swaps and 0% alcohol options"
+      ],
+      "an_tip": "<b>Kitchen Tip:</b> Every dish includes IPA phonetics and 5-note balance guidance!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Dẫn Nhập <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Chương Tập 13 <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Intro <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Intro <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "HƯƠNG VỊ XUÂN – HẠ",
+      "sl": "Nguyên liệu tươi sáng, chua thanh, thảo mộc vườn và trái cây chín mọng",
+      "hr": "HƯƠNG VỊ THU – ĐÔNG",
+      "sr": "Nồi hầm ấm áp, bơ cháy thơm nồng, phô mai tan chảy và bánh lò nóng"
+    },
+    "fr": {
+      "hl": "SAVEURS PRINTEMPS–ÉTÉ",
+      "sl": "Produits frais, herbes du jardin, agrumes et fruits de saison",
+      "hr": "SAVEURS AUTOMNE–HIVER",
+      "sr": "Mijotés réconfortants, beurre noisette, fromages et four chaud"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER TABLE",
+      "sl": "Bright herbs, fresh citrus, tender produce, and sunlit flavors",
+      "hr": "AUTUMN–WINTER TABLE",
+      "sr": "Cozy braises, brown butter, melted cheese, and warm oven bakes"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#245B6E",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "BẢN ĐỒ 4 CHƯƠNG TẬP 13",
+      "fr": "CARTE DES 4 CHAPITRES · VOL. 13",
+      "en": "FOUR CHAPTERS OF VOLUME 13"
+    },
+    "right_banner": {
+      "vi": "ĐIỂM NHẤN TERROIR & KỸ PHÁP",
+      "fr": "TERROIR & SAVOIR-FAIRE",
+      "en": "TERROIR & TECHNIQUE HIGHLIGHTS"
+    },
+    "essay_title": {
+      "vi": "Từ Đại Tây Dương Mát Lạnh Đến Nắng Vàng Địa Trung Hải",
+      "fr": "De l'Atlantique Nord aux Criques Méditerranéennes",
+      "en": "From Bracing Atlantic Tides to Sunlit Mediterranean Coves"
+    },
+    "essay_body": {
+      "vi": "Sở hữu hơn 3.400 km đường bờ biển ôm trọn Kênh Manche, Đại Tây Dương và Địa Trung Hải, nước Pháp nâng hải sản lên tầm nghệ thuật: vẹm hấp vang trắng, tôm hùm Thermidor, súp kem Bisque, cá nướng muối giữ mọng nước và xốt Sauce Vierge dầu olive cà chua tươi mát!",
+      "fr": "Entre Manche, Atlantique et Méditerranée, la cuisine marine française célèbre la fraîcheur pure : moules marinières, homard Thermidor, bisque, bar au sel et sauce vierge.",
+      "en": "Blessed with Channel, Atlantic, and Mediterranean coastlines, French seafood celebrates ocean sweetness—from crisp Moules Marinières and Lobster Thermidor to vibrant Provençal Sauce Vierge."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Công Thức Tập 13",
+      "fr": "4 Chapitres · 16 Recettes Vol. 13",
+      "en": "4 Chapters · 16 Recipes Vol. 13"
+    },
+    "table_rows": [
+      {
+        "color": "#245B6E",
+        "cols": {
+          "vi": [
+            "Ch.1 · Vỏ Hai Mảnh & Sò…",
+            "Vẹm Xanh Hấp Vang Trắng, Vẹm Hấp Rượu Táo Kem…",
+            "Vẹm xanh hấp vang trắng, vẹm hấp rượu táo kem Normandie, hàu…"
+          ],
+          "fr": [
+            "Ch.1 · Coquillages &…",
+            "Moules Marinières & Frites Maison, Moules à la…",
+            "Moules marinières, Moules normandes au cidre, Huîtres au sabayon…"
+          ],
+          "en": [
+            "Ch.1 · Atlantic…",
+            "Classic White-Wine Moules Marinières, Normandy…",
+            "Classic Moules Marinières, Normandy cider mussels, Champagne…"
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.2 · Tôm Hùm, Sò Điệp…",
+            "Tôm Hùm Đút Lò Xốt Kem, Sò Điệp Áp Chảo Kem Táo…",
+            "Tôm hùm đút lò Thermidor, sò điệp áp chảo kem táo, súp kem…"
+          ],
+          "fr": [
+            "Ch.2 · Homard…",
+            "Homard Thermidor Gratiné au Comté, Saint-Jacques…",
+            "Homard Thermidor, Saint-Jacques à la normande, Bisque de homard…"
+          ],
+          "en": [
+            "Ch.2 · Lobster…",
+            "Classic Gratinéed Lobster Thermidor, Pan-Seared…",
+            "Lobster Thermidor, pan-seared Normandy scallops, velvety…"
+          ]
+        }
+      },
+      {
+        "color": "#233D5E",
+        "cols": {
+          "vi": [
+            "Ch.3 · Cá Đại Tây Dương…",
+            "Cá Vược Nướng Bọc Muối Hạt, Cá Bơn Hấp Xốt Bơ…",
+            "Cá vược nướng bọc muối hạt, cá bơn hấp xốt Hollandaise, cá đuối…"
+          ],
+          "fr": [
+            "Ch.3 · Grands Poissons…",
+            "Bar de Ligne en Croûte de Sel & Fenouil, Turbot…",
+            "Bar en croûte de sel, Turbot sauce hollandaise, Raie au beurre…"
+          ],
+          "en": [
+            "Ch.3 · Channel &…",
+            "Salt-Crusted Sea Bass with Fennel, Poached Turbot…",
+            "Salt-crusted sea bass, poached turbot with Hollandaise, skate in…"
+          ]
+        }
+      },
+      {
+        "color": "#4A6B54",
+        "cols": {
+          "vi": [
+            "Ch.4 · Hải Sản Địa…",
+            "Mực Ống Nhồi Thịt Sốt Cà Sète, Cá Chẽm Nướng Thì…",
+            "Mực ống nhồi thịt sốt cà Sète, cá chẽm nướng thì là tây, cá phèn…"
+          ],
+          "fr": [
+            "Ch.4 · Saveurs Marines…",
+            "Encornets Farcis à la Sétoise, Loup de Mer Grillé…",
+            "Encornets farcis à la sétoise, Loup grillé au fenouil, Rougets…"
+          ],
+          "en": [
+            "Ch.4 · Mediterranean…",
+            "Sète-Style Stuffed Calamari in Tomato, Provençal…",
+            "Sète stuffed squid, grilled sea bass with fennel, red mullet…"
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hành trình Tập 13:</b> 16 công thức chọn lọc với định lượng gam/ml chuẩn xác, 6 bước minh họa màu nước và hướng dẫn mua nguyên liệu tại Việt Nam.",
+      "fr": "<b>Parcours Vol. 13 :</b> 16 recettes illustrées étape par étape à l'aquarelle avec grammages précis et astuces terroir.",
+      "en": "<b>Volume 13 Journey:</b> 16 curated recipes with gram-accurate ratios, 6 watercolor step panels, and practical swaps."
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ chương để đi thẳng đến nhóm món yêu thích trong Tập 13.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 13.",
+      "en": "Tap any card to jump directly into that Volume 13 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "ch01",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.1 · Vỏ Hai Mảnh & Sò…",
+          "fr": "Ch.1 · Coquillages &…",
+          "en": "Ch.1 · Atlantic…"
+        },
+        "place": {
+          "vi": "Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Nord & Ouest Beurre–Cidre",
+          "en": "North & Atlantic Butter Coast"
+        },
+        "signature": {
+          "vi": "Vẹm Xanh Hấp Vang Trắng, Vẹm Hấp Rượu Táo Kem…",
+          "fr": "Moules Marinières & Frites Maison, Moules à la…",
+          "en": "Classic White-Wine Moules Marinières, Normandy…"
+        }
+      },
+      {
+        "chapter_id": "ch02",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.2 · Tôm Hùm, Sò Điệp…",
+          "fr": "Ch.2 · Homard…",
+          "en": "Ch.2 · Lobster…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Tôm Hùm Đút Lò Xốt Kem, Sò Điệp Áp Chảo Kem…",
+          "fr": "Homard Thermidor Gratiné au Comté…",
+          "en": "Classic Gratinéed Lobster Thermidor…"
+        }
+      },
+      {
+        "chapter_id": "ch03",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.3 · Cá Đại Tây Dương…",
+          "fr": "Ch.3 · Grands Poissons…",
+          "en": "Ch.3 · Channel &…"
+        },
+        "place": {
+          "vi": "Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Nord & Ouest Beurre–Cidre",
+          "en": "North & Atlantic Butter Coast"
+        },
+        "signature": {
+          "vi": "Cá Vược Nướng Bọc Muối Hạt, Cá Bơn Hấp Xốt Bơ…",
+          "fr": "Bar de Ligne en Croûte de Sel & Fenouil…",
+          "en": "Salt-Crusted Sea Bass with Fennel, Poached…"
+        }
+      },
+      {
+        "chapter_id": "ch04",
+        "image": "landmarks/landmark_provence_corse.png",
+        "name": {
+          "vi": "Ch.4 · Hải Sản Địa…",
+          "fr": "Ch.4 · Saveurs Marines…",
+          "en": "Ch.4 · Mediterranean…"
+        },
+        "place": {
+          "vi": "Nam Địa Trung Hải & Corse",
+          "fr": "Midi Méditerranéen & Corse",
+          "en": "Mediterranean South & Corsica"
+        },
+        "signature": {
+          "vi": "Mực Ống Nhồi Thịt Sốt Cà Sète, Cá Chẽm Nướng…",
+          "fr": "Encornets Farcis à la Sétoise, Loup de Mer…",
+          "en": "Sète-Style Stuffed Calamari in Tomato…"
+        }
+      }
+    ]
+  }
+}

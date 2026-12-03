@@ -1,0 +1,216 @@
+{
+  "id": "filet-de-boeuf-en-croute",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Thăn Bò Bọc Bánh Ngàn Lớp (Filet en Croûte)",
+    "fr": "Filet de Bœuf en Croûte aux Champignons",
+    "en": "French Beef Tenderloin en Croûte"
+  },
+  "phonetic": {
+    "ipa": "/fi.lɛ də bœf ɑ̃ kʁut/",
+    "vi_read": "Phi-lê đơ Bớp ăng Crút",
+    "search_ascii": "filet de boeuf en croute beef wellington duxelles puff pastry holiday"
+  },
+  "time": "75'",
+  "servings": "6",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Chống Ẩm Ba Tầng Giữ Đáy Giòn Tan",
+        "fr": "Triple Barrière Anti-Humidité",
+        "en": "Three-Layer Moisture Shield Keeps Pastry Crisp"
+      },
+      "note": {
+        "vi": "Duxelles xào thật khô + lá giăm bông/crêpe + nướng trên khay đã làm nóng sẵn triệt tiêu hoàn toàn nỗi ám ảnh đáy bánh bị ướt nhũn!",
+        "fr": "Duxelles bien sèche, crêpe/jambon et plaque préchauffée garantissent une croûte croustillante dessus comme dessous.",
+        "en": "Bone-dry duxelles, crêpe/ham wrap, and a preheated baking tray eliminate soggy bottoms forever!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thăn nội bò nguyên khối đều thân (Center-cut…",
+      "fr": "Cœur de filet de bœuf paré",
+      "en": "Center-cut beef tenderloin",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Nấm mỡ nâu băm siêu nhuyễn & hành tím băm…",
+      "fr": "Champignons bruns & échalotes hachés fin",
+      "en": "Finely minced cremini & shallots",
+      "amount": "400 g + 2 củ"
+    },
+    {
+      "vi": "Giăm bông muối thái thật mỏng (Parma/Bayonne)…",
+      "fr": "Tranches fines de jambon de Bayonne (ou crêpes)",
+      "en": "Thin Bayonne/Parma ham (or thin crêpes)",
+      "amount": "8 lát mỏng"
+    },
+    {
+      "vi": "Mù tạt Dijon mịn, bơ lạt & dầu thực vật chịu nhiệt",
+      "fr": "Moutarde de Dijon, beurre & huile",
+      "en": "Smooth Dijon mustard, butter & oil",
+      "amount": "2 tbsp + 25 g"
+    },
+    {
+      "vi": "Tấm bánh ngàn lớp bơ (Puff pastry) giữ thật lạnh",
+      "fr": "Pâte feuilletée pur beurre froide",
+      "en": "Chilled all-butter puff pastry",
+      "amount": "1 tấm lớn (320 g)"
+    },
+    {
+      "vi": "2 lòng đỏ trứng + 1 nhúm muối hoa (phết bóng mặt)",
+      "fr": "Jaunes d'œufs & fleur de sel",
+      "en": "Egg yolks & fleur de sel",
+      "amount": "2 cái"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không ăn thịt heo (Halal / thay giăm bông) → Quấn 2 chiếc bánh Crêpe mặn siêu mỏng (từ bột mì + trứng + sữa) thay cho giăm bông muối …",
+      "fr": "Sans porc → Envelopper le filet dans deux fines crêpes salées aux herbes : la méthode classique française anti-humidité !",
+      "en": "Pork-free classic → Wrap tenderloin in two paper-thin savory crêpes instead of ham—the authentic French moisture shield!"
+    },
+    {
+      "vi": "Thịt thăn nội bò Úc/Mỹ tại Việt Nam → Chọn khúc giữa tròn đều (đường kính 7–8 cm) để thời gian nướng chín đều từ đầu đến cuối khối thịt.",
+      "fr": "Forme régulière → Demander au boucher le cœur du filet, bien cylindrique pour une cuisson homogène.",
+      "en": "Even cylinder → Ask for a uniform center-cut tenderloin (7–8 cm thick) so every slice cooks evenly pink."
+    },
+    {
+      "vi": "Làm phiên bản cá hồi (Saumon en Croûte) → Thay thăn bò bằng 700 g phi-lê cá hồi tươi + nấm/rau bina xào khô, nướng 25 phút cũng tuyệt…",
+      "fr": "Variante poisson → Remplacer le bœuf par 700 g de saumon frais et épinards tombés au beurre.",
+      "en": "Seafood twist → Swap beef for 700 g salmon fillet and sautéed spinach for a glorious Saumon en Croûte!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Ướp muối tiêu khối thăn bò, áp chảo cực nóng với 1 tbsp dầu chỉ 60 giây mỗi mặt cho sém thơm toàn thân (lõi vẫn sống!), nhấc ra quét ngay 2 tbsp mù tạt…",
+      "fr": "Saisir le filet 1 min par face à feu vif, badigeonner aussitôt de moutarde de Dijon et refroidir complètement.",
+      "en": "Sear seasoned tenderloin 60 sec per side in ripping-hot oil, brush immediately with Dijon mustard, and chill completely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Băm/xay nhuyễn 400 g nấm + 2 củ hành tím + cỏ xạ hương; xào lửa vừa với 25 g bơ suốt 12–15 phút đến khi bay cạn sạch 100% hơi nước thành hỗn hợp Duxelles…",
+      "fr": "Faire sécher les champignons et échalotes hachés 12–15 min au beurre jusqu'à duxelles totalement sèche ; refroidir.",
+      "en": "Cook finely minced mushrooms, shallots, and thyme 12–15 minutes until bone-dry savory duxelles paste forms; cool fully."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Trải màng bọc thực phẩm, xếp chồng 8 lát giăm bông (hoặc 2 lá Crêpe), phết đều Duxelles nấm, đặt khối thăn bò lạnh lên rồi cuộn tròn thật chặt xoắn 2 đầu…",
+      "fr": "Étaler jambon (ou crêpes) et duxelles sur film, rouler le filet bien serré en boudin et réfrigérer 30 min.",
+      "en": "Layer ham (or crêpes) and duxelles on cling film, roll tightly around chilled beef, twist ends, and chill 30 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Trải tấm bột ngàn lớp lạnh, bóc màng bọc đặt cuộn thịt vào giữa, gói kín mí (dùng lòng đỏ trứng dán mép bột!), lật mặt mí xuống dưới, quét lòng đỏ trứng và…",
+      "fr": "Envelopper dans la pâte feuilletée froide, souder au jaune d'œuf, retourner, dorer, rayer au couteau et réfrigérer 20 min.",
+      "en": "Wrap cold beef log in chilled puff pastry, seal seams with egg yolk, flip seam-side down, score decorative lines, brush yolk, and chill 20 min."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng lò 205°C (nên đặt sẵn khay nướng trong lò cho nóng để chín giòn đáy!); nướng 28–33 phút đến khi vỏ vàng nâu rực rỡ và nhiệt kế tâm thịt đạt 50–52°C…",
+      "fr": "Enfourner sur plaque chaude à 205 °C pendant 28–33 min (52 °C à cœur pour rosé parfait) jusqu'à croûte dorée.",
+      "en": "Bake on a preheated sheet at 205°C for 28–33 minutes until deep mahogany-gold and core hits 50–52°C (medium-rare)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "BẮT BUỘC để khối bánh nghỉ 15 phút trên giá thoáng trước khi dùng dao răng cưa cắt khoanh dày 2.5 cm khoe trọn lõi hồng đào và vỏ giòn rụm!",
+      "fr": "Laisser reposer impérativement 15 min sur grille avant de trancher au couteau-scie en belles tranches épaisses !",
+      "en": "Rest strictly 15 minutes on a wire rack before slicing thick 2.5 cm medallions with a serrated knife!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nhiệt kế xiên tâm thịt là 'bùa hộ mệnh' duy nhất của Filet en Croûte — rút khỏi lò ngay khi tâm thịt chạm 50°C vì thịt còn tự tăng thêm 4–5°C trong lúc nghỉ!",
+    "fr": "Sortez le filet dès 50 °C à cœur : la chaleur résiduelle le portera naturellement à 54–55 °C pendant le repos !",
+    "en": "Pull the roast at 50°C core temp—carryover heat gently glides it to rosy 54°C perfection during the 15-minute rest!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn mỗi lát thăn bò vỏ ngàn lớp kèm 2 thìa xốt vang đỏ Bordelaise (hoặc xốt tiêu xanh) và đậu que xào bơ tỏi.",
+      "fr": "Servir chaque tranche rosée avec une sauce Bordelaise ou Madère et des haricots verts au beurre.",
+      "en": "Serve each rosy slice beside rich Bordelaise or peppercorn jus and crisp buttered haricots verts."
+    },
+    {
+      "vi": "Cắt bằng dao bánh mì răng cưa theo nhịp kéo nhẹ để lớp vỏ ngàn lớp giữ nguyên hình vòm cực đẹp.",
+      "fr": "Utiliser un couteau à pain pour couper net sans écraser le feuilletage croustillant.",
+      "en": "Use a gentle sawing motion with a serrated bread knife so the flaky golden dome stays intact."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Khối thăn nội bò hồng mọng (Medium-rare) ôm lớp nấm băm Duxelles thơm bùi, bánh crêpe mỏng chống ướt và vỏ ngàn lớp giòn rụm vẽ hoa văn!",
+    "fr": "Cœur de filet de bœuf rosé enrobé d'une duxelles de champignons, crêpe fine et pâte feuilletée dorée",
+    "en": "Rosy medium-rare beef tenderloin wrapped in savory mushroom duxelles, thin crêpe barrier & golden lattice pastry"
+  },
+  "story": {
+    "vi": "Kiệt tác tiệc Pháp cổ điển (nổi tiếng toàn cầu với tên Beef Wellington): phiên bản Bếp Pháp tinh tế dùng lớp nấm xào khô Duxelles hành tím và 2 lá bánh Crêpe siêu mỏng (hoặc giăm bông nguội) để vỏ bánh giòn 100% không bao giờ bị nhão đáy!",
+    "fr": "Grand classique des tables de fête françaises : la fine crêpe ou le jambon sec isole parfaitement le feuilletage du jus de viande.",
+    "en": "France's showstopping banquet centerpiece—using dry mushroom duxelles and thin crêpes or cured ham so the pastry stays shatteringly crisp!"
+  }
+}

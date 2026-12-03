@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 11 — Rau Củ Bốn Mùa, Súp Potage & Bếp Chay",
+    "fr": "Bếp Pháp Vol. 11 — Potages Veloutés & Cuisine du Potager",
+    "en": "Bếp Pháp Vol. 11 — Four-Season Vegetables, Potages & Plants"
+  },
+  "subtitle": {
+    "vi": "16 món rau củ thanh nhã: Vichyssoise, Velouté bí đỏ, Tỏi tây Vinaigrette, Céleri Rémoulade, Chèvre Chaud & Soufflé",
+    "fr": "16 plats du potager : Vichyssoise, Velouté potimarron, Poireaux vinaigrette, Céleri rémoulade & Soufflé Comté",
+    "en": "16 refined garden dishes: Vichyssoise, Squash Velouté, Leeks Vinaigrette, Céleri Rémoulade & Cheese Soufflé"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-verbena",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#3C6B57",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 11 · Rau Củ Bốn Mùa, Súp Potage & Bếp Chay",
+    "badge": {
+      "vi": "TẬP 11 · RAU CỦ BỐN MÙA & POTAGE",
+      "fr": "TOME 11 · POTAGES & CUISINE DU POTAGER",
+      "en": "VOL. 11 · SEASONAL VEGETABLES & POTAGES"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 11",
+      "fr": "Bếp Pháp · Volume 11",
+      "en": "Bếp Pháp · Volume 11"
+    },
+    "title_sub": {
+      "vi": "Rau Củ Bốn Mùa, Súp Potage & Bếp Chay",
+      "fr": "Potages Veloutés & Cuisine du Potager",
+      "en": "Four-Season Vegetables, Potages & Plants"
+    },
+    "subtitle": {
+      "vi": "16 món rau củ thanh nhã: Vichyssoise, Velouté bí đỏ, Tỏi tây Vinaigrette, Céleri Rémoulade, Chèvre Chaud & Soufflé",
+      "fr": "16 plats du potager : Vichyssoise, Velouté potimarron, Poireaux vinaigrette, Céleri rémoulade & Soufflé Comté",
+      "en": "16 refined garden dishes: Vichyssoise, Squash Velouté, Leeks Vinaigrette, Céleri Rémoulade & Cheese Soufflé"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 CÔNG THỨC TẬP 11",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES VOL. 11",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES VOL. 11"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Chào mừng bạn mở trang sách Bếp Pháp!",
+      "fr": "<b>Bon appétit !</b> Bienvenue dans ce carnet de cuisine française !",
+      "en": "<b>Bon appétit!</b> Welcome into this chapter of French home cooking!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 11 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 11",
+      "en": "bếp pháp culinary handbook · volume 11"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "mamie_solange_provence",
+      "chef_henri_paris",
+      "madame_claire_normandie"
+    ],
+    "mentor_colors": [
+      "#3C6B57",
+      "#233D5E",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#3C6B57",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 11 · RAU CỦ BỐN MÙA, SÚP POTAGE & BẾP CHAY",
+      "q": "Nghệ Thuật Tôn Vinh Khu Vườn Potager Bốn Mùa",
+      "story": "Từ những vườn rau hoàng gia Versailles đến sạp chợ nông sản sớm mai, Bếp Pháp biến củ cà rốt, cây tỏi tây, súp lơ hay hạt đậu lăng xanh thành những bát súp Velouté mịn nhung, salad thanh tao và bánh Soufflé phồng cao — 100% thanh nhẹ và thân thiện bữa ăn chay!",
+      "mentors_head": "3 CỐ VẤN ĐỒNG HÀNH TẬP 11",
+      "mentors": [
+        [
+          "Bà Nội Solange · Marseille",
+          "Dẫn dắt kỹ thuật cốt lõi và chuẩn vị vùng miền của tập sách."
+        ],
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Gợi ý chọn bơ, gia vị và mẹo thay thế nguyên liệu thực tế tại nhà."
+        ],
+        [
+          "Bà Claire · Normandie",
+          "Khóa nhịp lửa, thời gian nướng–hầm và cách bày biện bàn ăn Pháp."
+        ]
+      ],
+      "b_right": "NGUYÊN TẮC VÀNG KHI THỰC HÀNH",
+      "w_title": "1. Chuẩn Bị Sẵn Sàng (Mise en Place)",
+      "w_rules_title": "3 Bí quyết thành công ngay lần đầu",
+      "w_r1": [
+        "Cân đong chính xác nguyên liệu",
+        "Đọc trọn 6 bước và cân sẵn bơ, bột, gia vị trước khi bật bếp"
+      ],
+      "w_r2": [
+        "Tôn trọng nhiệt độ và thời gian nghỉ",
+        "Nhiệt độ phòng, ủ lạnh hay hầm lửa nhỏ quyết định 80% độ ngon"
+      ],
+      "w_r3": [
+        "Linh hoạt nguyên liệu Việt Nam",
+        "Tận dụng bảng gợi ý thay thế và phiên bản 0% cồn cuối mỗi trang"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Mỗi món đều có phiên âm IPA & cách đọc ngắn để bạn gọi tên chuẩn như người Paris!"
+    },
+    "fr": {
+      "b_left": "VOL. 11 · POTAGES VELOUTÉS & CUISINE DU POTAGER",
+      "q": "L'Art Français du Potager aux Quatre Saisons",
+      "story": "Des jardins du Roy aux marchés de village, la cuisine française élève poireaux, carottes, courges et lentilles en veloutés soyeux et soufflés aériens.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 11",
+      "mentors": [
+        [
+          "Mamie Solange · Marseille",
+          "Guide les gestes clés et l'équilibre des saveurs."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Partage ses astuces d'ingrédients et d'équivalences maison."
+        ],
+        [
+          "Madame Claire · Normandie",
+          "Veille aux cuissons justes et à l'art de la table française."
+        ]
+      ],
+      "b_right": "RÈGLES D'OR EN CUISINE",
+      "w_title": "1. La Mise en Place avant tout",
+      "w_rules_title": "3 Clés pour réussir dès la première fois",
+      "w_r1": [
+        "Peser avec précision",
+        "Préparer chaque ingrédient avant d'allumer le feu"
+      ],
+      "w_r2": [
+        "Respecter températures et repos",
+        "Chaleur douce ou repos au frais font la texture"
+      ],
+      "w_r3": [
+        "Adapter avec justesse",
+        "Chaque fiche propose des alternatives pratiques sans alcool"
+      ],
+      "an_tip": "<b>Astuce :</b> Chaque recette inclut sa prononciation IPA et son équilibre des 5 notes."
+    },
+    "en": {
+      "b_left": "VOL. 11 · FOUR-SEASON VEGETABLES, POTAGES & PLANTS",
+      "q": "The French Art of the Four-Season Kitchen Garden",
+      "story": "From royal Versailles gardens to morning village markets, French craft elevates leeks, carrots, squash, and lentils into velvety potages and sky-high soufflés.",
+      "mentors_head": "YOUR VOLUME 11 MENTORS",
+      "mentors": [
+        [
+          "Mamie Solange · Marseille",
+          "Guides the core French techniques and flavor balance."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Shares practical ingredient tips and home-cook swaps."
+        ],
+        [
+          "Madame Claire · Normandy",
+          "Masters heat timing, finishing touches, and French table craft."
+        ]
+      ],
+      "b_right": "GOLDEN HOME-KITCHEN RULES",
+      "w_title": "1. Start with Calm Mise en Place",
+      "w_rules_title": "Three keys to first-try success",
+      "w_r1": [
+        "Weigh ingredients upfront",
+        "Measure butter, flour, and aromatics before heating the pan"
+      ],
+      "w_r2": [
+        "Honor temperature & resting",
+        "Gentle heat and proper chilling create authentic French texture"
+      ],
+      "w_r3": [
+        "Use practical local swaps",
+        "Every spread includes real Vietnam swaps and 0% alcohol options"
+      ],
+      "an_tip": "<b>Kitchen Tip:</b> Every dish includes IPA phonetics and 5-note balance guidance!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Dẫn Nhập <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Chương Tập 11 <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Intro <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Intro <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "HƯƠNG VỊ XUÂN – HẠ",
+      "sl": "Nguyên liệu tươi sáng, chua thanh, thảo mộc vườn và trái cây chín mọng",
+      "hr": "HƯƠNG VỊ THU – ĐÔNG",
+      "sr": "Nồi hầm ấm áp, bơ cháy thơm nồng, phô mai tan chảy và bánh lò nóng"
+    },
+    "fr": {
+      "hl": "SAVEURS PRINTEMPS–ÉTÉ",
+      "sl": "Produits frais, herbes du jardin, agrumes et fruits de saison",
+      "hr": "SAVEURS AUTOMNE–HIVER",
+      "sr": "Mijotés réconfortants, beurre noisette, fromages et four chaud"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER TABLE",
+      "sl": "Bright herbs, fresh citrus, tender produce, and sunlit flavors",
+      "hr": "AUTUMN–WINTER TABLE",
+      "sr": "Cozy braises, brown butter, melted cheese, and warm oven bakes"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#3C6B57",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "BẢN ĐỒ 4 CHƯƠNG TẬP 11",
+      "fr": "CARTE DES 4 CHAPITRES · VOL. 11",
+      "en": "FOUR CHAPTERS OF VOLUME 11"
+    },
+    "right_banner": {
+      "vi": "ĐIỂM NHẤN TERROIR & KỸ PHÁP",
+      "fr": "TERROIR & SAVOIR-FAIRE",
+      "en": "TERROIR & TECHNIQUE HIGHLIGHTS"
+    },
+    "essay_title": {
+      "vi": "Nghệ Thuật Tôn Vinh Khu Vườn Potager Bốn Mùa",
+      "fr": "L'Art Français du Potager aux Quatre Saisons",
+      "en": "The French Art of the Four-Season Kitchen Garden"
+    },
+    "essay_body": {
+      "vi": "Từ những vườn rau hoàng gia Versailles đến sạp chợ nông sản sớm mai, Bếp Pháp biến củ cà rốt, cây tỏi tây, súp lơ hay hạt đậu lăng xanh thành những bát súp Velouté mịn nhung, salad thanh tao và bánh Soufflé phồng cao — 100% thanh nhẹ và thân thiện bữa ăn chay!",
+      "fr": "Des jardins du Roy aux marchés de village, la cuisine française élève poireaux, carottes, courges et lentilles en veloutés soyeux et soufflés aériens.",
+      "en": "From royal Versailles gardens to morning village markets, French craft elevates leeks, carrots, squash, and lentils into velvety potages and sky-high soufflés."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Công Thức Tập 11",
+      "fr": "4 Chapitres · 16 Recettes Vol. 11",
+      "en": "4 Chapters · 16 Recipes Vol. 11"
+    },
+    "table_rows": [
+      {
+        "color": "#3C6B57",
+        "cols": {
+          "vi": [
+            "Ch.1 · Bốn Nồi Súp Kem…",
+            "Súp Kem Boa-rô Khoai Lạnh, Súp Kem Bí Đỏ Hạt Dẻ…",
+            "Vichyssoise boa-rô lạnh, Velouté bí đỏ hạt dẻ, súp cà rốt Crécy…"
+          ],
+          "fr": [
+            "Ch.1 · Potages &…",
+            "Crème Vichyssoise Glacée aux Poireaux, Velouté de…",
+            "Vichyssoise glacée, Velouté de potimarron, Potage Crécy aux…"
+          ],
+          "en": [
+            "Ch.1 · Four-Season…",
+            "Chilled Leek & Potato Vichyssoise Soup, Velvety…",
+            "Chilled Vichyssoise, chestnut squash Velouté, carrot Potage…"
+          ]
+        }
+      },
+      {
+        "color": "#4A6B54",
+        "cols": {
+          "vi": [
+            "Ch.2 · Khai Vị Rau Củ &…",
+            "Tỏi Tây Hấp Xốt Giấm Trứng, Củ Cần Tây Xốt Mù Tạt…",
+            "Tỏi tây hấp Vinaigrette trứng băm, củ cần tây Rémoulade, salad…"
+          ],
+          "fr": [
+            "Ch.2 · Crudités…",
+            "Poireaux Vinaigrette & Œuf Mimosa, Céleri…",
+            "Poireaux vinaigrette, Céleri rémoulade, Salade de lentilles du…"
+          ],
+          "en": [
+            "Ch.2 · Bistro Vegetable…",
+            "Paris Bistro Leeks Vinaigrette & Mimosa Egg, Crisp…",
+            "Leeks Vinaigrette, crisp Céleri Rémoulade, Puy Lentil salad, and…"
+          ]
+        }
+      },
+      {
+        "color": "#C99936",
+        "cols": {
+          "vi": [
+            "Ch.3 · Rau Củ Om Bơ…",
+            "Cà Rốt Om Bơ Bóng Ngọc, Đậu Hà Lan Om Xà Lách, Súp…",
+            "Cà rốt om bóng Vichy, đậu Hà Lan om xà lách kiểu Pháp, súp lơ…"
+          ],
+          "fr": [
+            "Ch.3 · Légumes Glacés…",
+            "Carottes Vichy Glacées au Beurre & Persil, Petits…",
+            "Carottes Vichy glacées, Petits pois à la française, Gratin de…"
+          ],
+          "en": [
+            "Ch.3 · Butter-Glazed…",
+            "Butter-Glazed Vichy Carrots with Parsley, French…",
+            "Glazed Vichy carrots, braised French peas, bubbling cauliflower…"
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.4 · Tart Rau Mỏng…",
+            "Tart Cà Chua Mù Tạt, Bánh Tart Tỏi Tây Kem, Bánh…",
+            "Tart cà chua mù tạt siêu mỏng, bánh tỏi tây Flamiche, bánh phồng…"
+          ],
+          "fr": [
+            "Ch.4 · Tartes du…",
+            "Tarte Fine aux Tomates & Moutarde Dijon, Flamiche…",
+            "Tarte fine tomates-moutarde, Flamiche aux poireaux, Soufflé au…"
+          ],
+          "en": [
+            "Ch.4 · Crisp Garden…",
+            "Crisp French Tomato & Dijon Puff Tart, Picardy…",
+            "Mustard tomato puff tart, Picardy leek Flamiche, soaring Comté…"
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hành trình Tập 11:</b> 16 công thức chọn lọc với định lượng gam/ml chuẩn xác, 6 bước minh họa màu nước và hướng dẫn mua nguyên liệu tại Việt Nam.",
+      "fr": "<b>Parcours Vol. 11 :</b> 16 recettes illustrées étape par étape à l'aquarelle avec grammages précis et astuces terroir.",
+      "en": "<b>Volume 11 Journey:</b> 16 curated recipes with gram-accurate ratios, 6 watercolor step panels, and practical swaps."
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ chương để đi thẳng đến nhóm món yêu thích trong Tập 11.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 11.",
+      "en": "Tap any card to jump directly into that Volume 11 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "ch01",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.1 · Bốn Nồi Súp Kem…",
+          "fr": "Ch.1 · Potages &…",
+          "en": "Ch.1 · Four-Season…"
+        },
+        "place": {
+          "vi": "Đông – Trung · Lyon & Alps",
+          "fr": "Est, Bourgogne & Alpes",
+          "en": "East, Burgundy, Lyon & Alps"
+        },
+        "signature": {
+          "vi": "Súp Kem Boa-rô Khoai Lạnh, Súp Kem Bí Đỏ Hạt…",
+          "fr": "Crème Vichyssoise Glacée aux Poireaux, Velouté…",
+          "en": "Chilled Leek & Potato Vichyssoise Soup…"
+        }
+      },
+      {
+        "chapter_id": "ch02",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.2 · Khai Vị Rau Củ &…",
+          "fr": "Ch.2 · Crudités…",
+          "en": "Ch.2 · Bistro Vegetable…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Tỏi Tây Hấp Xốt Giấm Trứng, Củ Cần Tây Xốt Mù…",
+          "fr": "Poireaux Vinaigrette & Œuf Mimosa, Céleri…",
+          "en": "Paris Bistro Leeks Vinaigrette & Mimosa Egg…"
+        }
+      },
+      {
+        "chapter_id": "ch03",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.3 · Rau Củ Om Bơ…",
+          "fr": "Ch.3 · Légumes Glacés…",
+          "en": "Ch.3 · Butter-Glazed…"
+        },
+        "place": {
+          "vi": "Đông – Trung · Lyon & Alps",
+          "fr": "Est, Bourgogne & Alpes",
+          "en": "East, Burgundy, Lyon & Alps"
+        },
+        "signature": {
+          "vi": "Cà Rốt Om Bơ Bóng Ngọc, Đậu Hà Lan Om Xà Lách…",
+          "fr": "Carottes Vichy Glacées au Beurre & Persil…",
+          "en": "Butter-Glazed Vichy Carrots with Parsley…"
+        }
+      },
+      {
+        "chapter_id": "ch04",
+        "image": "landmarks/landmark_provence_corse.png",
+        "name": {
+          "vi": "Ch.4 · Tart Rau Mỏng…",
+          "fr": "Ch.4 · Tartes du…",
+          "en": "Ch.4 · Crisp Garden…"
+        },
+        "place": {
+          "vi": "Nam Địa Trung Hải & Corse",
+          "fr": "Midi Méditerranéen & Corse",
+          "en": "Mediterranean South & Corsica"
+        },
+        "signature": {
+          "vi": "Tart Cà Chua Mù Tạt, Bánh Tart Tỏi Tây Kem…",
+          "fr": "Tarte Fine aux Tomates & Moutarde Dijon…",
+          "en": "Crisp French Tomato & Dijon Puff Tart, Picardy…"
+        }
+      }
+    ]
+  }
+}

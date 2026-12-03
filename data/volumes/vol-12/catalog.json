@@ -1,0 +1,481 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 12",
+      "fr": "Sommaire Tome 12",
+      "en": "Volume 12 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "coquilles-saint-jacques-gratinees",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Sò Điệp Nướng Kem Nấm (Saint-Jacques)",
+        "fr": "Coquilles Saint-Jacques Gratinées",
+        "en": "Gratinéed Scallops in Cream Sauce"
+      }
+    },
+    {
+      "id": "blinis-saumon-fume-creme",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Blinis Cá Hồi Xông Khói Kem Chanh",
+        "fr": "Blinis au Saumon Fumé & Crème Aneth",
+        "en": "Smoked Salmon Blinis & Dill Cream"
+      }
+    },
+    {
+      "id": "feuilletes-escargots-champignons",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Bánh Ngàn Lớp Nấm Hương Bơ Tỏi (Feuilletés)",
+        "fr": "Feuilletés aux Champignons & Ail Persillé",
+        "en": "Garlic-Herb Mushroom Puff Pastries"
+      }
+    },
+    {
+      "id": "boudin-blanc-aux-pommes-noel",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Xúc Xích Trắng Noël Áp Chảo Táo Bơ",
+        "fr": "Boudin Blanc de Noël aux Pommes",
+        "en": "Christmas Boudin Blanc & Caramel Apples"
+      }
+    },
+    {
+      "id": "dinde-farcie-aux-marrons",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Gà Tây Nhồi Hạt Dẻ Đêm Noël (Dinde)",
+        "fr": "Dinde Farcie aux Marrons de Noël",
+        "en": "Roast Christmas Turkey with Chestnuts"
+      }
+    },
+    {
+      "id": "filet-de-boeuf-en-croute",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Thăn Bò Bọc Bánh Ngàn Lớp (Filet en Croûte)",
+        "fr": "Filet de Bœuf en Croûte aux Champignons",
+        "en": "French Beef Tenderloin en Croûte"
+      }
+    },
+    {
+      "id": "gigot-d-agneau-sept-heures",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Đùi Cừu Hầm 7 Giờ Thìa Xúc (Gigot 7 Heures)",
+        "fr": "Gigot d'Agneau de Sept Heures",
+        "en": "Seven-Hour Spoon-Tender Lamb Leg"
+      }
+    },
+    {
+      "id": "cailles-roties-aux-raisins",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Chim Cút Nướng Nho Tươi Vang Trắng",
+        "fr": "Cailles Rôties aux Raisins & Thym",
+        "en": "Roast Quail with Grapes & White Wine"
+      }
+    },
+    {
+      "id": "plateau-de-fromages-huit-familles",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Khay Phô Mai Pháp 8 Họ Chuẩn (Plateau)",
+        "fr": "Plateau de Fromages Français (8 Familles)",
+        "en": "Classic 8-Family French Cheese Board"
+      }
+    },
+    {
+      "id": "mont-d-or-chaud-au-four",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Phô Mai Mont d'Or Nướng Nóng Hộp Gỗ",
+        "fr": "Mont d'Or Chaud au Four & Vin Blanc",
+        "en": "Baked Spruce-Box Mont d'Or Cheese"
+      }
+    },
+    {
+      "id": "brie-farci-truffe-noix",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Phô Mai Brie Nhồi Nấm & Óc Chó",
+        "fr": "Brie Farci aux Noix & Crème Truffée",
+        "en": "Truffle & Walnut Stuffed Brie Wheel"
+      }
+    },
+    {
+      "id": "poires-roties-roquefort-miel",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Lê Nướng Phô Mai Xanh Roquefort Mật Ong",
+        "fr": "Poires Rôties au Roquefort & Miel",
+        "en": "Honey-Roasted Pears with Roquefort"
+      }
+    },
+    {
+      "id": "buche-de-noel-chocolat-marrons",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Khúc Cây Giáng Sinh (Bûche de Noël)",
+        "fr": "Bûche de Noël Chocolat & Marrons",
+        "en": "Chocolate & Chestnut Bûche de Noël"
+      }
+    },
+    {
+      "id": "couronne-des-rois-brioche-provence",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Vương Miện Brioche Hoa Cam Provence",
+        "fr": "Couronne des Rois Briochée de Provence",
+        "en": "Provence Orange-Blossom King Crown"
+      }
+    },
+    {
+      "id": "vin-chaud-aux-epices-alsace",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Vang Đỏ Nóng Quế Hồi (Vin Chaud Alsace)",
+        "fr": "Vin Chaud aux Épices de Noël d'Alsace",
+        "en": "Alsace Spiced Mulled Wine (Vin Chaud)"
+      }
+    },
+    {
+      "id": "mendiants-chocolat-provence",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Sô-cô-la Mendiants 13 Món Noël Provence",
+        "fr": "Mendiants au Chocolat des 13 Desserts",
+        "en": "Provence Holiday Chocolate Mendiants"
+      }
+    }
+  ]
+}

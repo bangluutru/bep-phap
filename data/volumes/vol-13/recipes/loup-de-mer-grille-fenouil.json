@@ -1,0 +1,216 @@
+{
+  "id": "loup-de-mer-grille-fenouil",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Cá Chẽm Nướng Thì Là Tây Provence (Loup)",
+    "fr": "Loup de Mer Grillé au Fenouil de Provence",
+    "en": "Provençal Grilled Sea Bass & Fennel"
+  },
+  "phonetic": {
+    "ipa": "/lu də mɛʁ ɡʁi.je o fə.nuj/",
+    "vi_read": "Lu đơ Me Gri-dê ô Phơ-nui",
+    "search_ascii": "loup de mer grille au fenouil provence grilled sea bass wild fennel olive oil"
+  },
+  "time": "37'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.7,
+      "label": {
+        "vi": "Giường Thì Là Tây Nâng Cá Thoáng Khí Giòn Da",
+        "fr": "Lit de Fenouil = Peau Sèche & Jus Parfumé",
+        "en": "Fennel Bed Elevates Fish for Crisp Skin"
+      },
+      "note": {
+        "vi": "Xếp cá trên giường thì là & hành tây giữ thân cá không ngập nước đáy khay (da nướng cực giòn!), còn nước thịt cá nhỏ xuống tẩm ngọt trọn lớp rau củ phía dưới!",
+        "fr": "Le lit de légumes isole la peau du jus au fond du plat : peau dorée au-dessus et fenouil confit dessous !",
+        "en": "Elevating the fish atop sliced fennel keeps skin crisp above while savory juices baste the sweet vegetables below!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "1 con cá chẽm / cá vược nguyên con (đã đánh vảy…",
+      "fr": "1 beau loup de mer entier écaillé et vidé",
+      "en": "1 whole sea bass, scaled & gutted",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Củ thì là tây lớn thái lát dày + giữ cành lá…",
+      "fr": "1 gros bulbe de fenouil + branches vertes",
+      "en": "1 large fennel bulb, thickly sliced + fronds",
+      "amount": "1 củ lớn"
+    },
+    {
+      "vi": "Chanh vàng thái lát mỏng, 4 tép tỏi đập dập & 1…",
+      "fr": "Citron jaune, 4 gousses d'ail & oignon",
+      "en": "Sliced lemon, crushed garlic & onion",
+      "amount": "1 quả + 4 tép"
+    },
+    {
+      "vi": "Dầu olive nguyên chất Provence & 60 ml vang…",
+      "fr": "Huile d'olive vierge & vin blanc (ou eau 0 %)",
+      "en": "Extra-virgin olive oil & dry wine (or 0% broth)",
+      "amount": "4 tbsp + 60 ml"
+    },
+    {
+      "vi": "Cỏ xạ hương, hương thảo, hạt thì là tây (Fennel…",
+      "fr": "Thym, romarin, graines de fenouil & olives noires",
+      "en": "Thyme, rosemary, fennel seeds & black olives",
+      "amount": "1 bó + 50 g"
+    },
+    {
+      "vi": "Hoa muối biển (Fleur de sel) & tiêu đen xay thô",
+      "fr": "Fleur de sel & poivre noir concassé",
+      "en": "Flaky sea salt & cracked black pepper",
+      "amount": "2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Nướng lò điện tại nhà (thay bếp than ngoài trời) → Đạt độ da giòn rực rỡ và thịt mọng nước 100% ở 220°C trong 22 phút khi đặt cá trực…",
+      "fr": "Au four ou au barbecue → Au four très chaud (220 °C) sur lit de fenouil et olives, la peau croustille et le jus parfume tout !",
+      "en": "Oven OR charcoal grill → High-heat 220°C oven roasting over sliced fennel crisps the skin effortlessly indoors!"
+    },
+    {
+      "vi": "Không có củ thì là tây tươi → Xếp lát hành tây + 1 bó rau thì là tươi chợ Việt + 1/2 tsp hạt tiểu hồi khô dưới bụng và quanh thân cá …",
+      "fr": "Sans fenouil sauvage → Utiliser oignon doux, aneth frais et 1/2 c. à c. de graines de fenouil écrasées.",
+      "en": "No fresh fennel → Use sliced sweet onion, fresh dill, and 1/2 tsp crushed fennel seeds for authentic aroma."
+    },
+    {
+      "vi": "0% Cồn → Thay 60 ml vang trắng bằng 50 ml nước lọc + 1 tbsp nước cốt chanh vàng rưới xuống giường rau củ!",
+      "fr": "Sans alcool → Remplacer le vin blanc par 50 ml d'eau citronnée versée autour des légumes.",
+      "en": "0% Alcohol → Swap wine for 50 ml water and 1 tbsp fresh lemon juice poured over the fennel bed."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 220°C (hoặc chuẩn bị vỉ than hồng); rửa sạch thấm thật khô con cá chẽm 1 kg rồi khứa chéo 3 đường sâu 1 cm trên mỗi bên thân cá để chín đều và…",
+      "fr": "Préchauffer à 220 °C ; sécher le loup et pratiquer 3 entailles diagonales sur chaque flanc pour parfumer la chair.",
+      "en": "Preheat oven to 220°C; pat scaled sea bass bone-dry and score 3 deep diagonal slashes across each flank."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Xào sơ hoặc trộn đều lát củ thì là tây, hành tây thái khoanh, 4 tép tỏi đập dập, 50 g ô-liu đen, 2 tbsp dầu olive và muối tiêu trải đều dưới đáy khay nướng.",
+      "fr": "Mélanger fenouil tranché, oignon, ail écrasé, olives noires et 2 c. à s. d'huile d'olive au fond d'un grand plat.",
+      "en": "Toss sliced fennel, onion rings, crushed garlic, black olives, 2 tbsp olive oil, salt, and pepper across a roasting dish."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Nhồi 3 lát chanh vàng, nhánh hương thảo, xạ hương, cành thì là xanh và 1 nhúm muối vào bụng cá; nhét thêm vài lá xạ hương vào các đường khứa trên thân cá.",
+      "fr": "Farcir le ventre du poisson de rondelles de citron, romarin, thym et pluches de fenouil.",
+      "en": "Stuff the cavity with lemon slices, rosemary, thyme, fennel fronds, and salt; tuck herbs into the flank slashes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Xoa đều 2 tbsp dầu olive, 1/2 tsp hạt thì là tây giã dập, hoa muối và tiêu lên khắp 2 mặt da cá rồi đặt cá nằm lên giường rau củ thì là tây; rót 60 ml vang…",
+      "fr": "Huiler généreusement la peau, saler, poivrer, parsemer de graines de fenouil et verser 60 ml de vin blanc au fond.",
+      "en": "Rub skin generously with olive oil, crushed fennel seeds, salt, and pepper; set fish over fennel and pour wine around bottom."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Nướng lò 220°C trong 20–24 phút (không đậy nắp!) đến khi da cá vàng phồng giòn rực rỡ, mắt cá trắng đục và xiên nĩa sát xương sống thấy thịt tách cánh mềm…",
+      "fr": "Rôtir 20–24 min à 220 °C à découvert jusqu'à peau dorée croustillante et chair nacrée au contact de l'arête.",
+      "en": "Roast uncovered 20–24 minutes at 220°C until skin blisters crisp golden and flesh flakes cleanly at the spine."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Để cá nghỉ 3 phút, rưới thêm 1 vòng dầu olive nguyên chất tươi và vắt nhẹ chanh vàng rồi bưng nguyên khay cá + thì là tây nướng thơm nức ra giữa bàn!",
+      "fr": "Laisser reposer 3 min, arroser d'un filet d'huile d'olive crue et présenter le plat entier fumant au centre de la table !",
+      "en": "Rest 3 minutes, drizzle with raw fruity olive oil and lemon, and bring the fragrant roasting pan straight to the table!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Thấm da cá THẬT KHÔ bằng giấy bếp trước khi thoa dầu olive và rắc muối — da còn ướt sẽ bị hấp mềm thay vì phồng giòn rực rỡ!",
+    "fr": "Une peau bien sèche avant d'huiler est le seul secret pour qu'elle devienne fine et croustillante au four !",
+    "en": "Blot fish skin completely dry before rubbing with oil and salt—wet skin steams soggy instead of blistering crisp!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tách từng mảng phi-lê cá thơm mùi thì là tây ăn kèm lát củ thì là nướng ngọt mềm, quả ô-liu đen mằn mặn và bánh mì…",
+      "fr": "Lever les filets accompagnés de fenouil confit, d'olives noires chaudes et de pain grillé frotté à l'ail.",
+      "en": "Lift flaky fillets alongside sweet roasted fennel, warm black olives, and garlic-rubbed crusty bread!"
+    },
+    {
+      "vi": "Nếu có điều kiện nướng trên than hoa ngoài trời, thả thêm 2 cành thì là khô trực tiếp lên than hồng 2 phút cuối để…",
+      "fr": "Au barbecue : jeter 2 tiges sèches de fenouil sur les braises en fin de cuisson pour un fumé provençal magique !",
+      "en": "Grilling outdoors? Toss dry fennel stalks onto glowing coals in the last 2 minutes for legendary Provençal smoke!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cá chẽm nguyên con da nướng giòn xém thơm lừng đặt trên giường cành thì là tây, chanh vàng, dầu olive và hương khói thảo mộc Provence!",
+    "fr": "Loup méditerranéen entier grillé à peau croustillante sur branches de fenouil, citron, ail et huile d'olive de Provence",
+    "en": "Crisp-skinned whole Mediterranean sea bass roasted over fragrant fennel, garlic, lemon & sunny Provençal olive oil"
+  },
+  "story": {
+    "vi": "Ở bờ Đại Tây Dương gọi là 'Bar', nhưng bước sang bờ Địa Trung Hải miền Nam Pháp loài cá chẽm biển quý này được gọi đầy kiêu hãnh là 'Loup de Mer' (Sói Biển)! Nướng cùng cành thì là dại (Fenouil) là biểu tượng tối thượng của mùa hè Côte d'Azur!",
+    "fr": "Appelé 'bar' en Atlantique et 'loup' en Méditerranée, ce poisson roi grillé au fenouil incarne l'été sur la Côte d'Azur !",
+    "en": "Known as 'bar' on the Atlantic and 'loup' (sea wolf) along the Riviera, grilling it over fennel is pure Côte d'Azur summer!"
+  }
+}

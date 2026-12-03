@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 3 · Bản Đồ Khay Phô Mai 8 Họ & Phô Mai Nóng",
+    "fr": "Chap. 3 · Plateau de Fromages & Fromages Chauds",
+    "en": "Ch.3 · French Cheese Board & Warm Cheeses"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Bản Đồ Khay Phô Mai 8 Họ & Phô Mai Nóng",
+    "fr": "CH.3 · Plateau de Fromages & Fromages Chauds",
+    "en": "CH.3 · French Cheese Board & Warm Cheeses"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Bản Đồ Khay Phô…",
+    "fr": "Ch.3 · Plateau de…",
+    "en": "Ch.3 · French Cheese…"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "plateau-de-fromages-huit-familles",
+    "mont-d-or-chaud-au-four",
+    "brie-farci-truffe-noix",
+    "poires-roties-roquefort-miel"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · ĐÔNG – TRUNG · LYON & ALPS",
+      "fr": "CHAPITRE 3 · EST, BOURGOGNE & ALPES",
+      "en": "CHAPTER 3 · EAST, BURGUNDY, LYON & ALPS"
+    },
+    "title": {
+      "vi": "Bản Đồ Khay Phô Mai 8 Họ & Phô Mai Nóng",
+      "fr": "Plateau de Fromages & Fromages Chauds",
+      "en": "French Cheese Board & Warm Cheeses"
+    },
+    "lead": {
+      "vi": "Cẩm nang khay phô mai Pháp 8 họ, Mont d'Or nướng nóng hộp gỗ, Brie nhồi nấm óc chó và lê nướng phô mai xanh",
+      "fr": "Plateau des 8 familles, Mont d'Or chaud au four, Brie farci aux noix et Poires rôties au Roquefort",
+      "en": "8-family French cheese board guide, baked spruce-box Mont d'Or, stuffed Brie wheel, and Roquefort roast pears"
+    },
+    "landmark_name": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "landmark_place": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "story": {
+      "vi": "Luật bất thành văn trên bàn tiệc Pháp: lấy phô mai khỏi tủ lạnh ít nhất 1 giờ trước khi ăn để hương sữa bơ nở trọn vẹn!",
+      "fr": "Règle d'or du plateau : sortir les fromages du réfrigérateur une heure avant pour libérer tous leurs arômes.",
+      "en": "France's cardinal cheese rule: bring cheeses to cool room temperature one hour ahead so every aroma blooms."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Họ 1–2 (Mềm & Dê): Brie de Meaux hoặc Camembert…",
+        "1 hộp phô mai Mont d'Or AOP 450–500 g (hoặc…",
+        "1 miếng lớn hoặc 1 bánh tròn phô mai Brie (dày…"
+      ],
+      "fr": [
+        "Brie de Meaux / Camembert & Chèvre (Crottin)",
+        "1 Mont d'Or AOP en boîte bois (500 g)",
+        "1 beau Brie de Meaux (ou roue entière 400 g)"
+      ],
+      "en": [
+        "Soft Brie/Camembert & fresh Goat Cheese",
+        "1 spruce-boxed Mont d'Or (or boxed Camembert)",
+        "1 thick Brie wheel or large wedge (400 g)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Luật bất thành văn trên bàn tiệc Pháp: lấy phô mai khỏi tủ lạnh ít nhất 1 giờ trước khi ăn để hương sữa bơ nở…</span>",
+      "fr": "<b>Note chap. 3 :</b><span>Règle d'or du plateau : sortir les fromages du réfrigérateur une heure avant pour libérer tous leurs arômes.</span>",
+      "en": "<b>Chapter 3 tip:</b><span>France's cardinal cheese rule: bring cheeses to cool room temperature one hour ahead so every aroma blooms.</span>"
+    },
+    "card_descs": {
+      "plateau-de-fromages-huit-familles": {
+        "vi": "Cẩm nang chọn, cắt hình học chuẩn Pháp và xếp khay phô mai từ nhẹ đến đậm (Chèvre → Brie → Comté →…",
+        "fr": "L'art de composer, découper et déguster un vrai plateau de fromages du plus doux au plus corsé avec ses garnitures",
+        "en": "Master guide to curating, properly cutting, and pairing a clockwise mild-to-bold French cheese board"
+      },
+      "mont-d-or-chaud-au-four": {
+        "vi": "Cả hộp phô mai mùa đông Mont d'Or vùng núi Jura cắm tỏi thơm, rót xíu vang trắng nướng chảy sánh như kem…",
+        "fr": "Boîte chaude de Mont d'Or du Jura piquée d'ail et arrosée de vin blanc, fondante à souhait sur pommes de terre vapeur",
+        "en": "Whole spruce-banded Jura winter cheese studded with garlic and white wine, baked into molten spoonable gold"
+      },
+      "brie-farci-truffe-noix": {
+        "vi": "Bánh phô mai Brie de Meaux xẻ đôi ngang bụng, kẹp lớp nhân kem Mascarpone thơm hương nấm cục (hoặc nấm hương…",
+        "fr": "Brie de Meaux tranché en deux et garni d'une crème mascarpone parfumée à la truffe (ou cèpes) et éclats de noix",
+        "en": "Whole Brie wheel sliced horizontally and layered with earthy truffle-mushroom mascarpone cream & toasted walnuts"
+      },
+      "poires-roties-roquefort-miel": {
+        "vi": "Nửa quả lê chín nướng bơ mật ong mềm ngọt thanh tao, lấp đầy lòng bằng phô mai xanh Roquefort tan chảy, óc…",
+        "fr": "Demi-poires rôties au beurre et miel garnies de Roquefort fondant, noix croquantes et thym frais",
+        "en": "Honey-butter roasted pear halves filled with creamy melting Roquefort blue cheese, toasted walnuts & fresh thyme"
+      }
+    }
+  }
+}

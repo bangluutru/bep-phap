@@ -1,0 +1,216 @@
+{
+  "id": "vichyssoise-poireaux-froid",
+  "chapter_id": "ch01",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Súp Kem Boa-rô Khoai Lạnh (Vichyssoise)",
+    "fr": "Crème Vichyssoise Glacée aux Poireaux",
+    "en": "Chilled Leek & Potato Vichyssoise Soup"
+  },
+  "phonetic": {
+    "ipa": "/vi.ʃi.swaz/",
+    "vi_read": "Vi-si-xoa-dơ",
+    "search_ascii": "vichyssoise chilled leek potato cream soup louis diat vichy"
+  },
+  "time": "40'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Giữ Sắc Trắng Ngà Nhờ Lửa Nhỏ",
+        "fr": "Suer Sans Colorer pour la Pureté Blanche",
+        "en": "Zero-Color Sweating Yields Ivory Silk"
+      },
+      "note": {
+        "vi": "Chỉ dùng phần trắng hành boa-rô, tiêu trắng và xào đậy vung không xém giúp bát súp mang màu trắng ngọc trai thanh tao nhất.",
+        "fr": "Poireaux blancs, poivre blanc et zéro brunissement signent la robe ivoire légendaire de la vichyssoise.",
+        "en": "White leek hearts, white pepper, and zero browning create Vichyssoise's iconic pearly-white elegance."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Hành boa-rô (chỉ lấy phần trắng & xanh nhạt)",
+      "fr": "Blancs de poireaux lavés émincés",
+      "en": "White & pale-green leeks, sliced",
+      "amount": "450 g (4 cây)"
+    },
+    {
+      "vi": "Khoai tây ruột bở gọt vỏ thái lát mỏng",
+      "fr": "Pommes de terre farineuses",
+      "en": "Floury potatoes, thinly sliced",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Hành tây trắng thái mỏng & 30 g bơ lạt",
+      "fr": "Oignon blanc & beurre doux",
+      "en": "White onion & unsalted butter",
+      "amount": "1 củ + 30 g"
+    },
+    {
+      "vi": "Nước hầm rau củ (hoặc nước hầm gà trong)",
+      "fr": "Bouillon de légumes ou volaille",
+      "en": "Vegetable or chicken broth",
+      "amount": "850 ml"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream) & sữa tươi",
+      "fr": "Crème fraîche liquide & lait",
+      "en": "Heavy cream & whole milk",
+      "amount": "120 ml + 80 ml"
+    },
+    {
+      "vi": "Hành tăm tươi thái nhỏ, nhục khấu & tiêu trắng",
+      "fr": "Ciboulette, muscade & poivre blanc",
+      "en": "Snipped chives, nutmeg & white pepper",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "100% Món Chay (và bản Thuần Chay) → Dùng nước hầm rau củ chay; muốn thuần chay thay bơ bằng dầu olive dịu và kem tươi bằng sữa hạt…",
+      "fr": "Version végétale → Huile d'olive douce, bouillon de légumes et crème végétale d'avoine ou cajou.",
+      "en": "Vegan silk swap → Use vegetable broth, mild olive oil, and unsweetened oat or cashew cream."
+    },
+    {
+      "vi": "Ăn NÓNG mùa đông, ướp LẠNH mùa hè! → Chính nồi súp này ăn nóng gọi là Potage Parmentier, còn để lạnh sâu 4 tiếng gọi là Vichyssoise …",
+      "fr": "Chaude ou glacée → Chaude, c'est le Potage Parmentier ; glacée 4 h, c'est la divine Vichyssoise !",
+      "en": "Hot OR chilled → Served hot it's winter Potage Parmentier; chilled 4 hours it transforms into summer Vichyssoise!"
+    },
+    {
+      "vi": "Rửa sạch cát trong bẹ boa-rô → Chẻ dọc cây hành boa-rô làm đôi rồi xả nước chảy trực tiếp qua từng lớp lá trắng để sạch tuyệt đối 100%…",
+      "fr": "Lavage parfait → Fendre les poireaux en deux dans la longueur sous l'eau courante pour chasser tout grain de sable.",
+      "en": "Grit-free leeks → Slice leeks lengthwise and fan open under running water to rinse away hidden sand."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt lấy phần trắng và xanh nhạt của 4 cây hành boa-rô, chẻ dọc xả thật sạch cát rồi thái lát mỏng; thái mỏng 1 củ hành tây trắng và 350 g khoai tây.",
+      "fr": "Laver minutieusement les blancs de poireaux, émincer avec l'oignon blanc et trancher les pommes de terre.",
+      "en": "Wash white leek halves thoroughly, slice thin with white onion, and thinly slice peeled potatoes."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 30 g bơ lửa nhỏ trong nồi đáy dày, cho boa-rô, hành tây và 1/2 tsp muối đậy nắp xào mềm 10 phút (tuyệt đối KHÔNG để cháy vàng để giữ sắc trắng ngà!).",
+      "fr": "Faire suer poireaux et oignon 10 min à couvert dans 30 g de beurre sans aucune coloration.",
+      "en": "Sweat leeks and onion covered 10 min in 30 g butter over low heat with zero browning to stay pearly white!"
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Cho 350 g khoai tây thái lát và 850 ml nước hầm rau củ/gà vào nồi đun sôi nhẹ 18–20 phút đến khi khoai mềm tan hoàn toàn.",
+      "fr": "Ajouter les pommes de terre et 850 ml de bouillon ; cuire doucement 18–20 min jusqu'à fondant total.",
+      "en": "Add sliced potatoes and 850 ml broth; simmer gently 18–20 minutes until potatoes break apart effortlessly."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Xay thật nhuyễn mịn (tốt nhất lọc thêm qua rây lưới mịn cho đạt độ mượt như kem sữa!).",
+      "fr": "Mixer longuement jusqu'à velouté absolu puis passer au chinois fin.",
+      "en": "Blend until ultra-silky and pass through a fine mesh sieve for restaurant velvet."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Khuấy 120 ml kem tươi, 80 ml sữa tươi, nhục đậu khấu, tiêu trắng và muối (nêm hơi sắc nhẹ nếu dự định ăn lạnh!) vào nồi súp.",
+      "fr": "Incorporer crème, lait, muscade, poivre blanc et rectifier le sel (légèrement franc si servie froide).",
+      "en": "Whisk in cream, milk, pinch of nutmeg, white pepper, and salt (season slightly bolder if serving chilled!)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Làm lạnh nhanh rồi ướp tủ lạnh tối thiểu 4 giờ (hoặc dọn nóng ngay mùa lạnh); rót vào bát lạnh rắc ngập hành tăm xanh tươi và vài giọt dầu olive!",
+      "fr": "Refroidir au moins 4 h au frais ; servir en bols glacés avec une pluie de ciboulette fraîche !",
+      "en": "Chill at least 4 hours until icy-cold; ladle into chilled bowls under a bright blanket of snipped chives!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Bát súp lạnh sẽ hơi đặc lại sau 4 tiếng trong tủ lạnh — nhớ khuấy thêm 2–3 tbsp sữa tươi lạnh trước khi múc để đạt độ sánh chảy mượt hoàn hảo!",
+    "fr": "Détendez la soupe glacée de 2 c. à s. de lait frais au moment de servir : elle épaissit au froid.",
+    "en": "Whisk in 2–3 tbsp cold milk right before serving chilled—potato starch naturally thickens overnight!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Múc bằng bát sứ đã ướp lạnh 15 phút kèm bánh mì nướng giòn mỏng — cực kỳ sảng khoái cho bữa tối mùa hè nóng nực ở…",
+      "fr": "Servir en bols glacés avec fines mouillettes grillées lors des chaudes soirées d'été.",
+      "en": "Serve in chilled bowls with crisp toast soldiers—heavenly on warm tropical evenings!"
+    },
+    {
+      "vi": "Thử đặt thêm 1 thìa trứng cá hồi (hoặc nấm xào tỏi) vào tâm bát khi đãi tiệc sang trọng.",
+      "fr": "Sublime en entrée de fête garnie d'une touche d'œufs de truite ou croûtons dorés.",
+      "en": "Elevate for dinner parties with a tiny spoonful of crisp croutons or trout roe in the center."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bát súp kem trắng ngà mịn như nhung từ phần trắng hành boa-rô và khoai tây, ướp lạnh mát rượi rắc hành tăm xanh — tuyệt phẩm ngày hè!",
+    "fr": "Velouté blanc ivoire de blancs de poireaux et pommes de terre servi glacé avec ciboulette fraîche ciselée",
+    "en": "Ivory-silk purée of sweet white leeks and tender potatoes served deeply chilled with bright snipped chives"
+  },
+  "story": {
+    "vi": "Sáng tạo năm 1917 bởi đầu bếp Pháp Louis Diat (quê gần thành phố Vichy, Auvergne) từ ký ức tuổi thơ đổ thêm sữa lạnh vào bát súp khoai boa-rô của mẹ vào ngày hè oi bức!",
+    "fr": "Créée en 1917 par le chef français Louis Diat en souvenir de la soupe aux poireaux de sa mère rafraîchie de lait frais !",
+    "en": "Invented in 1917 by French chef Louis Diat recalling childhood summers cooling his mother's leek soup with cold milk!"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "gigot-d-agneau-sept-heures",
+  "chapter_id": "ch02",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Đùi Cừu Hầm 7 Giờ Thìa Xúc (Gigot 7 Heures)",
+    "fr": "Gigot d'Agneau de Sept Heures",
+    "en": "Seven-Hour Spoon-Tender Lamb Leg"
+  },
+  "phonetic": {
+    "ipa": "/ʒi.ɡo da.ɲo də sɛt œʁ/",
+    "vi_read": "Gi-gô Đa-nhô đơ Xét Ơ",
+    "search_ascii": "gigot d agneau de sept heures seven hour braised lamb leg spoon tender"
+  },
+  "time": "295'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.3,
+      "label": {
+        "vi": "Nhiệt Siêu Thấp Chuyển Gân Thành Thạch Mịn",
+        "fr": "Cuisson Basse Température = Collagène Fondu",
+        "en": "Ultra-Low Heat Melts Collagen into Velvet"
+      },
+      "note": {
+        "vi": "Ở 115–130°C trong nồi gang kín hơi, toàn bộ collagen trong vai/đùi cừu chuyển hóa thành gelatin sánh bóng mà thớ thịt không hề bị xơ khô!",
+        "fr": "La chaleur très douce transforme tout le collagène en gélatine soyeuse sans jamais assécher les fibres.",
+        "en": "Patient low heat dissolves tough connective tissue into glossy gelatin while keeping meat fibers pillowy moist."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đùi cừu có xương (hoặc vai cừu 1.8 kg cắt ngắn…",
+      "fr": "Gigot ou épaule d'agneau (1,8 kg)",
+      "en": "Bone-in lamb leg or shoulder (1.8 kg)",
+      "amount": "1.8 kg"
+    },
+    {
+      "vi": "Cà rốt thái khoanh dày, hành tây bổ tư & 2 củ…",
+      "fr": "Carottes, oignons & 2 têtes d'ail en chemise",
+      "en": "Carrots, onions & 2 whole garlic heads",
+      "amount": "2 củ + 2 củ"
+    },
+    {
+      "vi": "Rượu vang trắng khô (hoặc nước hầm gà + chanh 0%…",
+      "fr": "Vin blanc sec (ou bouillon citronné)",
+      "en": "Dry white wine (or 0% broth+lemon)",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Nước hầm xương gà/bò nóng & 2 quả cà chua chín…",
+      "fr": "Fond brun/volaille & tomates mûres",
+      "en": "Hot stock & 2 ripe tomatoes, diced",
+      "amount": "350 ml + 2 quả"
+    },
+    {
+      "vi": "Hương thảo (Rosemary), cỏ xạ hương, lá nguyệt…",
+      "fr": "Romarin, thym, laurier & zeste d'orange",
+      "en": "Rosemary, thyme, bay leaf & orange strip",
+      "amount": "1 bó lớn"
+    },
+    {
+      "vi": "Dầu olive nguyên chất, muối hạt & tiêu đen đập dập",
+      "fr": "Huile d'olive, gros sel & poivre concassé",
+      "en": "Extra-virgin olive oil, sea salt & pepper",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có nồi đủ dài cho nguyên đùi cừu → Dùng vai cừu (Lamb shoulder 1.6 kg) hoặc bắp bò nguyên khối! Nằm gọn trong nồi gang 24–26 cm…",
+      "fr": "Épaule d'agneau → Encore plus fondante que le gigot et parfaitement adaptée aux cocottes rondes de 24–26 cm !",
+      "en": "Lamb shoulder swap → Fits standard 24–26 cm Dutch ovens effortlessly and turns even more succulent and gelatinous!"
+    },
+    {
+      "vi": "Bản rút gọn 4.5 giờ hiện đại → Ở 130°C trong lò điện kín hơi, vai/đùi cừu 1.8 kg đã mềm rục múc thìa sau 4.5–5 giờ (nếu muốn đúng 7…",
+      "fr": "Cuisson moderne → 4 h 30 à 130 °C ou 7 h à 115 °C en cocotte bien hermétique : résultat identique à la cuillère.",
+      "en": "Modern oven timing → 4.5 hours at 130°C (or the poetic 7 hours at 115°C) yields identical spoon-tender glory."
+    },
+    {
+      "vi": "0% Cồn → Thay 250 ml vang trắng bằng 240 ml nước hầm gà + 1 tbsp giấm rượu trắng/chanh + 1 miếng vỏ cam vàng!",
+      "fr": "Sans alcool → 240 ml de bouillon de volaille + 1 c. à s. de jus de citron et un beau zeste d'orange.",
+      "en": "0% Alcohol → Use 240 ml poultry stock, 1 tbsp lemon juice, and a wide ribbon of fresh orange zest."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "49'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 130°C (hoặc 115°C nếu hầm đủ 7 giờ); thấm khô đùi/vai cừu, ướp đều 2 tsp muối hạt và tiêu đen đập dập.",
+      "fr": "Préchauffer le four à 130 °C (ou 115 °C pour 7 h) ; saler et poivrer généreusement l'agneau.",
+      "en": "Preheat oven to 130°C (or 115°C for a full 7-hour braise); pat lamb dry and season generously with salt and pepper."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "49'",
+      "image": "steps/step_2.png",
+      "vi": "Đun nóng 2 tbsp dầu olive trong nồi gang Cocotte lớn, áp chảo vàng nâu rực rỡ toàn bộ các mặt khối thịt (8–10 phút) rồi gắp tạm ra đĩa.",
+      "fr": "Saisir l'agneau sur toutes ses faces 8–10 min dans la cocotte huilée jusqu'à belle croûte dorée ; réserver.",
+      "en": "Brown lamb thoroughly on all sides (8–10 min) in an oiled Dutch oven until richly caramelized; transfer out."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "49'",
+      "image": "steps/step_3.png",
+      "vi": "Xào cà rốt, hành tây bổ tư và 2 củ tỏi nguyên tép còn vỏ (chỉ cắt phẳng phần đầu!) trong nồi 5 phút cho thơm ngọt; cho cà chua thái miếng đảo đều.",
+      "fr": "Faire revenir carottes, oignons et têtes d'ail coupées en deux 5 min ; ajouter les tomates concassées.",
+      "en": "Sauté carrots, quartered onions, and halved unpeeled garlic bulbs 5 minutes; stir in diced tomatoes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "49'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ 250 ml vang trắng (hoặc bản 0% cồn) cạo sạch lớp cháy thơm dưới đáy nồi, đun sôi 2 phút cho bay bớt hơi cồn, rồi thêm 350 ml nước hầm, bó thảo mộc và 1…",
+      "fr": "Déglacer au vin blanc en grattant les sucs, ajouter bouillon, bouquet garni et zeste d'orange.",
+      "en": "Deglaze with wine, scraping all browned bits; add stock, herb bundle, and orange zest ribbon."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "49'",
+      "image": "steps/step_5.png",
+      "vi": "Đặt khối thịt cừu trở lại nồi (nước chỉ ngập 1/3 thịt!), phủ 1 tờ giấy nến ẩm ép sát miệng nồi rồi đậy nắp gang thật kín (đảm bảo không thất thoát hơi ẩm!).",
+      "fr": "Replacer l'agneau dans la cocotte, poser un papier cuisson humide sous le couvercle bien fermé.",
+      "en": "Nestle lamb back into the pot (liquid reaches a third up), lay damp parchment across the rim, and clamp lid tight."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "49'",
+      "image": "steps/step_6.png",
+      "vi": "Hầm chậm trong lò 4.5 giờ ở 130°C (hoặc 7 giờ ở 115°C), lật mặt thịt 1 lần ở giữa chặng; khi hoàn thành thịt róc xương mềm như bơ — gạn mỡ nổi, bóp nhân tỏi…",
+      "fr": "Laisser confire 4 h 30 à 130 °C (ou 7 h à 115 °C) en retournant à mi-cuisson ; dégraisser le jus et servir à la cuillère !",
+      "en": "Slow-braise 4.5 h at 130°C (or 7 h at 115°C), flipping once; skim fat, squeeze sweet roasted garlic into the jus, and serve with a spoon!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Đừng bỏ 2 củ tỏi nguyên vỏ sau khi hầm! Bóp nhẹ từng tép tỏi mềm ngọt như kem phết lên bánh mì nướng ăn kèm thịt cừu — ngon quên lối về!",
+    "fr": "Pressez les gousses d'ail confites comme du beurre sur du pain grillé : c'est le trésor caché de la cocotte !",
+    "en": "Squeeze the jammy roasted garlic cloves straight onto warm crusty bread—it's the chef's hidden treasure!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đặt nguyên nồi gang Cocotte ra giữa bàn, mở vung để hương thảo mộc & tỏi nướng tỏa ngát rồi dùng thìa lớn xắn từng…",
+      "fr": "Ouvrir la cocotte à table : l'agneau se détache sans couteau et s'écrase avec les gousses d'ail confites !",
+      "en": "Lift the heavy lid tableside—no carving knife needed as succulent lamb flakes onto plates with sweet confit garlic!"
+    },
+    {
+      "vi": "Ăn kèm đậu trắng hầm (Haricots blancs / Flageolets) hoặc khoai tây nghiền bơ hút trọn nước thịt sóng sánh.",
+      "fr": "Incontournable avec des flageolets ou haricots tarbais fondants arrosés du jus parfumé.",
+      "en": "Serve over creamy white beans (flageolets) or buttery polenta to soak up every drop of aromatic jus."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Đùi cừu hầm cực chậm lửa siêu nhỏ trong nồi gang Cocotte với vang trắng, cả củ tỏi nguyên vỏ và hương thảo — chín mềm đến mức múc bằng thìa!",
+    "fr": "Gigot d'agneau confit tout doucement en cocotte lutée au vin blanc, ail en chemise et romarin — à déguster à la cuillère !",
+    "en": "Lamb leg slow-braised in a heavy cocotte with whole garlic bulbs, white wine, and rosemary until literally spoon-tender"
+  },
+  "story": {
+    "vi": "Biệt danh 'Gigot à la cuillère' (Đùi cừu ăn bằng thìa) từ miền Tây Nam & Occitanie: xưa kia các bà nội trợ dán kín mép nồi gang bằng bột mì ướt rồi gửi vào lò bánh mì làng đang nguội dần suốt 7 giờ!",
+    "fr": "Surnommé 'gigot à la cuillère', il mijotait autrefois sept heures dans la chaleur douce du four du boulanger !",
+    "en": "Nicknamed 'gigot à la cuillère' (spoon lamb), families once sealed the pot with dough and left it in the baker's cooling oven for 7 hours!"
+  }
+}

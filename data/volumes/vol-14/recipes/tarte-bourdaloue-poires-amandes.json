@@ -1,0 +1,216 @@
+{
+  "id": "tarte-bourdaloue-poires-amandes",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Bánh Tart Lê Kem Hạnh Nhân (Bourdaloue)",
+    "fr": "Tarte Bourdaloue aux Poires & Amandes",
+    "en": "Pear & Almond Cream Tarte Bourdaloue"
+  },
+  "phonetic": {
+    "ipa": "/taʁt buʁ.da.lu/",
+    "vi_read": "Tác-tơ Buốc-đa-lu",
+    "search_ascii": "tarte bourdaloue poires amandes frangipane pear almond tart paris"
+  },
+  "time": "68'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Công Thức Tỷ Lệ Vàng 1:1:1 (Tant Pour Tant)",
+        "fr": "Crème d'Amande 100/100/100 + Poires Sèches",
+        "en": "Equal-Weight Almond Cream & Dry Pears"
+      },
+      "note": {
+        "vi": "100 g bơ – 100 g đường – 100 g bột hạnh nhân là tỷ lệ vàng bất bại của Pâtisserie Pháp; thấm khô lê giúp đế bánh không bao giờ bị ướt!",
+        "fr": "Le triptyque 100 g beurre, 100 g sucre, 100 g amande garantit un fondant moelleux sous des poires bien égouttées.",
+        "en": "Equal weights of butter, sugar, and almond meal bake plush every time while dry pears protect the crisp shell!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đế bánh ngọt Pâte Sucrée: 180 g bột mì, 90 g bơ…",
+      "fr": "Pâte sucrée : farine, beurre, sucre glace, œuf",
+      "en": "Sweet tart crust: flour, butter, sugar & egg",
+      "amount": "1 khuôn 22 cm"
+    },
+    {
+      "vi": "Kem hạnh nhân: 100 g bơ mềm, 100 g đường, 100 g…",
+      "fr": "Crème d'amande : beurre, sucre, poudre amande",
+      "en": "Almond cream: 100 g each butter/sugar/almond",
+      "amount": "420 g"
+    },
+    {
+      "vi": "Lê chín mềm (3 quả gọt vỏ bổ đôi chần siro vani…",
+      "fr": "3 poires pochées vanille (ou 6 demi-poires sirop)",
+      "en": "3 vanilla-poached pears (or canned halves)",
+      "amount": "6 nửa quả"
+    },
+    {
+      "vi": "Tinh chất vani (hoặc 1 tbsp rượu Rhum đen tùy…",
+      "fr": "Extrait de vanille (ou 1 c. à s. de Rhum)",
+      "en": "Vanilla extract (or 1 tbsp dark rum, opt.)",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "Hạnh nhân lát mỏng rắc viền mặt bánh",
+      "fr": "Amandes effilées pour le décor",
+      "en": "Sliced blanched almonds",
+      "amount": "25 g"
+    },
+    {
+      "vi": "2 tbsp mứt mơ (hoặc mật ong ấm) phết bóng lê sau…",
+      "fr": "Confiture d'abricot chaude pour napper",
+      "en": "Warm apricot jam for glossy glaze",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mẹo nhanh chuẩn tiệm bánh → Lê ngâm siro đóng hộp chất lượng tốt thấm thật khô trên khăn giấy dùng làm Tarte Bourdaloue cực kỳ mềm…",
+      "fr": "Gain de temps → Des demi-poires au sirop bien égouttées et séchées sur papier absorbant réussissent à merveille !",
+      "en": "Pro pastry shortcut → High-quality canned pear halves patted dry rival fresh poached pears and save 30 minutes!"
+    },
+    {
+      "vi": "Bản thay bằng ĐÀO hoặc TÁO → Nếu không có lê, dùng 6 nửa quả đào ngâm vàng hoặc múi táo cắt lát xếp rẻ quạt trên kem hạnh nhân đều cực…",
+      "fr": "Variante → Délicieuse également avec abricots, pêches ou quartiers de pommes caramélisés.",
+      "en": "Orchard variations → Works identically with halved apricots, peaches, or firm orchard apples!"
+    },
+    {
+      "vi": "KHÔNG đánh kem hạnh nhân quá bông khí → Chỉ dùng phới dẹt trộn quyện bơ + đường + bột hạnh nhân + trứng cho mịn đặc; đánh quá bông sẽ…",
+      "fr": "Astuce texture → Mélanger la crème d'amande à la spatule sans trop fouetter pour éviter qu'elle ne retombe au four.",
+      "en": "No over-whipping → Stir almond cream gently with a spatula so it bakes flat, plush, and never craters!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "11'",
+      "image": "steps/step_1.png",
+      "vi": "Làm vỏ Pâte Sucrée: trộn bóp 180 g bột mì + 55 g đường bột + 1 nhúm muối + 90 g bơ lạnh thành vụn cát, cho 1 quả trứng nhồi nhanh thành khối dẻo, bọc màng ủ…",
+      "fr": "Sabler farine, sucre glace, sel et 90 g de beurre froid, lier avec 1 œuf, former une boule et réfrigérer 30 min.",
+      "en": "Rub cold butter into flour, icing sugar, and salt until sandy; bind with 1 egg, flatten into a disc, and chill 30 min."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_2.png",
+      "vi": "Cán vỏ mỏng 3 mm lót vào khuôn Tart 22 cm đế rời, xăm nhẹ đáy bằng nĩa rồi ướp lạnh thêm 15 phút; làm nóng lò 175°C.",
+      "fr": "Foncer un moule à tarte de 22 cm, piquer le fond à la fourchette, réfrigérer 15 min et préchauffer à 175 °C.",
+      "en": "Roll chilled dough 3 mm thin into a 22 cm fluted tart pan, prick base, chill 15 min, and preheat oven to 175°C."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "11'",
+      "image": "steps/step_3.png",
+      "vi": "Làm kem hạnh nhân (Crème d'amande): trộn mịn 100 g bơ mềm với 100 g đường, 100 g bột hạnh nhân, 15 g bột mì, 1 tsp vani và 2 quả trứng (trộn từng quả bằng…",
+      "fr": "Mélanger à la spatule 100 g beurre mou, 100 g sucre, 100 g poudre d'amande, 15 g farine, vanille et 2 œufs un à un.",
+      "en": "Mix soft butter, sugar, almond flour, 15 g wheat flour, vanilla, and eggs one by one with a spatula until smooth."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_4.png",
+      "vi": "Thấm thật khô 6 nửa quả lê (tự chần siro vani 15 phút hoặc lê hộp ráo nước); cắt ngang từng nửa quả thành lát dày 4 mm nhưng giữ nguyên dáng quả lê rồi đẩy…",
+      "fr": "Bien éponger 6 demi-poires, les émincer finement en conservant leur silhouette puis écarter légèrement en éventail.",
+      "en": "Pat 6 pear halves completely dry; slice crosswise into 4 mm ribbons keeping pear shape intact, then gently fan slightly."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "11'",
+      "image": "steps/step_5.png",
+      "vi": "Trải đều kem hạnh nhân vào đế bánh lạnh; dùng dao bản rộng nhấc đặt 6 nửa quả lê xếp thành hình bông hoa 6 cánh hướng đầu nhỏ vào tâm, ấn nhẹ 2 mm và rắc 25…",
+      "fr": "Étaler la crème d'amande, disposer les 6 demi-poires en rosace pointe vers le centre et parsemer d'amandes effilées.",
+      "en": "Spread almond cream into chilled shell; arrange 6 fanned pear halves radially tips-inward and scatter sliced almonds."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "11'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò 175°C trong 35–40 phút đến khi kem hạnh nhân nở vàng nâu rực rỡ và mép vỏ giòn rụm; lấy ra phết mỏng mứt mơ ấm lên các lát lê cho bóng như ngọc rồi…",
+      "fr": "Cuire 35–40 min à 175 °C jusqu'à belle couleur dorée ; lustrer les poires de confiture d'abricot chaude et laisser tiédir !",
+      "en": "Bake 35–40 minutes at 175°C until deeply golden and crisp; brush warm apricot jam over pears for pastry-shop shine!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "KHÔNG cần nướng sơ đế (Blind-bake) cho Tarte Bourdaloue nếu dùng khuôn kim loại tối màu đặt ở ngăn dưới của lò — vỏ đáy vẫn chín vàng giòn đều từ dưới lên!",
+    "fr": "Placez le moule dans le tiers inférieur du four : le fond de pâte cuit croustillant en même temps que la garniture !",
+    "en": "Bake on the lower-middle rack in a metal tart pan so the bottom crust turns crackling crisp with zero blind-baking!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức khi còn hơi ấm nhẹ hoặc nguội hẳn bên tách trà đen Earl Grey hay cà phê phin — hương hạnh nhân nướng &…",
+      "fr": "Délicieuse tiède ou à température ambiante avec un thé Earl Grey ou un café allongé.",
+      "en": "Serve slightly warm or at room temperature with Earl Grey tea—warm toasted almond and sweet pear shine!"
+    },
+    {
+      "vi": "Có thể thêm 1 viên kem vani lạnh lên lát bánh ấm cho món tráng miệng tiệc tối 5 sao.",
+      "fr": "Servie tiède avec une boule de glace vanille, elle se transforme en dessert de fête irrésistible.",
+      "en": "Add a scoop of cold vanilla ice cream atop a warm slice for an instant five-star dinner dessert."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Đế bánh quy bơ giòn tan ôm lớp kem hạnh nhân Frangipane nướng phồng thơm bùi và những nửa quả lê chần vani cắt lát rẻ quạt lấp lánh!",
+    "fr": "Pâte sucrée croustillante garnie de crème d'amande fondante, demi-poires pochées en éventail et amandes effilées",
+    "en": "Crisp sweet butter pastry filled with baked almond cream, fanned poached pears & toasted sliced almonds"
+  },
+  "story": {
+    "vi": "Ra đời khoảng năm 1850 tại tiệm bánh của nghệ nhân Fasquelle trên phố Rue Bourdaloue (quận 9, Paris) — món bánh Tart thanh lịch, dễ làm và luôn bán hết sạch mỗi chiều ở Paris!",
+    "fr": "Inventée vers 1850 rue Bourdaloue à Paris : l'alliance éternelle de la poire fondante et de la crème d'amande !",
+    "en": "Created around 1850 on Paris's Rue Bourdaloue—an eternal masterpiece uniting silky poached pears with golden almond cream!"
+  }
+}

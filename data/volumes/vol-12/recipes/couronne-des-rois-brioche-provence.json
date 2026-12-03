@@ -1,0 +1,216 @@
+{
+  "id": "couronne-des-rois-brioche-provence",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Vương Miện Brioche Hoa Cam Provence",
+    "fr": "Couronne des Rois Briochée de Provence",
+    "en": "Provence Orange-Blossom King Crown"
+  },
+  "phonetic": {
+    "ipa": "/ku.ʁɔn de ʁwa/",
+    "vi_read": "Cu-ron đê Roa",
+    "search_ascii": "couronne des rois brioche provence fleur d oranger fruits confits epiphanie"
+  },
+  "time": "60'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Nước Hoa Cam Provence & Kéo Lỗ Rộng 10 cm",
+        "fr": "Fleur d'Oranger & Couronne Bien Aérée",
+        "en": "Orange Blossom Perfume & Wide Crown Opening"
+      },
+      "note": {
+        "vi": "Bột Brioche nở cực mạnh trong lò nên phải mở lỗ giữa rộng 10 cm (hoặc đặt khuôn tròn ở tâm) mới giữ được dáng Vương Miện tuyệt đẹp!",
+        "fr": "Une ouverture généreuse de 10 cm empêche la brioche de se refermer à la cuisson et préserve sa silhouette royale.",
+        "en": "Stretching a bold 10 cm center hole prevents the rising brioche from closing shut in the oven!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì số 11/13 (Bột làm bánh mì) & men khô…",
+      "fr": "Farine T45/T55 & levure boulangère sèche",
+      "en": "Bread/all-purpose flour & instant yeast",
+      "amount": "350 g + 6 g"
+    },
+    {
+      "vi": "Trứng gà nguyên quả (2 cái) & sữa tươi ấm",
+      "fr": "Œufs entiers & lait tiède",
+      "en": "Whole eggs & warm milk",
+      "amount": "2 quả + 80 ml"
+    },
+    {
+      "vi": "Đường cát trắng, muối mịn & bơ lạt mềm thái khối…",
+      "fr": "Sucre, sel fin & beurre doux mou",
+      "en": "Sugar, fine salt & soft unsalted butter",
+      "amount": "55 g + 90 g bơ"
+    },
+    {
+      "vi": "Nước hoa cam (Fleur d'oranger) & vỏ bào 1 quả…",
+      "fr": "Eau de fleur d'oranger & zestes agrumes",
+      "en": "Orange-blossom water & citrus zest",
+      "amount": "1.5 tbsp + vỏ"
+    },
+    {
+      "vi": "Mứt vỏ cam/mứt quả sấy màu rực rỡ (Fruits…",
+      "fr": "Fruits confits variés & sucre perlé",
+      "en": "Candied citrus/fruit & pearl sugar",
+      "amount": "90 g + 35 g"
+    },
+    {
+      "vi": "1 lòng đỏ trứng + 1 tbsp sữa tươi (phết bóng) &…",
+      "fr": "Dorure œuf-lait & 1 amande (fève)",
+      "en": "Egg-milk wash & 1 whole almond (fève)",
+      "amount": "1 cái"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có nước hoa cam (Fleur d'oranger)? → Tăng gấp đôi vỏ bào cam vàng tươi + 1 tsp tinh chất vani + 1 tbsp nước cam vắt: hương cam…",
+      "fr": "Sans fleur d'oranger → Doubler les zestes frais d'orange et citron bio avec un trait de vanille !",
+      "en": "No orange-blossom water → Double fresh grated orange & lemon zest plus 1 tsp vanilla extract for bright fragrance!"
+    },
+    {
+      "vi": "Mứt quả trang trí (Fruits confits) → Tại Việt Nam dùng mứt vỏ cam sên đường, mứt trần bì ngọt, mứt gừng dẻo hoặc nho/nam việt quất sấy…",
+      "fr": "Fruits confits maison → Écorces d'oranges confites, cerises confites et angélique créent l'effet couronne royale.",
+      "en": "Jewel toppings → Candied orange peel, glacé cherries, or dried apricots and cranberries create vibrant crown jewels!"
+    },
+    {
+      "vi": "Hạt may mắn Fève → Giấu 1 hạt hạnh nhân nguyên (hoặc hạt điều) vào khối bột khi tạo hình — ai cắt trúng miếng có hạt hạnh nhân sẽ là…",
+      "fr": "La fève → Glisser une amande entière (ou fève en porcelaine) dans la pâte pour désigner le Roi ou la Reine !",
+      "en": "Hidden charm (fève) → Tuck one whole almond into the dough—whoever finds it in their slice wears the paper crown!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Hòa 6 g men khô vào 80 ml sữa ấm (35°C); cho 350 g bột mì, 55 g đường, 1/2 tsp muối, 2 trứng, sữa men, 1.5 tbsp nước hoa cam và vỏ cam chanh vào âu nhào 8…",
+      "fr": "Mélanger farine, sucre, sel, œufs, lait tiède avec levure, fleur d'oranger et zestes ; pétrir 8 min.",
+      "en": "Mix flour, sugar, salt, eggs, yeast-milk, orange-blossom water, and citrus zest; knead 8 minutes until elastic."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Cho từ từ 90 g bơ mềm từng đợt, nhào thêm 8–10 phút đến khi khối bột bóng mượt tách khỏi thành âu và kéo màng mỏng; gập thêm 40 g mứt vỏ cam cắt nhỏ vào bột…",
+      "fr": "Incorporer 90 g de beurre mou peu à peu, pétrir 10 min jusqu'à pâte lisse ; ajouter 40 g d'oranges confites et lever 1 h 30.",
+      "en": "Knead in 90 g soft butter gradually until smooth and glossy; fold in 40 g diced candied peel and proof 1.5 hours until doubled."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Ấn xẹp khí, vo thành khối tròn mượt (nhét 1 hạt hạnh nhân may mắn vào trong!); chọc ngón tay xuyên tâm khối bột rồi xoay nhẹ kéo rộng dần thành vòng Vương…",
+      "fr": "Dégazer, glisser la fève, percer le centre et élargir délicatement en grande couronne (trou de 10 cm).",
+      "en": "Punch down, tuck in almond charm, poke a hole through the center, and stretch into a wide ring with a 10 cm center hole."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Đặt lên khay lót giấy nến, phủ khăn ẩm ủ lần 2 thêm 50–60 phút đến khi vòng bánh nở phồng cao mềm mịn.",
+      "fr": "Poser sur plaque sulfurisée et laisser pousser 50–60 min à l'abri des courants d'air.",
+      "en": "Set on parchment-lined baking sheet and proof 50–60 minutes until puffy and pillowy."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng lò 175°C; phết đều hỗn hợp lòng đỏ trứng + sữa lên vòng bánh, rắc 35 g đường hạt ngọc trắng và đính nhẹ 50 g mứt quả nhiều màu quanh mặt bánh.",
+      "fr": "Préchauffer à 175 °C ; dorer à l'œuf, parsemer de sucre perlé et décorer harmonieusement de fruits confits.",
+      "en": "Preheat oven to 175°C; brush gently with egg wash, scatter pearl sugar, and press candied fruit jewels around the crown."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 22–26 phút đến khi bánh vàng nâu óng ả (nếu vàng sớm đậy nhẹ giấy bạc 5 phút cuối); để nguội bớt trên giá rồi đặt vương miện giấy lên tâm bánh dọn tiệc!",
+      "fr": "Cuire 22–26 min jusqu'à belle teinte dorée ; laisser tiédir sur grille avant de déguster en tranches moelleuses !",
+      "en": "Bake 22–26 minutes until deep golden brown; cool slightly on a wire rack and serve warm in tender fragrant slices!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nhớ quét thêm 1 lớp mỏng mứt mơ đun ấm lên mặt bánh ngay sau khi nướng xong (bỏ qua phần đường hạt ngọc) để mứt quả lấp lánh sáng bóng như tủ bánh Provence!",
+    "fr": "Un léger coup de pinceau de confiture d'abricot chaude fait briller les fruits confits comme des joyaux !",
+    "en": "Brush a whisper of warm apricot jam over the candied fruit right out of the oven so every jewel gleams!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xé tay từng múi bánh Brioche ấm thơm mùi bơ và hoa cam ăn cùng trà chiều, cà phê sữa hoặc sô-cô-la nóng!",
+      "fr": "Délicieuse tiède au goûter ou au petit-déjeuner avec un chocolat chaud ou un verre de cidre doux.",
+      "en": "Tear off warm fragrant wedges for afternoon tea, holiday brunch, or alongside rich hot chocolate!"
+    },
+    {
+      "vi": "Trò chơi truyền thống Pháp: người nhỏ tuổi nhất ngồi dưới gầm bàn gọi tên từng người nhận lát bánh để đảm bảo tìm…",
+      "fr": "Tradition : le plus jeune sous la table désigne à qui revient chaque part pour garantir le hasard de la fève !",
+      "en": "French custom: the youngest guest hides under the table calling out who receives each slice so the charm stays fair!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vòng bánh Brioche bơ mềm tơi hương nước hoa cam và vỏ chanh vàng, đính ngọc mứt quả sên rực rỡ và đường hạt ngọc trắng tinh!",
+    "fr": "Grande couronne briochée moelleuse à la fleur d'oranger, parée de sucre perlé et de fruits confits étincelants",
+    "en": "Fluffy orange-blossom butter brioche crown studded with sparkling pearl sugar and jewel-like candied citrus"
+  },
+  "story": {
+    "vi": "Trong khi miền Bắc Pháp ăn bánh ngàn lớp Galette des Rois dịp lễ Hiển Linh (6/1), toàn bộ miền Nam Provence & Occitanie lại quây quần quanh vòng bánh Brioche Vương Miện (Couronne des Rois) tỏa hương hoa cam giấu hạt đậu may mắn (Fève)!",
+    "fr": "Au sud de la Loire, l'Épiphanie se célèbre autour de la Couronne briochée à la fleur d'oranger et aux fruits confits d'Apt !",
+    "en": "Across sunny southern France, Epiphany belongs to this fragrant orange-blossom brioche crown decorated like jeweled royalty!"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "homard-thermidor-gratine",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Tôm Hùm Đút Lò Xốt Kem (Homard Thermidor)",
+    "fr": "Homard Thermidor Gratiné au Comté",
+    "en": "Classic Gratinéed Lobster Thermidor"
+  },
+  "phonetic": {
+    "ipa": "/ɔ.maʁ tɛʁ.mi.dɔʁ/",
+    "vi_read": "Ô-ma Teéc-mi-đo",
+    "search_ascii": "homard thermidor lobster thermidor mustard cognac cream gratin comte paris"
+  },
+  "time": "45'",
+  "servings": "2",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.8,
+      "label": {
+        "vi": "Chần 75% & Mù Tạt Dijon Cắt Béo",
+        "fr": "Sous-Cuisson Maîtrisée & Trait de Moutarde",
+        "en": "75% Par-Cook & Sharp Dijon Lift"
+      },
+      "note": {
+        "vi": "Chỉ hấp chín 75% trước khi đút lò giúp thịt tôm hùm giữ nguyên độ giòn ngọt; mù tạt Dijon và ngải giấm biến xốt kem béo trở nên thanh lịch đỉnh cao!",
+        "fr": "Une légère sous-cuisson initiale préserve le croquant du homard tandis que moutarde et estragon allègent la crème.",
+        "en": "Par-cooking prevents rubbery lobster while sharp Dijon and bright tarragon elevate heavy cream into pure silk!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Tôm hùm bông/tôm hùm xanh lớn (1 con 800 g hoặc…",
+      "fr": "1 beau homard (800 g) ou 2 queues",
+      "en": "1 large whole lobster (800 g) or 2 big tails",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Bơ lạt Pháp, 2 củ hành tím băm nhỏ & 15 g bột mì",
+      "fr": "Beurre doux, échalotes & farine",
+      "en": "Unsalted butter, minced shallots & flour",
+      "amount": "45 g + 15 g"
+    },
+    {
+      "vi": "Rượu vang trắng khô & 1 tbsp Cognac (hoặc nước…",
+      "fr": "Vin blanc sec & Cognac (ou fumet 0 %)",
+      "en": "Dry white wine & Cognac (or 0% stock+lemon)",
+      "amount": "100 ml + 1 tbsp"
+    },
+    {
+      "vi": "Nước hầm cá/vỏ tôm & kem tươi béo (Whipping cream)",
+      "fr": "Fumet de poisson & crème liquide",
+      "en": "Fish/shellfish stock & heavy cream",
+      "amount": "120 ml + 120 ml"
+    },
+    {
+      "vi": "Mù tạt Dijon mịn, 1 lòng đỏ trứng & lá ngải giấm…",
+      "fr": "Moutarde de Dijon, jaune d'œuf & estragon",
+      "en": "Dijon mustard, egg yolk & fresh tarragon",
+      "amount": "1.5 tsp + 1 cái"
+    },
+    {
+      "vi": "Phô mai Comté hoặc Gruyère bào sợi (tạo mặt…",
+      "fr": "Comté affiné ou Gruyère finement râpé",
+      "en": "Finely grated Comté or Gruyère",
+      "amount": "60 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tôm hùm xanh / Tôm càng xanh lớn tại Việt Nam → Rất phổ biến và giá hợp lý hơn tôm hùm Mỹ! Bổ đôi dọc thân, bỏ đường chỉ đen và lấy…",
+      "fr": "Corail du homard → Toujours incorporer le corail dans la sauce pour une richesse marine inégalée !",
+      "en": "Tomalley/roe treasure → Whisk any golden lobster roe into the sauce for astonishing ocean depth!"
+    },
+    {
+      "vi": "0% Cồn → Thay vang trắng + Cognac bằng 110 ml nước hầm hải sản + 1.5 tsp nước cốt chanh vàng + 1 nhúm ớt bột paprika hun khói nhẹ!",
+      "fr": "Sans alcool → Remplacer vin et Cognac par 110 ml de fumet de poisson et 1,5 c. à c. de jus de citron.",
+      "en": "0% Alcohol → Swap wine and Cognac for 110 ml seafood stock and 1.5 tsp fresh lemon juice."
+    },
+    {
+      "vi": "Thay lá ngải giấm (Tarragon) → Nếu không có ngải giấm tươi ở Việt Nam, dùng 1 tbsp ngò tây băm + 1/2 tsp lá thì là (hoặc 1/4 tsp bột…",
+      "fr": "Herbes → L'estragon frais est roi ; à défaut, mêler persil plat et un soupçon de cerfeuil ou fenouil tendre.",
+      "en": "Herb swap → If fresh tarragon is scarce, blend flat-leaf parsley with a pinch of feathery fennel fronds."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Hấp/luộc nhanh tôm hùm trong nước sôi có chút muối CHỈ 5–6 phút (chín 75% để khi đút lò không bị khô dai!), xả nước lạnh nhẹ rồi dùng dao sắc bổ dọc làm…",
+      "fr": "Pocher le homard 5–6 min à peine, fendre en deux dans la longueur, retirer la chair en médaillons et réserver les demi-carapaces.",
+      "en": "Par-steam lobster just 5–6 minutes (75% cooked), halve lengthwise, cut meat into chunks, and keep clean half-shells."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Bật lò nướng chế độ lửa trên (Broil) 230°C; xào mềm 2 củ hành tím băm với 25 g bơ trong 3 phút rồi rắc 15 g bột mì khuấy đều 1 phút thành Roux sáng.",
+      "fr": "Préchauffer le gril à 230 °C ; suer les échalotes dans 25 g de beurre puis singer avec 15 g de farine 1 min.",
+      "en": "Preheat broiler to 230°C; sweat shallots in 25 g butter 3 minutes, then stir in 15 g flour for 1 minute."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Đổ 100 ml vang trắng + 1 tbsp Cognac (hoặc bản 0% cồn) và 120 ml nước hầm hải sản khuấy mịn không vón cục, đun sôi nhẹ 5 phút; rót tiếp 120 ml kem tươi đun…",
+      "fr": "Mouiller au vin blanc, Cognac et fumet, mijoter 5 min puis ajouter la crème et réduire jusqu'à consistance nappante.",
+      "en": "Whisk in wine, Cognac, and stock, simmer 5 minutes, then pour in heavy cream and reduce to glossy sauce."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Tắt bếp, khuấy nhanh 1.5 tsp mù tạt Dijon, 1 lòng đỏ trứng, 1/2 chỗ phô mai Comté bào, ngải giấm băm và chút tiêu trắng (KHÔNG đun sôi lại!).",
+      "fr": "Hors du feu, incorporer moutarde de Dijon, jaune d'œuf, moitié du Comté, estragon ciselé et poivre blanc.",
+      "en": "Off heat, whisk in Dijon mustard, egg yolk, half the Comté, minced tarragon, and white pepper."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Xào nhanh thịt tôm hùm cắt miếng với 20 g bơ còn lại chỉ 1 phút cho dậy thơm, trộn quyện với 2/3 phần xốt Thermidor rồi xếp đầy vào 2 nửa vỏ tôm hùm.",
+      "fr": "Revenir la chair 1 min dans 20 g de beurre, enrober des deux tiers de la sauce et garnir les deux demi-carapaces.",
+      "en": "Toss lobster chunks 1 minute in remaining 20 g butter, fold with two-thirds of the sauce, and pack back into both shells."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Chan 1/3 xốt còn lại phủ kín mặt tôm, rắc 1/2 phô mai Comté còn lại lên trên rồi nướng lửa trên 3–4 phút đến khi sôi lăn tăn vàng nâu rực rỡ — dọn nóng ngay!",
+      "fr": "Napper du reste de sauce, parsemer de Comté et gratiner 3–4 min sous le gril bien doré ; servir brûlant !",
+      "en": "Spoon remaining sauce on top, scatter rest of Comté, and broil 3–4 minutes until bubbling golden brown—serve immediately!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Tuyệt đối KHÔNG dùng phô mai Mozzarella kéo sợi cho Homard Thermidor! Chỉ dùng Comté, Gruyère hoặc Parmesan ủ lâu năm để có lớp vỏ nướng cháy cạnh thơm mùi hạt dẻ!",
+    "fr": "Utilisez uniquement Comté, Gruyère ou Parmesan affiné : jamais de mozzarella qui rendrait le gratin caoutchouteux !",
+    "en": "Always use nutty aged Comté, Gruyère, or Parmesan—never stretchy mozzarella, which masks delicate lobster!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đặt mỗi nửa tôm hùm vàng rực trên đĩa ấm kèm lát chanh vàng và cơm trắng dẻo (Riz pilaf) hoặc khoai tây nướng bơ…",
+      "fr": "Servir brûlant accompagné d'un riz pilaf léger ou de pommes vapeur pour savourer toute la sauce.",
+      "en": "Present each blazing-golden half-lobster beside fluffy rice pilaf or steamed potatoes to soak up every drop!"
+    },
+    {
+      "vi": "Phiên bản tiệc 4 người có thể cắt nhỏ hơn trộn thêm 150 g nấm mỡ xào bơ để nhồi đầy 4 vỏ sò hoặc 4 nửa tôm hùm nhỏ!",
+      "fr": "Pour 4 convives, enrichir la garniture de 150 g de champignons de Paris poêlés au beurre.",
+      "en": "Stretching for four? Fold 150 g butter-sautéed button mushrooms into the lobster sauce before filling shells!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Thịt tôm hùm ngọt giòn xào bơ vàng, ôm trọn xốt kem mù tạt Dijon ngải giấm thơm nồng, nhồi lại nửa vỏ phủ phô mai Comté nướng cháy cạnh!",
+    "fr": "Chair de homard nacrée nappée d'une sauce crémeuse à la moutarde de Dijon, estragon et Comté gratinée en carapace",
+    "en": "Sweet butter-kissed lobster nestled back in its shell under Dijon-tarragon cream sauce and bubbling golden Comté"
+  },
+  "story": {
+    "vi": "Ra đời tại nhà hàng huyền thoại Chez Marie ở Paris năm 1894 để mừng vở kịch lịch sử 'Thermidor' — món tôm hùm sang trọng nhất thế giới với bí quyết nằm ở 1 thìa mù tạt Dijon và lá ngải giấm cắt sắc nét độ béo!",
+    "fr": "Créé à Paris en 1894 en l'honneur de la pièce 'Thermidor' : la moutarde de Dijon et l'estragon signent son génie !",
+    "en": "Born in Paris in 1894 to celebrate the play 'Thermidor'—Dijon mustard and tarragon give this icon its dazzling lift!"
+  }
+}

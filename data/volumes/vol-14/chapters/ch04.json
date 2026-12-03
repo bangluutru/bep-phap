@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 4 · Bàn Tiệc Apéritif & Khai Vị Nhỏ Pháp",
+    "fr": "Chap. 4 · L'Heure Conviviale de l'Apéritif Français",
+    "en": "Ch.4 · The Convivial French Apéritif Hour"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Bàn Tiệc Apéritif & Khai Vị Nhỏ Pháp",
+    "fr": "CH.4 · L'Heure Conviviale de l'Apéritif Français",
+    "en": "CH.4 · The Convivial French Apéritif Hour"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Bàn Tiệc…",
+    "fr": "Ch.4 · L'Heure…",
+    "en": "Ch.4 · The Convivial…"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "rillettes-de-saumon-aneth",
+    "anchoiade-provencale-crudites",
+    "feuillete-au-fromage-torsades",
+    "kir-royal-et-mocktail-cassis"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · BẮC & TÂY BẮC BƠ–TÁO",
+      "fr": "CHAPITRE 4 · NORD & OUEST BEURRE–CIDRE",
+      "en": "CHAPTER 4 · NORTH & ATLANTIC BUTTER COAST"
+    },
+    "title": {
+      "vi": "Bàn Tiệc Apéritif & Khai Vị Nhỏ Pháp",
+      "fr": "L'Heure Conviviale de l'Apéritif Français",
+      "en": "The Convivial French Apéritif Hour"
+    },
+    "lead": {
+      "vi": "Patê Rillettes cá hồi hai tầng thì là, xốt chấm cá cơm Provence Anchoïade, bánh xoắn phô mai Comté và Kir Royal lý chua đen",
+      "fr": "Rillettes aux deux saumons, Anchoïade provençale, Torsades feuilletées au Comté et Kir Royal au cassis",
+      "en": "Two-salmon dill rillettes, Provençal Anchoïade dip, crisp Comté cheese twists, and Burgundy Kir Royal"
+    },
+    "landmark_name": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "landmark_place": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "story": {
+      "vi": "Ở Pháp, giờ Apéritif (18h30–19h30) là lúc bạn bè quây quần trò chuyện bên những món nhắm tinh gọn trước bữa tối — ngon miệng mà không gây no!",
+      "fr": "Entre 18 h 30 et 19 h 30, l'apéro réunit amis et famille autour de bouchées simples, fraîches et pleines d'esprit.",
+      "en": "Between 6:30 and 7:30 PM, France gathers over crisp, light bites and sparkling drinks to open the appetite!"
+    },
+    "local_ingredients": {
+      "vi": [
+        "Phi-lê cá hồi tươi bỏ da xương",
+        "Phi-lê cá cơm ngâm dầu olive (Anchovies) chắt…",
+        "Tấm bột ngàn lớp bơ thật (Puff pastry) giữ lạnh"
+      ],
+      "fr": [
+        "Pavé de saumon frais sans peau ni arêtes",
+        "Filets d'anchois à l'huile d'olive égouttés",
+        "1 pâte feuilletée rectangulaire pur beurre"
+      ],
+      "en": [
+        "Skinless fresh salmon fillet",
+        "Oil-packed anchovy fillets, drained",
+        "1 chilled rectangular puff pastry sheet"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Ở Pháp, giờ Apéritif (18h30–19h30) là lúc bạn bè quây quần trò chuyện bên những món nhắm tinh gọn trước bữa tối …</span>",
+      "fr": "<b>Note chap. 4 :</b><span>Entre 18 h 30 et 19 h 30, l'apéro réunit amis et famille autour de bouchées simples, fraîches et pleines d'esprit.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>Between 6:30 and 7:30 PM, France gathers over crisp, light bites and sparkling drinks to open the appetite!</span>"
+    },
+    "card_descs": {
+      "rillettes-de-saumon-aneth": {
+        "vi": "Hũ patê phết bánh mì siêu tốc 15 phút kết hợp cá hồi tươi hấp mềm và cá hồi xông khói thái nhỏ, đánh quyện…",
+        "fr": "Terrine tartinable express mêlant saumon frais poché et saumon fumé, beurre doux, crème fraîche, citron et aneth",
+        "en": "15-minute French spread marrying flaky poached salmon and silky smoked salmon with butter, crème fraîche, lemon & dill"
+      },
+      "anchoiade-provencale-crudites": {
+        "vi": "Bát xốt chấm Địa Trung Hải đậm đà umami từ phi-lê cá cơm dầu, tỏi tươi, nụ bạch hoa, dầu olive nguyên chất…",
+        "fr": "Sauce provençale intense aux anchois, ail, câpres, vinaigre de vin et huile d'olive, servie avec un grand panier de…",
+        "en": "Savory Provençal umami dip emulsified from anchovies, garlic, capers, wine vinegar & olive oil with crisp market…"
+      },
+      "feuillete-au-fromage-torsades": {
+        "vi": "Những thanh bánh xoắn ngàn lớp bơ phồng xốp giòn tan bọc đầy phô mai Comté ủ chín vàng rộm, hạt anh túc/mè…",
+        "fr": "Bâtonnets torsadés de pâte feuilletée croustillante au Comté affiné doré, graines de pavot/sésame et pointe d'Espelette",
+        "en": "Twisted flaky all-butter puff straws crusted with nutty aged Comté cheese, poppy/sesame seeds & a hint of Espelette"
+      },
+      "kir-royal-et-mocktail-cassis": {
+        "vi": "Ly khai vị hồng ngọc sủi tăm sang trọng từ Dijon (Bourgogne): siro lý chua đen Crème de Cassis rót đáy ly…",
+        "fr": "L'apéritif rubis mythique de Dijon : crème (ou sirop) de cassis couronnée de Champagne/Crémant — ou version 0 %…",
+        "en": "Dijon's sparkling ruby-red apéritif: luscious blackcurrant cassis lifted by chilled Champagne, Crémant, or crisp 0%…"
+      }
+    }
+  }
+}

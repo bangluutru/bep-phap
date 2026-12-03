@@ -1,0 +1,216 @@
+{
+  "id": "clafoutis-sale-courgettes-chevre",
+  "chapter_id": "ch03",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Bánh Nướng Bí Ngòi Phô Mai Dê (Clafoutis)",
+    "fr": "Clafoutis Salé aux Courgettes & Chèvre",
+    "en": "Savory Zucchini & Goat-Cheese Clafoutis"
+  },
+  "phonetic": {
+    "ipa": "/kla.fu.ti sa.le/",
+    "vi_read": "Cờ-la-phu-ti Xa-lê",
+    "search_ascii": "clafoutis sale courgettes chevre savory zucchini goat cheese bake"
+  },
+  "time": "50'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 3,
+      "herbal": 5,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.25,
+      "label": {
+        "vi": "Clafoutis Mặn — Không Cần Cán Vỏ",
+        "fr": "L'Esprit Clafoutis en Version Salée",
+        "en": "Crustless Savory Custard Ease"
+      },
+      "note": {
+        "vi": "Ít bột mì hơn bánh mặn thường giúp kết cấu nhẹ xốp gần giống bánh flan nướng, làm bật vị ngọt bí ngòi xém và phô mai dê.",
+        "fr": "Peu de farine et légumes poêlés donnent un fondant aérien mettant en valeur courgettes et chèvre.",
+        "en": "Light flour proportion creates a souffle-soft custard that lets caramelized zucchini and goat cheese shine."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bí ngòi xanh (hoặc vàng) thái lát 5 mm",
+      "fr": "Courgettes fermes en rondelles",
+      "en": "Firm zucchini, 5 mm slices",
+      "amount": "550 g (2 quả)"
+    },
+    {
+      "vi": "Phô mai dê cuộn (Bûche de Chèvre) hoặc Feta",
+      "fr": "Fromage de chèvre frais ou en bûche",
+      "en": "Soft goat cheese (or Feta)",
+      "amount": "160 g"
+    },
+    {
+      "vi": "Trứng gà tươi (4 quả)",
+      "fr": "Œufs frais",
+      "en": "Fresh eggs",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Sữa tươi (250 ml) + Kem tươi (100 ml)",
+      "fr": "Lait entier + crème liquide",
+      "en": "Whole milk + heavy cream",
+      "amount": "350 ml tổng"
+    },
+    {
+      "vi": "Bột mì đa dụng (80 g) + Phô mai Comté/Parmesan bào",
+      "fr": "Farine T55 (80 g) + Comté râpé",
+      "en": "80 g flour + grated Parmesan/Comté",
+      "amount": "80 g + 45 g"
+    },
+    {
+      "vi": "2 tép tỏi, dầu olive, húng quế/bạc hà & cà chua bi",
+      "fr": "Ail, huile d'olive, basilic & tomates",
+      "en": "Garlic, olive oil, basil & cherry tomatoes",
+      "amount": "120 g cà bi"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Áp chảo bí ngòi lửa lớn trước khi nướng → Bước bắt buộc! Xào khô bí ngòi 6 phút với tỏi và dầu olive giúp bí mất nước thừa, ngọt xém…",
+      "fr": "Poêler les courgettes d'abord → Indispensable pour évaporer leur eau et concentrer tout leur goût !",
+      "en": "Sauté zucchini first → Driving moisture out over high heat prevents soggy custard and adds golden flavor!"
+    },
+    {
+      "vi": "Không có phô mai dê → Thay 160 g phô mai dê bằng phô mai Feta Hy Lạp (vị chua mặn tương đồng!) hoặc phô mai Mozzarella tươi + Parmesan…",
+      "fr": "Sans chèvre → Feta émiettée, Ricotta salée ou Comté en dés réussissent à merveille.",
+      "en": "Cheese swap → Crumbled Feta or diced Comté/Gruyère substitutes seamlessly for goat cheese."
+    },
+    {
+      "vi": "100% Món Chay Không Vỏ Nhẹ Bụng → Nhẹ hơn Quiche đến 40% calo mà vẫn phồng vàng mềm mịn tuyệt đẹp, ăn nóng hay mang đi dã ngoại nguội…",
+      "fr": "Léger & pique-nique → Moins riche qu'une quiche et délicieux froid coupé en carrés le lendemain !",
+      "en": "Lighter than quiche → Zero butter crust means airy tenderness that slices cleanly warm or cold for picnics!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 185°C. Phết dầu olive (hoặc bơ) và rắc chút vụn bánh mì/bột áo đáy khuôn tròn gốm 24–26 cm.",
+      "fr": "Préchauffer à 185 °C ; huiler ou beurrer un grand plat rond de 24–26 cm.",
+      "en": "Preheat oven to 185°C; generously oil or butter a 24–26 cm ceramic baking dish."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Thái 550 g bí ngòi thành khoanh dày 5 mm (cắt nửa nếu quả to). Áp chảo bí ngòi trên chảo rộng với 2 tbsp dầu olive lửa lớn 6 phút tới xém vàng thơm; thêm 2…",
+      "fr": "Poêler les rondelles de courgettes 6 min à feu vif dans 2 c. à s. d'huile d'olive jusqu'à dorure ; finir avec ail et thym.",
+      "en": "Sear sliced zucchini briskly 6 min in 2 tbsp olive oil until lightly browned; toss with garlic & thyme 1 min."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh đều 4 quả trứng, 80 g bột mì rây mịn, 1/2 tsp muối, tiêu đen và 1/4 tsp nhục đậu khấu cho mịn không vón.",
+      "fr": "Fouetter 4 œufs avec 80 g de farine tamisée, sel, poivre et muscade jusqu'à pâte lisse.",
+      "en": "Whisk 4 eggs, 80 g sifted flour, salt, black pepper, and nutmeg together until lump-free."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Rót 250 ml sữa tươi, 100 ml kem tươi vào đánh đều thành bột lỏng mượt, trộn thêm 45 g phô mai bào và 3 tbsp lá húng quế/bạc hà thái chỉ.",
+      "fr": "Incorporer 250 ml lait, 100 ml crème, 45 g fromage râpé et herbes fraîches ciselées.",
+      "en": "Whisk in milk, heavy cream, 45 g grated hard cheese, and chopped fresh basil or mint."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Dàn đều bí ngòi áp chảo và 120 g cà chua bi bổ đôi xuống khuôn, rót hỗn hợp bột trứng sữa phủ lên rồi xếp từng khoanh phô mai dê (160 g) nổi trên mặt!",
+      "fr": "Répartir courgettes et tomates cerises dans le plat, verser l'appareil puis déposer les rondelles de chèvre dessus.",
+      "en": "Spread seared zucchini and halved cherry tomatoes in dish, pour batter over, and dot top with goat cheese rounds!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 185°C trong 32–36 phút đến khi bánh phồng cao vàng rực rỡ và phô mai dê xém nhẹ; nghỉ 10 phút rắc lá húng quế tươi rồi cắt miếng ấm!",
+      "fr": "Cuire 32–36 min à 185 °C jusqu'à belle dorure soufflée ; reposer 10 min et parsemer de basilic frais.",
+      "en": "Bake 32–36 min at 185°C until puffed and golden-blushed; rest 10 min, scatter fresh basil, and slice!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Rắc thêm 1 tbsp hạt thông (hoặc hạt óc chó giã nhỏ) lên mặt bánh 10 phút trước khi nướng xong để tạo hương rang bùi giòn tuyệt vời!",
+    "fr": "Parsemez d'1 c. à s. de pignons de pin 10 min avant la fin pour un parfum provençal irrésistible !",
+    "en": "Scatter 1 tbsp pine nuts or chopped walnuts over top 10 min before finishing for golden crunch!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn ấm kèm một đĩa salad rau mầm/xà lách giòn trộn giấm dầu olive — bữa tối mùa hè thanh nhẹ đủ chất chỉ trong 1 khay!",
+      "fr": "Servir tiède avec une belle salade verte à l'huile d'olive et vinaigre balsamique.",
+      "en": "Serve warm alongside a crisp olive-oil dressed green salad—effortless summer dining!"
+    },
+    {
+      "vi": "Cắt thành những ô vuông nhỏ khi nguội làm món ăn chơi Apéritif cực kỳ gọn gàng và bắt mắt.",
+      "fr": "Parfait découpé en petits cubes frais pour un apéritif d'été.",
+      "en": "Slices into neat chilled squares for summer apéritif platters or lunchboxes."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Phiên bản mặn siêu gọn 1 tô của bánh Clafoutis: bí ngòi áp chảo tỏi vàng xém, phô mai dê béo thanh và lá húng quế nướng phồng không cần vỏ!",
+    "fr": "Flan salé aérien sans pâte : courgettes poêlées à l'ail, rondelles de chèvre frais, basilic et pignons dorés",
+    "en": "Crustless savory French custard bake studded with garlicky seared zucchini, tangy goat cheese, basil & pine nuts"
+  },
+  "story": {
+    "vi": "Bí quyết bữa tối mùa hè yêu thích nhất của các gia đình miền Nam Pháp: không cần cán vỏ như Quiche, chỉ 10 phút trộn trứng sữa bột mì rồi đổ lên bí ngòi xào và phô mai dê đút lò!",
+    "fr": "L'allié absolu des dîners d'été en Provence : aussi gourmand qu'une quiche, sans pâte et prêt en un clin d'œil !",
+    "en": "Provence's favorite effortless summer supper—all the satisfaction of quiche with zero pastry rolling required!"
+  }
+}

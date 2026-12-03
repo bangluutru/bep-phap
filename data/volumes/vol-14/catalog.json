@@ -1,0 +1,535 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 14",
+      "fr": "Sommaire Tome 14",
+      "en": "Volume 14 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "tarte-bourdaloue-poires-amandes",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Bánh Tart Lê Kem Hạnh Nhân (Bourdaloue)",
+        "fr": "Tarte Bourdaloue aux Poires & Amandes",
+        "en": "Pear & Almond Cream Tarte Bourdaloue"
+      }
+    },
+    {
+      "id": "saint-honore-caramel-chiboust",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Xu Kem Caramel Paris (Saint-Honoré)",
+        "fr": "Saint-Honoré Caramel & Crème Chiboust",
+        "en": "Parisian Caramel Puff Saint-Honoré"
+      }
+    },
+    {
+      "id": "fraisier-parisien-mousseline",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Bánh Kem Dâu Tây Paris (Fraisier)",
+        "fr": "Fraisier Parisien à la Crème Mousseline",
+        "en": "Parisian Strawberry Fraisier Cake"
+      }
+    },
+    {
+      "id": "charlotte-aux-fraises-boudoirs",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Bánh Charlotte Dâu Tây Kem Bavarian",
+        "fr": "Charlotte aux Fraises & Biscuits Cuillère",
+        "en": "Strawberry Ladyfinger Charlotte Royale"
+      }
+    },
+    {
+      "id": "sables-bretons-beurre-sale",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Quy Bơ Muối Bretagne (Sablés Bretons)",
+        "fr": "Sablés Bretons au Beurre Demi-Sel",
+        "en": "Salted-Butter Breton Sablé Cookies"
+      }
+    },
+    {
+      "id": "palmiers-feuilletes-caramelises",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Tai Heo Ngàn Lớp Caramel (Palmiers)",
+        "fr": "Palmiers Feuilletés Caramélisés au Beurre",
+        "en": "Crisp Caramelized Butter Palmiers"
+      }
+    },
+    {
+      "id": "tuiles-aux-amandes-fines",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Ngói Hạnh Nhân Mỏng Giòn (Tuiles)",
+        "fr": "Tuiles Fines aux Amandes Effilées",
+        "en": "Crisp Curved Almond Lace Tuiles"
+      }
+    },
+    {
+      "id": "chocolat-chaud-parisien-angelina",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Sô-cô-la Nóng Đặc Sánh Kiểu Paris",
+        "fr": "Chocolat Chaud Parisien à l'Ancienne",
+        "en": "Thick Parisian Salon Hot Chocolate"
+      }
+    },
+    {
+      "id": "confiture-de-fraises-vanille",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Mứt Dâu Tây Vani Hũ Thủy Tinh (Confiture)",
+        "fr": "Confiture de Fraises à la Vanille Bourbon",
+        "en": "Vanilla-Bean Strawberry Confiture"
+      }
+    },
+    {
+      "id": "marmelade-d-oranges-ameres",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Mứt Vỏ Cam Sợi Óng Ánh (Marmelade)",
+        "fr": "Marmelade d'Oranges aux Fines Écorces",
+        "en": "French Fine-Cut Orange Marmalade"
+      }
+    },
+    {
+      "id": "confit-d-oignons-au-vin-rouge",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Mứt Hành Tây Vang Đỏ (Confit d'Oignons)",
+        "fr": "Confit d'Oignons Rouges au Vin & Miel",
+        "en": "Red-Wine & Honey Onion Confit"
+      }
+    },
+    {
+      "id": "compote-de-pommes-cannelle-beurre",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Táo Hầm Bơ Quế Vani (Compote de Pommes)",
+        "fr": "Compote de Pommes Maison Vanille & Beurre",
+        "en": "Warm Butter-Vanilla Apple Compote"
+      }
+    },
+    {
+      "id": "rillettes-de-saumon-aneth",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Patê Rillettes Cá Hồi Thì Là Hai Tầng",
+        "fr": "Rillettes aux Deux Saumons & Aneth",
+        "en": "Two-Salmon & Fresh Dill Rillettes"
+      }
+    },
+    {
+      "id": "anchoiade-provencale-crudites",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Xốt Chấm Cá Cơm Provence (Anchoïade)",
+        "fr": "Anchoïade Provençale & Crudités Croquantes",
+        "en": "Provençal Anchoïade Dip & Crudités"
+      }
+    },
+    {
+      "id": "feuillete-au-fromage-torsades",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Xoắn Ngàn Lớp Phô Mai Comté (Torsades)",
+        "fr": "Torsades Feuilletées au Comté & Pavot",
+        "en": "Crisp Comté Cheese Puff Straws"
+      }
+    },
+    {
+      "id": "kir-royal-et-mocktail-cassis",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Kir Royal Lý Chua Đen & Mocktail Pháp",
+        "fr": "Kir Royal au Cassis & Version Sans Alcool",
+        "en": "Burgundy Kir Royal & Cassis Mocktail"
+      }
+    }
+  ]
+}

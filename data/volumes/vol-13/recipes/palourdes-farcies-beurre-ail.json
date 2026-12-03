@@ -1,0 +1,231 @@
+{
+  "id": "palourdes-farcies-beurre-ail",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "pays-de-la-loire",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Nghêu Đút Lò Bơ Tỏi Ngò Tây (Palourdes)",
+    "fr": "Palourdes Farcies au Beurre Persillé",
+    "en": "Baked Clams in Garlic-Herb Butter"
+  },
+  "phonetic": {
+    "ipa": "/pa.luʁd faʁ.si/",
+    "vi_read": "Pa-lua Phác-xi",
+    "search_ascii": "palourdes farcies beurre ail persil baked stuffed clams garlic herb butter"
+  },
+  "time": "28'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Vụn Bánh Mì Trộn Trong Bơ Giữ Không Tách Dầu",
+        "fr": "Chapelure Liée au Beurre = Zéro Séparation",
+        "en": "Breadcrumbs Inside Butter Hold the Emulsion"
+      },
+      "note": {
+        "vi": "Trộn 2 tbsp vụn bánh mì ngay vào khối bơ tỏi giúp hút giữ nước nghêu khi nướng — tạo lớp xốt sệt thơm lừng thay vì dầu nổi loãng!",
+        "fr": "La chapelure mêlée au beurre absorbe le jus iodé au four et forme une croûte parfumée parfaitement liée.",
+        "en": "Mixing breadcrumbs directly into the herb butter binds the briny clam juices into a luscious golden crust!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Nghêu lớn / Ngao hai cồi / Sò lụa tươi ngâm sạch…",
+      "fr": "Grosses palourdes fraîches dessablées",
+      "en": "Large fresh clams, purged clean",
+      "amount": "1 kg (24–28 con)"
+    },
+    {
+      "vi": "Bơ lạt Pháp để thật mềm ở nhiệt độ phòng",
+      "fr": "Beurre demi-sel ou doux en pommade",
+      "en": "Softened cultured butter",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Tỏi tươi băm thật nhuyễn & 1 củ hành tím băm nhỏ",
+      "fr": "Ail frais & échalote finement hachés",
+      "en": "Finely minced garlic & shallot",
+      "amount": "3 tép + 1 củ"
+    },
+    {
+      "vi": "Ngò tây lá dẹt tươi băm nhuyễn (tạo màu xanh lục…",
+      "fr": "Persil plat frais finement ciselé",
+      "en": "Finely chopped flat-leaf parsley",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Vụn bánh mì mịn (hoặc Panko giã mịn) & vỏ chanh…",
+      "fr": "Chapelure fine & zeste de citron",
+      "en": "Fine breadcrumbs & lemon zest",
+      "amount": "3 tbsp + 1 tsp"
+    },
+    {
+      "vi": "Tiêu đen xay, 1 nhúm ớt Espelette/ớt bột nhẹ &…",
+      "fr": "Poivre noir, piment d'Espelette & gros sel",
+      "en": "Black pepper, Espelette pinch & salt bed",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Ngao hai cồi / Nghêu Bến Tre / Sò mai tại Việt Nam → Rất dễ mua, thịt dày ngọt và vỏ rộng dễ nhồi bơ tỏi! Ngâm nghêu 1 giờ trong nước…",
+      "fr": "Dessablage → Faire dégorger les palourdes 1 h dans de l'eau froide bien salée (30 g/L) pour éliminer tout grain de sable.",
+      "en": "Purge all sand → Soak live clams 1 hour in cold lightly salted water so they expel every trace of grit."
+    },
+    {
+      "vi": "Đặt vào nồi chiên không dầu (Air Fryer) cực tiện! → Xếp nửa vỏ nghêu phết bơ vào nồi chiên không dầu 200°C chỉ 4 phút là sôi xèo xèo…",
+      "fr": "Cuisson rapide → 5 minutes à 220 °C suffisent largement : le beurre doit juste grésiller et dorer la chapelure !",
+      "en": "Air-fryer shortcut → Air-fry stuffed half-shells at 200°C for just 4 minutes until bubbling and golden!"
+    },
+    {
+      "vi": "Thêm hạnh nhân lát giã nhỏ trộn vào bơ tỏi giúp phần mặt nướng có hương hạt bùi giòn rất thú vị!",
+      "fr": "Variante croquante → Remplacer la moitié de la chapelure par de la poudre d'amandes ou noisettes grillées.",
+      "en": "Nutty crunch → Swap half the breadcrumbs for finely ground toasted almonds or hazelnuts."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Ngâm sạch cát và chà rửa 1 kg nghêu lớn; bật lò nướng 220°C (lửa trên & dưới).",
+      "fr": "Bien nettoyer et dessabler les palourdes ; préchauffer le four à 220 °C.",
+      "en": "Purge and scrub clams thoroughly; preheat oven to 220°C."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh thật mịn 110 g bơ mềm với 3 tép tỏi băm nhuyễn, 1 củ hành tím băm, 4 tbsp ngò tây, 2 tbsp vụn bánh mì, 1 tsp vỏ chanh vàng bào, tiêu đen và 1 nhúm ớt…",
+      "fr": "Travailler le beurre pommade avec ail, échalote, persil, 2 c. à s. de chapelure, zeste de citron, poivre et piment.",
+      "en": "Mash soft butter thoroughly with minced garlic, shallot, parsley, 2 tbsp breadcrumbs, lemon zest, pepper, and Espelette."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Cho nghêu vào chảo lớn khô đậy nắp bật lửa lớn CHỈ 2–3 phút đến khi vỏ vừa hé mở (không nấu kỹ!); nhấc ngay ra, bẻ bỏ 1 nửa vỏ rỗng và giữ thịt nghêu + vài…",
+      "fr": "Ouvrir brièvement les palourdes à feu vif 2 min à couvert, ôter la coquille supérieure et garder la chair sur la demi-coquille.",
+      "en": "Steam clams briefly covered over high heat just 2–3 min until popped open; twist off top shells, keeping clams + juices in bottom halves."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Xếp các nửa vỏ nghêu đứng cân bằng trên khay nướng có lót muối hạt thô (hoặc giấy bạc gấp gợn sóng).",
+      "fr": "Caler toutes les demi-coquilles bien à plat sur un plat tapissé de gros sel.",
+      "en": "Nestle filled half-shells level on a baking dish lined with coarse salt or crinkled foil."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Dùng dao phết 1 thìa đầy bơ tỏi ngò tây phủ kín từng con nghêu rồi rắc nhẹ 1 tbsp vụn bánh mì còn lại lên mặt.",
+      "fr": "Garnir généreusement chaque palourde d'une noisette de beurre persillé puis saupoudrer du reste de chapelure.",
+      "en": "Pack a generous spoonful of garlic-herb butter over each clam and dust with remaining breadcrumbs."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò 220°C CHỈ 5–6 phút đến khi bơ tỏi sôi sùng sục thơm nức mũi và mặt bánh mì chuyển vàng giòn — bưng nóng ra bàn vắt nhẹ vài giọt chanh vàng ăn kèm…",
+      "fr": "Enfourner 5–6 min à 220 °C jusqu'à ce que le beurre mousse et dore ; servir brûlant avec pain frais et citron !",
+      "en": "Bake 5–6 minutes at 220°C until butter sizzles furiously and crumbs turn crisp gold—serve sizzling with crusty bread!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nên làm dư 1 cuộn bơ tỏi ngò tây bọc giấy nến cấp đông trong ngăn đá — bất kỳ lúc nào có nghêu, sò điệp, tôm hay bánh mì là cắt lát nướng xong trong 5 phút!",
+    "fr": "Doublez la dose de beurre persillé et congelez-en un boudin : prêt en 5 minutes pour coquillages, crevettes ou pain à l'ail !",
+    "en": "Double the garlic-parsley butter and freeze a log—slice rounds anytime for instant clams, shrimp, or garlic bread!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Nhấc nửa vỏ nghêu lên húp trọn thịt nghêu nóng ngọt cùng bơ tỏi thảo mộc sôi thơm, rồi lấy bánh mì Baguette chấm…",
+      "fr": "Un délice brûlant à savourer à la petite fourchette en sauçant le beurre à l'ail avec du bon pain croustillant.",
+      "en": "Slurp tender clams right from their shells with sizzling garlic-herb butter, then mop the dish with baguette!"
+    },
+    {
+      "vi": "Khai vị lý tưởng mở màn bữa tiệc hải sản cùng ly vang trắng Muscadet hoặc trà xanh chanh mật ong mát lạnh.",
+      "fr": "Parfait à l'apéritif ou en entrée avec un Muscadet sur lie ou un Picpoul de Pinet bien frais.",
+      "en": "An effortless opening act beside chilled dry white wine or crisp citrus iced tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nghêu/ngao ngọt thịt mở vỏ trên lò, phủ ắp bơ mềm đánh bông với tỏi băm, hành tím, ngò tây và vụn bánh mì giòn rụm sôi xèo xèo!",
+    "fr": "Palourdes de Bretagne garnies d'un beurre parfumé à l'ail, échalote, persil et chapelure fine gratinées 5 minutes au four",
+    "en": "Sweet Atlantic clams baked bubbling hot under sizzling garlic-shallot-parsley butter and crisp golden crumbs"
+  },
+  "story": {
+    "vi": "Món khai vị truyền thống suốt dải bờ biển Bretagne, Vendée đến vịnh Arcachon: lấy chính công thức bơ tỏi ngò tây huyền thoại của ốc Bourgogne đặt lên nghêu biển tươi — làm cực nhanh và siêu hợp khẩu vị Việt Nam!",
+    "fr": "Grand classique des côtes bretonnes et vendéennes : le beurre persillé sublime la chair iodée des palourdes fraîches !",
+    "en": "A beloved Brittany-to-Arcachon seaside starter pairing iconic French garlic-parsley butter with sweet ocean clams!"
+  },
+  "viet_bridge": {
+    "vi": "Nghêu đút lò bơ tỏi Pháp là 'người anh em phương Tây' tuyệt mỹ của món Sò điệp/Ngao nướng mỡ hành đậu phộng đường phố Việt Nam!",
+    "fr": "Cousines bretonnes des coquillages grillés à l'huile de ciboulette et cacahuètes très populaires au Vietnam !",
+    "en": "Brittany's garlic-butter baked clams mirror Vietnam's beloved street-food clams grilled with scallion oil!"
+  }
+}

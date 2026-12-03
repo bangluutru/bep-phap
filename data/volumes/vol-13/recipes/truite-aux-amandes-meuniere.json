@@ -1,0 +1,222 @@
+{
+  "id": "truite-aux-amandes-meuniere",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Cá Hồi Suối Áp Chảo Bơ Hạnh Nhân (Truite)",
+    "fr": "Truite Meunière aux Amandes Grillées",
+    "en": "Pan-Fried Trout with Toasted Almonds"
+  },
+  "phonetic": {
+    "ipa": "/tʁɥit o.z‿a.mɑ̃d/",
+    "vi_read": "Truýt ô Da-măng-đơ",
+    "search_ascii": "truite aux amandes meuniere pan fried trout toasted almonds brown butter lemon"
+  },
+  "time": "24'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Lau Sạch Chảo Trước Khi Làm Bơ Nâu Hạnh Nhân",
+        "fr": "Poêle Essuyée = Beurre Noisette Pur Sans Amertume",
+        "en": "Wiped Pan Ensures Clean, Sweet Brown Butter"
+      },
+      "note": {
+        "vi": "Áo bột siêu mỏng tạo vỏ cá giòn mà khi áp chảo sẽ rơi chút cặn cháy; lau sạch chảo trước khi đun 50 g bơ mới giúp xốt hạnh nhân thơm ngọt 100%!",
+        "fr": "Essuyer les miettes de farine avant de faire le beurre noisette évite toute note brûlée dans la sauce finale.",
+        "en": "Wiping toasted flour bits from the skillet before browning fresh butter keeps the almond sauce sweet and pure!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "4 con cá hồi suối nhỏ/cá hồi vân (hoặc 4 phi-lê…",
+      "fr": "4 petites truites vidées (ou 4 filets)",
+      "en": "4 whole small trout (or 4 skin-on fillets)",
+      "amount": "750 g (4 phần)"
+    },
+    {
+      "vi": "Hạnh nhân lát mỏng (Sliced almonds)",
+      "fr": "Amandes effilées blanches",
+      "en": "Thinly sliced blanched almonds",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Bơ lạt Pháp (chia 2 phần: áp chảo cá & rang hạnh…",
+      "fr": "Beurre doux de baratte (en deux temps)",
+      "en": "Unsalted butter (divided)",
+      "amount": "75 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (phủ lớp áo siêu mỏng Meunière!)…",
+      "fr": "Farine blanche fine & huile neutre",
+      "en": "All-purpose flour & neutral oil",
+      "amount": "45 g + 1.5 tbsp"
+    },
+    {
+      "vi": "Chanh vàng tươi (1/2 quả vắt nước + 1/2 quả cắt…",
+      "fr": "Citron jaune frais (jus + quartiers)",
+      "en": "Fresh lemon (juice + wedges)",
+      "amount": "1 quả"
+    },
+    {
+      "vi": "Ngò tây lá dẹt tươi băm nhuyễn, muối & tiêu trắng",
+      "fr": "Persil plat ciselé, sel & poivre blanc",
+      "en": "Chopped parsley, salt & white pepper",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá hồi vân Sapa / Đà Lạt tại Việt Nam → Chính xác 100% là loài cá hồi suối Truite (Rainbow Trout) của dãy Alps Pháp! Nếu không có cá…",
+      "fr": "Truite de montagne → Les truites arc-en-ciel d'eau fraîche (comme celles de Sapa ou Dalat !) sont identiques aux truites alpines !",
+      "en": "Vietnam highland rainbow trout → Cold-stream trout from Sapa or Da Lat are literally the exact same species as French Alpine truite!"
+    },
+    {
+      "vi": "Kiêng Gluten (Gluten-Free) → Thay bột mì bằng bột gạo trắng hoặc tinh bột khoai tây áo lớp mỏng: vỏ cá thậm chí còn giòn rụm hơn!",
+      "fr": "Sans gluten → Remplacer la farine de blé par de la farine de riz fine pour une croûte encore plus croustillante !",
+      "en": "Gluten-free crisp → Dust fish lightly in fine rice flour instead of wheat flour for an even crisper golden crust!"
+    },
+    {
+      "vi": "Rang hạnh nhân trước trên chảo khô → Giúp hạnh nhân giòn đồng đều từ trong ra ngoài và không bị cháy khét trong bơ!",
+      "fr": "Torréfaction à sec → Griller d'abord les amandes à sec 2 min garantit une couleur blonde uniforme sans amertume.",
+      "en": "Dry-toast almonds first → 2 minutes in a dry pan browns every flake evenly without scorching the butter!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Rang 60 g hạnh nhân lát trên chảo khô lửa vừa-nhỏ 2–3 phút (đảo liên tục!) đến khi chuyển vàng nhạt thơm bùi rồi trút ngay ra bát riêng kẻo cháy.",
+      "fr": "Torréfier 60 g d'amandes effilées 2–3 min à sec à feu doux jusqu'à dorure blonde puis réserver aussitôt.",
+      "en": "Dry-toast sliced almonds 2–3 minutes over medium-low heat until pale gold; tip immediately into a bowl."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Thấm thật khô 4 con cá hồi suối (hoặc 4 miếng phi-lê), ướp muối tiêu trong lẫn ngoài; nhúng nhẹ qua 45 g bột mì rồi VỖ RŨ THẬT KỸ để chỉ còn lớp bụi phấn…",
+      "fr": "Sécher les truites, saler, poivrer, passer dans la farine puis tapoter énergiquement pour n'en laisser qu'un voile.",
+      "en": "Pat trout dry, season inside and out, dredge lightly in flour, and shake off ALL excess so only a thin veil clings."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đun nóng 1.5 tbsp dầu thực vật + 25 g bơ trong chảo rộng lửa vừa; đặt cá vào áp chảo 4–5 phút mỗi mặt (phi-lê mỏng chỉ 2.5–3 phút mặt da + 1 phút mặt thịt)…",
+      "fr": "Cuire les truites dans 1,5 c. à s. d'huile et 25 g de beurre 4–5 min par face (filets : 3 min) jusqu'à belle peau dorée.",
+      "en": "Pan-fry trout in 1.5 tbsp oil + 25 g butter 4–5 min per side (3 min for fillets) until deeply crisp and golden."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Gắp cá ra đĩa nóng giữ ấm; dùng giấy bếp LAU SẠCH lớp dầu bột cũ trong chảo (rất quan trọng để xốt bơ nâu bước sau không bị đắng khét!).",
+      "fr": "Transférer le poisson sur plat chaud puis essuyer proprement la poêle au papier absorbant.",
+      "en": "Transfer golden trout to a warm platter and wipe the skillet completely clean with a paper towel!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Cho 50 g bơ lạt mới vào chảo sạch đun chảy đến khi sủi bọt thơm mùi hạt phỉ (Beurre Noisette), thả toàn bộ hạnh nhân rang vào đảo 15 giây rồi TẮT BẾP NGAY!",
+      "fr": "Faire mousser 50 g de beurre frais jusqu'au stade noisette, jeter les amandes grillées 15 s puis retirer du feu !",
+      "en": "Brown 50 g fresh butter to fragrant hazelnut stage, toss in toasted almonds for 15 seconds, and pull off heat!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Vắt nhanh nước cốt 1/2 quả chanh vàng và rắc 3 tbsp ngò tây băm vào chảo bơ hạnh nhân (bọt sẽ sủi thơm nức!), rưới trọn lên thân cá vàng giòn và dọn ngay…",
+      "fr": "Ajouter aussitôt jus de demi-citron et persil plat au beurre mousseux, napper les truites et servir brûlant !",
+      "en": "Squeeze half a lemon and toss parsley into the foaming almond brown butter; pour straight over the crisp trout!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Muốn tách xương nguyên con cá hồi suối cực đẹp trên bàn ăn? Rạch nhẹ 1 đường dọc sống lưng bằng sống dao, lật mảnh thịt trên lên rồi nhấc nguyên bộ xương sống ra chỉ trong 1…",
+    "fr": "Incisez délicatement le dos d'une truite entière cuite : le filet supérieur glisse d'un bloc et l'arête centrale se lève toute seule !",
+    "en": "Slide a butter knife gently along the top spine of whole cooked trout—the upper fillet lifts cleanly and the backbone peels right out!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn nóng hổi cùng đậu que xanh xào bơ (Haricots verts) hoặc khoai tây bi hấp ngò tây — tiếng giòn của da cá và hạnh…",
+      "fr": "Servir brûlant avec haricots verts croquants ou pommes persillées pour un vrai repas de Bistro classique.",
+      "en": "Serve piping hot beside crisp haricots verts or parsleyed new potatoes—classic French Bistro magic!"
+    },
+    {
+      "vi": "Ăn ngay khi mới rưới xốt để từng lát hạnh nhân giữ nguyên độ giòn bùi tuyệt đối.",
+      "fr": "À savourer sans attendre pour garder le croquant irrésistible des amandes dorées.",
+      "en": "Serve immediately so every toasted almond flake stays shatteringly crunchy."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cá hồi suối (hoặc cá tầm/cá hồng) lăn mỏng áo bột áp chảo vàng ruộm hai mặt, phủ mưa hạnh nhân lát rang bơ nâu chanh vàng giòn bùi khó cưỡng!",
+    "fr": "Truite de rivière farinée et dorée façon meunière, couronnée d'amandes effilées grillées au beurre noisette et citron",
+    "en": "Lightly floured pan-fried trout crowned with crunchy toasted sliced almonds, nutty brown butter & bright lemon"
+  },
+  "story": {
+    "vi": "Món đặc sản vùng suối lạnh dãy núi Alps, Jura và Pyrénées — cũng là 1 trong những món cá Bistro nổi tiếng toàn cầu (Trout Amandine) nhờ cặp đôi hoàn hảo giữa thịt cá ngọt thanh và hạnh nhân lát rang bơ nâu giòn rụm!",
+    "fr": "Classique intemporel des vallées alpines et pyrénéennes : le croquant des amandes dorées sublime la chair délicate de la truite !",
+    "en": "Timeless favorite of France's mountain river valleys—crisp brown-butter toasted almonds turn delicate trout into pure gold!"
+  },
+  "viet_bridge": {
+    "vi": "Cá hồi vân nuôi suối lạnh tại Sapa (Lào Cai) và Đà Lạt (Lâm Đồng) chính là loài Truite vùng núi Alps nước Pháp — mang công thức Bơ Hạnh Nhân này áp dụng ngay là đạt chuẩn 100%!",
+    "fr": "Les truites fraîches élevées dans les montagnes de Sapa et Dalat sont exactement les mêmes que celles des Alpes françaises !",
+    "en": "Cold-water rainbow trout raised in Sapa and Da Lat are the exact same species prized across France's Alpine streams!"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "mendiants-chocolat-provence",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Sô-cô-la Mendiants 13 Món Noël Provence",
+    "fr": "Mendiants au Chocolat des 13 Desserts",
+    "en": "Provence Holiday Chocolate Mendiants"
+  },
+  "phonetic": {
+    "ipa": "/mɑ̃.djɑ̃ o ʃɔ.kɔ.la/",
+    "vi_read": "Măng-đi-ăng ô Sô-cô-la",
+    "search_ascii": "mendiants au chocolat treize desserts provence nuts dried fruit dark chocolate"
+  },
+  "time": "30'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.3,
+      "label": {
+        "vi": "Ủ Nhiệt Seeding Cho Độ Bóng Gương & Tiếng Bẻ Giòn",
+        "fr": "Cristallisation Parfaite = Brillance & Craquant",
+        "en": "Seeding Temper Gives Mirror Shine & Crisp Snap"
+      },
+      "note": {
+        "vi": "Hạ nhiệt sô-cô-la về đúng 31°C bằng 1/3 sô-cô-la nguội giúp bơ ca cao kết tinh dạng Beta ổn định — không bị mốc trắng và giòn tan!",
+        "fr": "L'ensemencement à 31 °C stabilise les cristaux du beurre de cacao : aucun blanchiment et un cassant net.",
+        "en": "Cooling to 31°C with finely chopped seed chocolate aligns cocoa-butter crystals for streak-free glossy snap!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Sô-cô-la đen nguyên chất 66–72% (hoặc 1/2 đen +…",
+      "fr": "Chocolat de couverture noir 70 %",
+      "en": "Good 70% dark couverture chocolate",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Hạnh nhân nguyên hạt rang giòn (Amandes)",
+      "fr": "Amandes entières torréfiées",
+      "en": "Whole toasted almonds",
+      "amount": "35 g"
+    },
+    {
+      "vi": "Hạt phỉ / Hạt dẻ cười xanh tách vỏ rang…",
+      "fr": "Noisettes & pistaches vertes torréfiées",
+      "en": "Toasted hazelnuts & green pistachios",
+      "amount": "40 g"
+    },
+    {
+      "vi": "Nho khô vàng hoặc nam việt quất đỏ sấy (Raisins…",
+      "fr": "Raisins secs blonds ou cranberries",
+      "en": "Golden raisins or dried cranberries",
+      "amount": "35 g"
+    },
+    {
+      "vi": "Vỏ cam sên đường thái sợi ngắn hoặc sung khô cắt…",
+      "fr": "Écorces d'orange confite ou figues sèches",
+      "en": "Candied orange peel or diced dried figs",
+      "amount": "35 g"
+    },
+    {
+      "vi": "1 nhúm hoa muối biển (Fleur de sel) rắc điểm xuyết",
+      "fr": "Une pointe de fleur de sel",
+      "en": "Pinch of flaky sea salt",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Sô-cô-la thủ công Việt Nam (Marou / Alluvia / Grand-Place 70%) → Việt Nam có ca cao single-origin đẳng cấp thế giới! Làm Mendiants…",
+      "fr": "Cacao du Vietnam → Un chocolat noir vietnamien 70 % (single-origin) avec noix de cajou grillées est une merveille absolue !",
+      "en": "Vietnamese single-origin cocoa → World-class 70% Vietnamese dark chocolate plus roasted cashews creates a dream Franco-Vietnamese gift!"
+    },
+    {
+      "vi": "Kỹ thuật ủ nhiệt nhanh tại nhà (Seeding Tempering) → Chỉ cần đun chảy 2/3 sô-cô-la tới 45°C rồi thả 1/3 sô-cô-la thái vụn còn lại…",
+      "fr": "Tempérage express par ensemencement → Fondre 2/3 à 45 °C puis incorporer le dernier tiers haché jusqu'à 31 °C : brillance garantie !",
+      "en": "Easy seeding temper → Melt 2/3 to 45°C, stir in the remaining 1/3 chopped chocolate until 31°C for glossy mirror snap!"
+    },
+    {
+      "vi": "100% Thuần Chay & Không Gluten → Dùng sô-cô-la đen 70% không sữa, mọi khách ăn chay hay kiêng gluten đều thưởng thức trọn vẹn!",
+      "fr": "Sans gluten & végétal → Avec du chocolat noir pur beurre de cacao, ces mendiants conviennent à presque tous les convives.",
+      "en": "Naturally gluten-free & vegan → Pure dark chocolate and nuts suit nearly every dietary preference."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Rang các loại hạt (hạnh nhân, hạt phỉ, hạt dẻ cười) trên khay ở 160°C khoảng 7–8 phút cho giòn thơm ráo ẩm, để nguội hẳn; cắt nhỏ vỏ cam sên và chuẩn bị…",
+      "fr": "Torréfier les fruits secs 7–8 min à 160 °C, refroidir complètement et préparer une plaque recouverte de papier cuisson.",
+      "en": "Toast nuts 7–8 minutes at 160°C until fragrant, cool completely, dice candied peel, and line a flat tray with parchment."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Thái vụn 250 g sô-cô-la đen; đun cách thủy (đáy bát KHÔNG chạm mặt nước!) 170 g sô-cô-la đến khi tan mịn mượt (45–48°C).",
+      "fr": "Hacher finement le chocolat ; faire fondre 170 g au bain-marie doux (45–48 °C) sans jamais laisser d'eau entrer.",
+      "en": "Finely chop 250 g dark chocolate; melt 170 g gently over barely simmering water (45–48°C) with zero steam contact."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Nhấc bát sô-cô-la ra khỏi nồi nước nóng, thả từ từ 80 g sô-cô-la vụn còn lại vào khuấy đều liên tục 3–4 phút cho tan hết và hạ nhiệt về đúng 31–32°C (chạm…",
+      "fr": "Hors du feu, incorporer les 80 g restants hachés en remuant jusqu'à fonte totale et descente à 31–32 °C.",
+      "en": "Off heat, stir in remaining 80 g chopped chocolate continuously until melted and cooled to 31–32°C (glossy and fluid)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Múc từng thìa sô-cô-la (khoảng 10 g) nhỏ lên giấy nến, xoay nhẹ lưng thìa tạo đồng xu tròn đường kính 4.5–5 cm (được 22–24 chiếc); làm theo đợt 6 chiếc để…",
+      "fr": "Déposer des disques de 4,5–5 cm sur papier cuisson avec le dos d'une cuillère (par séries de 6 pour garnir vite).",
+      "en": "Drop spoonfuls onto parchment and swirl into 4.5–5 cm coins (work 6 at a time so chocolate stays tacky)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Khi mặt sô-cô-la còn ướt bóng, xếp đẹp mắt 1 hạt hạnh nhân, 1 hạt phỉ, 2 hạt dẻ cười xanh, 1 sợi vỏ cam sên và 2 quả nam việt quất/nho khô lên từng đồng xu…",
+      "fr": "Déposer aussitôt amande, noisette, pistaches vertes, orange confite, cranberry et 2 grains de fleur de sel sur chaque palet.",
+      "en": "Immediately press almond, hazelnut, green pistachios, candied orange, dried berry, and a flake of sea salt onto each disc."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Để nơi mát mẻ (18–20°C) 45–60 phút (hoặc ngăn mát 12 phút nếu trời nóng) cho đông giòn bóng loáng; bóc nhẹ khỏi giấy nến cất hộp thiếc kín hoặc túi quà thắt…",
+      "fr": "Laisser cristalliser 45 min au frais sec (18–20 °C), décoller délicatement et conserver en boîte métallique !",
+      "en": "Let set 45–60 minutes in a cool spot until crisp and shiny; lift cleanly off parchment into gift tins!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Chỉ cần 1 giọt nước hoặc hơi nước lọt vào bát sô-cô-la sẽ làm toàn bộ bị vón cục! Luôn lau thật khô bát, thìa và tắt bếp nồi nước trước khi đặt bát lên đun chảy!",
+    "fr": "Attention absolue à l'eau : une seule goutte fait masser le chocolat ! Utilisez bol et spatule parfaitement secs.",
+    "en": "Even one drop of water seizes melted chocolate—keep bowl and spatula bone-dry and melt gently off direct boil!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn trên khay sứ nhỏ bên cạnh tách cà phê Espresso cuối bữa tiệc Noël (Mignardises) — mỗi người 2–3 đồng xu giòn tan!",
+      "fr": "Servis avec le café en fin de Réveillon (mignardises), ils apportent la touche finale croquante et raffinée.",
+      "en": "Offer alongside after-dinner espresso as mignardises—each snappy bite sparkles with citrus and roasted nuts!"
+    },
+    {
+      "vi": "Gói 8–10 đồng xu vào túi kính trong buộc dây ruy-băng đỏ rượu vang làm quà Giáng Sinh handmade cực kỳ tinh tế.",
+      "fr": "Présentés en sachets transparents noués d'un ruban bordeaux, ils font un cadeau de Noël maison inoubliable.",
+      "en": "Tie 8–10 discs in clear bags with a Bordeaux ribbon for effortless handmade holiday gifts."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những đồng xu sô-cô-la đen 70% bóng mịn giòn tách đính 4 loại hạt & quả khô tượng trưng (hạnh nhân, hạt phỉ, nho khô, sung/vỏ cam) — món quà Giáng Sinh tuyệt đẹp!",
+    "fr": "Palets fins de chocolat noir brillant couronnés des quatre fruits secs traditionnels de Provence — élégants et croquants",
+    "en": "Glossy snappy 70% dark chocolate medallions crowned with toasted nuts and dried fruits—Provence's edible holiday jewels"
+  },
+  "story": {
+    "vi": "Tên 'Mendiants' (Bốn dòng tu Khất thực) xuất phát từ tục lệ '13 món tráng miệng đêm Noël' (Les Treize Desserts) xứ Provence: 4 loại hạt & quả tượng trưng màu áo choàng 4 dòng tu cổ (nho khô, hạnh nhân, hạt phỉ, quả sung khô), hòa cùng sô-cô-la Pháp thành món quà gói hộp lụa cực sang!",
+    "fr": "Inspirés des Quatre Mendiants des Treize Desserts de Provence, ces palets de chocolat garnis sont le cadeau gourmand idéal !",
+    "en": "Inspired by Provence's Thirteen Christmas Desserts, four symbolic nuts and fruits crown glossy chocolate discs for timeless edible gifts!"
+  },
+  "viet_bridge": {
+    "vi": "Ca cao đơn nguồn Việt Nam (Bến Tre, Tiền Giang, Đắk Lắk) được các nghệ nhân sô-cô-la Pháp tôn vinh bậc nhất — tạo nên phiên bản Mendiants Việt–Pháp hương trái cây nhiệt đới tuyệt mỹ!",
+    "fr": "Les cacaos d'origine du Vietnam (Bến Tre, Đắk Lắk), prisés des grands chocolatiers français, subliment ces mendiants !",
+    "en": "Single-origin Vietnamese cacao—celebrated by France's finest chocolatiers—elevates these Provençal mendiants into pure magic!"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 4 · Tart Rau Mỏng, Flamiche & Soufflé Phồng",
+    "fr": "Chap. 4 · Tartes du Potager, Flamiche & Soufflé",
+    "en": "Ch.4 · Crisp Garden Tarts & Sky-High Soufflé"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Tart Rau Mỏng, Flamiche & Soufflé Phồng",
+    "fr": "CH.4 · Tartes du Potager, Flamiche & Soufflé",
+    "en": "CH.4 · Crisp Garden Tarts & Sky-High Soufflé"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Tart Rau Mỏng…",
+    "fr": "Ch.4 · Tartes du…",
+    "en": "Ch.4 · Crisp Garden…"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "tarte-fine-tomates-moutarde",
+    "flamiche-aux-poireaux-picarde",
+    "souffle-au-fromage-comte",
+    "champignons-farcis-herbes"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · NAM ĐỊA TRUNG HẢI & CORSE",
+      "fr": "CHAPITRE 4 · MIDI MÉDITERRANÉEN & CORSE",
+      "en": "CHAPTER 4 · MEDITERRANEAN SOUTH & CORSICA"
+    },
+    "title": {
+      "vi": "Tart Rau Mỏng, Flamiche & Soufflé Phồng",
+      "fr": "Tartes du Potager, Flamiche & Soufflé",
+      "en": "Crisp Garden Tarts & Sky-High Soufflé"
+    },
+    "lead": {
+      "vi": "Tart cà chua mù tạt siêu mỏng, bánh tỏi tây Flamiche, bánh phồng Soufflé phô mai Comté và nấm nhồi bơ tỏi",
+      "fr": "Tarte fine tomates-moutarde, Flamiche aux poireaux, Soufflé au Comté et Champignons farcis",
+      "en": "Mustard tomato puff tart, Picardy leek Flamiche, soaring Comté Soufflé, and herb-stuffed mushrooms"
+    },
+    "landmark_name": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "landmark_place": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "story": {
+      "vi": "Những món chính chay sang trọng nhất của Bếp Pháp — đẹp mắt, thơm lừng và khiến bất kỳ thực khách nào cũng mê mẩn.",
+      "fr": "Quatre plats végétariens de fête qui rivalisent d'élégance avec les plus grands classiques carnés.",
+      "en": "Four centerpiece vegetarian dishes that rival France's grandest celebratory roasts."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Vỏ ngàn lớp bơ nguyên chất (Pâte Feuilletée)",
+        "Đế vỏ Pâte Brisée hoặc Pâte Feuilletée bơ (24 cm)",
+        "Phô mai Comté hoặc Gruyère ủ già bào mịn"
+      ],
+      "fr": [
+        "1 pâte feuilletée pur beurre (26 cm)",
+        "Pâte brisée ou feuilletée pur beurre",
+        "Comté ou Gruyère affiné finement râpé"
+      ],
+      "en": [
+        "1 all-butter puff pastry sheet",
+        "All-butter shortcrust or puff pastry",
+        "Finely grated aged Comté/Gruyère"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Những món chính chay sang trọng nhất của Bếp Pháp — đẹp mắt, thơm lừng và khiến bất kỳ thực khách nào cũng mê mẩn.</span>",
+      "fr": "<b>Note chap. 4 :</b><span>Quatre plats végétariens de fête qui rivalisent d'élégance avec les plus grands classiques carnés.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>Four centerpiece vegetarian dishes that rival France's grandest celebratory roasts.</span>"
+    },
+    "card_descs": {
+      "tarte-fine-tomates-moutarde": {
+        "vi": "Chỉ 5 nguyên liệu, 10 phút chuẩn bị: vỏ ngàn lớp bơ mỏng phết mù tạt Dijon, phủ khoanh cà chua chín đỏ, cỏ…",
+        "fr": "La merveille de l'été en 5 ingrédients : feuilleté pur beurre, moutarde de Dijon, tomates mûres, thym et huile d'olive",
+        "en": "Summer's 5-ingredient miracle: flaky butter puff pastry swiped with sharp Dijon, ripe tomatoes, thyme & olive oil"
+      },
+      "flamiche-aux-poireaux-picarde": {
+        "vi": "Đặc sản mùa đông vùng Picardie: hai lớp vỏ giòn (hoặc 1 lớp mở) ôm trọn nhân hành boa-rô om bơ ngọt mềm…",
+        "fr": "Tourte généreuse du Nord garnie d'une fondue soyeuse de blancs de poireaux au beurre, œufs et crème fraîche",
+        "en": "Northern French butter-crust pie brimming with slow-melted white leeks folded into nutmeg crème fraîche custard"
+      },
+      "souffle-au-fromage-comte": {
+        "vi": "Kỳ quan ẩm thực khiến cả bàn ăn vỡ òa: chiếc bánh phồng vút cao khỏi miệng khuôn như đám mây vàng rụm thơm…",
+        "fr": "Nuage doré qui s'élève fièrement hors du moule : béchamel épaisse au Comté affiné allégée de blancs en neige",
+        "en": "Breathtaking golden cloud rising tall above its ramekin: Comté-enriched Béchamel lifted by glossy whipped egg whites"
+      },
+      "champignons-farcis-herbes": {
+        "vi": "Mũ nấm mỡ to nướng mọng nước ôm trọn nhân chân nấm xào hành tím, bơ tỏi ngò tây kiểu Bourgogne, phô mai kem…",
+        "fr": "Gros champignons de Paris rôtis garnis de leurs pieds sautés aux échalotes, beurre d'ail persillé et chapelure dorée",
+        "en": "Juicy roasted mushroom caps overflowing with shallot-sautéed stems, Burgundy garlic-parsley butter, cheese & crisp…"
+      }
+    }
+  }
+}

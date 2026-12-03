@@ -1,0 +1,216 @@
+{
+  "id": "raie-au-beurre-noir-capres",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Cá Đuối Xốt Bơ Nâu Nụ Bạch Hoa (Raie)",
+    "fr": "Aile de Raie au Beurre Noisette & Câpres",
+    "en": "Skate Wing in Brown Butter & Capers"
+  },
+  "phonetic": {
+    "ipa": "/ɛl də ʁɛ o bœʁ nwa.zɛt/",
+    "vi_read": "En đơ Re ô Bơ Noa-dét",
+    "search_ascii": "aile de raie au beurre noir noisette capres skate wing brown butter capers"
+  },
+  "time": "30'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 5,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Chảo Sáng Màu Để Bắt Đúng Giây 'Beurre Noisette'",
+        "fr": "Maîtriser le Beurre Noisette à l'Œil & au Nez",
+        "en": "Light-Colored Pan Nails Exact Hazelnut Stage"
+      },
+      "note": {
+        "vi": "Đun bơ trên chảo inox/men trắng giúp mắt nhìn rõ từng tinh thể sữa vừa hóa nâu vàng thơm hạt phỉ — ngắt nhiệt bằng giấm chua ngay lập tức tạo kỳ tích!",
+        "fr": "Une poêle claire permet de saisir l'instant exact où le beurre chante et sent la noisette, stoppé net par le vinaigre !",
+        "en": "A pale pan lets you spot milk solids turning toasted-hazelnut brown—splashing vinegar off-heat locks peak aroma!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cánh cá đuối tươi làm sạch da (hoặc phi-lê cá…",
+      "fr": "4 petites ailes de raie pelées (800 g)",
+      "en": "4 skinned skate wings (or thick white fish)",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Nước chần chua nhẹ: 1 lít nước, 3 tbsp giấm…",
+      "fr": "Court-bouillon vinaigré, oignon & laurier",
+      "en": "Vinegar court-bouillon, onion & bay leaf",
+      "amount": "1 lít"
+    },
+    {
+      "vi": "Bơ lạt Pháp ngon (đun thành bơ nâu Beurre…",
+      "fr": "Beurre doux de qualité",
+      "en": "Good unsalted butter (for brown butter)",
+      "amount": "90 g"
+    },
+    {
+      "vi": "Nụ bạch hoa muối (Capers) xả nhẹ thấm thật khô",
+      "fr": "Câpres fines égouttées et séchées",
+      "en": "Drained & dried nonpareil capers",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Giấm vang đỏ/giấm táo ngon HOẶC nước cốt chanh…",
+      "fr": "Vinaigre de vin/cidre ou jus de citron",
+      "en": "Red wine/cider vinegar or fresh lemon",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Ngò tây lá dẹt tươi băm nhuyễn & khoai tây luộc…",
+      "fr": "Persil plat ciselé & pommes vapeur",
+      "en": "Chopped flat-leaf parsley & boiled potatoes",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá đuối tươi rất quen thuộc tại chợ hải sản Việt Nam! → Nhờ người bán lột sạch da và chặt phần cánh đẹp; nhớ chần qua nước có 3 tbsp…",
+      "fr": "Fraîcheur → Toujours choisir des ailes de raie très fraîches et les pocher en eau légèrement vinaigrée !",
+      "en": "Fresh skate tip → Always buy pristine fresh skate wings and poach in lightly vinegared broth for snow-white sweetness!"
+    },
+    {
+      "vi": "Thay bằng cá thịt trắng khác → Công thức Xốt Bơ Nâu Nụ Bạch Hoa (Beurre Noisette aux Câpres) này cũng là đỉnh cao khi rưới lên cá…",
+      "fr": "Variante → Cette sauce beurre noisette-câpres est tout aussi divine sur de la sole, du cabillaud ou du chou-fleur rôti !",
+      "en": "Universal sauce → This nutty brown-butter caper sauce works wonders over sole, cod, sea bass, or even roasted cauliflower!"
+    },
+    {
+      "vi": "Không có nụ bạch hoa (Capers) → Thay bằng 2 tbsp dưa chuột muối nhỏ Pháp (Cornichons) thái hạt lựu siêu nhỏ + 1/2 tsp vỏ chanh vàng bào!",
+      "fr": "Sans câpres → Remplacer par des cornichons finement hachés avec un trait de jus de citron.",
+      "en": "No capers → Substitute finely minced tart cornichons plus a pinch of grated lemon zest."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Đun sôi 1 lít nước với 3 tbsp giấm trắng (hoặc nước chanh), 1 củ hành tây thái lát, lá nguyệt quế, xạ hương, tiêu hạt và 1 tbsp muối trong 10 phút rồi hạ…",
+      "fr": "Frémir 10 min 1 L d'eau, vinaigre, oignon, laurier, thym, poivre et sel puis baisser à feu très doux (82 °C).",
+      "en": "Simmer 1 L water with 3 tbsp vinegar, sliced onion, bay leaf, thyme, peppercorns, and salt 10 min, then lower to 82°C."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Thả nhẹ 4 cánh cá đuối vào nồi nước chần 8–10 phút (tùy độ dày) đến khi dùng mũi dao rạch nhẹ thấy thịt trắng dễ dàng tách khỏi lớp sụn ở giữa.",
+      "fr": "Pocher doucement les ailes de raie 8–10 min sans bouillir jusqu'à ce que la chair se détache aisément du cartilage.",
+      "en": "Gently poach skate wings 8–10 minutes without boiling until delicate flesh separates cleanly from the central cartilage."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Vớt cánh cá đuối ra rây để thật ráo nước, đặt lên 4 đĩa nóng đã chuẩn bị sẵn khoai tây luộc bở (đậy nhẹ giữ ấm).",
+      "fr": "Égoutter soigneusement les ailes de raie et les disposer sur 4 assiettes chaudes avec pommes vapeur.",
+      "en": "Drain poached skate thoroughly and arrange on 4 warmed plates beside steamed baby potatoes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Đặt chảo đáy sáng màu lên bếp lửa vừa, cho 90 g bơ lạt vào đun chảy: lắng nghe tiếng bơ nổ lách tách êm dần rồi bơ sủi bọt mịn và chuyển màu NÂU HẠT PHỈ…",
+      "fr": "Faire fondre 90 g de beurre dans une poêle claire à feu moyen jusqu'à couleur noisette dorée et parfum de noisette grillée.",
+      "en": "Melt 90 g butter in a light-colored pan over medium heat until foaming subsides and milk solids turn fragrant hazelnut-brown (~3 min)!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "TẮT BẾP NGAY lập tức để bơ không cháy tiếp; thả 3 tbsp nụ bạch hoa đã thấm khô vào (bơ sẽ xèo thơm giòn!), tiếp theo đổ nhanh 2 tbsp giấm vang đỏ/nước chanh…",
+      "fr": "Hors du feu, jeter les câpres bien séchées (qui grésillent !), le vinaigre/citron et le persil plat ciselé.",
+      "en": "Pull off heat instantly; toss in bone-dry capers (they sizzle crisp!), splash in vinegar or lemon juice, and scatter parsley."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Rưới ngay dòng xốt bơ nâu hạt phỉ nụ bạch hoa đang xèo thơm lên khắp 4 cánh cá đuối trắng tuyết và thưởng thức nóng hổi!",
+      "fr": "Arroser immédiatement les ailes de raie chaudes de ce beurre noisette mousseux et déguster sans attendre !",
+      "en": "Spoon sizzling nutty caper-brown butter immediately over the pearly skate wings and serve steaming hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Nhớ THẤM KHÔ nụ bạch hoa trước khi thả vào bơ nóng để không bị bắn dầu và giúp nụ bạch hoa hơi nổ giòn cực thú vị!",
+    "fr": "Épongez toujours bien les câpres sur papier absorbant avant de les jeter dans le beurre brûlant : zéro éclaboussure !",
+    "en": "Pat capers bone-dry before dropping into hot brown butter—they crisp gently without splattering!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng nĩa kéo nhẹ dọc theo chiều sụn cánh cá đuối: những dải thịt trắng mềm ngọt như thịt càng cua tự động tách sạch…",
+      "fr": "Glissez la fourchette le long du cartilage : les longs rubans de chair nacrée se détachent sans aucune arête !",
+      "en": "Run your fork gently down the cartilage—sweet crab-like ribbons lift right off with zero tiny pin bones!"
+    },
+    {
+      "vi": "Nghiền nhẹ khoai tây luộc thấm vào xốt bơ nâu chua dịu nụ bạch hoa trên đĩa — hương vị Bistro Paris chân thực 100%!",
+      "fr": "Écraser légèrement les pommes vapeur dans le beurre noisette vinaigré : pur bonheur de brasserie !",
+      "en": "Crush tender steamed potatoes straight into the tangy brown-butter caper sauce on your plate!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cánh cá đuối tách sợi mềm ngọt như thịt cua, tắm trong xốt bơ nâu hạt phỉ thơm lừng, giấm vang đỏ chua thanh, nụ bạch hoa giòn và ngò tây xanh!",
+    "fr": "Aile de raie tendre aux fibres nacrées, arrosée d'un beurre noisette parfumé aux câpres croquantes, vinaigre et persil",
+    "en": "Silky ribboned skate wing bathed in nutty brown butter, tangy wine vinegar, briny capers & bright parsley"
+  },
+  "story": {
+    "vi": "Biểu tượng bất hủ của mọi tiệm Bistro Paris thế kỷ 19–20 (từng là món tủ của họa sĩ Monet và nhà văn Balzac!): ngày nay các đầu bếp dừng bơ ở độ 'Beurre Noisette' (nâu hạt phỉ thơm ngậy) thay vì cháy đen như xưa để thơm và lành mạnh hơn!",
+    "fr": "Grand pilier des brasseries parisiennes : aujourd'hui on préfère un beurre noisette doré et parfumé plutôt que brûlé !",
+    "en": "A timeless Parisian brasserie staple—modern chefs stop the butter at fragrant hazelnut-brown (Beurre Noisette) rather than burnt black!"
+  }
+}

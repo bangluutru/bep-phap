@@ -1,0 +1,216 @@
+{
+  "id": "poireaux-vinaigrette-bistro",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "hauts-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Tỏi Tây Hấp Xốt Giấm Trứng (Poireaux)",
+    "fr": "Poireaux Vinaigrette & Œuf Mimosa",
+    "en": "Paris Bistro Leeks Vinaigrette & Mimosa Egg"
+  },
+  "phonetic": {
+    "ipa": "/pwa.ʁo vi.nɛ.ɡʁɛt/",
+    "vi_read": "Poa-rô Vi-ne-gờ-rét",
+    "search_ascii": "poireaux vinaigrette leeks mimosa egg dijon shallots paris bistro"
+  },
+  "time": "26'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 5,
+      "umami": 3,
+      "herbal": 4,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.65,
+      "label": {
+        "vi": "Ngọt Dịu Tỏi Tây & Chua Sắc Mù Tạt",
+        "fr": "Douceur Fondante & Vinaigrette Vive",
+        "en": "Sweet Steamed Leek & Sharp Dijon"
+      },
+      "note": {
+        "vi": "Tỏi tây hấp mềm tan như kem tự nhiên gặp giấm vang đỏ và hạt phỉ rang giòn tạo sự hài hòa kinh điển của bistro Paris.",
+        "fr": "Le fondant sucré du poireau contraste divinement avec la vivacité moutardée et le croquant des noisettes.",
+        "en": "Silky sweet leeks against bright Dijon vinegar and crunchy toasted nuts epitomize Parisian bistro harmony."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Hành boa-rô (chọn cây nhỏ đều, lấy phần trắng)",
+      "fr": "Jeunes poireaux fins (blancs)",
+      "en": "Slender young leeks (white parts)",
+      "amount": "6 cây (~650 g)"
+    },
+    {
+      "vi": "Trứng gà luộc chín (9 phút) nghiền hoa Mimosa",
+      "fr": "Œufs durs (hachés en mimosa)",
+      "en": "Hard-boiled eggs, grated",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Mù tạt Dijon (1 tbsp) + Giấm vang đỏ (2 tbsp)",
+      "fr": "Moutarde Dijon & vinaigre de vin",
+      "en": "Dijon mustard & red-wine vinegar",
+      "amount": "3 tbsp tổng"
+    },
+    {
+      "vi": "Dầu olive dịu hoặc dầu hạt cải (5 tbsp)",
+      "fr": "Huile d'olive douce ou colza",
+      "en": "Mild olive or canola oil",
+      "amount": "5 tbsp"
+    },
+    {
+      "vi": "Hành tím Échalote băm mịn & nụ bạch hoa (tùy chọn)",
+      "fr": "Échalote ciselée & câpres",
+      "en": "Minced shallot & capers",
+      "amount": "1 củ"
+    },
+    {
+      "vi": "Hạt phỉ/óc chó rang vụn & hành tăm/ngò tây",
+      "fr": "Noisettes grillées & fines herbes",
+      "en": "Toasted hazelnuts & fresh herbs",
+      "amount": "25 g hạt"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Rưới xốt Vinaigrette lúc tỏi tây CÒN ẤM NÓNG → Đó là bí kíp 100% bistro Paris: các thớ boa-rô ấm sẽ hút sâu hương giấm mù tạt hành tím…",
+      "fr": "Assaisonner tiède → Les poireaux encore tièdes boivent littéralement la vinaigrette à l'échalote !",
+      "en": "Dress while warm → Warm steamed leeks drink up tangy Dijon-shallot vinaigrette three times deeper than cold ones!"
+    },
+    {
+      "vi": "Hấp cách thủy thay luộc nước → Hấp tỏi tây trên xửng 12–14 phút giúp giữ trọn 100% vị ngọt tự nhiên mà không bị ngấm nước nhạt nhẽo!",
+      "fr": "Cuisson vapeur → Préférer la vapeur (12–14 min) à l'eau bouillante pour concentrer toute la douceur.",
+      "en": "Steam, don't drown → Steaming leeks 12–14 min preserves intense sweet flavor without waterlogging."
+    },
+    {
+      "vi": "Phiên bản 100% Thuần Chay → Bỏ trứng Mimosa, tăng thêm hạt óc chó/hạt phỉ rang giòn và vài hạt nụ bạch hoa Câpres vẫn cực kỳ sắc nét!",
+      "fr": "100 % végétal → Sans œuf, avec noix torréfiées, câpres et une pluie de ciboulette fraîche.",
+      "en": "Vegan version → Omit grated egg and pile on extra toasted walnuts, briny capers, and snipped chives!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt bỏ rễ và lá xanh đậm của 6 cây boa-rô (giữ lá xanh nấu nước dùng!), rạch nhẹ phần ngọn xả sạch cát dưới vòi nước rồi cắt khúc dài 10 cm đồng đều.",
+      "fr": "Parer 6 jeunes poireaux en tronçons de 10 cm, fendre légèrement le vert clair pour rincer tout sable.",
+      "en": "Trim 6 slender leeks into neat 10 cm white-to-pale-green batons; split tops slightly to rinse out all grit."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Hấp cách thủy (hoặc luộc ít nước muối) các khúc boa-rô trong 12–14 phút đến khi mũi dao nhỏ xuyên qua thật êm ngọt; vớt ra khăn sạch thấm khô nhẹ.",
+      "fr": "Cuire à la vapeur 12–14 min jusqu'à ce qu'une pointe de couteau glisse sans résistance ; éponger doucement.",
+      "en": "Steam leeks 12–14 minutes until a paring knife glides straight through effortlessly; blot gently dry."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh đều xốt Vinaigrette bistro: 1 tbsp mù tạt Dijon, 2 tbsp giấm vang đỏ, 1 củ hành tím băm siêu mịn, 1/2 tsp muối, tiêu đen rồi đánh quyện 5 tbsp dầu ăn…",
+      "fr": "Émulsionner 1 c. à s. de Dijon, 2 c. à s. de vinaigre, échalote finement ciselée, sel, poivre et 5 c. à s. d'huile.",
+      "en": "Whisk 1 tbsp Dijon, 2 tbsp red-wine vinegar, minced shallot, salt, pepper, and 5 tbsp oil into glossy vinaigrette."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Luộc 2 quả trứng chín (9 phút), thả nước lạnh bóc vỏ; dùng nĩa tán nhỏ hoặc bào mịn qua rây thành những vụn vàng trắng rực rỡ như hoa Mimosa.",
+      "fr": "Cuire 2 œufs durs 9 min, refroidir, écaler puis râper finement en pluie mimosa jaune et blanche.",
+      "en": "Hard-boil 2 eggs 9 min, chill, peel, and finely grate or mash with a fork into fluffy yellow-and-white 'mimosa'."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Xếp thẳng hàng những khúc tỏi tây còn hơi ấm (cắt đôi dọc nếu cây to) lên đĩa bầu dục, rưới hào phóng xốt Vinaigrette hành tím phủ kín.",
+      "fr": "Aligner les poireaux encore tièdes sur plat de service et arroser généreusement de vinaigrette.",
+      "en": "Arrange warm steamed leeks neatly on a platter (halved lengthwise if thick) and spoon Dijon vinaigrette all over."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Rải dải trứng Mimosa dọc chính giữa, rắc 25 g hạt phỉ/óc chó rang đập dập, hành tăm thái nhỏ và hoa muối biển; thưởng thức lúc còn hơi ấm hoặc mát dịu!",
+      "fr": "Décorer d'un ruban d'œuf mimosa, noisettes grillées, ciboulette et fleur de sel ; servir tiède !",
+      "en": "Band the center with fluffy mimosa egg, toasted crushed nuts, snipped chives & flaky salt; enjoy warm or cool!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nếu có cọng boa-rô to dày, chỉ cần bổ đôi dọc sau khi hấp rồi đặt mặt cắt hướng lên trên cho xốt Vinaigrette thấm vào từng lớp bẹ!",
+    "fr": "Ouvrez les gros poireaux en deux dans la longueur face coupée vers le haut pour capturer toute la sauce.",
+    "en": "Halve thick steamed leeks cut-side up so every tender layer cradles the tangy shallot vinaigrette!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Khai vị thanh lịch không thể thiếu của bữa tối bistro Paris — ngon nhất ở nhiệt độ hơi ấm (không ăn quá lạnh từ tủ…",
+      "fr": "À savourer tiède ou à température ambiante (jamais glacé) avec du bon pain frais.",
+      "en": "Best enjoyed slightly warm or at room temperature (never ice-cold!) with crusty bread."
+    },
+    {
+      "vi": "Phần lá xanh đậm boa-rô cắt thừa đừng vứt — đem nấu ngay nồi nước hầm rau củ hoặc Fond Blanc cực thơm!",
+      "fr": "Zéro gaspi : gardez les verts de poireaux pour parfumer vos bouillons et potages.",
+      "en": "Save the dark green leek tops in your freezer bag for homemade stocks and soups."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món khai vị bistro tối giản làm say mê mọi đầu bếp: tỏi tây hấp mềm ngọt như bơ tắm xốt giấm mù tạt Dijon, trứng luộc nghiền hoa Mimosa và hạt phỉ rang!",
+    "fr": "L'entrée bistrot par excellence : poireaux vapeur fondants tièdes, vinaigrette moutardée, œuf mimosa et noisettes",
+    "en": "Iconic Paris bistro starter: butter-soft steamed leeks bathed in Dijon-shallot vinaigrette, grated mimosa egg & toasted nuts"
+  },
+  "story": {
+    "vi": "Được mệnh danh 'Măng tây của người Paris bình dân', Poireaux Vinaigrette xuất hiện trên mọi thực đơn Bouillon từ thế kỷ 19 — chứng minh chỉ một cọng hành boa-rô cũng hóa tuyệt phẩm dưới tay người Pháp!",
+    "fr": "Surnommé « l'asperge du pauvre », incontournable des bouillons parisiens depuis le XIXe siècle : simplicité géniale !",
+    "en": "Nicknamed 'the Parisian's asparagus,' this timeless bouillon starter turns humble leeks into pure luxury!"
+  }
+}

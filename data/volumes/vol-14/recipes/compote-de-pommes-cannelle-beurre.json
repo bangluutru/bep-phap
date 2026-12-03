@@ -1,0 +1,216 @@
+{
+  "id": "compote-de-pommes-cannelle-beurre",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Táo Hầm Bơ Quế Vani (Compote de Pommes)",
+    "fr": "Compote de Pommes Maison Vanille & Beurre",
+    "en": "Warm Butter-Vanilla Apple Compote"
+  },
+  "phonetic": {
+    "ipa": "/kɔ̃.pɔt də pɔm/",
+    "vi_read": "Công-pót đơ Pom",
+    "search_ascii": "compote de pommes maison cannelle vanille beurre french applesauce dessert"
+  },
+  "time": "32'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Ít Nước & Hầm Đậy Nắp Với Bơ Muối",
+        "fr": "Cuisson à l'Étouffée au Beurre Demi-Sel",
+        "en": "Minimal-Liquid Stewing with Salted Butter"
+      },
+      "note": {
+        "vi": "Chỉ dùng 60 ml nước mồi giúp táo chín chủ yếu bằng chính nước ép tự nhiên của nó — hương vị táo đậm đặc gấp 3 lần cách luộc ngập nước!",
+        "fr": "Seulement 60 ml de liquide pour que la pomme cuise dans son propre jus sucré, enrichi d'une pointe de beurre salé.",
+        "en": "Using just 60 ml liquid lets apples stew in their own pure nectar, elevated by a whisper of salted Normandy butter!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Táo tươi pha 2 giống (1/2 ngọt thơm Fuji/Gala +…",
+      "fr": "Mélange de pommes douces et acidulées",
+      "en": "Mix of sweet (Fuji/Gala) & tart apples",
+      "amount": "1 kg (6–7 quả)"
+    },
+    {
+      "vi": "Bơ muối Normandie (hoặc bơ lạt + 1 nhúm nhỏ hoa…",
+      "fr": "Beurre demi-sel (ou beurre doux + sel)",
+      "en": "Salted butter (or unsalted + pinch of salt)",
+      "amount": "25 g"
+    },
+    {
+      "vi": "Đường nâu vàng hoặc mật ong (tùy chọn — táo ngọt…",
+      "fr": "Cassonade ou miel (très peu ou sans sucre)",
+      "en": "Brown sugar or honey (optional/light)",
+      "amount": "1–2 tbsp"
+    },
+    {
+      "vi": "1/2 quả vani (hoặc 1 tsp tinh chất vani) & 1…",
+      "fr": "1/2 gousse de vanille & 1 bâton de cannelle",
+      "en": "1/2 vanilla bean & 1 small cinnamon stick",
+      "amount": "1 bộ hương"
+    },
+    {
+      "vi": "Nước cốt 1/2 quả chanh vàng (giữ táo vàng sáng &…",
+      "fr": "Jus de demi-citron jaune frais",
+      "en": "Fresh juice of 1/2 lemon",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Nước lọc (hoặc nước ép táo nguyên chất giúp…",
+      "fr": "Eau ou jus de pomme artisanal",
+      "en": "Water or pure apple juice",
+      "amount": "60 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Pha 2 giống táo cho vị sâu 10/10! → Táo xanh chua (Granny Smith) giữ miếng hơi giòn và cân vị thanh, còn táo đỏ ngọt (Fuji/Gala/Envy)…",
+      "fr": "Duo de pommes → Mélanger pommes fondantes (Golden) et acidulées (Granny/Boskoop) offre un relief gustatif incomparable.",
+      "en": "Two-apple blend → Pairing sweet apples (break down silky) with tart green apples (hold tender bites) beats any single variety!"
+    },
+    {
+      "vi": "Phiên bản 0% Đường cho em bé & người ăn kiêng → Táo chín hầm chậm tự giải phóng vị ngọt mật tự nhiên — bỏ hoàn toàn đường mà vẫn ngọt…",
+      "fr": "Sans sucre ajouté → Avec des pommes bien mûres et de la vanille, zéro sucre ajouté est tout aussi gourmand !",
+      "en": "Zero added sugar → Ripe apples plus vanilla bean and cinnamon taste naturally luscious with zero added sweetener!"
+    },
+    {
+      "vi": "Ăn NGỌT lẫn MẶN chuẩn Pháp → Ngoài ăn sáng/tráng miệng, chén Compote táo ấm còn là xốt ăn kèm thần thánh cho thịt heo nướng, xúc xích…",
+      "fr": "Version salée → Accompagnement classique du boudin blanc/noir, du rôti de porc et du magret de canard !",
+      "en": "Sweet OR savory → Beyond breakfast bowls, warm buttered apple compote is classic beside roast pork, duck, or boudin blanc!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ 1 kg táo (pha 2 giống ngọt & chua), bổ tư bỏ lõi hạt rồi cắt khối vuông khoảng 2–2.5 cm; trộn ngay với 1.5 tbsp nước cốt chanh vàng để táo giữ màu…",
+      "fr": "Peler, épépiner et couper les pommes en gros dés de 2 cm ; arroser aussitôt du jus de demi-citron.",
+      "en": "Peel, core, and cut mixed apples into 2 cm chunks; toss immediately with lemon juice to stay bright golden."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 25 g bơ muối trong nồi đáy dày lửa vừa, thả toàn bộ táo cắt khối, 1–2 tbsp đường nâu (nếu dùng), hạt vani và 1 thanh quế đảo thơm 3 phút cho bơ áo…",
+      "fr": "Faire fondre 25 g de beurre demi-sel ; y enrober les pommes 3 min avec vanille, bâton de cannelle et cassonade.",
+      "en": "Melt 25 g salted butter in a heavy pot; toss apples with vanilla, cinnamon stick, and light brown sugar 3 minutes until fragrant."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Rót 60 ml nước lọc (hoặc nước ép táo) vào đáy nồi, ĐẬY KÍN NẮP và hạ lửa nhỏ hầm chậm 16–20 phút (cứ 5 phút mở đảo nhẹ 1 lần cho chín đều không bén đáy).",
+      "fr": "Verser 60 ml d'eau/jus de pomme, couvrir hermétiquement et mijoter à feu doux 16–20 min en remuant deux fois.",
+      "en": "Splash in 60 ml water or apple juice, cover tightly, and simmer over low heat 16–20 minutes, stirring occasionally."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Khi táo đã mềm tan, vớt bỏ thanh quế và vỏ vani; mở nắp đun thêm 2 phút nếu hơi nhiều nước để hỗn hợp sánh bóng đậm hương táo.",
+      "fr": "Retirer cannelle et gousse de vanille ; si un peu d'eau reste, laisser évaporer 2 min à découvert.",
+      "en": "Remove cinnamon stick and vanilla pod; cook uncovered 2 minutes if watery so apple flavor concentrates."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Chọn kết cấu yêu thích: dùng dĩa nghiền thô (Compote rustique — còn miếng táo mềm tan ngon nhất!) HOẶC xay mịn mượt bằng máy xay cầm tay cho bé nhỏ & làm…",
+      "fr": "Écraser grossièrement à la fourchette pour garder de tendres morceaux (ou mixer finement pour garnir des chaussons !).",
+      "en": "Mash coarsely with a fork for rustic chunky texture—or blend silky smooth for babies and puff-pastry turnovers!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Múc ra chén sứ nhỏ thưởng thức ấm nóng (hoặc ướp mát lạnh!), rắc thêm nhúm quế nhẹ và vài vụn bánh quy bơ Sablés giòn!",
+      "fr": "Servir tiède ou fraîche en ramequins, nature ou coiffée d'éclats de sablé breton et yaourt fermier !",
+      "en": "Serve cozy warm or chilled in small bowls, optionally topped with thick yogurt and crumbled Breton Sablé!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Thả thêm 2 quả lê chín cắt khối vào nấu cùng 800 g táo (Compote Pommes-Poires) sẽ cho độ ngọt tự nhiên mượt như mật mà KHÔNG cần thêm dù chỉ 1 gam đường!",
+    "fr": "Ajoutez 2 poires mûres aux pommes : leur douceur naturelle supprime tout besoin de sucre ajouté !",
+    "en": "Toss in 2 ripe pears alongside the apples—their natural nectar eliminates any need for added sugar!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn ấm vào buổi tối se lạnh với 1 thìa sữa chua Hy Lạp lạnh và bánh quy bơ Sablés — dịu nhẹ, lành mạnh mà thơm ngất…",
+      "fr": "Délicieuse tiède sur fromage blanc frais avec des miettes de sablé breton ou un filet de caramel salé.",
+      "en": "Swirl warm compote into cold yogurt with crisp butter-cookie crumbs—wholesome French comfort at its finest!"
+    },
+    {
+      "vi": "Cất hộp thủy tinh trong tủ lạnh bảo quản được 5 ngày — cũng là nhân sẵn tuyệt hảo cho bánh Chausson aux Pommes (Tập…",
+      "fr": "Se garde 5 jours au frais et garnit instantanément crêpes, brioches ou chaussons feuilletés !",
+      "en": "Keeps 5 days chilled and doubles as instant filling for crêpes, porridge, or apple turnovers!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chén táo tươi hầm chậm với chút bơ mặn Normandie, hạt vani thơm, thanh quế ấm và vỏ chanh — mềm tan nửa mịn nửa lợn cợn miếng táo ấm lòng tuổi thơ Pháp!",
+    "fr": "Pommes fondantes mijotées avec une noisette de beurre demi-sel, gousse de vanille et pointe de cannelle — douceur d'enfance",
+    "en": "Fragrant orchard apples slow-stewed with salted Normandy butter, vanilla bean & cinnamon—France's beloved cozy bowl"
+  },
+  "story": {
+    "vi": "Món ăn tuổi thơ bất hủ của mọi đứa trẻ nước Pháp (từ bữa xế 16h30 sau giờ tan học đến món tráng miệng nhẹ sau bữa tối) — khác hoàn toàn sốt táo đóng lọ công nghiệp nhờ 15 g bơ muối Normandie tan vào táo nóng!",
+    "fr": "Le goûter tendre de toute l'enfance française : une simple noisette de beurre demi-sel change la compote en pur velours !",
+    "en": "The cherished 4:30 PM snack of every French childhood—a single knob of salted butter elevates stewed apples into pure luxury!"
+  }
+}

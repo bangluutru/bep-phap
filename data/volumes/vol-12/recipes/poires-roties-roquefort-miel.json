@@ -1,0 +1,216 @@
+{
+  "id": "poires-roties-roquefort-miel",
+  "chapter_id": "ch03",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Lê Nướng Phô Mai Xanh Roquefort Mật Ong",
+    "fr": "Poires Rôties au Roquefort & Miel",
+    "en": "Honey-Roasted Pears with Roquefort"
+  },
+  "phonetic": {
+    "ipa": "/pwaʁ ʁo.ti o ʁɔk.fɔʁ/",
+    "vi_read": "Poa Rô-ti ô Rốc-pho",
+    "search_ascii": "poires roties au roquefort miel noix roasted pears blue cheese honey walnuts"
+  },
+  "time": "30'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.2,
+      "label": {
+        "vi": "Ngọt – Mặn Kinh Điển Miền Nam Pháp",
+        "fr": "L'Équilibre Sucré–Salé du Roquefort",
+        "en": "Southern France's Classic Sweet–Salty Counterpoint"
+      },
+      "note": {
+        "vi": "Vị mặn sắc nét của phô mai xanh cừu Roquefort cần vị ngọt quả chín và mật ong để bùng nổ hậu vị êm ái sâu thẳm!",
+        "fr": "La puissance salée du fromage de brebis persillé s'équilibre magistralement face au fruit rôti et au miel.",
+        "en": "Sharp sheep's-milk blue cheese transforms from assertive to silky-complex when paired with warm roasted fruit and honey."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Lê chín vừa (vẫn giữ độ giòn, còn cuống đẹp: lê…",
+      "fr": "Poires fermes et mûres (Conférence ou Comice)",
+      "en": "Ripe yet firm pears, halved with stems",
+      "amount": "2 quả lớn (4 nửa)"
+    },
+    {
+      "vi": "Phô mai xanh Roquefort (hoặc Bleu d'Auvergne /…",
+      "fr": "Roquefort AOP (ou Bleu d'Auvergne)",
+      "en": "Roquefort blue cheese (or creamy goat cheese)",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Mật ong hoa rừng nguyên chất & 20 g bơ lạt",
+      "fr": "Miel liquide de fleurs & beurre doux",
+      "en": "Floral honey & unsalted butter",
+      "amount": "2 tbsp + 20 g"
+    },
+    {
+      "vi": "Hạt óc chó (hoặc hạt hồ đào) đập dập rang giòn",
+      "fr": "Cerneaux de noix concassés",
+      "en": "Coarsely chopped toasted walnuts",
+      "amount": "40 g"
+    },
+    {
+      "vi": "Cỏ xạ hương tươi, nước cốt 1/2 quả chanh & tiêu…",
+      "fr": "Thym frais, jus de citron & poivre noir",
+      "en": "Fresh thyme, lemon juice & black pepper",
+      "amount": "2 nhánh"
+    },
+    {
+      "vi": "Xà lách Rocket/Diếp xoăn nhỏ & 1 tsp giấm…",
+      "fr": "Roquette fraîche & trait de vinaigre balsamique",
+      "en": "Peppery arugula & balsamic drizzle",
+      "amount": "60 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Chưa quen mùi phô mai xanh Roquefort? → Dùng phô mai xanh dịu (Bleu d'Auvergne / Gorgonzola Dolce) hoặc phô mai dê Chèvre béo dịu…",
+      "fr": "Version plus douce → Remplacer le Roquefort par un Bleu crémeux doux ou du fromage de chèvre frais !",
+      "en": "Milder cheese option → Swap sharp Roquefort for creamy Gorgonzola Dolce or mild tangy goat cheese!"
+    },
+    {
+      "vi": "Chọn lê tại Việt Nam → Lê Nam Phi (Forelle/Packham) hoặc lê xanh vỏ mảnh giữ phom cực đẹp khi nướng; tránh lê cát quá nhiều nước!",
+      "fr": "Choix des poires → Préférer des poires fondantes mais fermes (Conférence, Comice) qui gardent leur tenue au four.",
+      "en": "Best pear choice → Use firm-yet-sweet Bartlett, Bosc, or Packham pears that hold their shape in the oven."
+    },
+    {
+      "vi": "Dùng như Khai vị HOẶC thay Khay Phô mai → Cực kỳ gọn gàng cho bữa tiệc 4 người: nướng 20 phút, dọn ấm trên giường xà lách Rocket!",
+      "fr": "Entrée ou fromage → Servi sur un lit de roquette vinaigrée, ce plat brille aussi bien en entrée qu'en assiette de fromage.",
+      "en": "Starter OR cheese course → Over peppery arugula, it shines equally as a winter appetizer or refined cheese course!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 190°C; rửa sạch 2 quả lê (để nguyên vỏ & cuống cho đẹp!), bổ dọc làm đôi, dùng thìa múc tròn (hoặc thìa cà phê) khoét gọn phần lõi hạt tạo hốc…",
+      "fr": "Préchauffer à 190 °C ; couper les poires en deux dans la hauteur et évider le cœur à la cuillère pour former un creux.",
+      "en": "Preheat oven to 190°C; halve pears lengthwise (keep stems!), and scoop out cores with a spoon to form neat hollows."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Cắt mỏng 1 lát nhỏ dưới lưng mỗi nửa quả lê để lê đứng vững không bị lăn; xoa vài giọt nước chanh lên mặt cắt cho lê trắng đẹp.",
+      "fr": "Aplatir légèrement le dos de chaque demi-poire pour qu'elle reste stable et citronner légèrement la chair.",
+      "en": "Shave a tiny sliver off the back of each pear half so it sits flat; brush cut surfaces lightly with lemon juice."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Đặt lê vào khay nướng (mặt cắt hướng lên), chấm 20 g bơ lạt, rưới 1 tbsp mật ong và vài nhánh cỏ xạ hương; nướng 15 phút đến khi mũi dao xiên thử thấy lê…",
+      "fr": "Disposer face coupée vers le haut avec beurre, 1 c. à s. de miel et thym ; rôtir 15 min jusqu'à tendreté.",
+      "en": "Arrange cut-side up with butter, 1 tbsp honey, and thyme; roast 15 minutes until tender when pierced with a knife tip."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Bóp vụn 100 g phô mai Roquefort lấp đầy hốc giữa 4 nửa quả lê, rắc 40 g hạt óc chó giòn lên trên.",
+      "fr": "Garnir les creux des poires chaudes de Roquefort émietté et d'éclats de noix.",
+      "en": "Crumble Roquefort generously into the warm pear hollows and crown with chopped walnuts."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Đưa lại vào lò nướng thêm CHỈ 4–5 phút đến khi phô mai vừa tan chảy mềm mượt óng ánh (không để tách dầu!).",
+      "fr": "Remettre au four 4–5 min seulement : le Roquefort doit fondre en crème sans bouillir.",
+      "en": "Return to the oven for just 4–5 minutes until blue cheese softens into warm creamy pools."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt mỗi nửa lê ấm lên nắm xà lách Rocket tươi, rưới 1 tbsp mật ong còn lại, vài giọt giấm Balsamic và rắc tiêu đen xay mới thưởng thức ngay!",
+      "fr": "Déposer sur un lit de roquette fraîche, arroser du reste de miel, d'un trait de balsamique et poivrer !",
+      "en": "Nestle warm pears onto peppery arugula, drizzle remaining honey and a touch of balsamic, and crack black pepper on top!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Chỉ nướng phô mai Roquefort ở 4–5 phút cuối — nếu cho vào từ đầu, phô mai sẽ bị khô tách béo và cháy đắng!",
+    "fr": "N'ajoutez le Roquefort que 5 minutes avant la fin : il doit juste devenir fondant sans jamais dessécher !",
+    "en": "Add Roquefort only for the last 4–5 minutes so it melts silky smooth without scorching or separating!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt 1 miếng lê mềm ngọt cùng phô mai xanh chảy béo, hạt óc chó giòn rụm và lá Rocket hăng nhẹ — đủ 5 cung bậc vị…",
+      "fr": "Douceur de la poire, force du Roquefort, croquant des noix et fraîcheur poivrée de la roquette : harmonie parfaite.",
+      "en": "Sweet pear, salty molten blue cheese, crunchy walnuts, and peppery greens hit every flavor note in one bite!"
+    },
+    {
+      "vi": "Uống kèm vang ngọt Sauternes, vang trắng bán ngọt hoặc trà hoa cúc mật ong ấm.",
+      "fr": "Accord mythique avec un Sauternes, un Monbazillac ou une infusion miel-thym.",
+      "en": "Legendary match with chilled Sauternes, late-harvest white wine, or warm chamomile-honey tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nửa quả lê chín nướng bơ mật ong mềm ngọt thanh tao, lấp đầy lòng bằng phô mai xanh Roquefort tan chảy, óc chó rang và lá xạ hương!",
+    "fr": "Demi-poires rôties au beurre et miel garnies de Roquefort fondant, noix croquantes et thym frais",
+    "en": "Honey-butter roasted pear halves filled with creamy melting Roquefort blue cheese, toasted walnuts & fresh thyme"
+  },
+  "story": {
+    "vi": "Phô mai Roquefort ủ trong hang đá vôi tự nhiên vùng Occitanie là 'Vua các loại phô mai Pháp' (được công nhận AOP đầu tiên năm 1925!). Kết hợp vị mặn đậm của Roquefort với lê nướng mật ong ngọt mát tạo nên món khai vị/giữa bữa tinh hoa nhất mùa đông!",
+    "fr": "Premier fromage AOP de France (1925), le Roquefort s'adoucit merveilleusement au contact de la poire rôtie au miel !",
+    "en": "France's very first AOP cheese (1925), tangy cave-aged Roquefort transforms into pure velvet when melted into sweet honeyed pears!"
+  }
+}

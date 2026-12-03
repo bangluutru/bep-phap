@@ -1,0 +1,216 @@
+{
+  "id": "confit-d-oignons-au-vin-rouge",
+  "chapter_id": "ch03",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Mứt Hành Tây Vang Đỏ (Confit d'Oignons)",
+    "fr": "Confit d'Oignons Rouges au Vin & Miel",
+    "en": "Red-Wine & Honey Onion Confit"
+  },
+  "phonetic": {
+    "ipa": "/kɔ̃.fi dɔ.ɲɔ̃/",
+    "vi_read": "Công-phi Đo-nhông",
+    "search_ascii": "confit d oignons au vin rouge caramelized red onion jam pate cheese chutney"
+  },
+  "time": "60'",
+  "servings": "10",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.2,
+      "label": {
+        "vi": "Hầm Đậy Nắp 15 Phút Trước Khi Rim Mở Nắp",
+        "fr": "Fondre à Couvert Puis Confir à Découvert",
+        "en": "Covered Sweat First, Uncovered Reduction Second"
+      },
+      "note": {
+        "vi": "Đậy nắp 15 phút đầu làm mềm 100% sợi hành không bị cháy khô; sau đó rim chậm mở nắp cô vang đỏ & giấm thành viên ngọc ruby chua ngọt hoàn mỹ!",
+        "fr": "Attendrir à couvert puis réduire lentement crée un confit fondant et laqué sans aucun oignon brûlé.",
+        "en": "Covered sweating softens onions without scorching; slow uncovered reduction concentrates wine and vinegar into ruby silk!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Hành tây tím (hoặc 1/2 tím + 1/2 hành tây vàng)…",
+      "fr": "Oignons rouges (ou mix jaunes) finement émincés",
+      "en": "Red (or yellow) onions, thinly sliced",
+      "amount": "800 g (5–6 củ)"
+    },
+    {
+      "vi": "Bơ lạt Pháp + 1 tbsp dầu olive nguyên chất",
+      "fr": "Beurre doux & huile d'olive",
+      "en": "Unsalted butter & olive oil",
+      "amount": "25 g + 1 tbsp"
+    },
+    {
+      "vi": "Rượu vang đỏ khô Bordeaux (hoặc nước ép nho đỏ…",
+      "fr": "Vin rouge sec (ou jus de raisin rouge 0 %)",
+      "en": "Dry red wine (or 0% red grape juice)",
+      "amount": "180 ml"
+    },
+    {
+      "vi": "Giấm Balsamic hoặc giấm vang đỏ ngon (cân bằng…",
+      "fr": "Vinaigre balsamique ou de vin rouge",
+      "en": "Balsamic or red wine vinegar",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Mật ong hoa rừng HOẶC đường nâu vàng (Cassonade)",
+      "fr": "Miel liquide ou cassonade",
+      "en": "Floral honey or brown sugar",
+      "amount": "3 tbsp (50 g)"
+    },
+    {
+      "vi": "Cỏ xạ hương tươi, 1 lá nguyệt quế, 1 nhúm…",
+      "fr": "Thym, laurier, pointe d'épices, sel & poivre",
+      "en": "Thyme, bay leaf, pinch of spice, salt & pepper",
+      "amount": "2 nhánh"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% Cồn cực ngon → Thay 180 ml vang đỏ bằng 160 ml nước ép nho đỏ đậm (hoặc trà hoa bụp giấm Hibiscus đậm!) + tăng thêm 1…",
+      "fr": "Sans alcool → Remplacer le vin rouge par 160 ml de jus de raisin rouge et 1 c. à s. de balsamique supplémentaire !",
+      "en": "0% Alcohol swap → Use 160 ml dark red grape juice plus 1 extra tbsp balsamic vinegar for glossy ruby depth!"
+    },
+    {
+      "vi": "Hành tím Việt Nam (Shallots) → Dùng 50% hành tây tím + 50% hành tím khô Việt Nam thái lát làm Confit d'Échalotes thơm nồng và ngọt gấp…",
+      "fr": "Variante échalotes → Réalisé moitié oignons rouges moitié échalotes, ce confit devient un trésor gastronomique !",
+      "en": "Shallot upgrade → Blend half red onions and half sliced shallots for deeply fragrant restaurant-grade Confit!"
+    },
+    {
+      "vi": "100% Thuần Chay (Vegan) → Dùng 3 tbsp dầu olive thay bơ và đường nâu thay mật ong — món chấm chay sang chảnh bậc nhất!",
+      "fr": "Version végétale → Huile d'olive et cassonade à la place du beurre et miel : 100 % végétal !",
+      "en": "100% Vegan → Swap butter for olive oil and honey for brown sugar for an unforgettable plant-based jam!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Bóc vỏ 800 g hành tây tím, bổ dọc làm đôi rồi thái lát mỏng đều 3 mm theo chiều từ gốc lên ngọn để sợi hành giữ độ bóng đẹp khi rim.",
+      "fr": "Peler et émincer régulièrement les 800 g d'oignons rouges en fines lamelles de 3 mm.",
+      "en": "Peel and slice 800 g red onions into even 3 mm pole-to-pole ribbons."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 25 g bơ + 1 tbsp dầu olive trong nồi đáy dày lửa vừa-nhỏ; cho toàn bộ hành tây và 1/2 tsp muối đảo đều rồi ĐẬY NẮP xào mềm 12–15 phút (thỉnh thoảng…",
+      "fr": "Faire fondre les oignons avec 1/2 c. à c. de sel à couvert 12–15 min dans beurre et huile jusqu'à ce qu'ils soient très tendres.",
+      "en": "Sweat sliced onions covered with 1/2 tsp salt in butter and oil 12–15 minutes until deeply soft and slumped by half."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Mở nắp, rưới 3 tbsp mật ong (hoặc đường nâu) + 2 nhánh xạ hương + 1 lá nguyệt quế + nhúm gia vị ấm đảo đều 5 phút cho đường ôm bóng từng sợi hành.",
+      "fr": "Découvrir, ajouter miel/cassonade, thym, laurier et épices ; laisser caraméliser légèrement 5 min en remuant.",
+      "en": "Uncover, stir in honey/brown sugar, thyme, bay leaf, and spice pinch, and cook 5 minutes until glossy."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ 3 tbsp giấm Balsamic/giấm vang đỏ và 180 ml vang đỏ (hoặc nước ép nho 0% cồn) vào nồi, đun sôi nhẹ rồi hạ xuống LỬA NHỎ NHẤT.",
+      "fr": "Verser le vinaigre balsamique et le vin rouge (ou jus de raisin 0 %), porter à frémissement puis baisser au minimum.",
+      "en": "Pour in balsamic vinegar and red wine (or 0% grape juice), bring to a simmer, and drop heat to lowest setting."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Rim liu riu mở hé nắp 25–30 phút (khuấy đều mỗi 5 phút nhất là 10 phút cuối!) đến khi toàn bộ nước rút thành lớp mứt tím ruby đặc sánh bóng mượt như gương…",
+      "fr": "Confir tout doucement 25–30 min en remuant souvent jusqu'à texture compotée, brillante et sirupeuse sans jus libre.",
+      "en": "Simmer gently 25–30 min, stirring often near the end, until liquid reduces into a glistening ruby-purple jam!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Vớt bỏ lá nguyệt quế và cành xạ hương, nêm lại chút muối tiêu đen xay mới; múc vào hũ thủy tinh sạch để nguội cất ngăn mát dùng dần suốt 3–4 tuần!",
+      "fr": "Ôter thym et laurier, poivrer, mettre en bocal propre : se conserve 3–4 semaines au frais et se bonifie encore !",
+      "en": "Discard herbs, season with cracked black pepper, and jar clean—keeps 3–4 weeks chilled and deepens daily!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Luôn dùng muôi gỗ đảo đều 5 phút cuối vì khi đường & mật ong cô đặc mứt rất dễ bén đáy — chỉ cần thấy kéo muôi gỗ để lại rãnh khô trong 2 giây là TẮT BẾP NGAY!",
+    "fr": "Surveillez les 5 dernières minutes : dès que la spatule trace un sillon net au fond de la casserole, c'est prêt !",
+    "en": "Watch closely in the last 5 minutes—the second a wooden spoon leaves a clean trail across the pan bottom, kill the heat!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đặt 1 thìa mứt hành tây tím lên lát bánh mì nướng phết Patê gan/Patê quê (Tập 10), phô mai Brie/Chèvre hoặc trên…",
+      "fr": "Merveilleux sur pain grillé avec terrine maison, fromage de chèvre chaud, magret ou burger gastronomique !",
+      "en": "Spoon onto crisp toast with country pâté, warm goat cheese, duck breast, or a gourmet bistro burger!"
+    },
+    {
+      "vi": "Ăn ngon ở cả nhiệt độ phòng lẫn hâm ấm nhẹ — món quà thủ công trong hũ thủy tinh luôn được bạn bè xin công thức!",
+      "fr": "Délicieux tiède ou à température ambiante : un incontournable de tout plateau de fêtes.",
+      "en": "Equally glorious slightly warm or at room temperature on any festive board!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hành tây đỏ/vàng thái mỏng rim chậm lửa nhỏ suốt 45 phút cùng bơ, mật ong, giấm Balsamic và vang đỏ Bordeaux thành hũ mứt tím ruby óng ả ăn với patê, phô mai & thịt nướng!",
+    "fr": "Oignons émincés confits lentement au beurre, miel, vinaigre balsamique et vin rouge : compagnon idéal des terrines et fromages",
+    "en": "Sweet sliced onions slow-jammed 45 minutes with honey, red wine, and balsamic into ruby chutney for pâté, cheese & roasts"
+  },
+  "story": {
+    "vi": "Vũ khí bí mật trong tủ bếp Garde-Manger mọi nhà hàng Pháp từ Bordeaux đến Paris: chỉ 1 thìa mứt hành tây chua ngọt đậm đà đặt cạnh lát Patê gan, phô mai dê hay bánh Burger thịt bò là nâng tầm món ăn gấp 10 lần!",
+    "fr": "Indispensable du garde-manger du Sud-Ouest : une cuillerée transforme instantanément terrines, fromages ou viandes grillées !",
+    "en": "Every French bistro's secret pantry weapon—one glossy spoonful transforms pâté, goat cheese, steaks, and tartines instantly!"
+  }
+}

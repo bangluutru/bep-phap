@@ -1,0 +1,216 @@
+{
+  "id": "petits-pois-a-la-francaise",
+  "chapter_id": "ch03",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Đậu Hà Lan Om Xà Lách (À la Française)",
+    "fr": "Petits Pois à la Française & Laitue",
+    "en": "French Braised Peas & Pearl Onions"
+  },
+  "phonetic": {
+    "ipa": "/pə.ti pwa a la fʁɑ̃.sɛz/",
+    "vi_read": "Pơ-ti Poa a la Phờ-răng-xe-dơ",
+    "search_ascii": "petits pois a la francaise peas lettuce pearl onions butter spring"
+  },
+  "time": "30'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Om Kín 'À l'Étouffée' Bằng Hơi Xà Lách",
+        "fr": "Cuisson à l'Étouffée sous Laitue",
+        "en": "Covered Lettuce-Steam Braising"
+      },
+      "note": {
+        "vi": "Chỉ dùng 60 ml nước nhờ tận dụng độ ẩm tự nhiên trong lá xà lách giúp hương vị đậu Hà Lan cô đặc gấp đôi luộc thường.",
+        "fr": "La laitue fournit l'humidité juste nécessaire pour concentrer toute la douceur des pois nouveaux.",
+        "en": "Relying on tender lettuce moisture concentrates sweet pea essence far more vividly than boiling."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đậu Hà Lan hạt ngọt (tươi hoặc đông lạnh)",
+      "fr": "Petits pois frais ou surgelés",
+      "en": "Sweet green peas (fresh or frozen)",
+      "amount": "550 g"
+    },
+    {
+      "vi": "Xà lách búp mềm (Romaine/Butterhead) cắt dải rộng",
+      "fr": "1 cœur de laitue ou sucrine",
+      "en": "1 crisp butter or gem lettuce",
+      "amount": "1 búp (220 g)"
+    },
+    {
+      "vi": "Hành bi trắng nhỏ (hoặc 4 củ hành tím bổ đôi)",
+      "fr": "Petits oignons grelots (ou cébettes)",
+      "en": "Pearl onions or spring bulbs",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Bơ lạt lên men (chia 2 lần nấu & đánh bóng)",
+      "fr": "Beurre doux (en 2 temps)",
+      "en": "Unsalted butter (divided)",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Nước lọc hoặc nước hầm rau củ (chỉ 60 ml!)",
+      "fr": "Eau ou bouillon léger (60 ml)",
+      "en": "Water or light stock (60 ml)",
+      "amount": "60 ml"
+    },
+    {
+      "vi": "1 tsp đường, 1 nhúm muối, xạ hương & ngò tây/bạc…",
+      "fr": "Sucre, sel, thym & persil/menthe",
+      "en": "Sugar, salt, thyme & fresh herbs",
+      "amount": "2 tbsp rau thơm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản Bistro thêm thịt xông khói vs Bản Chay 100% → Để nguyên chay cực kỳ thanh tao; hoặc xào thêm 80 g ba chỉ xông khói thái hạt lựu…",
+      "fr": "Végétarien ou bistrot → Délicieux 100 % végétarien, ou agrémenté de 80 g de lardons fumés dorés au départ.",
+      "en": "Vegetarian or bistro → Exquisite meatless as written, or crisp 80 g smoked bacon lardons at step 2!"
+    },
+    {
+      "vi": "Đậu đông lạnh rút ngắn thời gian còn 8 phút → Dùng đậu Hà Lan đông lạnh ngọt chỉ cần đậy vung om 7–8 phút (tránh nấu quá lâu mất màu…",
+      "fr": "Petits pois surgelés → Réduire le mijotage à 7–8 min pour garder leur croquant et leur beau vert vif.",
+      "en": "Frozen pea timing → Braise frozen sweet peas just 7–8 minutes so they stay vibrant and bright green!"
+    },
+    {
+      "vi": "Hành tím VN thay hành bi Pháp → Nếu không có hành bi trắng (Oignons grelots), dùng 6 củ hành tím tròn nhỏ bóc vỏ nguyên củ om bơ ngọt…",
+      "fr": "Oignons grelots → Des échalotes rondes entières ou bulbes d'oignons nouveaux font merveille.",
+      "en": "Pearl onion swap → Whole peeled small round shallots or spring onion bulbs turn meltingly sweet!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Bóc vỏ nguyên củ 150 g hành bi (hoặc hành tím tròn nhỏ); rửa sạch xà lách búp mềm, vẩy sơ (giữ chút nước bám lá!) rồi thái dải rộng 2 cm.",
+      "fr": "Éplucher les petits oignons ; laver la laitue et la tailler en larges lanières de 2 cm.",
+      "en": "Peel whole pearl onions or small shallots; wash tender lettuce and slice into wide 2 cm ribbons."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 25 g bơ trong chảo sâu lửa nhỏ, xào dịu 150 g hành bi với 1 tsp đường và 1/2 tsp muối trong 5 phút tới hành trong bóng ngọt (không cháy đen).",
+      "fr": "Faire fondre les petits oignons 5 min dans 25 g de beurre avec 1 c. à c. de sucre et sel sans colorer.",
+      "en": "Soften pearl onions 5 min in 25 g butter with 1 tsp sugar and salt over low heat without browning."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Cho 550 g đậu Hà Lan, toàn bộ lá xà lách búp thái dải, 2 nhánh cỏ xạ hương (hoặc rau húng thơm) và chỉ 60 ml nước hầm rau củ vào nồi.",
+      "fr": "Ajouter petits pois, lanières de laitue, thym et seulement 60 ml d'eau ou bouillon léger.",
+      "en": "Tumble in 550 g green peas, ribboned lettuce, thyme sprigs, and just 60 ml water or light broth."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Đậy thật kín nắp om liu riu lửa nhỏ 10–12 phút (chỉ 7–8 phút nếu dùng đậu đông lạnh!) để xà lách mềm tan hòa quyện nước ngọt bao lấy hạt đậu.",
+      "fr": "Couvrir hermétiquement et cuire à l'étouffée 10–12 min (7–8 min si surgelés) jusqu'à tendreté.",
+      "en": "Cover tightly and braise gently 10–12 min (7–8 min frozen) until lettuce melts into silky green jus."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Mở nắp gắp bỏ cành xạ hương; đánh tan 20 g bơ lạnh còn lại (có thể trộn 1/2 tsp bột mì với bơ — Beurre Manié — cho nước xốt sánh bóng mượt!) đảo nhẹ 1 phút.",
+      "fr": "Hors du feu, lier avec 20 g de beurre froid (ou beurre manié léger) pour obtenir un jus velouté.",
+      "en": "Remove thyme; swirl in remaining 20 g cold butter off heat until the sweet pea broth turns glossy."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Rắc tiêu đen mới xay và 2 tbsp ngò tây/bạc hà thái nhỏ; múc cả hạt đậu, lá xà lách mềm mượt và hành bi ngọt ra bát ấm ăn ngay!",
+      "fr": "Poivrer, parsemer de persil et menthe ciselés et servir aussitôt avec tout son jus beurré !",
+      "en": "Finish with cracked black pepper and fresh parsley or mint; serve warm with every drop of buttery jus!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Bí kíp nhà hàng Pháp: trộn 20 g bơ lạnh với đúng 1/2 tsp bột mì (Beurre Manié) khuấy ở bước 5 — nước đậu sẽ sánh óng bám dính từng hạt đậu như nhung!",
+    "fr": "Un soupçon de beurre manié (20 g beurre + 1/2 c. à c. farine) en finition fait briller le jus comme au restaurant !",
+    "en": "Mash 1/2 tsp flour into the finishing butter (Beurre Manié) so the sweet pea jus clings like satin!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Món rau mùa xuân cổ điển tuyệt vời ăn kèm gà nướng, thịt cừu, cá áp chảo hoặc trứng chần lòng đào!",
+      "fr": "Accompagnement printanier mythique de l'agneau, du poulet rôti ou simplement d'un œuf poché !",
+      "en": "Legendary spring side for roast chicken, lamb, seared fish, or simply topped with a soft poached egg!"
+    },
+    {
+      "vi": "Múc bằng muỗng để thưởng thức cùng lúc hạt đậu ngọt, hành bi dẻo, lá xà lách mềm tan và nước xốt bơ óng ánh.",
+      "fr": "À déguster à la cuillère pour ne pas perdre une goutte du jus sucré de laitue et beurre.",
+      "en": "Serve with a spoon so you never leave behind a drop of the sweet lettuce-and-butter broth."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hạt đậu Hà Lan xanh non om mềm trong nước tiết tự nhiên từ búp xà lách giòn, hành bi ngọt, bơ lên men và bó thảo mộc mùa xuân!",
+    "fr": "Petits pois mijotés à l'étouffée avec cœur de laitue fondante, petits oignons grelots, beurre doux et sarriette",
+    "en": "Sweet spring peas gently braised in the tender juices of butter lettuce, pearl onions, cultured butter & garden herbs"
+  },
+  "story": {
+    "vi": "Ra đời từ thế kỷ 17 tại triều đình Pháp và được Auguste Escoffier xem là đỉnh cao nấu rau củ: dùng lá xà lách búp cung cấp hơi ẩm tự nhiên để hạt đậu Hà Lan chín ngọt ngào không cần đổ ngập nước!",
+    "fr": "Immortalise le génie d'Escoffier : la laitue rend juste assez d'eau pour cuire les petits pois dans leur propre parfum.",
+    "en": "Celebrated by Escoffier since the 1600s—braising peas beneath fresh lettuce leaves cooks them purely in sweet plant juices!"
+  }
+}

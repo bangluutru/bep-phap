@@ -1,0 +1,225 @@
+{
+  "id": "salade-de-lentilles-du-puy",
+  "chapter_id": "ch02",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Salad Đậu Lăng Xanh Puy (Lentilles Puy)",
+    "fr": "Salade Tiède de Lentilles Vertes du Puy",
+    "en": "Warm French Puy Lentil & Herb Salad"
+  },
+  "phonetic": {
+    "ipa": "/sa.lad də lɑ̃.tij dy pɥi/",
+    "vi_read": "Xa-lát đơ Lăng-ti đuy Puy",
+    "search_ascii": "salade de lentilles du puy auvergne green lentil herb dijon vegan"
+  },
+  "time": "40'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 5,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.4,
+      "label": {
+        "vi": "Khởi Đầu Nước Lạnh & Trộn Nóng",
+        "fr": "Départ Eau Froide & Vinaigrette à Chaud",
+        "en": "Cold-Water Start & Hot Dressing"
+      },
+      "note": {
+        "vi": "Nấu đậu lăng từ nước lạnh không muối giữ vỏ đậu mềm mịn không vỡ, rồi trộn xốt ngay khi nóng cho vị đậm từ trong ra ngoài.",
+        "fr": "L'eau froide non salée garde les grains intacts et la vinaigrette chaude les parfume à cœur.",
+        "en": "Starting in unsalted cold water keeps skins intact, while hot dressing seasons every lentil to the core."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đậu lăng xanh Pháp Puy (rửa sạch, không cần ngâm)",
+      "fr": "Lentilles vertes du Puy AOP",
+      "en": "French green Puy lentils",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Cà rốt (1 củ) + Hành tây cắm 1 đinh hương +…",
+      "fr": "Carotte, oignon clouté & bouquet",
+      "en": "Carrot, cloved onion & herbs",
+      "amount": "1 bộ"
+    },
+    {
+      "vi": "Hành tím Échalote băm thật mịn (trộn xốt)",
+      "fr": "Échalotes finement ciselées",
+      "en": "Finely minced shallots",
+      "amount": "2 củ"
+    },
+    {
+      "vi": "Dầu olive EVOO (4 tbsp) + Giấm vang đỏ/táo (2.5…",
+      "fr": "Huile d'olive & vinaigre de vin",
+      "en": "Olive oil & red-wine vinegar",
+      "amount": "4 tbsp + 2.5 tbsp"
+    },
+    {
+      "vi": "Mù tạt hạt Dijon (1.5 tbsp) & 1 tép tỏi băm nhỏ",
+      "fr": "Moutarde à l'ancienne & ail",
+      "en": "Whole-grain Dijon & garlic",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Ngò tây lá dẹp, hành tăm & phô mai dê (bỏ nếu…",
+      "fr": "Persil plat, ciboulette & chèvre",
+      "en": "Flat parsley, chives & optional goat cheese",
+      "amount": "1 bó rau thơm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết hạt đậu THẤM ĐẬM XỐT 100% → Luôn đổ xốt Vinaigrette mù tạt hành tím vào trộn ngay lúc hạt đậu lăng vừa chắt nước CÒN NÓNG ẤM…",
+      "fr": "Assaisonner à chaud → Les lentilles chaudes absorbent la vinaigrette jusqu'au cœur de chaque grain !",
+      "en": "Dress hot rule → Pour grainy Dijon vinaigrette over hot drained lentils so every grain drinks up flavor!"
+    },
+    {
+      "vi": "100% Thuần Chay (Vegan) siêu giàu đạm thực vật → Bỏ phô mai dê, thêm 1 quả dưa leo thái hạt lựu + 40 g hạt óc chó rang giòn cho hộp…",
+      "fr": "100 % végétal → Ajouter noix grillées et petits dés de céleri ou concombre croquant.",
+      "en": "High-protein vegan bowl → Omit goat cheese and fold in diced crisp celery and toasted walnuts!"
+    },
+    {
+      "vi": "Thêm cá hồi hun khói hoặc trứng chần → Biến đĩa salad đậu lăng thành bữa trưa Bistro Pháp cao cấp chỉ trong 3 phút!",
+      "fr": "En plat complet → Surmonter de saumon fumé, truite ou d'un œuf mollet coulant.",
+      "en": "Complete bistro lunch → Crown warm herb lentils with smoked salmon or a 6-minute jammy egg!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch 250 g đậu lăng xanh Puy trong nước lạnh; cho vào nồi ngập 900 ml nước LẠNH cùng 1 củ hành tây cắm 1 nụ đinh hương, 1 củ cà rốt thái hạt lựu nhỏ, 1…",
+      "fr": "Démarrer les lentilles à l'eau froide non salée avec oignon clouté, carotte en brunoise, ail et bouquet garni.",
+      "en": "Start rinsed Puy lentils in 900 ml unsalted cold water with cloved onion, diced carrot, garlic & bouquet garni."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Đun sôi rồi hạ lửa nhỏ liu riu 22–25 phút tới khi hạt đậu chín mềm bùi nhưng vẫn còn độ săn chắc nguyên vẹn (ăn thử liên tục từ phút 20!).",
+      "fr": "Frémir 22–25 min jusqu'à grains tendres mais fermes (goûter dès 20 min pour ne jamais trop cuire !).",
+      "en": "Simmer gently 22–25 min until tender yet pleasantly firm (start tasting at 20 min so they never turn mushy!)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Trong lúc luộc đậu, đánh đều xốt Vinaigrette đậm đà: 1.5 tbsp mù tạt hạt Dijon, 2.5 tbsp giấm vang đỏ, 2 củ hành tím băm thật nhỏ, 4 tbsp dầu olive EVOO…",
+      "fr": "Fouetter moutarde à l'ancienne, vinaigre de vin, échalotes ciselées, 4 c. à s. d'huile d'olive, sel et poivre.",
+      "en": "Whisk grainy Dijon, red-wine vinegar, finely minced shallots, 4 tbsp olive or walnut oil, salt & pepper."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Chắt thật ráo nước đậu lăng và cà rốt, bỏ bó thảo mộc và hành đinh hương; trút đậu ĐANG BỐC KHÓI vào tô lớn.",
+      "fr": "Égoutter soigneusement lentilles et carottes, retirer les aromates et verser encore fumantes dans un saladier.",
+      "en": "Drain lentils and diced carrot well, discard herbs and onion, and tip steaming hot into a mixing bowl."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Rưới ngay 3/4 lượng xốt Vinaigrette vào trộn đều lúc đậu còn nóng ấm để gia vị ngấm sâu vào lõi hạt; để nguội ấm 15 phút.",
+      "fr": "Arroser aussitôt des trois quarts de la vinaigrette à chaud et laisser tiédir 15 min pour infuser.",
+      "en": "Fold three-quarters of vinaigrette immediately into hot lentils; rest 15 minutes to soak up every note."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Trộn nốt phần xốt còn lại, ngập ngò tây lá dẹp và hành tăm thái nhỏ (thêm vụn phô mai dê tươi hoặc hạt óc chó rang nếu thích) rồi thưởng thức ấm hoặc mát!",
+      "fr": "Ajouter le reste de sauce, abondance de persil plat et ciboulette (et chèvre frais si désiré) ; déguster tiède ou frais.",
+      "en": "Toss in remaining dressing, abundant flat parsley & chives (plus optional crumbled goat cheese), and serve warm or cool!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Cho thật NHIỀU lá ngò tây lá dẹp và hành tăm (cả một nắm lớn!) — rau thơm tươi là thứ biến đậu lăng bình dị thành đĩa salad rực rỡ sức sống!",
+    "fr": "Soyez très généreux en persil plat et ciboulette : les herbes fraîches illuminent totalement la lentille.",
+    "en": "Be lavish with fresh flat parsley and chives—abundant herbs make earthy lentils sing with freshness!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon xuất sắc cả khi ăn ấm lẫn làm hộp cơm lạnh ngày hôm sau — hương hành tím, mù tạt hạt và ngò tây càng ủ càng đậm…",
+      "fr": "Aussi savoureuse tiède que fraîche le lendemain en pique-nique ou déjeuner au bureau.",
+      "en": "Equally delicious warm or packed chilled the next day—flavor deepens overnight!"
+    },
+    {
+      "vi": "Dùng kèm bánh mì đồng quê nướng giòn và một ít củ cải đỏ thái lát giòn sật.",
+      "fr": "Accompagner de quelques radis croquants et d'une belle tranche de pain au levain.",
+      "en": "Serve alongside crunchy sliced radishes and crusty country sourdough."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hạt đậu lăng xanh đất núi lửa Auvergne nấu chín nguyên hạt bùi thơm, trộn ấm xốt giấm hành tím mù tạt hạt, cà rốt giòn và ngập ngò tây!",
+    "fr": "Lentilles vertes AOP cuites al dente, assaisonnées tièdes de vinaigrette à l'échalote, carottes, herbes et fromage de chèvre",
+    "en": "Volcanic-soil green Puy lentils cooked tender-firm and dressed warm in grainy Dijon shallot vinaigrette & fresh herbs"
+  },
+  "story": {
+    "vi": "Đậu lăng xanh vùng Le Puy-en-Velay (Auvergne-Rhône-Alpes) là loại đậu đầu tiên ở châu Âu nhận danh hiệu bảo hộ AOP (1996): hạt nhỏ xanh đá, vỏ mỏng thơm bùi vị hạt dẻ và không bao giờ nát!",
+    "fr": "Première légumineuse AOP d'Europe (1996) : cultivée sur sol volcanique d'Auvergne, fine, poivrée et toujours entière.",
+    "en": "Europe's first AOP-protected legume (1996)—grown in volcanic Auvergne soil, peppery, nutty, and never mushy!"
+  }
+}

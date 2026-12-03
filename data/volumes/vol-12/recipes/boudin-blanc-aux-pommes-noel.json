@@ -1,0 +1,222 @@
+{
+  "id": "boudin-blanc-aux-pommes-noel",
+  "chapter_id": "ch01",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Xúc Xích Trắng Noël Áp Chảo Táo Bơ",
+    "fr": "Boudin Blanc de Noël aux Pommes",
+    "en": "Christmas Boudin Blanc & Caramel Apples"
+  },
+  "phonetic": {
+    "ipa": "/bu.dɛ̃ blɑ̃ o pɔm/",
+    "vi_read": "Bu-đanh Blăng ô Pom",
+    "search_ascii": "boudin blanc aux pommes noel white sausage caramelized apples butter"
+  },
+  "time": "50'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Hương Vị Quatre-Épices & Độ Mịn Giò Sữa",
+        "fr": "Émulsion Lactée & Douceur des Pommes",
+        "en": "Dairy-Emulsion Tenderness Meets Tart Apple"
+      },
+      "note": {
+        "vi": "Giống kỹ thuật quết giò sống của Việt Nam nhưng dùng sữa tươi và kem béo thay nước mắm, tạo kết cấu mịn tan đặc trưng của Boudin Blanc!",
+        "fr": "L'émulsion de viande froide, lait et crème donne cette texture soyeuse unique que la pomme vient équilibrer.",
+        "en": "Blending chilled meat with milk and cream yields a cloud-soft emulsion balanced effortlessly by tangy caramelized apples."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt ức gà + ba rọi heo xay thật mịn (hoặc 4 cây…",
+      "fr": "Volaille & porc finement hachés (ou 4 boudins)",
+      "en": "Finely ground chicken & pork (or 4 boudins)",
+      "amount": "450 g (hoặc 4 cây)"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem, kem tươi béo & 1 lòng trắng…",
+      "fr": "Lait entier, crème liquide & blanc d'œuf",
+      "en": "Whole milk, heavy cream & egg white",
+      "amount": "100 ml + 80 ml"
+    },
+    {
+      "vi": "Hành tím băm xào bơ & bột gia vị Quatre-Épices…",
+      "fr": "Échalote fondue & quatre-épices",
+      "en": "Sweated shallot & quatre-épices blend",
+      "amount": "1 củ + 1/2 tsp"
+    },
+    {
+      "vi": "Táo giòn chua dịu (Granny Smith / Fuji /…",
+      "fr": "Pommes fermes (Boskoop ou Gala) en quartiers",
+      "en": "Firm crisp apples, wedged",
+      "amount": "3 quả"
+    },
+    {
+      "vi": "Bơ lạt Pháp & 1.5 tbsp đường vàng nâu",
+      "fr": "Beurre demi-sel & cassonade",
+      "en": "Cultured butter & light brown sugar",
+      "amount": "55 g + 1.5 tbsp"
+    },
+    {
+      "vi": "Rượu táo Cidre khô (hoặc nước ép táo 0% + giấm…",
+      "fr": "Cidre brut ou jus de pomme",
+      "en": "Dry cider (or 0% apple juice + vinegar)",
+      "amount": "60 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tự làm Boudin Blanc tại nhà KHÔNG cần vỏ ruột! → Xay mịn thịt gà + heo + sữa + kem + lòng trắng trứng + gia vị (y như giò sống Việt…",
+      "fr": "Sans boyau → Enrouler la farce fine en boudins serrés dans du film alimentaire résistant à la chaleur et pocher 18 min !",
+      "en": "No casings needed → Roll silky farce into tight logs in heat-safe cling film and gently poach 18 minutes!"
+    },
+    {
+      "vi": "Mua sẵn tại Việt Nam → Các tiệm charcuterie Pháp tại Hà Nội & TP.HCM luôn có Boudin Blanc vào tháng 12 — mua về chỉ cần cắt chéo áp…",
+      "fr": "Boudin du charcutier → Si déjà cuit, piquer légèrement et dorer 8 min à feu doux dans le beurre mousseux.",
+      "en": "Ready-made boudin → Prick lightly and brown slowly 8 minutes in foaming butter alongside the apples."
+    },
+    {
+      "vi": "0% Cồn → Dùng 60 ml nước ép táo nguyên chất + 1/2 tsp giấm táo khử đáy chảo táo, thơm ngọt dịu tuyệt vời!",
+      "fr": "Sans alcool → Déglacer les pommes au jus de pomme artisanal avec une goutte de vinaigre de cidre.",
+      "en": "0% Alcohol → Deglaze the caramelized apples with pure apple juice and a drop of cider vinegar."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Nếu tự làm tại nhà: xay thật nhuyễn 250 g ức gà + 200 g ba rọi lạnh với 100 ml sữa, 80 ml kem tươi, 1 lòng trắng trứng, hành tím xào bơ, 1 tsp muối và 1/2…",
+      "fr": "Si fait maison : mixer finement volaille et porc très froids avec lait, crème, blanc d'œuf, échalote et épices.",
+      "en": "If homemade: purée ice-cold chicken and pork with milk, cream, egg white, sweated shallot, salt, and quatre-épices until velvety."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Chia làm 4 cuộn tròn dài 14 cm gói chặt 2 lớp màng bọc thực phẩm chịu nhiệt (xoắn chặt 2 đầu như kẹo), luộc lăn tăn ở 80°C trong 18 phút rồi ngâm nước lạnh…",
+      "fr": "Former 4 boudins serrés en film cuisson, pocher 18 min à 80 °C sans bouillir puis refroidir et déballer.",
+      "en": "Roll into 4 tight cylinders in heat-safe film, poach gently at 80°C for 18 min (no boil), cool, and unwrap."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Gọt vỏ 3 quả táo (hoặc giữ vỏ đẹp rửa sạch), bỏ lõi cắt múi cau dày 1.5 cm.",
+      "fr": "Éplucher ou laver 3 pommes fermes, les épépiner et les couper en beaux quartiers épais.",
+      "en": "Core 3 firm apples and slice into thick 1.5 cm wedges."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Đun chảy 30 g bơ lửa vừa, xếp táo vào áp chảo mỗi mặt 3 phút rồi rắc 1.5 tbsp đường vàng để áo lớp caramen óng mượt; rót 60 ml Cidre/nước táo lắc đều rồi…",
+      "fr": "Dorer les pommes dans 30 g de beurre, saupoudrer de cassonade, caraméliser puis déglacer au cidre/jus de pomme.",
+      "en": "Sauté apples in 30 g butter 3 min per side, sprinkle brown sugar to glaze caramel-gold, splash cider/juice, and set aside."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Lau nhẹ chảo, đun chảy 25 g bơ lửa vừa-nhỏ; đặt 4 cây Boudin Blanc vào áp chảo xoay đều 8–10 phút đến khi vỏ ngoài vàng ươm phồng thơm mà không bị nứt vỡ.",
+      "fr": "Dans 25 g de beurre doux à feu modéré, faire dorer les boudins blancs 8–10 min en les retournant délicatement.",
+      "en": "Melt 25 g butter over gentle medium-low heat; turn boudin blancs slowly 8–10 minutes until evenly golden without bursting."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Bày Boudin Blanc vàng bóng bên cạnh múi táo caramen óng ả, rưới chút xốt bơ táo và dùng nóng ngay với khoai tây nghiền bơ!",
+      "fr": "Dresser les boudins dorés entourés de pommes fondantes, napper du jus caramélisé et servir aussitôt !",
+      "en": "Plate golden boudin blanc beside glossy caramel apples, spoon over pan glaze, and serve hot with buttery mash!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Áp chảo Boudin Blanc PHẢI để lửa nhỏ-vừa! Lửa quá gắt sẽ làm lớp sữa bên trong sôi nở làm rách vỏ xúc xích.",
+    "fr": "Cuisez toujours le boudin blanc à feu doux : une chaleur trop vive fait éclater sa peau délicate !",
+    "en": "Always brown boudin blanc over gentle heat—blasting high heat causes the delicate milk farce to split!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt lát chéo kẹp kèm 1 múi táo caramen và 1 thìa khoai tây nghiền bơ (Purée) — vị ngọt thanh của táo hòa quyện xúc…",
+      "fr": "L'accord sucré-salé du boudin fondant, des pommes acidulées et d'une purée au beurre est divin.",
+      "en": "Take each bite with caramelized apple and buttery mashed potatoes—the sweet-savory harmony is pure Noël comfort."
+    },
+    {
+      "vi": "Rắc thêm chút tiêu trắng và vài lá xạ hương tươi ngay trước khi bưng lên bàn tiệc.",
+      "fr": "Une pincée de fleur de sel et quelques feuilles de thym frais subliment le dressage.",
+      "en": "Finish with a pinch of fleur de sel and fresh thyme leaves right before serving."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Xúc xích trắng sữa béo thanh kiểu Pháp (hoặc tự cuộn tại nhà không vỏ ruột!) áp chảo bơ vàng ruộm cùng múi táo caramen quế nồng ấm!",
+    "fr": "Boudin blanc délicat à la volaille et crème doré au beurre doux, accompagné de quartiers de pommes caramélisées",
+    "en": "Silky French cream-and-poultry white sausage browned in butter alongside warm caramelized apple wedges"
+  },
+  "story": {
+    "vi": "Từ vùng Rethel (Ardennes, Grand Est), Boudin Blanc là món truyền thống đêm Réveillon có từ thế kỷ 17 — vị mềm mượt từ thịt gà/heo xay với sữa tươi, kem béo và 4 loại gia vị ấm Quatre-Épices!",
+    "fr": "Spécialité protégée de Rethel en Champagne-Ardenne, le boudin blanc aux pommes règne sur les tables de Noël depuis le XVIIe siècle !",
+    "en": "Protected heritage of Rethel in Champagne-Ardenne, silky boudin blanc with buttered apples has graced French Christmas Eve since the 1600s!"
+  },
+  "viet_bridge": {
+    "vi": "Kỹ thuật xay nhuyễn thịt lạnh cùng sữa/kem tạo độ kết dính mượt mà của Boudin Blanc cực kỳ gần gũi với nghệ thuật quết giò lụa – chả quế Việt Nam!",
+    "fr": "L'émulsion fine de viande froide du boudin blanc rappelle l'art vietnamien du giò lụa (mortadelle soyeuse) !",
+    "en": "Boudin blanc's cold-emulsion craft closely parallels Vietnam's silky giò lụa pork-roll technique!"
+  }
+}

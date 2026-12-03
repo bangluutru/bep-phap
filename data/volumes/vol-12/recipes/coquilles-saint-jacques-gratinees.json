@@ -1,0 +1,216 @@
+{
+  "id": "coquilles-saint-jacques-gratinees",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Sò Điệp Nướng Kem Nấm (Saint-Jacques)",
+    "fr": "Coquilles Saint-Jacques Gratinées",
+    "en": "Gratinéed Scallops in Cream Sauce"
+  },
+  "phonetic": {
+    "ipa": "/kɔ.kij sɛ̃ ʒak ɡʁa.ti.ne/",
+    "vi_read": "Cô-ki Xanh Giắc Gra-ti-nê",
+    "search_ascii": "coquilles saint jacques gratinees scallops mushroom cream wine"
+  },
+  "time": "40'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.8,
+      "label": {
+        "vi": "Áp Chảo Chớp Nhoáng Giữ Ngọt Sò",
+        "fr": "Cuisson Minute & Gratinage Éclair",
+        "en": "Flash Sear + Rapid Broil Preserves Tenderness"
+      },
+      "note": {
+        "vi": "Sò điệp nấu quá 3 phút sẽ dai cứng như cao su; áp chảo 45 giây rồi chỉ nướng cháy mặt 3 phút giữ cồi sò mềm tan như bơ!",
+        "fr": "Une Saint-Jacques trop cuite durcit ; la saisie éclair suivie d'un gratinage vif préserve son fondant nacré.",
+        "en": "Overcooked scallops turn rubbery—a 45-second sear plus 3-minute high broil keeps centers pearlescent and tender."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cồi sò điệp tươi lớn (hoặc đông lạnh rã đông…",
+      "fr": "Noix de Saint-Jacques fraîches",
+      "en": "Large sea scallops, patted dry",
+      "amount": "12–16 cồi (450 g)"
+    },
+    {
+      "vi": "Nấm mỡ trắng thái lát mỏng & hành tím băm",
+      "fr": "Champignons de Paris & échalotes",
+      "en": "Button mushrooms & minced shallots",
+      "amount": "200 g + 2 củ"
+    },
+    {
+      "vi": "Rượu vang trắng khô (hoặc nước hầm cá + chanh 0%)",
+      "fr": "Vin blanc sec (Muscadet)",
+      "en": "Dry white wine (or 0% broth+lemon)",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream) & bơ lạt",
+      "fr": "Crème fraîche liquide & beurre",
+      "en": "Heavy cream & unsalted butter",
+      "amount": "180 ml + 45 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (làm xốt sánh) & lòng đỏ trứng",
+      "fr": "Farine & jaune d'œuf",
+      "en": "All-purpose flour & egg yolk",
+      "amount": "15 g + 1 cái"
+    },
+    {
+      "vi": "Phô mai Gruyère/Emmental bào & vụn bánh mì Panko",
+      "fr": "Gruyère râpé & chapelure fine",
+      "en": "Grated Gruyère & fine breadcrumbs",
+      "amount": "50 g + 30 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn → Thay 120 ml vang trắng bằng 110 ml nước hầm gà/cá thanh + 1 tbsp nước cốt chanh vàng + 1 nhúm đường; vị chua thanh…",
+      "fr": "Sans alcool → Remplacer le vin par 110 ml de fumet léger et 1 c. à s. de jus de citron jaune.",
+      "en": "0% Alcohol swap → Replace white wine with 110 ml light fish/chicken stock plus 1 tbsp fresh lemon juice."
+    },
+    {
+      "vi": "Không có vỏ sò sứ → Nướng trực tiếp trong 4 chén sứ nông Ramekin chịu nhiệt, vừa sang trọng lại giữ nóng rất lâu!",
+      "fr": "Sans coquilles → Gratine parfaitement dans 4 petits plats individuels à oreilles ou ramequins bas.",
+      "en": "No scallop shells → Bake inside 4 shallow ceramic ramekins or small gratin dishes."
+    },
+    {
+      "vi": "Sò điệp Nhật/Việt tại siêu thị → Chọn cồi sò khô tự nhiên (dry-packed), thấm thật khô giấy bếp trước khi áp chảo nhanh để không ra nước!",
+      "fr": "Noix bien sèches → Toujours éponger sur papier absorbant avant de saisir pour éviter l'eau de cuisson.",
+      "en": "Dry scallops only → Blot scallops bone-dry with paper towels so they stay plump instead of steaming watery."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm thật khô 12–16 cồi sò điệp, ướp chút muối tiêu; làm nóng lò chế độ lửa trên (Broil/Grill) 230°C.",
+      "fr": "Éponger les noix de Saint-Jacques, assaisonner et préchauffer le four en position gril à 230 °C.",
+      "en": "Pat scallops completely dry, season lightly, and preheat oven broiler/grill to 230°C."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 25 g bơ, xào mềm 2 củ hành tím băm và 200 g nấm mỡ thái lát 5 phút đến khi bay hơi ẩm và thơm bùi.",
+      "fr": "Faire suer les échalotes puis poêler les champignons 5 min dans 25 g de beurre jusqu'à évaporation.",
+      "en": "Sauté shallots and sliced mushrooms 5 minutes in 25 g butter until moisture cooks off and edges turn golden."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Rắc 15 g bột mì đảo đều 1 phút, đổ 120 ml vang trắng (hoặc bản 0% cồn) khuấy tan, rồi rót 180 ml kem tươi đun sôi nhẹ 5 phút cho xốt sánh mượt.",
+      "fr": "Singer avec 15 g de farine, déglacer au vin blanc puis ajouter la crème ; laisser épaissir 5 min à feu doux.",
+      "en": "Sprinkle flour, stir 1 min, deglaze with wine, then whisk in heavy cream and simmer 5 min until velvety."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Chảo riêng áp chảo sò điệp với 20 g bơ lửa lớn CHỈ 45 giây mỗi mặt cho xém vàng nhẹ bên ngoài (bên trong vẫn còn mọng!).",
+      "fr": "Saisir brièvement les Saint-Jacques 45 s par face dans 20 g de beurre bien chaud sans trop cuire.",
+      "en": "Flash-sear scallops in 20 g hot butter just 45 seconds per side so centers remain juicy and translucent."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp nồi xốt kem nấm, khuấy nhanh 1 lòng đỏ trứng + ngò tây băm để xốt bóng mượt (không đun sôi lại!); xếp sò điệp vào 4 vỏ sò/chén sứ rồi chan ngập xốt.",
+      "fr": "Hors du feu, lier la sauce au jaune d'œuf et persil ; répartir les noix dans 4 coquilles et napper généreusement.",
+      "en": "Off heat, whisk egg yolk and parsley into sauce; arrange scallops in 4 shells or ramekins and spoon sauce over."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Rắc hỗn hợp Gruyère bào + vụn bánh mì + vài hạt bơ nhỏ lên mặt; nướng lửa trên 3–4 phút đến khi sôi lăn tăn vàng ruộm rồi dọn nóng ngay!",
+      "fr": "Parsemer de Gruyère et chapelure ; gratiner 3–4 min sous le gril bien doré et servir brûlant !",
+      "en": "Top with Gruyère and breadcrumbs; broil 3–4 minutes until bubbling golden brown and serve piping hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Có thể làm sẵn xốt kem nấm và xếp sò vào chén đậy kín trong tủ lạnh trước 4 tiếng — lúc khách đến chỉ cần rắc phô mai nướng nóng 6 phút!",
+    "fr": "Préparez les coquilles garnies 4 heures à l'avance au frais : il ne restera qu'à les passer 6 min sous le gril !",
+    "en": "Assemble shells up to 4 hours ahead in the fridge—just top with crumbs and broil 6 minutes as guests sit down!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đặt vỏ sò trên đĩa lót ít muối hạt thô (để vỏ không bị nghiêng đổ!) kèm vài lát bánh mì Baguette chấm hết xốt kem nấm.",
+      "fr": "Caler chaque coquille sur un lit de gros sel et déguster avec du pain frais pour saucer la crème.",
+      "en": "Stabilize each shell on a bed of coarse sea salt and serve with warm baguette to scoop every drop."
+    },
+    {
+      "vi": "Kết hợp hoàn hảo cùng một ly vang trắng khô Muscadet, Chablis hoặc nước táo có gas ướp lạnh.",
+      "fr": "Accord royal avec un Muscadet sur lie, un Chablis sec ou un cidre brut bien frais.",
+      "en": "Pairs classically with chilled Chablis, Muscadet, or crisp sparkling apple cider."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cồi sò điệp ngọt giòn ôm trong xốt kem vang trắng nấm mỡ thơm ngậy, phủ lớp vụn bánh mì phô mai Gruyère nướng cháy cạnh vàng ruộm!",
+    "fr": "Noix de Saint-Jacques nappées d'une sauce crémeuse aux champignons et vin blanc, gratinées sous chapelure dorée",
+    "en": "Sweet sea scallops bathed in velvety white-wine mushroom cream and broiled under golden Gruyère crumbs"
+  },
+  "story": {
+    "vi": "Biểu tượng khai vị đêm Giáng Sinh khắp nước Pháp từ bờ biển Saint-Brieuc (Bretagne) đến các bàn tiệc Paris — tên 'Saint-Jacques' gắn liền vỏ sò hành hương Trung cổ!",
+    "fr": "Reine incontestée des entrées de Noël en France, pêchée en baie de Saint-Brieuc et en Normandie en plein hiver !",
+    "en": "France's undisputed Christmas Eve starter, celebrating peak-winter sweet scallops harvested off Brittany and Normandy!"
+  }
+}

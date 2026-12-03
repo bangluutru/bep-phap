@@ -1,0 +1,225 @@
+{
+  "id": "tuiles-aux-amandes-fines",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Ngói Hạnh Nhân Mỏng Giòn (Tuiles)",
+    "fr": "Tuiles Fines aux Amandes Effilées",
+    "en": "Crisp Curved Almond Lace Tuiles"
+  },
+  "phonetic": {
+    "ipa": "/tɥil o.z‿a.mɑ̃d/",
+    "vi_read": "Tuy-lơ ô Da-măng-đơ",
+    "search_ascii": "tuiles aux amandes fines crisp curved almond cookies french patisserie"
+  },
+  "time": "25'",
+  "servings": "12",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Dàn 1 Lớp Hạnh Nhân & Nướng Chia Mẻ Nhỏ",
+        "fr": "Une Seule Couche d'Amandes & Petites Fournées",
+        "en": "Single-Layer Spreading & Small Batches"
+      },
+      "note": {
+        "vi": "Bánh ngói chỉ dẻo uốn được trong đúng 60 giây sau khi ra lò — nướng mỗi lần 6–8 chiếc đảm bảo mọi viên ngói đều cong đẹp hoàn hảo!",
+        "fr": "La fenêtre de pliage ne dure que 60 secondes : cuire par petites séries de 6 garantit des tuiles toutes parfaites.",
+        "en": "You have only a 60-second curving window out of the oven—small 6-cookie trays guarantee 100% graceful arcs!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Hạnh nhân lát mỏng (Sliced almonds)",
+      "fr": "Amandes effilées fines",
+      "en": "Thinly sliced blanched almonds",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Lòng trắng trứng gà tươi (chỉ khuấy nhẹ, KHÔNG…",
+      "fr": "Blancs d'œufs frais (non montés)",
+      "en": "Fresh egg whites (unwhipped)",
+      "amount": "2 cái (65 g)"
+    },
+    {
+      "vi": "Đường cát mịn (hoặc đường bột) & 1 nhúm muối nhỏ",
+      "fr": "Sucre fin & pincée de sel",
+      "en": "Fine caster sugar & pinch of salt",
+      "amount": "90 g"
+    },
+    {
+      "vi": "Bột mì đa dụng rây mịn",
+      "fr": "Farine blanche tamisée",
+      "en": "All-purpose flour, sifted",
+      "amount": "35 g"
+    },
+    {
+      "vi": "Bơ lạt nấu tan chảy để nguội ấm (hoặc bơ nâu…",
+      "fr": "Beurre doux fondu refroidi (ou noisette)",
+      "en": "Melted cooled unsalted butter",
+      "amount": "35 g"
+    },
+    {
+      "vi": "Tinh chất vani & 1/2 tsp vỏ cam vàng bào (tạo…",
+      "fr": "Vanille & zeste fin d'orange bio",
+      "en": "Vanilla extract & grated orange zest",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Dùng Bơ Nâu (Beurre Noisette) cho 35 g bơ → Đun 35 g bơ sủi nâu thơm mùi hạt phỉ trước khi trộn vào bột giúp bánh ngói thơm nức gấp…",
+      "fr": "Astuce chef → Faire légèrement dorer les 35 g de beurre en beurre noisette avant de l'incorporer : parfum sublime !",
+      "en": "Chef upgrade → Brown the 35 g melted butter to nutty Beurre Noisette first for unforgettable aroma!"
+    },
+    {
+      "vi": "Không có khuôn uốn bánh ngói chuyên dụng? → Đặt những miếng bánh vừa ra lò lên cây cán bột gỗ, chai thủy tinh sạch nằm ngang hoặc mặt…",
+      "fr": "Sans gouttière à tuiles → Courber les biscuits chauds simplement sur un rouleau à pâtisserie ou une bouteille propre !",
+      "en": "No tuile mold → Simply drape warm cookies over a rolling pin or clean glass wine bottle to set their curve!"
+    },
+    {
+      "vi": "Biến tấu Mè Trắng / Dừa Nạo → Thay 30 g hạnh nhân bằng mè trắng rang hoặc dừa khô sợi mỏng cho vị giòn thơm rất hợp khẩu vị châu Á!",
+      "fr": "Variante sésame → Remplacer un tiers des amandes par des graines de sésame blond pour un parfum toasté irrésistible.",
+      "en": "Toasted sesame twist → Swap 30 g almonds for toasted white sesame seeds for aromatic lacy crunch!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn nhẹ 2 lòng trắng trứng với 90 g đường, 1 nhúm muối, 1 tsp vani và vỏ cam bào bằng phới lồng (chỉ khuấy tan đều, KHÔNG đánh nổi bọt bông!).",
+      "fr": "Mélanger sans fouetter 2 blancs d'œufs, 90 g sucre, sel, vanille et zeste d'orange jusqu'à dissolution du sucre.",
+      "en": "Stir 2 egg whites, 90 g sugar, salt, vanilla, and orange zest gently until dissolved (do not whip foamy!)."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Rây 35 g bột mì vào trộn mượt, rồi đổ 35 g bơ tan chảy nguội vào đảo đều; cuối cùng dùng phới dẹt gập nhẹ 120 g hạnh nhân lát (cẩn thận kẻo vỡ vụn lát hạnh…",
+      "fr": "Ajouter 35 g farine tamisée puis 35 g beurre fondu refroidi ; incorporer délicatement les 120 g d'amandes et reposer 20 min au frais.",
+      "en": "Stir in sifted flour and cooled melted butter; gently fold in sliced almonds without snapping them and chill 20 minutes."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Làm nóng lò 180°C; lót thảm silicon hoặc giấy nến chống dính tốt lên khay nướng (CHỈ nướng mỗi mẻ 6–8 chiếc để kịp uốn cong khi bánh còn nóng mềm!).",
+      "fr": "Préchauffer à 180 °C ; ne cuire que 6 à 8 tuiles par fournée sur toile silicone ou papier cuisson pour avoir le temps de les courber.",
+      "en": "Preheat oven to 180°C; bake only 6–8 cookies per tray on silicone/parchment so you have time to curve every piece hot!"
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Múc từng thìa cà phê đầy hỗn hợp lên khay cách nhau 4 cm; nhúng lưng thìa hoặc nĩa vào chút nước lạnh dàn ép từng viên thành đĩa tròn SIÊU MỎNG 7–8 cm (các…",
+      "fr": "Déposer des petits tas espacés et les étaler très finement en disques de 7–8 cm avec le dos d'une fourchette humide.",
+      "en": "Drop spoonfuls spaced wide and flatten with a damp fork back into paper-thin 7–8 cm single-layer almond rounds!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Nướng 7–9 phút đến khi viền bánh chuyển vàng nâu cánh gián và tâm bánh vàng ươm rực rỡ (canh sát phút thứ 7 vì bánh siêu mỏng rất nhanh cháy!).",
+      "fr": "Cuire 7–9 min jusqu'à bordure dorée ambrée et centre blond — surveiller attentivement dès la 7e minute !",
+      "en": "Bake 7–9 minutes until rims turn amber-gold and centers blush golden—watch closely from minute 7!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy khay ra chờ đúng 20 giây, dùng xẻng mỏng nhấc nhanh từng chiếc bánh CÒN NÓNG MỀM đặt vắt lên cây cán bột/chai thủy tinh giữ cong 30 giây cho cứng giòn…",
+      "fr": "Attendre 20 s, décoller vite à la spatule fine et poser encore brûlantes sur un rouleau à pâtisserie pour figer la courbe !",
+      "en": "Wait 20 seconds, slide a thin spatula underneath each warm pliable tile, and drape over a rolling pin 30 sec to harden crisp!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Bảo quản bánh Ngói trong hộp kín tuyệt đối ngay khi nguội — đường caramel mỏng trong bánh cực nhạy với độ ẩm không khí; nếu lỡ ỉu chỉ cần sấy lại 2 phút ở 150°C là giòn rụm như…",
+    "fr": "Si des tuiles ramollissent un peu par temps humide, passez-les 2 min à 150 °C : elles retrouvent instantanément leur croquant !",
+    "en": "Humid day softened your tuiles? Re-crisp 2 minutes in a 150°C oven and they snap fresh as day one!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn giòn rụm kèm Mousse sô-cô-la, kem vani, Crème Brûlée hoặc 1 tách trà hoa nhài/trà Earl Grey buổi chiều!",
+      "fr": "Compagnes indispensables des mousses au chocolat, crèmes brûlées, sorbets et thés d'après-midi !",
+      "en": "Essential crisp companions for chocolate mousse, sorbets, Crème Brûlée, or afternoon tea!"
+    },
+    {
+      "vi": "Mẹo cứu bánh nếu lỡ nguội cứng chưa kịp uốn: đưa khay bánh trở lại lò nóng ĐÚNG 45 giây là bánh mềm dẻo lại ngay để…",
+      "fr": "Si les dernières tuiles durcissent sur la plaque, repassez-les 45 secondes au four chaud : elles redeviennent souples !",
+      "en": "Last cookies hardened on the tray? Slip them back into the hot oven for 45 seconds—they soften instantly to curve!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những tấm bánh ngói mỏng tang vàng ươm phủ dày đặc hạnh nhân lát, uốn cong trên cây cán bột ngay giây vừa ra lò — giòn tan thơm bơ vani!",
+    "fr": "Biscuits dentelle ultra-fins garnis d'amandes effilées, courbés encore brûlants sur un rouleau façon tuiles provençales",
+    "en": "Paper-thin golden almond-packed cookies draped warm over a rolling pin to set in classic curved roof-tile arcs"
+  },
+  "story": {
+    "vi": "Tên 'Tuile' nghĩa là viên ngói lợp mái nhà cổ miền Nam nước Pháp — món bánh tuyệt vời để tận dụng lòng trắng trứng còn dư sau khi làm Crème Brûlée hay Sablés Bretons!",
+    "fr": "Nommées d'après les tuiles courbes des toits de Provence : l'idée zéro gaspi géniale pour utiliser vos blancs d'œufs !",
+    "en": "Named after curved Provençal terracotta roof tiles—France's smartest zero-waste treat for leftover egg whites!"
+  }
+}

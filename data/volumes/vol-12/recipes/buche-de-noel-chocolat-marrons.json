@@ -1,0 +1,216 @@
+{
+  "id": "buche-de-noel-chocolat-marrons",
+  "chapter_id": "ch04",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Khúc Cây Giáng Sinh (Bûche de Noël)",
+    "fr": "Bûche de Noël Chocolat & Marrons",
+    "en": "Chocolate & Chestnut Bûche de Noël"
+  },
+  "phonetic": {
+    "ipa": "/byʃ də nɔ.ɛl/",
+    "vi_read": "Buy-sơ đơ Nô-en",
+    "search_ascii": "buche de noel chocolat marrons yule log christmas cake french patisserie"
+  },
+  "time": "57'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Cuộn Nóng Trong Khăn Ẩm & Sô-cô-la 70%",
+        "fr": "Roulage à Chaud & Ganache Peu Sucrée",
+        "en": "Hot-Towel Roll & Bittersweet Balance"
+      },
+      "note": {
+        "vi": "Nhân hạt dẻ vốn ngọt bùi nên áo Ganache dùng sô-cô-la đen 65–70% đắng thanh tạo độ cân bằng sang trọng, ăn 2 lát vẫn không ngấy!",
+        "fr": "La ganache au chocolat noir à 70 % contrebalance idéalement la douceur gourmande de la crème de marrons.",
+        "en": "70% dark-chocolate ganache cleanly balances sweet chestnut cream so every slice tastes rich yet never cloying."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bánh cuộn (Biscuit roulé): 4 trứng gà, 100 g…",
+      "fr": "4 œufs, 100 g sucre, 75 g farine & 25 g cacao",
+      "en": "4 eggs, 100 g sugar, 75 g flour & 25 g cocoa",
+      "amount": "1 tấm 30×35 cm"
+    },
+    {
+      "vi": "Nhân kem hạt dẻ: 250 ml kem tươi lạnh (Whipping)…",
+      "fr": "250 ml crème fleurette + 180 g crème de marrons",
+      "en": "250 ml heavy cream + 180 g chestnut spread",
+      "amount": "430 g"
+    },
+    {
+      "vi": "Áo vỏ cây Ganache: 180 g sô-cô-la đen 65–70% +…",
+      "fr": "180 g chocolat noir 70 %, 180 ml crème & 20 g beurre",
+      "en": "180 g 70% dark chocolate, 180 ml cream & butter",
+      "amount": "380 g"
+    },
+    {
+      "vi": "Nước siro chải ẩm: 40 ml nước ấm + 1 tbsp đường…",
+      "fr": "Sirop léger vanille ou Rhum (facultatif)",
+      "en": "Light vanilla syrup (or splash of rum)",
+      "amount": "50 ml"
+    },
+    {
+      "vi": "Hạt dẻ chín băm nhỏ (rắc trong nhân tạo độ bùi…",
+      "fr": "Brisures de marrons confits ou cuits",
+      "en": "Chopped cooked/candied chestnuts",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Trang trí: Đường bột (tuyết), nhánh hương thảo &…",
+      "fr": "Sucre glace, brins de romarin & groseilles",
+      "en": "Powdered sugar snow, rosemary & red berries",
+      "amount": "Vừa đủ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mứt hạt dẻ (Crème de marrons) tại Việt Nam → Có thể mua hộp Clément Faugier ở siêu thị nhập khẩu HOẶC tự xay nhuyễn 150 g hạt dẻ chín…",
+      "fr": "Crème de marrons maison → Mixer 150 g marrons cuits, 60 ml lait, 2 c. à s. cassonade et vanille !",
+      "en": "Homemade chestnut cream → Blend 150 g cooked chestnuts with 60 ml milk, 2 tbsp brown sugar, and vanilla!"
+    },
+    {
+      "vi": "Bí quyết cuộn bánh KHÔNG BAO GIỜ NỨT VỠ → Ngay khi bánh vừa ra lò CÒN NÓNG, úp bánh lên khăn bếp ẩm rắc mỏng bột ca cao rồi cuộn tròn…",
+      "fr": "Zéro fissure → Rouler le biscuit encore chaud dans un torchon humide dès la sortie du four pour imprimer la forme !",
+      "en": "Zero-crack roll secret → Immediately roll the hot sponge inside a damp cocoa-dusted towel to teach it the curve!"
+    },
+    {
+      "vi": "Nhân biến tấu tươi mát → Nếu không thích hạt dẻ, thay bằng kem tươi Mascarpone vani + quả mâm xôi/dâu tây tươi cắt hạt lựu!",
+      "fr": "Variante fruitée → Remplacer la crème de marrons par mascarpone vanille et framboises fraîches.",
+      "en": "Berry alternative → Swap chestnut cream for whipped vanilla mascarpone studded with tart raspberries!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 180°C, lót giấy nến khay 30×35 cm; tách riêng 4 lòng trắng & lòng đỏ. Đánh bông vàng lòng đỏ + 50 g đường, rồi đánh bông chóp mềm lòng trắng +…",
+      "fr": "Préchauffer à 180 °C ; blanchir 4 jaunes + 50 g sucre et monter les 4 blancs en neige avec les 50 g restants.",
+      "en": "Preheat oven to 180°C, line a 30×35 cm tray; whip 4 yolks with 50 g sugar, and whip 4 whites to soft peaks with 50 g sugar."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Rây 75 g bột mì + 25 g bột ca cao vào lòng đỏ, nhẹ tay gập (fold) luân phiên cùng lòng trắng bông cho mịn xốp; dàn đều lên khay nướng CHỈ 9–11 phút (chạm…",
+      "fr": "Incorporer farine-cacao et blancs en neige délicatement ; étaler sur plaque et cuire 9–11 min seulement.",
+      "en": "Gently fold sifted flour-cocoa and meringue together; spread evenly on tray and bake just 9–11 minutes until springy."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Nhấc bánh ra úp ngay lên khăn bếp hơi ẩm rắc nhẹ ca cao, bóc giấy nến và CUỘN TRÒN KHI CÒN NÓNG cùng chiếc khăn; để nguội hoàn toàn 30 phút.",
+      "fr": "Retourner aussitôt sur torchon humide, ôter le papier et rouler à chaud avec le torchon ; refroidir 30 min.",
+      "en": "Flip hot sponge onto a damp towel, peel parchment, roll up tightly inside the towel while warm, and cool 30 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Làm áo Ganache: đun nóng già 180 ml kem tươi đổ lên 180 g sô-cô-la đen thái nhỏ, chờ 1 phút khuấy mịn bóng cùng 20 g bơ rồi để mát 35 phút cho dẻo quết được.",
+      "fr": "Ganache : verser 180 ml de crème bouillante sur 180 g de chocolat noir, lisser avec 20 g de beurre et laisser épaissir.",
+      "en": "Ganache: pour hot cream over chopped dark chocolate, stir smooth with 20 g butter, and cool ~35 min to spreadable frosting."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nhân: đánh bông cứng 250 ml kem tươi lạnh rồi gập nhẹ cùng 180 g mứt hạt dẻ; nhẹ tay mở cuộn bánh, phết mỏng siro vani, dàn đều kem hạt dẻ + 60 g hạt dẻ…",
+      "fr": "Monter 250 ml de crème, incorporer la crème de marrons ; dérouler, imbiber de sirop, garnir, rouler et réfrigérer 1 h.",
+      "en": "Whip cold cream, fold in chestnut spread; unroll cooled sponge, brush with syrup, spread filling + chestnuts, re-roll, and chill 1h."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Cắt vát 1 khoanh nhỏ ở đầu bánh gắn lên thân làm 'mắt cành gỗ', phết đều Ganache dẻo bọc toàn thân, kéo đầu nĩa tạo vân vỏ cây tự nhiên, rắc tuyết đường bột…",
+      "fr": "Couper un biseau pour former un nœud, masquer de ganache, strier à la fourchette, poudrer de sucre glace et décorer !",
+      "en": "Slice one beveled end to attach as a branch knot, frost with ganache, drag fork tines for wood bark, and dust with powdered-sugar snow!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "KHÔNG nướng bánh cuộn quá 11 phút! Bánh chỉ cần chín vừa chạm tay đàn hồi — nướng thêm 3 phút sẽ làm bánh khô giòn và gãy nứt khi cuộn!",
+    "fr": "Ne dépassez jamais 11 min de cuisson : un biscuit trop sec se fendille inévitablement au roulage.",
+    "en": "Never bake the sponge past 11 minutes—even 3 extra minutes dries it out and causes cracking when rolled!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ủ lạnh tối thiểu 3 giờ (hoặc qua đêm) trước khi cắt — miếng bánh khoanh xoắn ốc sắc nét, mềm ẩm tan ngay trên đầu…",
+      "fr": "Idéale préparée la veille : la bûche se tranche en spirales impeccables et les arômes s'harmonisent !",
+      "en": "Even better made a day ahead—chilling yields razor-clean spiral slices and deeper chocolate-chestnut harmony!"
+    },
+    {
+      "vi": "Dọn kèm 1 tách cà phê đen Espresso hoặc trà đen Giáng Sinh vị cam quế.",
+      "fr": "Sublime avec un espresso serré ou un thé de Noël aux agrumes et épices.",
+      "en": "Serve with hot espresso or spiced orange-cinnamon Christmas tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bánh bông lan cuộn ca cao mềm như mây ôm lớp kem hạt dẻ béo thơm, phủ áo Ganache sô-cô-la đen kẻ vân vỏ cây và tuyết đường bột!",
+    "fr": "Biscuit roulé au cacao ultra-moelleux garni de chantilly aux marrons, nappé de ganache chocolat striée façon écorce",
+    "en": "Feather-light cocoa sponge rolled around whipped chestnut cream and cloaked in bark-textured dark chocolate ganache"
+  },
+  "story": {
+    "vi": "Ra đời tại Paris cuối thế kỷ 19 mô phỏng nghi thức đốt khúc gỗ sồi lớn sưởi ấm đêm Đông Chí thời cổ đại — không có Bûche de Noël trên bàn tiệc thì đêm Giáng Sinh Pháp chưa trọn vẹn!",
+    "fr": "Née chez les pâtissiers parisiens vers 1870 en hommage à la bûche de bois brûlée dans l'âtre la nuit de Noël !",
+    "en": "Born in late-1800s Parisian patisseries honoring the ancient hearth Yule log—no French Christmas feast is complete without it!"
+  }
+}

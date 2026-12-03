@@ -1,0 +1,216 @@
+{
+  "id": "potage-crecy-carottes-orange",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "hauts-de-france",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Súp Kem Cà Rốt Cam Tươi (Potage Crécy)",
+    "fr": "Potage Crécy aux Carottes & Orange",
+    "en": "Velvety French Carrot Soup (Potage Crécy)"
+  },
+  "phonetic": {
+    "ipa": "/pɔ.taʒ kʁe.si/",
+    "vi_read": "Pô-tát Cờ-rê-xi",
+    "search_ascii": "potage crecy carrot rice orange butter soup paris classic"
+  },
+  "time": "42'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.45,
+      "label": {
+        "vi": "Sánh Bằng Gạo & Axit Cam Tươi",
+        "fr": "Liaison au Riz & Éclat d'Agrume",
+        "en": "Rice Velvet & Bright Citrus Lift"
+      },
+      "note": {
+        "vi": "Nước cam tươi cắt gọn độ ngọt tự nhiên của cà rốt, còn gạo nấu nhừ giúp súp mịn màng sang trọng không nặng kem.",
+        "fr": "Le jus d'orange réveille la douceur de la carotte pendant que le riz apporte un velours aérien.",
+        "en": "Fresh orange juice lifts carrot sweetness while blended white rice adds effortless featherlight body."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cà rốt tươi ngọt thái khoanh mỏng",
+      "fr": "Carottes douces en rondelles",
+      "en": "Sweet carrots, thinly sliced",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Gạo tẻ trắng (bí quyết tạo sánh mượt tự nhiên!)",
+      "fr": "Riz blanc rond ou long (3 c. à s.)",
+      "en": "White rice (natural thickener)",
+      "amount": "45 g (3 tbsp)"
+    },
+    {
+      "vi": "Hành tây vàng thái lát & 2 tép tỏi",
+      "fr": "Oignon jaune & 2 gousses d'ail",
+      "en": "Yellow onion & garlic",
+      "amount": "1 củ lớn"
+    },
+    {
+      "vi": "Nước hầm rau củ (hoặc nước hầm gà)",
+      "fr": "Bouillon de légumes ou volaille",
+      "en": "Vegetable or chicken broth",
+      "amount": "1 L"
+    },
+    {
+      "vi": "Bơ lạt (35 g) + 1/2 quả cam (nước cốt & vỏ bào)",
+      "fr": "Beurre doux & 1/2 orange bio",
+      "en": "Butter & 1/2 fresh orange",
+      "amount": "35 g bơ"
+    },
+    {
+      "vi": "Cỏ xạ hương, gừng lát mỏng (tùy chọn) & kem tươi",
+      "fr": "Thym, pointe de gingembre & crème",
+      "en": "Thyme, ginger & swirl of cream",
+      "amount": "3 tbsp kem"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết gạo tẻ thay kem béo → Nấu chung 45 g gạo tẻ Việt Nam cùng cà rốt rồi xay nhuyễn tạo kết cấu sánh bóng như kem — hoàn toàn…",
+      "fr": "Liaison au riz sans gluten → 45 g de riz cuit puis mixé crée une onctuosité satinée sans farine ni excès de crème.",
+      "en": "Gluten-free rice velvet → Simmering 45 g white rice with the carrots blends into glossy creaminess naturally!"
+    },
+    {
+      "vi": "100% Thuần Chay (Vegan) → Thay bơ bằng 2 tbsp dầu olive dịu và rưới sữa chua hạt/nước cốt dừa lên mặt bát súp cam rực rỡ.",
+      "fr": "Version végétale → Huile d'olive douce et filet de crème végétale au service.",
+      "en": "Vegan version → Sweat onions in olive oil and garnish with fresh herbs and toasted croutons."
+    },
+    {
+      "vi": "Thêm 1/2 tsp bột thì là Ai Cập (Cumin) hoặc vài lát gừng tươi → Tạo phiên bản hiện đại ấm áp rất hợp khẩu vị châu Á!",
+      "fr": "Variante épicée → Une pincée de cumin moulu ou 2 tranches de gingembre frais réveillent la carotte.",
+      "en": "Warm spice twist → Add a pinch of ground cumin or 2 thin slices fresh ginger for modern bistro brightness!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ thái khoanh mỏng 750 g cà rốt ngọt, thái lát 1 củ hành tây và băm 2 tép tỏi; vo sạch 45 g gạo tẻ trắng.",
+      "fr": "Tailler 750 g de carottes en fines rondelles, émincer oignon et ail ; rincer 45 g de riz blanc.",
+      "en": "Thinly slice 750 g sweet carrots, slice onion, mince garlic, and rinse 45 g white rice."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 25 g bơ trên lửa nhỏ, xào mềm hành tây và cà rốt với 1/2 tsp muối và 1 nhúm đường (đậy vung 8 phút) cho dậy vị ngọt tự nhiên không cháy.",
+      "fr": "Faire suer oignon et carottes 8 min à couvert dans 25 g de beurre avec sel et une pincée de sucre.",
+      "en": "Sweat onion and carrots covered 8 min in 25 g butter with salt and a pinch of sugar until fragrant."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Thêm tỏi, 45 g gạo trắng, 2 nhánh cỏ xạ hương, 1 dải vỏ cam vàng và 1 L nước hầm rau củ nóng; đun sôi lăn tăn 22–25 phút tới cà rốt và gạo chín nhừ hoàn toàn.",
+      "fr": "Ajouter ail, riz, thym, un zeste d'orange et 1 L de bouillon ; mijoter 22–25 min jusqu'à fondant complet.",
+      "en": "Add garlic, white rice, thyme, a strip of orange peel, and 1 L hot broth; simmer 22–25 min until very tender."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Gắp bỏ cành xạ hương và dải vỏ cam; vắt thêm 2 tbsp nước cam tươi vào rồi xay thật nhuyễn mịn ở tốc độ cao cho súp lên màu cam rực rỡ bóng mượt.",
+      "fr": "Retirer thym et zeste, presser 2 c. à s. de jus d'orange et mixer longuement jusqu'à velours lumineux.",
+      "en": "Discard thyme and peel; squeeze in 2 tbsp fresh orange juice and blend on high until brilliantly silky."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Đánh tan 10 g bơ lạnh còn lại vào nồi súp nóng để tăng độ bóng, nêm lại muối và tiêu trắng vừa miệng.",
+      "fr": "Monter hors du feu avec 10 g de beurre froid, ajuster sel et poivre blanc.",
+      "en": "Swirl in remaining 10 g cold butter off heat for satin sheen; adjust salt and white pepper."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Múc ra tô nóng, nhỏ vài giọt kem tươi Crème fraîche, rắc ngò tây/hành tăm thái nhỏ và vài viên bánh mì nướng bơ giòn Croûtons!",
+      "fr": "Servir chaud avec une touche de crème fraîche, ciboulette et croûtons dorés au beurre !",
+      "en": "Ladle steaming into bowls with a swirl of crème fraîche, fresh herbs, and crisp buttered croutons!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Chỉ cho nước cam tươi vắt SAU KHI nấu chín cà rốt — đun sôi nước cam lâu sẽ bị mất hương thơm tươi và hơi đắng nhẹ!",
+    "fr": "Ajoutez toujours le jus d'orange juste avant de mixer pour conserver toute sa fraîcheur aromatique.",
+    "en": "Add fresh orange juice right before blending—boiling citrus juice dulls its sunny brightness!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Món khai vị nhẹ nhàng đầy vitamin cho cả gia đình, đặc biệt trẻ nhỏ cực mê vị ngọt thanh và màu cam tươi bắt mắt!",
+      "fr": "Velouté doux et lumineux adoré des enfants comme des gourmets parisiens.",
+      "en": "Bright, naturally sweet starter beloved by kids and Parisian chefs alike."
+    },
+    {
+      "vi": "Ăn kèm lát bánh mì nướng phết phô mai dê tươi hoặc trứng chần tạo bữa tối chay thanh đạm đủ chất.",
+      "fr": "Parfait en dîner léger accompagné d'une tartine de fromage frais aux herbes.",
+      "en": "Pair with herb goat-cheese tartines for a light, nourishing vegetarian supper."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món súp hoàng gia màu cam rực rỡ sánh mượt tự nhiên từ 3 tbsp gạo nấu cùng cà rốt non, bơ thơm, chút vỏ cam và ngò tây!",
+    "fr": "Grand classique français d'un orange lumineux, lié naturellement au riz blanc avec carottes douces, beurre et zeste d'orange",
+    "en": "Luminous orange French classic naturally thickened with white rice, sweet carrots, butter & a bright hint of orange"
+  },
+  "story": {
+    "vi": "Mang tên vùng Crécy (miền Bắc Paris) nổi tiếng đất cát trồng giống cà rốt ngọt thơm nhất nước Pháp từ thế kỷ 17 — kỹ thuật cổ điển dùng đúng 3 thìa gạo nấu nhừ tạo độ sánh mịn không cần bột mì hay khoai tây!",
+    "fr": "Du nom de Crécy, terroir historique des carottes les plus douces de France : 3 c. à s. de riz donnent un velours naturel !",
+    "en": "Named after Crécy, prized since the 1600s for France's sweetest carrots—classically thickened with just 3 tbsp white rice!"
+  }
+}

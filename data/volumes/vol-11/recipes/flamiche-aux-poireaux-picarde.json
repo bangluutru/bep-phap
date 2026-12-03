@@ -1,0 +1,216 @@
+{
+  "id": "flamiche-aux-poireaux-picarde",
+  "chapter_id": "ch04",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "hauts-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Tart Tỏi Tây Kem (Flamiche Picarde)",
+    "fr": "Flamiche Picarde Fondante aux Poireaux",
+    "en": "Picardy Creamy Leek Tart (Flamiche)"
+  },
+  "phonetic": {
+    "ipa": "/fla.miʃ o pwa.ʁo/",
+    "vi_read": "Phờ-la-mít-sơ ô Poa-rô",
+    "search_ascii": "flamiche aux poireaux picardie leek cream tart hauts de france"
+  },
+  "time": "65'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.35,
+      "label": {
+        "vi": "Om Ngọt Tỏi Tây Không Cháy",
+        "fr": "Fondue de Poireaux Douce au Beurre",
+        "en": "Slow-Melted Blond Leek Fondue"
+      },
+      "note": {
+        "vi": "Om chậm 800 g boa-rô trong bơ biến cây hành thành dải lụa ngọt dịu quyện cùng kem trứng béo thơm nhục đậu khấu.",
+        "fr": "La cuisson douce transforme 800 g de poireaux en une douceur fondante qui sublime la crème fraîche.",
+        "en": "Slow butter-melting transforms 800 g leeks into silky sweetness balancing nutmeg custard."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đế vỏ Pâte Brisée hoặc Pâte Feuilletée bơ (24 cm)",
+      "fr": "Pâte brisée ou feuilletée pur beurre",
+      "en": "All-butter shortcrust or puff pastry",
+      "amount": "1 tấm (hoặc 2)"
+    },
+    {
+      "vi": "Hành boa-rô (chỉ lấy phần trắng & xanh nhạt)",
+      "fr": "Blancs de poireaux lavés émincés",
+      "en": "White & pale-green leeks, sliced",
+      "amount": "800 g (5 cây)"
+    },
+    {
+      "vi": "Bơ lạt lên men (om mềm ngọt tỏi tây)",
+      "fr": "Beurre doux",
+      "en": "Unsalted butter",
+      "amount": "40 g"
+    },
+    {
+      "vi": "Kem tươi béo Crème fraîche đặc",
+      "fr": "Crème fraîche épaisse",
+      "en": "Thick crème fraîche",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Trứng gà tươi (2 quả + 1 lòng đỏ)",
+      "fr": "2 œufs + 1 jaune",
+      "en": "2 eggs + 1 yolk",
+      "amount": "3 phần"
+    },
+    {
+      "vi": "Phô mai Comté/Maroilles bào (tùy chọn) & nhục khấu",
+      "fr": "Comté râpé (facultatif) & muscade",
+      "en": "Optional Comté & grated nutmeg",
+      "amount": "60 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Kiểu 1 nắp mở (nhanh như Quiche) vs Kiểu 2 vỏ kín (Tourte truyền thống Amiens) → Cả hai đều chuẩn Picardie: dùng 1 vỏ mở nướng 35 phút…",
+      "fr": "Ouverte ou en tourte → Version ouverte (1 pâte) dorée au four, ou fermée en tourte couverte traditionnelle.",
+      "en": "Open tart vs double-crust pie → Both are traditional! Open single-crust bakes crisp gold in 35 min."
+    },
+    {
+      "vi": "Biến tấu Flamiche au Maroilles (phô mai miền Bắc) → Xếp thêm vài lát phô mai vỏ rửa mùi thơm (hoặc Camembert/Comté) lên mặt tỏi tây…",
+      "fr": "Touche du Nord → Quelques tranches de Maroilles ou de Comté sur les poireaux pour encore plus de caractère.",
+      "en": "Northern upgrade → Lay slices of Comté or pungent washed-rind cheese over the leeks before baking!"
+    },
+    {
+      "vi": "Xào khô nước tỏi tây hoàn toàn → Om đậy vung 15 phút rồi mở vung đảo khô 5 phút giúp nhân đặc mượt, đế bánh giòn rụm không bị thấm ướt!",
+      "fr": "Fondue bien sèche → Finir 5 min à découvert pour chasser l'eau des poireaux avant de garnir la pâte.",
+      "en": "Dry leek fondue → Finish melting leeks uncovered for 5 min so zero water seeps into the crisp crust."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "11'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa thật sạch cát trong 800 g phần trắng hành boa-rô rồi thái khoanh mỏng 4 mm; lót vỏ Pâte Brisée vào khuôn tart 24 cm, châm đáy cất lạnh 15 phút rồi nướng…",
+      "fr": "Laver et émincer 800 g de poireaux ; foncer un moule de 24 cm et cuire le fond à blanc 10 min à 190 °C.",
+      "en": "Wash and slice 800 g white leeks thin; line a 24 cm tart pan and blind-bake crust 10 min at 190°C."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 40 g bơ trên lửa nhỏ trong chảo rộng, cho toàn bộ boa-rô và 1/2 tsp muối đậy vung om mềm 15 phút (thi thoảng đảo đều, không cháy nâu!).",
+      "fr": "Faire fondre les poireaux à couvert 15 min dans 40 g de beurre doux sans coloration.",
+      "en": "Melt sliced leeks covered 15 min in 40 g butter over low heat until silky sweet with zero browning."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "11'",
+      "image": "steps/step_3.png",
+      "vi": "Mở vung tăng lửa vừa đảo thêm 4–5 phút cho bay hết hơi nước thừa tới khi hành boa-rô dẻo bóng ngọt lịm; nhấc xuống để ấm 5 phút.",
+      "fr": "Découvrir 4–5 min pour évaporer toute humidité résiduelle jusqu'à fondue sèche et brillante ; tiédir.",
+      "en": "Uncover and cook 4–5 min until every drop of excess moisture evaporates into glossy leek fondue; cool slightly."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh đều 2 trứng, 1 lòng đỏ, 200 ml kem Crème fraîche, 1/4 tsp nhục đậu khấu bào, muối và tiêu trắng.",
+      "fr": "Fouetter 2 œufs, 1 jaune, 200 ml de crème fraîche, muscade, sel et poivre blanc.",
+      "en": "Whisk 2 eggs, 1 yolk, 200 ml crème fraîche, nutmeg, salt, and white pepper together smoothly."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "11'",
+      "image": "steps/step_5.png",
+      "vi": "Trộn nhẹ nhàng tỏi tây om ấm vào hỗn hợp kem trứng (cùng 40 g phô mai bào nếu dùng) rồi đổ đầy gọn vào đế bánh đã nướng sơ; rắc nốt 20 g phô mai lên mặt.",
+      "fr": "Mêler la fondue de poireaux à la crème aux œufs, verser dans le fond précuit et parsemer de Comté.",
+      "en": "Fold warm melted leeks into the egg cream, pour into blind-baked shell, and dust top with grated cheese."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "11'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở 185°C trong 30–35 phút đến khi nhân phồng vàng ruộm đẹp mắt; nghỉ 10 phút trước khi cắt miếng thưởng thức ấm nóng!",
+      "fr": "Cuire 30–35 min à 185 °C jusqu'à beau gratin doré et soufflé ; reposer 10 min avant de trancher.",
+      "en": "Bake 30–35 min at 185°C until puffed and spotty golden-brown; rest 10 min and slice warm!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Châm thật đều lỗ nĩa và nướng sơ vỏ 10 phút giúp đế Flamiche giòn rụm dù nhân kem tỏi tây rất đầy đặn!",
+    "fr": "La précuisson à blanc de 10 min est la garantie absolue d'une pâte croquante sous la garniture crémeuse.",
+    "en": "A 10-minute blind-bake is your ironclad guarantee against soggy crust under rich leek custard!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng ấm nóng kèm tô salad rau xanh giòn trộn giấm táo hành tím và hạt óc chó — bữa tối chay ấm cúng hoàn hảo!",
+      "fr": "Servir tiède avec une salade frisée croquante au vinaigre de cidre et noix.",
+      "en": "Serve warm alongside crisp frisée salad tossed in apple cider vinaigrette and walnuts!"
+    },
+    {
+      "vi": "Hâm nóng lại bằng lò 170°C trong 8 phút ngày hôm sau vỏ bánh vẫn giòn thơm bơ như mới.",
+      "fr": "Se réchauffe merveilleusement 8 min au four à 170 °C le lendemain.",
+      "en": "Reheats cleanly in 8 minutes at 170°C the next day without losing crisp crust."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Đặc sản mùa đông vùng Picardie: hai lớp vỏ giòn (hoặc 1 lớp mở) ôm trọn nhân hành boa-rô om bơ ngọt mềm quyện kem Crème fraîche béo thơm!",
+    "fr": "Tourte généreuse du Nord garnie d'une fondue soyeuse de blancs de poireaux au beurre, œufs et crème fraîche",
+    "en": "Northern French butter-crust pie brimming with slow-melted white leeks folded into nutmeg crème fraîche custard"
+  },
+  "story": {
+    "vi": "Xuất xứ từ vùng Picardie (Hauts-de-France) từ thế kỷ 17 ('flamiche' nghĩa là chiếc bánh nướng bên ngọn lửa lò củi) — biến cây tỏi tây mùa đông thành món bánh nướng thơm bơ sang trọng không cần thịt!",
+    "fr": "Spécialité picarde depuis le XVIIe siècle (de flamique, gâteau cuit à la flamme) : le triomphe du poireau d'hiver !",
+    "en": "A 17th-century Picardy hearth pie ('flamique' = baked by the flame) celebrating sweet winter leeks at their peak!"
+  }
+}

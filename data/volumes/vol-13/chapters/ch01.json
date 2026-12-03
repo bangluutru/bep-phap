@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#245B6E",
+  "title": {
+    "vi": "Chương 1 · Vỏ Hai Mảnh & Sò Ốc Đại Tây Dương",
+    "fr": "Chap. 1 · Coquillages & Marées de l'Atlantique",
+    "en": "Ch.1 · Atlantic Shellfish: Mussels, Oysters & Clams"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Vỏ Hai Mảnh & Sò Ốc Đại Tây Dương",
+    "fr": "CH.1 · Coquillages & Marées de l'Atlantique",
+    "en": "CH.1 · Atlantic Shellfish: Mussels, Oysters & Clams"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Vỏ Hai Mảnh & Sò…",
+    "fr": "Ch.1 · Coquillages &…",
+    "en": "Ch.1 · Atlantic…"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "moules-marinieres-frites",
+    "moules-a-la-normande-cidre",
+    "huitres-chaudes-sabayon-champagne",
+    "palourdes-farcies-beurre-ail"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · BẮC & TÂY BẮC BƠ–TÁO",
+      "fr": "CHAPITRE 1 · NORD & OUEST BEURRE–CIDRE",
+      "en": "CHAPTER 1 · NORTH & ATLANTIC BUTTER COAST"
+    },
+    "title": {
+      "vi": "Vỏ Hai Mảnh & Sò Ốc Đại Tây Dương",
+      "fr": "Coquillages & Marées de l'Atlantique",
+      "en": "Atlantic Shellfish: Mussels, Oysters & Clams"
+    },
+    "lead": {
+      "vi": "Vẹm xanh hấp vang trắng, vẹm hấp rượu táo kem Normandie, hàu nướng Sabayon Champagne và nghêu đút lò bơ tỏi",
+      "fr": "Moules marinières, Moules normandes au cidre, Huîtres au sabayon de Champagne et Palourdes farcies",
+      "en": "Classic Moules Marinières, Normandy cider mussels, Champagne sabayon oysters, and garlic-butter clams"
+    },
+    "landmark_name": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "landmark_place": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "story": {
+      "vi": "Luật bất di bất dịch với vẹm, nghêu, hàu: chỉ nấu đúng vài phút lửa lớn đến khi vỏ vừa hé mở là thịt mọng ngọt nước biển nhất!",
+      "fr": "Règle d'or des coquillages : une cuisson vive de quelques minutes à peine, dès l'ouverture des coquilles !",
+      "en": "Shellfish golden rule: cook briskly just until shells pop open so every bite stays plump and briny-sweet!"
+    },
+    "local_ingredients": {
+      "vi": [
+        "Vẹm xanh tươi sống còn khép vỏ (rửa chà sạch…",
+        "Vẹm xanh tươi sống chà sạch vỏ rút râu (hoặc…",
+        "Hàu sữa tươi lớn đã tách 1 nửa vỏ (giữ nguyên…"
+      ],
+      "fr": [
+        "Moules fraîches grattées et ébarbées",
+        "Moules fraîches nettoyées et ébarbées",
+        "12 belles huîtres creuses ouvertes (eau filtrée)"
+      ],
+      "en": [
+        "Fresh live mussels, scrubbed & debearded",
+        "Fresh live mussels, scrubbed & debearded",
+        "12 large shucked oysters (liquor reserved)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Luật bất di bất dịch với vẹm, nghêu, hàu: chỉ nấu đúng vài phút lửa lớn đến khi vỏ vừa hé mở là thịt mọng ngọt…</span>",
+      "fr": "<b>Note chap. 1 :</b><span>Règle d'or des coquillages : une cuisson vive de quelques minutes à peine, dès l'ouverture des coquilles !</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Shellfish golden rule: cook briskly just until shells pop open so every bite stays plump and briny-sweet!</span>"
+    },
+    "card_descs": {
+      "moules-marinieres-frites": {
+        "vi": "Nồi gang đầy ắp vẹm xanh tươi há miệng mọng nước trong nước dùng vang trắng, hành tím, bơ lạt và ngò tây …",
+        "fr": "Marmite fumante de moules de bouchot ouvertes au vin blanc sec, échalotes, beurre doux et persil plat ciselé",
+        "en": "Steaming cast-iron pot of sweet mussels opened in fragrant white wine, shallots, butter & fresh flat-leaf parsley"
+      },
+      "moules-a-la-normande-cidre": {
+        "vi": "Sự gặp gỡ huyền thoại của biển Manche và đồng cỏ Normandie: vẹm tươi mở vỏ trong rượu táo Cidre thơm nức…",
+        "fr": "Mariage divin de la Manche et du bocage : moules ouvertes au cidre brut liées de crème fraîche épaisse et ciboulette",
+        "en": "Normandy's sea meets orchard: plump mussels steamed in dry apple cider and finished in rich velvet crème fraîche"
+      },
+      "huitres-chaudes-sabayon-champagne": {
+        "vi": "Hàu sữa căng mọng chần ấm nhẹ, phủ lớp bọt kem trứng Champagne (Sabayon) đánh bông nhẹ như mây nướng xém…",
+        "fr": "Huîtres charnues pochées quelques secondes sous un nuage aérien de sabayon au Champagne brièvement doré au gril",
+        "en": "Plump ocean oysters crowned in a cloud-light Champagne egg-yolk sabayon briefly kissed golden under the broiler"
+      },
+      "palourdes-farcies-beurre-ail": {
+        "vi": "Nghêu/ngao ngọt thịt mở vỏ trên lò, phủ ắp bơ mềm đánh bông với tỏi băm, hành tím, ngò tây và vụn bánh mì…",
+        "fr": "Palourdes de Bretagne garnies d'un beurre parfumé à l'ail, échalote, persil et chapelure fine gratinées 5 minutes au…",
+        "en": "Sweet Atlantic clams baked bubbling hot under sizzling garlic-shallot-parsley butter and crisp golden crumbs"
+      }
+    }
+  }
+}

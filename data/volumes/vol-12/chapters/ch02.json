@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 2 · Món Chính Hoành Tráng Đêm Giáng Sinh",
+    "fr": "Chap. 2 · Grands Rôtis & Plats de Fête",
+    "en": "Ch.2 · Grand Holiday Centerpiece Roasts"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Món Chính Hoành Tráng Đêm Giáng Sinh",
+    "fr": "CH.2 · Grands Rôtis & Plats de Fête",
+    "en": "CH.2 · Grand Holiday Centerpiece Roasts"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Món Chính Hoành…",
+    "fr": "Ch.2 · Grands Rôtis &…",
+    "en": "Ch.2 · Grand Holiday…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "dinde-farcie-aux-marrons",
+    "filet-de-boeuf-en-croute",
+    "gigot-d-agneau-sept-heures",
+    "cailles-roties-aux-raisins"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 2 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 2 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Món Chính Hoành Tráng Đêm Giáng Sinh",
+      "fr": "Grands Rôtis & Plats de Fête",
+      "en": "Grand Holiday Centerpiece Roasts"
+    },
+    "lead": {
+      "vi": "Gà tây nhồi hạt dẻ, thăn bò bọc vỏ ngàn lớp, đùi cừu hầm 7 giờ mềm xúc thìa và chim cút nướng nho tươi",
+      "fr": "Dinde farcie aux marrons, Filet de bœuf en croûte, Gigot de sept heures et Cailles rôties aux raisins",
+      "en": "Chestnut-stuffed turkey, beef tenderloin en croûte, seven-hour lamb leg, and roast quail with sweet grapes"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Bí quyết chung cho mọi món chính đại tiệc: nhiệt kế tâm thịt chuẩn độ và 20 phút 'nghỉ thịt' dưới giấy bạc trước khi cắt lát.",
+      "fr": "Le secret des grands rôtis : surveiller la température à cœur et toujours laisser reposer la viande 20 minutes.",
+      "en": "The golden rule of holiday roasts: track core temperature and always rest meats 20 minutes before carving."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Gà tây nhỏ 3.5 kg (hoặc 1 con gà ta/gà công…",
+        "Thăn nội bò nguyên khối đều thân (Center-cut…",
+        "Đùi cừu có xương (hoặc vai cừu 1.8 kg cắt ngắn…"
+      ],
+      "fr": [
+        "Petite dinde (3,5 kg) ou beau chapon/poulet",
+        "Cœur de filet de bœuf paré",
+        "Gigot ou épaule d'agneau (1,8 kg)"
+      ],
+      "en": [
+        "Small turkey (3.5 kg) or large roaster (2.2 kg)",
+        "Center-cut beef tenderloin",
+        "Bone-in lamb leg or shoulder (1.8 kg)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Bí quyết chung cho mọi món chính đại tiệc: nhiệt kế tâm thịt chuẩn độ và 20 phút 'nghỉ thịt' dưới giấy bạc trước…</span>",
+      "fr": "<b>Note chap. 2 :</b><span>Le secret des grands rôtis : surveiller la température à cœur et toujours laisser reposer la viande 20 minutes.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>The golden rule of holiday roasts: track core temperature and always rest meats 20 minutes before carving.</span>"
+    },
+    "card_descs": {
+      "dinde-farcie-aux-marrons": {
+        "vi": "Chú gà lễ hội da vàng óng giòn căng, ôm trọn nhân hạt dẻ bùi thơm, táo xanh, nấm và thảo mộc — linh hồn bàn…",
+        "fr": "Volaille de Noël rôtie à la peau dorée et croustillante, farcie aux marrons fondants, pommes et herbes d'hiver",
+        "en": "Crisp golden-skinned holiday roast stuffed with buttery chestnuts, herbs, and sweet orchard apples"
+      },
+      "filet-de-boeuf-en-croute": {
+        "vi": "Khối thăn nội bò hồng mọng (Medium-rare) ôm lớp nấm băm Duxelles thơm bùi, bánh crêpe mỏng chống ướt và vỏ…",
+        "fr": "Cœur de filet de bœuf rosé enrobé d'une duxelles de champignons, crêpe fine et pâte feuilletée dorée",
+        "en": "Rosy medium-rare beef tenderloin wrapped in savory mushroom duxelles, thin crêpe barrier & golden lattice pastry"
+      },
+      "gigot-d-agneau-sept-heures": {
+        "vi": "Đùi cừu hầm cực chậm lửa siêu nhỏ trong nồi gang Cocotte với vang trắng, cả củ tỏi nguyên vỏ và hương thảo …",
+        "fr": "Gigot d'agneau confit tout doucement en cocotte lutée au vin blanc, ail en chemise et romarin — à déguster à la…",
+        "en": "Lamb leg slow-braised in a heavy cocotte with whole garlic bulbs, white wine, and rosemary until literally spoon-tender"
+      },
+      "cailles-roties-aux-raisins": {
+        "vi": "Chim cút nướng bơ vàng giòn da, om bóng cùng chùm nho tươi mọng nước, hành tím và xốt vang trắng thanh lịch…",
+        "fr": "Petites cailles dorées au beurre et rôties avec grains de raisin juteux, échalotes et jus réduit au vin blanc",
+        "en": "Butter-browned tender quail glazed with bursting sweet grapes, golden shallots, and fragrant white-wine jus"
+      }
+    }
+  }
+}

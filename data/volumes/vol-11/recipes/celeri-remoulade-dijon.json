@@ -1,0 +1,216 @@
+{
+  "id": "celeri-remoulade-dijon",
+  "chapter_id": "ch02",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "hauts-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Củ Cần Tây Xốt Mù Tạt (Céleri Rémoulade)",
+    "fr": "Céleri Rémoulade Croquant à la Dijon",
+    "en": "Crisp French Celeriac Rémoulade"
+  },
+  "phonetic": {
+    "ipa": "/se.lə.ʁi ʁe.mu.lad/",
+    "vi_read": "Xê-lơ-ri Rê-mu-lát",
+    "search_ascii": "celeri remoulade celeriac kohlrabi dijon mayo lemon french salad"
+  },
+  "time": "18'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 5,
+      "umami": 3,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Pha Kem Chua Làm Nhẹ Mayonnaise",
+        "fr": "Mayonnaise Allégée à la Crème & Dijon",
+        "en": "Yogurt/Cream Lightens Bold Dijon Mayo"
+      },
+      "note": {
+        "vi": "Pha 40% Crème fraîche hoặc sữa chua Hy Lạp vào Mayonnaise cùng mù tạt Dijon giúp xốt thanh thoát, tươi sáng không bao giờ ngấy.",
+        "fr": "Couper la mayonnaise de crème fraîche ou yaourt grec garde la rémoulade aérienne et vive.",
+        "en": "Cutting mayonnaise with crème fraîche or Greek yogurt yields a breezy, bright dressing that never feels heavy."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Củ cần tây Céleri-rave (hoặc Su hào non giòn VN!)",
+      "fr": "1 petit céleri-rave ferme (600 g)",
+      "en": "1 firm celeriac (or kohlrabi)",
+      "amount": "600 g"
+    },
+    {
+      "vi": "Mayonnaise tươi tự đánh (hoặc loại không ngọt)",
+      "fr": "Mayonnaise maison",
+      "en": "Homemade Dijon mayonnaise",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Kem Crème fraîche đặc (hoặc sữa chua Hy Lạp)",
+      "fr": "Crème fraîche ou yaourt grec",
+      "en": "Crème fraîche or Greek yogurt",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Mù tạt Dijon (1.5 tbsp) + Mù tạt hạt (1 tsp)",
+      "fr": "Moutarde Dijon & à l'ancienne",
+      "en": "Smooth & grainy Dijon mustard",
+      "amount": "2 tbsp tổng"
+    },
+    {
+      "vi": "Nước cốt 1 quả chanh vàng (chống thâm + tạo vị)",
+      "fr": "Jus d'un citron jaune frais",
+      "en": "Fresh juice of 1 lemon",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Ngò tây lá dẹp, hành tăm, muối biển & tiêu trắng",
+      "fr": "Persil plat, ciboulette & poivre",
+      "en": "Parsley, chives & white pepper",
+      "amount": "3 tbsp rau thơm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thay Củ cần tây (Céleri-rave) SIÊU CHUẨN tại Việt Nam → Dùng 2 củ SU HÀO NON Việt Nam (thêm 2 cọng cần tây tươi thái thật mảnh để có…",
+      "fr": "Alternative croquante → Le chou-rave (su hào) jeune associé à une fine branche de céleri reproduit parfaitement la texture !",
+      "en": "Vietnam swap genius → Crisp young kohlrabi (su hào) plus 2 finely shredded celery ribs mimics celeriac 95%!"
+    },
+    {
+      "vi": "Chống thâm đen tức thì khi bào sợi → Vừa gọt bào sợi xong phải xóc NGAY với 2 tbsp nước cốt chanh vàng tươi và 1/2 tsp muối — sợi củ…",
+      "fr": "Zéro oxydation → Arroser immédiatement le céleri râpé de jus de citron frais pour qu'il reste blanc neige.",
+      "en": "Snow-white crunch → Toss shredded strips immediately with fresh lemon juice so they never darken!"
+    },
+    {
+      "vi": "Nâng cấp với Táo xanh giòn & Hạt óc chó → Thái sợi thêm 1/2 quả táo xanh Granny Smith và ít hạt óc chó giã dập cho phiên bản nhà hàng…",
+      "fr": "Touche normande → Ajouter une demi-pomme verte râpée et quelques cerneaux de noix concassés.",
+      "en": "Normandy upgrade → Fold in julienned crisp green apple and toasted walnuts for vibrant crunch!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt sạch vỏ sần củ cần tây (hoặc 2 củ su hào non), cắt lát rồi thái sợi mỏng như que diêm (Julienne) hoặc bào sợi to; xóc NGAY với 2 tbsp nước cốt chanh và…",
+      "fr": "Peler le céleri-rave, râper en fins bâtonnets et arroser aussitôt de 2 c. à s. de jus de citron et 1/2 c. à c. de sel.",
+      "en": "Peel celeriac (or kohlrabi), shred into fine matchsticks, and toss immediately with 2 tbsp lemon juice and salt."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Để sợi củ nghỉ đúng 10 phút cho hơi mềm dẻo bớt vị hăng sống, sau đó bóp nhẹ bỏ phần nước dư nếu củ ra nhiều nước.",
+      "fr": "Laisser dégorger 10 min puis presser très légèrement pour garder tout le croquant sans diluer la sauce.",
+      "en": "Rest shredded root 10 minutes to soften crisp bite slightly, then gently drain any excess moisture."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh đều xốt Rémoulade trong tô lớn: 100 g Mayonnaise tươi, 60 g Crème fraîche (hoặc sữa chua Hy Lạp cho thanh nhẹ!), 1.5 tbsp mù tạt Dijon, 1 tsp mù tạt…",
+      "fr": "Fouetter 100 g mayonnaise, 60 g crème fraîche (ou yaourt grec), les deux moutardes et 1 c. à s. de jus de citron.",
+      "en": "Whisk 100 g mayonnaise, 60 g crème fraîche/yogurt, smooth & grainy Dijon, and remaining 1 tbsp lemon juice."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Nêm tiêu trắng và 3 tbsp ngò tây lá dẹp + hành tăm thái nhỏ (có thể thêm 1 tbsp nụ bạch hoa băm nếu thích vị sắc kiểu Rémoulade cổ điển!).",
+      "fr": "Assaisonner de poivre blanc, persil plat et ciboulette ciselés (plus câpres hachées si souhaité).",
+      "en": "Season dressing with white pepper, chopped flat parsley, and chives (plus minced capers if desired)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Trộn sợi củ trắng giòn vào xốt Rémoulade thật đều tay cho từng sợi áo lớp kem mù tạt mỏng mượt chứ không ngập ngấy.",
+      "fr": "Enrober soigneusement le céleri râpé de rémoulade légère (juste ce qu'il faut pour lier sans noyer).",
+      "en": "Toss crisp shredded strips thoroughly so every strand wears a light, zesty coat of mustard cream."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Cất tủ lạnh 30 phút cho thấm hương vị hài hòa trước khi múc ra đĩa, rắc thêm hành tăm và vài nhân hạt óc chó rang!",
+      "fr": "Laisser reposer 30 min au frais avant de servir parsemé de ciboulette et éclats de noix.",
+      "en": "Chill 30 minutes so flavors marry cleanly; serve topped with fresh chives and toasted walnut crumbs!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Thái sợi mỏng 2 mm bằng dao hoặc bàn bào Julienne (thay vì bào quá nát mịn) sẽ giúp món Céleri Rémoulade giòn rụm đẳng cấp nhà hàng!",
+    "fr": "Taillez en fins bâtonnets (julienne) plutôt qu'en râpé trop fin : la mâche croquante change tout !",
+    "en": "Cut into crisp 2 mm matchsticks rather than fine mushy shreds for authentic French deli crunch!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt vời ăn kèm các món thịt nguội Charcuterie, Patê đồng quê, cá hồi hun khói hoặc ăn giải ngấy cùng bít-tết và…",
+      "fr": "Compagnon idéal des charcuteries, pâtés de campagne, saumon fumé ou magret rôti.",
+      "en": "Perfect crisp foil for country pâté, charcuterie boards, smoked salmon, or rich roast meats!"
+    },
+    {
+      "vi": "Giữ độ giòn thơm trong hộp kín ngăn mát suốt 2–3 ngày — lý tưởng chuẩn bị sẵn cho bữa trưa nhanh gọn!",
+      "fr": "Se conserve parfaitement 2 à 3 jours au réfrigérateur en gardant tout son croquant.",
+      "en": "Holds its crisp snap for 2–3 days chilled—effortless make-ahead bistro salad!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Sợi củ cần tây (hoặc su hào giòn!) trắng muốt áo xốt Rémoulade mù tạt Dijon, chanh vàng, kem Crème fraîche và ngò tây cực bắt miệng!",
+    "fr": "Râpé fin et croquant de céleri-rave enrobé d'une rémoulade légère à la moutarde de Dijon, citron et crème fraîche",
+    "en": "Matchstick-thin crunchy celeriac (or kohlrabi!) tossed in light Dijon-lemon crème fraîche rémoulade and herbs"
+  },
+  "story": {
+    "vi": "Món rau củ trộn sống (Crudités) quen thuộc trên mọi quầy Charcuterie và bữa ăn gia đình khắp nước Pháp suốt mùa Thu–Đông: giòn sật, thanh mát và giải ngấy tuyệt vời!",
+    "fr": "Star absolue des traiteurs et bistrots de France dès l'automne : croquant vif, piquant doux et fraîcheur citronnée !",
+    "en": "A fixture of every French deli counter from autumn through winter—snappy, peppery, lemon-bright, and deeply refreshing!"
+  }
+}

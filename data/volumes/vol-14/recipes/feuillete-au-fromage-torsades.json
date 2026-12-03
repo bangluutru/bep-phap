@@ -1,0 +1,225 @@
+{
+  "id": "feuillete-au-fromage-torsades",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Xoắn Ngàn Lớp Phô Mai Comté (Torsades)",
+    "fr": "Torsades Feuilletées au Comté & Pavot",
+    "en": "Crisp Comté Cheese Puff Straws"
+  },
+  "phonetic": {
+    "ipa": "/tɔʁ.sad o fʁɔ.maʒ/",
+    "vi_read": "Toóc-xát ô Phrô-ma-giơ",
+    "search_ascii": "torsades feuilletees au comte fromage cheese straws puff pastry aperitif"
+  },
+  "time": "26'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Gấp Đôi Kẹp Phô Mai Giữa Hai Lớp Bột",
+        "fr": "Fromage Pris en Sandwich = Zéro Perte",
+        "en": "Sandwiched Cheese Prevents Scorching"
+      },
+      "note": {
+        "vi": "Kẹp 2/3 lượng phô mai vào giữa tấm bột gấp đôi giúp phô mai tan quyện bên trong từng nếp xoắn mà không bị rơi cháy đen ra khay!",
+        "fr": "Plier le fromage entre deux couches de pâte feuilletée le fait fondre à cœur sans brûler sur la plaque.",
+        "en": "Folding two-thirds of the cheese inside the dough melts savory pockets throughout every spiral without burning on the tray!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Tấm bột ngàn lớp bơ thật (Puff pastry) giữ lạnh",
+      "fr": "1 pâte feuilletée rectangulaire pur beurre",
+      "en": "1 chilled rectangular puff pastry sheet",
+      "amount": "1 tấm (250 g)"
+    },
+    {
+      "vi": "Phô mai Comté (hoặc Gruyère/Emmental/Parmesan)…",
+      "fr": "Comté affiné ou Gruyère finement râpé",
+      "en": "Finely grated aged Comté or Gruyère",
+      "amount": "110 g"
+    },
+    {
+      "vi": "1 lòng đỏ trứng + 1 tbsp sữa tươi (phết dán phô…",
+      "fr": "1 jaune d'œuf + 1 c. à s. de lait",
+      "en": "1 egg yolk + 1 tbsp milk (egg wash)",
+      "amount": "1 bộ phết"
+    },
+    {
+      "vi": "Mù tạt Dijon mịn (1 tbsp — bí quyết làm bùng vị…",
+      "fr": "Moutarde fine de Dijon (touche secrète)",
+      "en": "Smooth Dijon mustard (flavor booster)",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Hạt mè trắng/đen hoặc hạt anh túc (Pavot) & cỏ…",
+      "fr": "Graines de pavot ou sésame & thym sec",
+      "en": "Poppy or sesame seeds & dried thyme",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "1 nhúm ớt Espelette/tiêu đen & hoa muối biển nhẹ",
+      "fr": "Pointe de piment d'Espelette & poivre",
+      "en": "Pinch of Espelette/cayenne & black pepper",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết '1 Lớp Mù Tạt Dijon Siêu Mỏng' → Quét 1 lớp thật mỏng mù tạt Dijon lên tấm bột trước khi rắc phô mai — không hề cay mà giúp…",
+      "fr": "Secret de bistrot → Un voile de moutarde de Dijon sous le Comté réveille incroyablement le goût du fromage cuit !",
+      "en": "Bistro secret → A paper-thin brush of Dijon mustard beneath the cheese makes baked Comté taste twice as rich!"
+    },
+    {
+      "vi": "Thay phô mai Comté tại Việt Nam → Phô mai Gruyère, Emmental, Cheddar ủ già hoặc hỗn hợp 70 g Cheddar + 40 g Parmesan bào đều nướng…",
+      "fr": "Fromages alternatifs → Gruyère, Beaufort, Emmental ou un duo Cheddar affiné + Parmesan réussissent à merveille.",
+      "en": "Easy cheese swaps → Gruyère, Emmental, sharp aged Cheddar, or Cheddar + Parmesan all crisp into golden perfection!"
+    },
+    {
+      "vi": "Biến tấu Pesto / Cà Chua Phơi Khô → Phết 2 tbsp xốt Pesto xanh thay mù tạt Dijon để có thanh xoắn xanh mướt phong cách Riviera Địa…",
+      "fr": "Variante Riviera → Remplacer la moutarde par 2 c. à s. de pesto au basilic ou de tapenade d'olives noires !",
+      "en": "Riviera twist → Swap Dijon for basil pesto or black-olive tapenade for vivid Mediterranean cheese twists!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 200°C và lót giấy nến lên 1 khay nướng lớn; bào thật mịn 110 g phô mai Comté/Gruyère.",
+      "fr": "Préchauffer le four à 200 °C, chemiser une grande plaque de papier cuisson et râper finement 110 g de Comté.",
+      "en": "Preheat oven to 200°C, line a large sheet with parchment, and finely grate 110 g aged Comté or Gruyère."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Trải tấm bột ngàn lớp lạnh hình chữ nhật (cỡ 25×35 cm); quét một lớp thật mỏng 1 tbsp mù tạt Dijon lên toàn bộ mặt bột rồi rắc đều 2/3 lượng phô mai bào +…",
+      "fr": "Dérouler la pâte froide, étaler un voile de moutarde de Dijon et parsemer des deux tiers du Comté, poivre et piment.",
+      "en": "Unroll cold puff pastry, brush an ultra-thin layer of Dijon mustard across it, and scatter two-thirds of the grated cheese and pepper."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Gấp đôi tấm bột theo chiều dọc chồng khít hai nửa lên nhau (như gập quyển vở!), rồi dùng cây cán bột cán ép nhẹ 2 lượt cho phô mai dính chặt vào giữa 2 lớp…",
+      "fr": "Plier la pâte en deux dans la longueur et passer légèrement le rouleau pour bien souder le fromage entre les deux couches.",
+      "en": "Fold pastry in half lengthwise so cheese is sandwiched inside, and roll lightly twice to seal layers together."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Quét đều hỗn hợp lòng đỏ trứng + sữa lên mặt trên, rắc nốt 1/3 phô mai bào còn lại + 1.5 tbsp hạt mè/anh túc + xạ hương khô rồi dùng bàn tay ấn nhẹ cho bám…",
+      "fr": "Dorer le dessus au jaune d'œuf battu avec le lait, parsemer du reste de Comté et graines puis presser doucement.",
+      "en": "Brush top with egg wash, scatter remaining cheese, sesame/poppy seeds, and thyme, and press gently to adhere."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Dùng dao sắc (hoặc dao cắt pizza) cắt thành 16–18 dải dài rộng 1.5 cm; cầm 2 đầu mỗi dải XOẮN NGƯỢC CHIỀU 3–4 vòng thành hình lò xo đẹp mắt rồi đặt cách…",
+      "fr": "Découper 16–18 bandes de 1,5 cm, torsader chaque bande sur 3–4 tours et espacer de 2 cm sur la plaque.",
+      "en": "Slice into 16–18 strips (1.5 cm wide), twist each strip 3–4 times into tight spirals, and space 2 cm apart on tray."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở 200°C trong 13–15 phút đến khi thanh bánh xoắn nở phồng, vàng nâu rực rỡ và phô mai cháy cạnh giòn rụm; để nguội 5 phút trên giá rồi cắm đứng trong…",
+      "fr": "Cuire 13–15 min à 200 °C jusqu'à dorure croustillante ; laisser refroidir 5 min sur grille et servir en bouquet dans un verre !",
+      "en": "Bake 13–15 minutes at 200°C until puffed, crisp, and deep golden; cool 5 minutes and stand upright in a glass to serve!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Có thể cắt xoắn sẵn toàn bộ khay bánh và CẤP ĐÔNG sống; bất kỳ lúc nào có khách bất ngờ chỉ cần lấy thẳng từ ngăn đá cho vào lò 200°C nướng 16 phút là có bánh nóng thơm lừng!",
+    "fr": "Congelez vos torsades crues à plat : passez-les directement du congélateur au four 16 min dès que des amis sonnent !",
+    "en": "Freeze twisted raw straws flat—bake straight from frozen for 16 minutes whenever surprise guests arrive!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắm đứng thành bó hoa bánh xoắn trong chiếc ly thủy tinh cao đặt giữa bàn Apéritif — khách vừa trò chuyện vừa rút…",
+      "fr": "Présentées debout en bouquet dans de jolis verres : le geste apéro chic par excellence !",
+      "en": "Stand the golden twists like a bouquet inside tall glasses—chic, playful Parisian apéritif presentation!"
+    },
+    {
+      "vi": "Cực kỳ ngon khi ăn kèm bát súp nóng mùa đông (như súp bí đỏ, súp hành tây!) hoặc chấm kèm Rillettes cá hồi!",
+      "fr": "Exquises également servies en mouillettes croustillantes avec un velouté de potimarron ou une bisque !",
+      "en": "Also irresistible served beside steaming winter soups or dipped into salmon rillettes!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những thanh bánh xoắn ngàn lớp bơ phồng xốp giòn tan bọc đầy phô mai Comté ủ chín vàng rộm, hạt anh túc/mè đen và nhúm ớt Espelette cay nhẹ!",
+    "fr": "Bâtonnets torsadés de pâte feuilletée croustillante au Comté affiné doré, graines de pavot/sésame et pointe d'Espelette",
+    "en": "Twisted flaky all-butter puff straws crusted with nutty aged Comté cheese, poppy/sesame seeds & a hint of Espelette"
+  },
+  "story": {
+    "vi": "Món bánh mặn nhâm nhi (Allumettes / Torsades au fromage) xuất hiện trên mọi khay Apéritif Pháp từ Paris đến vùng Jura — chỉ cần 10 phút xoắn và 14 phút nướng là cả nhà thơm nức mùi bơ và phô mai nướng!",
+    "fr": "Le grand indispensable de l'apéritif improvisé en France : 10 minutes de préparation, 14 minutes au four, succès total !",
+    "en": "France's ultimate last-minute apéritif hero—10 minutes to twist, 14 minutes to bake, and gone in seconds!"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "bar-en-croute-de-sel",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Cá Vược Nướng Bọc Muối Hạt (Bar en Croûte)",
+    "fr": "Bar de Ligne en Croûte de Sel & Fenouil",
+    "en": "Salt-Crusted Sea Bass with Fennel"
+  },
+  "phonetic": {
+    "ipa": "/baʁ ɑ̃ kʁut də sɛl/",
+    "vi_read": "Ba ăng Crút đơ Xen",
+    "search_ascii": "bar en croute de sel salt crusted sea bass fennel lemon french fish"
+  },
+  "time": "45'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Lớp Muối Kín Hơi Khóa 100% Độ Ẩm Tự Nhiên",
+        "fr": "Cuisson Hermétique Sans Matière Grasse",
+        "en": "Hermetic Salt Dome Locks In 100% Moisture"
+      },
+      "note": {
+        "vi": "Vỏ muối đóng vai trò như một 'nồi đất nung dùng 1 lần' giữ kín 100% hơi nước ngọt và hương thảo mộc ngay bên trong thân cá mà không tốn 1 giọt dầu khi nướng!",
+        "fr": "La croûte forme un four miniature hermétique : zéro perte de jus et zéro matière grasse à la cuisson !",
+        "en": "The salt crust acts as a single-use clay oven, trapping natural juices and herb steam with zero added cooking fat!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "1 con cá vược / cá chẽm / cá hồng tươi (MỔ BỤNG…",
+      "fr": "1 beau bar ou dorade entier (vidé, NON écaillé !)",
+      "en": "1 whole sea bass or snapper (gutted, SCALES ON!)",
+      "amount": "1–1.2 kg"
+    },
+    {
+      "vi": "Muối biển hạt thô (Gros sel de Guérande hoặc…",
+      "fr": "Gros sel de mer gris ou blanc",
+      "en": "Coarse sea salt",
+      "amount": "1.5 kg"
+    },
+    {
+      "vi": "Lòng trắng trứng gà (kết dính muối thành khối vỏ…",
+      "fr": "Blancs d'œufs (pour lier la croûte)",
+      "en": "Egg whites (binds crust neatly)",
+      "amount": "2 cái"
+    },
+    {
+      "vi": "Lá thì là tây khô/tươi, cỏ xạ hương, vỏ chanh…",
+      "fr": "Fenouil, thym, laurier & citron jaune",
+      "en": "Fennel sprigs, thyme, bay & lemon slices",
+      "amount": "1 bó thảo mộc"
+    },
+    {
+      "vi": "Nước lọc mát (làm ẩm muối giống cát biển đắp lâu…",
+      "fr": "Eau fraîche (texture sable mouillé)",
+      "en": "Cool water (wet-sand texture)",
+      "amount": "80–100 ml"
+    },
+    {
+      "vi": "Dầu olive hảo hạng & xốt bơ chanh (hoặc Beurre…",
+      "fr": "Huile d'olive fruitée & quartiers de citron",
+      "en": "Fruity extra-virgin olive oil & lemon",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "NHẮC NGƯỜI BÁN CÁ Ở CHỢ VIỆT NAM: 'Mổ moi sạch ruột và mang, nhưng ĐỂ NGUYÊN VẢY!' → Chính lớp vảy cá là chiếc áo giáp ngăn muối thấm…",
+      "fr": "Astuce si déjà écaillé → Envelopper le poisson dans des feuilles de poireau ou papier cuisson avant de poser le sel !",
+      "en": "Already scaled fish? → Wrap the fish in blanched leek leaves or parchment before packing on the salt dome!"
+    },
+    {
+      "vi": "Cá phù hợp nhất tại Việt Nam → Cá chẽm biển (Bar/Loup), cá hồng đỏ (Dorade), cá mú hoặc cá tầm nguyên con cỡ 1–1.2 kg đều cực kỳ ngọt…",
+      "fr": "Autres poissons → Dorade royale, maigre, pagre ou truite entière fonctionnent exactement de la même manière.",
+      "en": "Great fish swaps → Whole sea bream (dorade), red snapper, striped bass, or Arctic char all excel in a salt crust."
+    },
+    {
+      "vi": "Lớp muối hạt thô siêu rẻ ở mọi chợ Việt → Trộn 1.5 kg muối hạt với 2 lòng trắng trứng và 2 tbsp thảo mộc băm giúp khối vỏ cứng rắc khi…",
+      "fr": "Croûte propre → Les 2 blancs d'œufs soudent le gros sel pour qu'il se soulève ensuite en grandes plaques sans grains !",
+      "en": "Clean crack → Two egg whites cement the salt dome so it lifts away in clean slabs leaving zero grit on the flesh!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 210°C; rửa sạch bụng cá vược/cá chẽm (giữ nguyên vảy!) rồi thấm thật khô; nhồi 3 lát chanh vàng, 1 nhánh thì là tây, xạ hương và lá nguyệt quế…",
+      "fr": "Préchauffer à 210 °C ; sécher le bar non écaillé et garnir son ventre de rondelles de citron, fenouil, thym et laurier.",
+      "en": "Preheat oven to 210°C; pat unscaled gutted fish dry and stuff cavity with lemon slices, fennel sprigs, thyme, and bay leaf."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn đều 1.5 kg muối hạt thô với 2 lòng trắng trứng, 2 tbsp thảo mộc băm (thì là/xạ hương), vỏ bào 1 quả chanh và 80–100 ml nước mát đến khi muối ẩm kết…",
+      "fr": "Mélanger 1,5 kg de gros sel, 2 blancs d'œufs, herbes, zeste de citron et un peu d'eau jusqu'à texture de sable humide.",
+      "en": "Mix 1.5 kg coarse salt, 2 egg whites, chopped herbs, lemon zest, and 80–100 ml water until damp like sandcastle sand."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Trải 1 lớp muối dày 1.5 cm theo dáng thân cá lên khay lót giấy nến; đặt con cá nằm gọn lên lớp muối đó.",
+      "fr": "Former un lit de sel de 1,5 cm sur une plaque sulfurisée et y coucher délicatement le poisson entier.",
+      "en": "Pat a 1.5 cm fish-shaped bed of salt onto a parchment-lined baking tray and lay the whole fish on top."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Đắp toàn bộ lượng muối còn lại bọc KÍN 100% thân cá (dày đều 1.5–2 cm, nén chặt tay cho kín khe hở — có thể để hở chóp đuôi cho đẹp mắt!).",
+      "fr": "Recouvrir entièrement le poisson du reste de sel (1,5–2 cm) en tassant bien hermétiquement autour des bords.",
+      "en": "Pack remaining salt completely over the fish (1.5–2 cm thick), pressing edges tightly sealed around the body."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Nướng lò 210°C trong 28–32 phút cho cá 1–1.2 kg (quy tắc vàng: 25 phút cho 1 kg đầu + 5 phút cho mỗi 200 g thêm; vỏ muối cứng vàng nhẹ và nứt tơ!).",
+      "fr": "Enfourner 28–32 min à 210 °C (environ 25 min/kg) jusqu'à croûte dure et légèrement dorée.",
+      "en": "Bake at 210°C for 28–32 minutes for a 1–1.2 kg fish (approx. 25 min/kg) until the dome turns rock-hard and faintly golden."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy ra cho nghỉ 5 phút rồi mang nguyên khay ra bàn tiệc: dùng sống dao gõ nhẹ vỡ vòng vỏ muối, nhấc bỏ lớp muối & lột nhẹ lớp da vảy ra là lộ nguyên thân cá…",
+      "fr": "Laisser reposer 5 min, casser la croûte à table, ôter peau et écailles d'un geste puis arroser la chair nacrée d'huile d'olive !",
+      "en": "Rest 5 minutes, crack the salt shell tableside, peel off the scaled skin cleanly, and drizzle snow-white fillets with olive oil & lemon!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Dùng chiếc cọ nhỏ phủi sạch vụn muối quanh viền thân cá NGAY SAU KHI nhấc nắp vỏ muối, trước khi lột lớp da vảy, để không một hạt muối nào rơi vào đĩa thịt cá!",
+    "fr": "Passez un coup de pinceau sec autour du poisson après avoir cassé la croûte avant de lever les filets : zéro grain de sel !",
+    "en": "Brush loose salt crumbs off the skin before peeling it back—every bite of snow-white fillet stays delicately seasoned!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thớ thịt cá trắng muốt mọng nước tự nhiên chỉ cần rưới dầu olive nguyên chất (hoặc xốt Beurre Blanc Tập 2), vắt xíu…",
+      "fr": "La chair d'une pureté absolue demande juste un filet d'huile d'olive vierge ou un beurre blanc soyeux.",
+      "en": "Pure pearly-white flesh needs nothing more than grassy extra-virgin olive oil, lemon, or velvety Beurre Blanc!"
+    },
+    {
+      "vi": "Ăn kèm khoai tây bi luộc bơ hoặc củ thì là tây nướng mật ong.",
+      "fr": "Accompagner de pommes grenaille vapeur ou de fenouil braisé au beurre.",
+      "en": "Pair with steamed baby potatoes or braised fennel wedges."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nguyên con cá vược/cá chẽm còn vảy nướng kín trong lớp vỏ muối biển thảo mộc — đập vỡ vỏ muối ngay tại bàn lộ thớ cá trắng tuyết mọng nước 100%!",
+    "fr": "Bar entier cuit à l'étouffée dans son cocon de gros sel marin aux herbes : chair nacrée, juteuse et jamais trop salée",
+    "en": "Whole unscaled sea bass baked inside an aromatic sea-salt dome—cracked tableside to reveal ultra-moist pearly flesh"
+  },
+  "story": {
+    "vi": "Kỹ pháp biểu diễn ngoạn mục nhất từ vùng muối Guérande (Bretagne) đến Địa Trung Hải: nhiều người sợ mặn, nhưng nhờ GIỮ NGUYÊN LỚP VẢY CÁ nên muối chỉ đóng vai trò 'lò hấp tự nhiên' giữ trọn 100% độ ngọt mọng chứ thịt cá không hề bị mặn!",
+    "fr": "Technique spectaculaire des côtes françaises : les écailles forment un bouclier naturel — le poisson cuit dans son jus sans être salé !",
+    "en": "France's most theatrical fish craft: intact scales shield the meat so the salt dome steams it juicy with zero excess saltiness!"
+  }
+}

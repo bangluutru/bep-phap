@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 2 · Bánh Quy Bơ, Sablés & Trà Chiều",
+    "fr": "Chap. 2 · Biscuits au Beurre & Goûter Parisien",
+    "en": "Ch.2 · Butter Biscuits, Tuiles & Hot Chocolate"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Bánh Quy Bơ, Sablés & Trà Chiều",
+    "fr": "CH.2 · Biscuits au Beurre & Goûter Parisien",
+    "en": "CH.2 · Butter Biscuits, Tuiles & Hot Chocolate"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Bánh Quy Bơ…",
+    "fr": "Ch.2 · Biscuits au…",
+    "en": "Ch.2 · Butter Biscuits…"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "sables-bretons-beurre-sale",
+    "palmiers-feuilletes-caramelises",
+    "tuiles-aux-amandes-fines",
+    "chocolat-chaud-parisien-angelina"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · BẮC & TÂY BẮC BƠ–TÁO",
+      "fr": "CHAPITRE 2 · NORD & OUEST BEURRE–CIDRE",
+      "en": "CHAPTER 2 · NORTH & ATLANTIC BUTTER COAST"
+    },
+    "title": {
+      "vi": "Bánh Quy Bơ, Sablés & Trà Chiều",
+      "fr": "Biscuits au Beurre & Goûter Parisien",
+      "en": "Butter Biscuits, Tuiles & Hot Chocolate"
+    },
+    "lead": {
+      "vi": "Bánh quy bơ muối Bretagne, bánh tai heo ngàn lớp Palmiers, bánh ngói hạnh nhân Tuiles và sô-cô-la nóng đặc sánh Paris",
+      "fr": "Sablés bretons demi-sel, Palmiers caramélisés, Tuiles aux amandes et Chocolat chaud à l'ancienne",
+      "en": "Salted-butter Breton Sablés, caramelized Palmiers, crisp almond Tuiles, and thick Parisian hot chocolate"
+    },
+    "landmark_name": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "landmark_place": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "story": {
+      "vi": "Hương bơ lên men nướng thơm lừng khắp nhà chỉ trong 15 phút lò nướng — những thức bánh quy giản dị nhưng đẳng cấp nhất thế giới.",
+      "fr": "Quatre classiques du goûter français où la qualité du beurre et du chocolat noir fait toute la magie.",
+      "en": "Four iconic teatime treats where pure cultured butter and dark chocolate deliver effortless Parisian bliss."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bơ muối Pháp ngon (hoặc bơ lạt + 3 g hoa muối…",
+        "Tấm bột ngàn lớp làm từ bơ thật (Puff pastry)…",
+        "Hạnh nhân lát mỏng (Sliced almonds)"
+      ],
+      "fr": [
+        "Beurre demi-sel de qualité bien mou",
+        "1 pâte feuilletée rectangulaire pur beurre",
+        "Amandes effilées fines"
+      ],
+      "en": [
+        "Soft salted cultured butter (or unsalted + salt)",
+        "1 cold rectangular all-butter puff pastry sheet",
+        "Thinly sliced blanched almonds"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Hương bơ lên men nướng thơm lừng khắp nhà chỉ trong 15 phút lò nướng — những thức bánh quy giản dị nhưng đẳng cấp…</span>",
+      "fr": "<b>Note chap. 2 :</b><span>Quatre classiques du goûter français où la qualité du beurre et du chocolat noir fait toute la magie.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>Four iconic teatime treats where pure cultured butter and dark chocolate deliver effortless Parisian bliss.</span>"
+    },
+    "card_descs": {
+      "sables-bretons-beurre-sale": {
+        "vi": "Những chiếc bánh quy dày dặn vàng óng từ lòng đỏ trứng và bơ muối biển Bretagne — cắn một miếng vỡ tan mịn…",
+        "fr": "Palets épais dorés aux jaunes d'œufs et beurre demi-sel de Bretagne : friables, sablés et irrésistiblement parfumés",
+        "en": "Thick golden Brittany butter rounds made with egg yolks and sea-salted butter—crumbling sandy-crisp in every bite"
+      },
+      "palmiers-feuilletes-caramelises": {
+        "vi": "Chỉ đúng 2 nguyên liệu (tấm bột ngàn lớp bơ + đường hạt) cuộn hình trái tim nướng giòn rụm bọc lớp vỏ…",
+        "fr": "Seulement deux ingrédients : pâte feuilletée pur beurre et sucre fin roulés en cœurs croustillants et caramélisés",
+        "en": "Just two ingredients—all-butter puff pastry and sparkling sugar—folded into crispy, deeply caramelized golden hearts"
+      },
+      "tuiles-aux-amandes-fines": {
+        "vi": "Những tấm bánh ngói mỏng tang vàng ươm phủ dày đặc hạnh nhân lát, uốn cong trên cây cán bột ngay giây vừa ra…",
+        "fr": "Biscuits dentelle ultra-fins garnis d'amandes effilées, courbés encore brûlants sur un rouleau façon tuiles provençales",
+        "en": "Paper-thin golden almond-packed cookies draped warm over a rolling pin to set in classic curved roof-tile arcs"
+      },
+      "chocolat-chaud-parisien-angelina": {
+        "vi": "Tách sô-cô-la nóng đen bóng sánh mịn như nhung chảy từ sô-cô-la 70% thật đun cùng sữa nguyên kem, chút kem…",
+        "fr": "Chocolat chaud onctueux au vrai chocolat noir 70 % fondu dans le lait entier et la crème, servi avec sa chantilly maison",
+        "en": "Velvety, spoon-coating Parisian dark chocolate melted into whole milk and cream, paired with cold whipped Chantilly"
+      }
+    }
+  }
+}

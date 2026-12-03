@@ -1,0 +1,216 @@
+{
+  "id": "turbot-sauce-hollandaise",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Cá Bơn Hấp Xốt Bơ Trứng (Turbot Hollandaise)",
+    "fr": "Turbot Poché Sauce Hollandaise Citronnée",
+    "en": "Poached Turbot with Lemon Hollandaise"
+  },
+  "phonetic": {
+    "ipa": "/tyʁ.bo sos ɔ.lɑ̃.dɛz/",
+    "vi_read": "Tuyếc-bô Xốt Ô-lăng-đe-dơ",
+    "search_ascii": "turbot poche sauce hollandaise poached flatfish lemon butter emulsion"
+  },
+  "time": "38'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.8,
+      "label": {
+        "vi": "Chần 80°C Không Sôi Cho Thớ Cá Tách Cánh Tuyết",
+        "fr": "Pochage Doux 80 °C & Émulsion Tiède",
+        "en": "Gentle 80°C Poaching & Warm Emulsion"
+      },
+      "note": {
+        "vi": "Nước sôi 100°C làm protein cá co rút vỡ nát; giữ đúng 80°C chần nhẹ tạo độ mượt mọng tuyệt đối tôn vinh xốt Hollandaise chanh vàng!",
+        "fr": "À 80 °C sans frémissement brutal, la chair du poisson reste tendre et juteuse sans jamais s'effriter.",
+        "en": "Poaching gently at 80°C avoids shrinking delicate fish proteins, yielding snow-white flakes built for Hollandaise!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê hoặc khoanh cá bơn Turbot dày 2.5 cm…",
+      "fr": "4 pavés ou tronçons de turbot (ou barbue/cabillaud)",
+      "en": "4 thick turbot fillets or steaks (or halibut/cod)",
+      "amount": "700 g"
+    },
+    {
+      "vi": "Nước chần Court-Bouillon: 1 lít nước, 150 ml…",
+      "fr": "Court-bouillon : vin blanc, oignon, carotte, laurier",
+      "en": "Court-bouillon: wine/lemon, onion, carrot, bay",
+      "amount": "1.2 lít"
+    },
+    {
+      "vi": "Xốt Hollandaise: 3 lòng đỏ trứng gà tươi",
+      "fr": "Hollandaise : 3 jaunes d'œufs frais",
+      "en": "Hollandaise: 3 fresh egg yolks",
+      "amount": "3 cái"
+    },
+    {
+      "vi": "Bơ lạt Pháp nấu tan chảy trong (hoặc bơ lạt nóng…",
+      "fr": "Beurre doux fondu tiède (ou clarifié)",
+      "en": "Warm melted/clarified unsalted butter",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Nước cốt chanh vàng tươi (1/2 quả) & 1 nhúm tiêu…",
+      "fr": "Jus de citron jaune frais & pointe de Cayenne",
+      "en": "Fresh lemon juice & pinch of Cayenne",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Khoai tây bi hấp chín & măng tây xanh (hoặc bông…",
+      "fr": "Pommes vapeur & asperges vertes fondantes",
+      "en": "Steamed baby potatoes & tender green asparagus",
+      "amount": "400 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá trắng dày thịt thay thế tại Việt Nam → Cá bơn Hàn/Nhật (Halibut), cá mú trắng, cá chẽm phi-lê dày hoặc cá tuyết đen đều có thớ tách…",
+      "fr": "Poissons proches → Flétan, barbue, lotte ou beau dos de cabillaud offrent le même fondant nacré poché.",
+      "en": "Ideal fish swaps → Halibut, sea bass, cod loin, or monkfish deliver the same firm snow-white flakes when poached!"
+    },
+    {
+      "vi": "0% Cồn cho nước chần Court-Bouillon → Thay 150 ml vang trắng bằng 3 tbsp nước cốt chanh vàng + 1 tbsp giấm trắng (chất chua giúp…",
+      "fr": "Sans alcool → Remplacer le vin blanc du court-bouillon par 3 c. à s. de jus de citron ou vinaigre blanc.",
+      "en": "0% Alcohol poaching → Replace white wine in the court-bouillon with 3 tbsp lemon juice—acid keeps fish snow-white!"
+    },
+    {
+      "vi": "Mẹo giải cứu Xốt Hollandaise nếu lỡ tách dầu → Đặt 1 thìa cà phê nước ấm (hoặc 1 viên đá nhỏ) vào bát mới, đánh từ từ phần xốt tách…",
+      "fr": "Secours hollandaise → Si la sauce tranche, fouetter 1 c. à s. d'eau tiède dans un bol propre et y verser la sauce en filet !",
+      "en": "Hollandaise rescue → Whisk 1 tbsp warm water in a clean bowl and slowly beat broken sauce into it—instant velvet recovery!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu Court-Bouillon: đun sôi 1 lít nước + 150 ml vang trắng (hoặc chanh) + cà rốt, hành tây thái lát, lá nguyệt quế, xạ hương, 10 hạt tiêu và 1 tbsp muối…",
+      "fr": "Mijoter 15 min 1 L d'eau, vin blanc (ou citron), carotte, oignon, thym, laurier, poivre en grains et sel.",
+      "en": "Simmer 1 L water, white wine (or lemon), sliced carrot, onion, bay, thyme, peppercorns, and salt 15 minutes."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Hạ lửa nồi Court-Bouillon về mức lăn tăn nhẹ (~80°C, KHÔNG sôi sùng sục!); thả nhẹ 4 miếng cá trắng vào chần 7–9 phút (tùy độ dày) đến khi chạm dĩa thấy thớ…",
+      "fr": "Baisser à 80 °C (sans bouillir !) et pocher les pavés de turbot 7–9 min jusqu'à chair tout juste nacrée.",
+      "en": "Lower court-bouillon to a gentle 80°C shiver (never boiling!); poach fish fillets 7–9 minutes until opaque and flaky."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Song song làm Xốt Hollandaise: đun chảy ấm 150 g bơ lạt (~55°C); cho 3 lòng đỏ trứng + 1.5 tbsp nước lạnh + 1 tsp nước chanh vào âu inox đặt trên nồi nước…",
+      "fr": "Hollandaise : tiédir 150 g de beurre fondu ; fouetter 3 jaunes, 1,5 c. à s. d'eau et citron au bain-marie doux.",
+      "en": "Hollandaise: melt 150 g butter warm; whisk 3 yolks, 1.5 tbsp cold water, and 1 tsp lemon juice over gently steaming water."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh liên tục 3 phút đến khi lòng đỏ đặc mịn nổi vân bọt vàng sáng, nhấc khỏi hơi nóng rồi rót TỪNG DÒNG NHỎ bơ ấm vào vừa rót vừa đánh liên tục thành xốt…",
+      "fr": "Fouetter jusqu'à épaississement mousseux, retirer du bain-marie et incorporer le beurre tiède en fin filet sans cesser de fouetter.",
+      "en": "Whisk until thick and foamy, remove from steam, and drizzle in warm melted butter drop by drop while whisking into satin!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Nêm phần nước cốt chanh vàng còn lại, muối tinh và 1 nhúm nhỏ tiêu trắng/Cayenne vào xốt Hollandaise; giữ ấm nhẹ (45–50°C).",
+      "fr": "Assaisonner la hollandaise du reste de jus de citron, sel fin et une pointe de piment de Cayenne.",
+      "en": "Season Hollandaise with remaining lemon juice, fine salt, and a whisper of Cayenne; keep gently warm."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Vớt nhẹ miếng cá trắng thấm ráo nước trên giấy bếp, đặt lên đĩa ấm bên cạnh khoai tây bi và măng tây xanh hấp, rưới dải xốt Hollandaise vàng ươm và rắc vài…",
+      "fr": "Égoutter délicatement le poisson, dresser avec pommes vapeur et asperges vertes puis napper de hollandaise veloutée !",
+      "en": "Lift poached fish gently onto warm plates beside steamed baby potatoes and green asparagus, and drape with golden Hollandaise!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Có thể dùng máy xay cầm tay (Immersion blender) trong ly cao: cho 3 lòng đỏ + 1 tbsp nước chanh + muối ở đáy, rót bơ nóng 95°C từ từ vào vừa xay 20 giây là ra xốt Hollandaise…",
+    "fr": "Astuce express infaillible : mixez jaunes + citron au pied plongeant dans un bocal étroit en versant le beurre chaud en 20 secondes !",
+    "en": "Foolproof 20-second blender hack: blend yolks and lemon in a tall jar while pouring hot melted butter slowly down the side!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xắn miếng cá trắng mềm mượt cùng xốt bơ chanh Hollandaise và cọng măng tây xanh giòn — tinh hoa cổ điển thuần khiết…",
+      "fr": "La fraîcheur citronnée de la hollandaise sublime aussi bien le turbot que les asperges et pommes vapeur.",
+      "en": "Bright lemony Hollandaise unites tender snow-white fish, crisp asparagus, and buttery potatoes in total harmony!"
+    },
+    {
+      "vi": "Dùng kèm vang trắng Bourgogne (Meursault/Chablis) hoặc nước lọc có gas lát chanh vàng thanh miệng.",
+      "fr": "Accord royal avec un grand Bourgogne blanc (Meursault, Chablis) ou une eau pétillante au citron.",
+      "en": "Classic match with crisp white Burgundy or sparkling water with fresh lemon."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Khoanh cá bơn trắng tuyết 'Vua các loài cá Pháp' chần dịu trong nước thảo mộc Court-Bouillon ở 80°C, phủ áo xốt bơ trứng Hollandaise chanh vàng sóng sánh!",
+    "fr": "Tronçon de turbot poché à frémissement au court-bouillon, sublimé par une sauce hollandaise aérienne au beurre clarifié",
+    "en": "Snow-white poached turbot—France's 'King of Fish'—draped in glossy lemon-butter Hollandaise over steamed potatoes"
+  },
+  "story": {
+    "vi": "Thịt cá bơn Turbot vùng biển Bretagne được giới sành ăn Pháp phong là 'Thịt bê của đại dương' nhờ thớ trắng chắc ngọt thanh không tanh — cặp đôi vĩnh cửu cùng Xốt Mẹ số 4 Hollandaise!",
+    "fr": "Surnommé le 'Prince des mers', le turbot poché avec une hollandaise maison est le sommet du classicisme français !",
+    "en": "Celebrated as 'Prince of the Sea', gently poached turbot draped in warm lemon Hollandaise epitomizes classic French gastronomy!"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "palmiers-feuilletes-caramelises",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Tai Heo Ngàn Lớp Caramel (Palmiers)",
+    "fr": "Palmiers Feuilletés Caramélisés au Beurre",
+    "en": "Crisp Caramelized Butter Palmiers"
+  },
+  "phonetic": {
+    "ipa": "/pal.mje fœj.te/",
+    "vi_read": "Pan-mi-ê Phơi-tê",
+    "search_ascii": "palmiers feuilletes caramelises elephant ears puff pastry sugar cookies french"
+  },
+  "time": "31'",
+  "servings": "12",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Lật Mặt Giữa Chặng Để Hai Mặt Đều Caramel",
+        "fr": "Retournement à Mi-Cuisson = Double Caramel",
+        "en": "Mid-Bake Flip Creates Double-Sided Caramel"
+      },
+      "note": {
+        "vi": "Đường tiếp xúc trực tiếp với mặt khay nóng mới chảy caramel bóng kính; lật mặt ở phút thứ 10 giúp cả hai mặt vàng ruộm giòn đều!",
+        "fr": "Le sucre caramélise au contact brûlant de la plaque : retourner à 10 min offre un glaçage ambré des deux côtés !",
+        "en": "Sugar caramelizes against the blazing hot sheet—flipping at minute 10 glazes both faces evenly amber!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Tấm bột ngàn lớp làm từ bơ thật (Puff pastry)…",
+      "fr": "1 pâte feuilletée rectangulaire pur beurre",
+      "en": "1 cold rectangular all-butter puff pastry sheet",
+      "amount": "1 tấm (250–300 g)"
+    },
+    {
+      "vi": "Đường cát trắng (hoặc trộn 50% đường vàng nâu…",
+      "fr": "Sucre semoule (ou moitié cassonade)",
+      "en": "Granulated sugar (or half golden demerara)",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Đường vani (hoặc 1/2 tsp bột quế tùy thích cho…",
+      "fr": "Sucre vanillé ou pointe de cannelle",
+      "en": "Vanilla sugar or pinch of cinnamon (opt.)",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "1 nhúm hoa muối biển nhỏ (nâng vị caramel ngọt…",
+      "fr": "1 pincée de fleur de sel",
+      "en": "1 tiny pinch of flaky sea salt",
+      "amount": "1 nhúm"
+    },
+    {
+      "vi": "1 tbsp nước lạnh (quét siêu mỏng nếu bột hơi khô…",
+      "fr": "Un nuage d'eau (si la pâte est très sèche)",
+      "en": "Splash of water (only if pastry is dry)",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Giấy nến chống dính tốt (RẤT quan trọng vì đường…",
+      "fr": "Papier cuisson antiadhésif",
+      "en": "Non-stick parchment paper",
+      "amount": "2 tờ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Biến tấu MẶN ăn tiệc Apéritif cực đỉnh! → Thay đường bằng 60 g phô mai Parmesan/Comté bào + 2 tbsp xốt Pesto húng quế hoặc Tapenade…",
+      "fr": "Version salée apéro → Remplacer le sucre par 60 g de Comté/Parmesan râpé et 2 c. à s. de pesto ou tapenade !",
+      "en": "Savory apéritif twist → Swap sugar for grated Parmesan/Comté + basil pesto or olive tapenade for instant party bites!"
+    },
+    {
+      "vi": "Nâng cấp hương Cam Quế hoặc Sô-cô-la → Trộn đường với vỏ cam bào mịn hoặc 1 tbsp bột ca cao nguyên chất để tạo bánh Palmiers hai màu…",
+      "fr": "Variante agrumes → Frotter le sucre avec le zeste d'une demi-orange avant d'étaler sur la pâte.",
+      "en": "Orange-spice twist → Rub grated orange zest into the sugar before rolling for luminous citrus caramel!"
+    },
+    {
+      "vi": "Dùng đường hạt to (Demerara/đường cát vàng) → Tạo lớp tinh thể lấp lánh giòn tan như bánh tiệm Paris cao cấp!",
+      "fr": "Sucre cassonade → Donne une caramélisation plus ambrée et un parfum chaud irrésistible.",
+      "en": "Golden demerara sugar → Adds deeper amber caramel aroma and jewel-like crunch!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn 100 g đường với 1 tsp đường vani (hoặc bột quế) và 1 nhúm hoa muối biển; rải đều 1/2 chỗ đường trực tiếp lên mặt bàn sạch (THAY CHO BỘT ÁO!).",
+      "fr": "Mélanger sucre, vanille et fleur de sel ; saupoudrer la moitié directement sur le plan de travail à la place de la farine.",
+      "en": "Mix sugar, vanilla, and flaky salt; scatter half directly onto a clean counter (instead of flour!)."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đặt tấm bột ngàn lớp lạnh (cỡ 25×35 cm) lên lớp đường, rải 1/2 đường còn lại lên mặt trên rồi dùng cây cán bột CÁN ÉP NHẸ để đường ăn chặt vào cả hai mặt bột!",
+      "fr": "Poser la pâte feuilletée froide sur le sucre, couvrir du reste de sucre et passer légèrement le rouleau pour l'incruster.",
+      "en": "Lay cold puff pastry over the sugar, top with remaining sugar, and roll gently so crystals embed into both sides!"
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh dấu nhẹ đường trục giữa tấm bột; gập 2 mép trái và phải vào 1/4 hướng về trục giữa, rồi gập tiếp thêm 1 lần nữa cho 2 mép chạm nhau ngay trục giữa…",
+      "fr": "Rabattre les deux bords vers le centre en deux plis successifs puis replier en deux comme un livre bien serré.",
+      "en": "Fold left and right edges halfway toward the center, fold again to meet at the middle, then close one half onto the other like a book!"
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Bọc kín thanh bột đã gấp cho vào NGĂN ĐÁ tủ lạnh 15 phút (hoặc ngăn mát 30 phút) để bơ cứng lại giúp cắt khoanh sắc nét không bị bẹp!",
+      "fr": "Envelopper le boudin plié et placer 15 min au congélateur (ou 30 min au frais) pour trancher net sans écraser.",
+      "en": "Wrap the folded log and freeze 15 minutes (or chill 30 min) so cold butter slices razor-sharp!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng lò 200°C; dùng dao sắc cắt thanh bột thành 16–20 lát dày 8–10 mm, xếp LÊN KHAY LÓT GIẤY NẾN CÁCH NHAU 5 CM (bánh nở bung rộng gấp đôi khi nướng!).",
+      "fr": "Préchauffer à 200 °C ; couper en tranches de 8–10 mm et disposer très espacées (5 cm) sur papier cuisson.",
+      "en": "Preheat oven to 200°C; slice into 8–10 mm rounds and space 5 cm apart on parchment (they bloom wide!)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 10 phút cho mặt đáy caramel vàng rộm, LẬT MẶT từng chiếc bánh rồi nướng tiếp 5–7 phút nữa đến khi cả hai mặt phồng giòn hổ phách óng ánh; nhấc ngay ra…",
+      "fr": "Cuire 10 min, retourner chaque palmier et poursuivre 5–7 min jusqu'à caramel ambré ; refroidir aussitôt sur grille !",
+      "en": "Bake 10 minutes until bottoms caramelize deep gold, flip every palmier, and bake 5–7 min more; cool immediately on a rack!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "KHÔNG để bánh Palmiers nguội trên khay giấy nến quá 2 phút sau khi ra lò — caramel nóng sẽ nguội dính chặt vào giấy! Hãy dùng xẻng nhấc sang giá sắt ngay khi vừa ra lò!",
+    "fr": "Décollez les palmiers sur une grille 1 minute après la sortie du four, sinon le caramel figé les colle au papier !",
+    "en": "Slide palmiers onto a wire rack 1 minute out of the oven—if caramel cools on the parchment it glues fast!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức giòn tan cùng tách cà phê sáng, trà chiều hoặc kẹp bên ly kem vani lạnh (y như quán cà phê Paris!).",
+      "fr": "Irrésistibles avec un café crème, un thé parfumé ou plantés dans une coupe de glace vanille !",
+      "en": "Crunch alongside morning café au lait, afternoon tea, or tucked into a scoop of vanilla ice cream!"
+    },
+    {
+      "vi": "Cất hộp kín ngay khi nguội hoàn toàn để lớp caramel không hút ẩm trời nồm Việt Nam.",
+      "fr": "Ranger aussitôt refroidis dans une boîte hermétique pour préserver leur croquant de cristal.",
+      "en": "Store in an airtight tin the moment they cool so the delicate amber caramel stays glass-crisp!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chỉ đúng 2 nguyên liệu (tấm bột ngàn lớp bơ + đường hạt) cuộn hình trái tim nướng giòn rụm bọc lớp vỏ caramel vàng óng ánh thơm nức!",
+    "fr": "Seulement deux ingrédients : pâte feuilletée pur beurre et sucre fin roulés en cœurs croustillants et caramélisés",
+    "en": "Just two ingredients—all-butter puff pastry and sparkling sugar—folded into crispy, deeply caramelized golden hearts"
+  },
+  "story": {
+    "vi": "Chiếc bánh quy quen thuộc trong mọi tiệm Boulangerie Paris từ đầu thế kỷ 20 (tên 'Palmier' nghĩa là lá cọ, ở Việt Nam còn gọi thân thương là bánh ngàn lớp hình tim/tai heo!) — tốn đúng 15 phút chuẩn bị mà ăn gây nghiện không thể dừng!",
+    "fr": "Douceur mythique des boulangeries parisiennes depuis 1900 : 15 minutes de montage pour un croustillant addictif !",
+    "en": "Parisian bakery counter icon since 1900—15 minutes of folding turns puff pastry and sugar into shattering caramelized hearts!"
+  }
+}

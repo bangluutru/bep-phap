@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 2 · Khai Vị Rau Củ & Salad Bistro Pháp",
+    "fr": "Chap. 2 · Crudités, Salades & Entrées du Potager",
+    "en": "Ch.2 · Bistro Vegetable Starters & Salads"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Khai Vị Rau Củ & Salad Bistro Pháp",
+    "fr": "CH.2 · Crudités, Salades & Entrées du Potager",
+    "en": "CH.2 · Bistro Vegetable Starters & Salads"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Khai Vị Rau Củ &…",
+    "fr": "Ch.2 · Crudités…",
+    "en": "Ch.2 · Bistro Vegetable…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "poireaux-vinaigrette-bistro",
+    "celeri-remoulade-dijon",
+    "salade-de-lentilles-du-puy",
+    "salade-de-chevre-chaud"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 2 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 2 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Khai Vị Rau Củ & Salad Bistro Pháp",
+      "fr": "Crudités, Salades & Entrées du Potager",
+      "en": "Bistro Vegetable Starters & Salads"
+    },
+    "lead": {
+      "vi": "Tỏi tây hấp Vinaigrette trứng băm, củ cần tây Rémoulade, salad đậu lăng Puy và salad phô mai dê nướng ấm",
+      "fr": "Poireaux vinaigrette, Céleri rémoulade, Salade de lentilles du Puy et Salade de chèvre chaud",
+      "en": "Leeks Vinaigrette, crisp Céleri Rémoulade, Puy Lentil salad, and warm honeyed Goat-Cheese Salad"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Mù tạt Dijon, giấm vang và thảo mộc tươi biến rau củ quen thuộc thành món khai vị sắc nét khó quên.",
+      "fr": "Moutarde de Dijon, vinaigre de vin et fines herbes subliment les crudités les plus simples.",
+      "en": "Dijon mustard, wine vinegar, and fresh herbs turn humble market vegetables into crisp bistro icons."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Hành boa-rô (chọn cây nhỏ đều, lấy phần trắng)",
+        "Củ cần tây Céleri-rave (hoặc Su hào non giòn VN!)",
+        "Đậu lăng xanh Pháp Puy (rửa sạch, không cần ngâm)"
+      ],
+      "fr": [
+        "Jeunes poireaux fins (blancs)",
+        "1 petit céleri-rave ferme (600 g)",
+        "Lentilles vertes du Puy AOP"
+      ],
+      "en": [
+        "Slender young leeks (white parts)",
+        "1 firm celeriac (or kohlrabi)",
+        "French green Puy lentils"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Mù tạt Dijon, giấm vang và thảo mộc tươi biến rau củ quen thuộc thành món khai vị sắc nét khó quên.</span>",
+      "fr": "<b>Note chap. 2 :</b><span>Moutarde de Dijon, vinaigre de vin et fines herbes subliment les crudités les plus simples.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>Dijon mustard, wine vinegar, and fresh herbs turn humble market vegetables into crisp bistro icons.</span>"
+    },
+    "card_descs": {
+      "poireaux-vinaigrette-bistro": {
+        "vi": "Món khai vị bistro tối giản làm say mê mọi đầu bếp: tỏi tây hấp mềm ngọt như bơ tắm xốt giấm mù tạt Dijon…",
+        "fr": "L'entrée bistrot par excellence : poireaux vapeur fondants tièdes, vinaigrette moutardée, œuf mimosa et noisettes",
+        "en": "Iconic Paris bistro starter: butter-soft steamed leeks bathed in Dijon-shallot vinaigrette, grated mimosa egg &…"
+      },
+      "celeri-remoulade-dijon": {
+        "vi": "Sợi củ cần tây (hoặc su hào giòn!) trắng muốt áo xốt Rémoulade mù tạt Dijon, chanh vàng, kem Crème fraîche…",
+        "fr": "Râpé fin et croquant de céleri-rave enrobé d'une rémoulade légère à la moutarde de Dijon, citron et crème fraîche",
+        "en": "Matchstick-thin crunchy celeriac (or kohlrabi!) tossed in light Dijon-lemon crème fraîche rémoulade and herbs"
+      },
+      "salade-de-lentilles-du-puy": {
+        "vi": "Hạt đậu lăng xanh đất núi lửa Auvergne nấu chín nguyên hạt bùi thơm, trộn ấm xốt giấm hành tím mù tạt hạt…",
+        "fr": "Lentilles vertes AOP cuites al dente, assaisonnées tièdes de vinaigrette à l'échalote, carottes, herbes et fromage de…",
+        "en": "Volcanic-soil green Puy lentils cooked tender-firm and dressed warm in grainy Dijon shallot vinaigrette & fresh herbs"
+      },
+      "salade-de-chevre-chaud": {
+        "vi": "Món salad kinh điển mọi quán café Paris & thung lũng Loire: lát Baguette phô mai dê nướng chảy rưới mật ong…",
+        "fr": "Toasts dorés de fromage de chèvre chaud au miel et thym posés sur mesclun croquant, tomates et noix grillées",
+        "en": "Golden toasted baguette rounds crowned with melting honey-thyme goat cheese over crisp greens and toasted walnuts"
+      }
+    }
+  }
+}

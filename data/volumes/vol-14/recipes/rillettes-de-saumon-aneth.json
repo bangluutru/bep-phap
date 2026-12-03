@@ -1,0 +1,225 @@
+{
+  "id": "rillettes-de-saumon-aneth",
+  "chapter_id": "ch04",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Patê Rillettes Cá Hồi Thì Là Hai Tầng",
+    "fr": "Rillettes aux Deux Saumons & Aneth",
+    "en": "Two-Salmon & Fresh Dill Rillettes"
+  },
+  "phonetic": {
+    "ipa": "/ʁi.jɛt də so.mɔ̃/",
+    "vi_read": "Ri-dét đơ Xô-mông",
+    "search_ascii": "rillettes aux deux saumons aneth smoked poached salmon spread dip aperitif"
+  },
+  "time": "23'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Hai Tầng Cá Hồi & Xé Nĩa Tơi Sợi",
+        "fr": "Texture Émiettée & Contraste Frais–Fumé",
+        "en": "Dual-Salmon Contrast & Fork-Flaked Texture"
+      },
+      "note": {
+        "vi": "Cá hồi tươi hấp tạo độ ngọt nhẹ nhàng còn cá hồi xông khói điểm vị mặn khói sâu; đánh xé bằng nĩa giữ từng thớ cá tơi mềm cực sang!",
+        "fr": "Le saumon frais apporte la douceur, le fumé signe le caractère et le travail à la fourchette préserve le relief.",
+        "en": "Poached salmon provides sweet lightness while smoked salmon brings savory depth—hand-flaking keeps every bite plush!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá hồi tươi bỏ da xương",
+      "fr": "Pavé de saumon frais sans peau ni arêtes",
+      "en": "Skinless fresh salmon fillet",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Cá hồi xông khói thái hạt lựu nhỏ (Smoked salmon)",
+      "fr": "Saumon fumé coupé en petits dés",
+      "en": "Smoked salmon, finely diced",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Kem phô mai/Crème fraîche béo & bơ lạt để mềm",
+      "fr": "Crème fraîche épaisse & beurre doux mou",
+      "en": "Crème fraîche/cream cheese & soft butter",
+      "amount": "100 g + 45 g"
+    },
+    {
+      "vi": "Hành tím thái siêu nhỏ, vỏ & nước cốt 1 quả…",
+      "fr": "Échalote ciselée, zeste & jus de citron",
+      "en": "Minced shallot, lemon zest & fresh juice",
+      "amount": "1 củ + 1 quả"
+    },
+    {
+      "vi": "Thì là tươi & hành tăm băm nhỏ, tiêu hồng/tiêu…",
+      "fr": "Aneth frais, ciboulette & baies roses",
+      "en": "Fresh dill, chives & crushed pink/black pepper",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Bánh mì Baguette nướng giòn mỏng (hoặc bánh quy…",
+      "fr": "Tranches de baguette grillées ou blinis",
+      "en": "Crisp toasted baguette slices",
+      "amount": "1 ổ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 100% Cá Hồi Tươi (không cần mua cá hồi xông khói!) → Nếu chỉ có 350 g cá hồi tươi, hấp chín rồi nêm thêm 1/2 tsp bột ớt hun…",
+      "fr": "Sans saumon fumé → Cuire 350 g de saumon frais et relever d'une pointe de paprika fumé et fleur de sel !",
+      "en": "No smoked salmon on hand? → Poach 350 g fresh salmon and add a pinch of smoked paprika and sea salt!"
+    },
+    {
+      "vi": "Trộn bằng NĨA — TUYỆT ĐỐI KHÔNG XAY MÁY! → Nghiền tách sợi bằng 2 chiếc nĩa giữ nguyên kết cấu tơi sợi chuẩn 'Rillettes' Pháp thay vì…",
+      "fr": "À la fourchette uniquement ! → Émietter à la fourchette préserve la texture fibreuse des vraies rillettes — jamais au mixeur !",
+      "en": "Fork-flake ONLY, never blend! → Flaking by hand preserves authentic airy French rillettes texture instead of heavy paste!"
+    },
+    {
+      "vi": "Dùng Cream cheese + Sữa chua Hy Lạp → 70 g Cream cheese + 30 g sữa chua không đường thay cho Crème fraîche tại Việt Nam cực kỳ mịn mượt!",
+      "fr": "Option légère → Remplacer le beurre par du fromage frais fouetté (Saint Môret / Philadelphia) pour une version plus fraîche.",
+      "en": "Lighter swap → Use whipped cream cheese and Greek yogurt for a brighter, ultra-spreadable version!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Hấp cách thủy (hoặc chần nước có lát chanh & muối) 250 g phi-lê cá hồi tươi trong 7–8 phút cho vừa chín mềm hồng ngọt (không nấu quá khô!), vớt ra để nguội…",
+      "fr": "Pocher ou cuire à la vapeur 250 g de saumon frais 7–8 min jusqu'à chair tendre ; laisser refroidir complètement.",
+      "en": "Steam or gently poach fresh salmon 7–8 minutes until just flaky and tender; cool completely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Dùng 2 chiếc nĩa xé tơi nhỏ toàn bộ cá hồi chín nguội vào tô lớn (nhớ kiểm tra bỏ sạch xương dăm nếu còn).",
+      "fr": "Émietter finement le saumon refroidi à la fourchette dans un saladier (ne jamais passer au mixeur !).",
+      "en": "Flake cooled cooked salmon finely using two forks (do not purée in a blender!)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Thái hạt lựu nhỏ 120 g cá hồi xông khói, băm thật mịn 1 củ hành tím và 3 tbsp thì là + hành tăm tươi.",
+      "fr": "Couper le saumon fumé en petits dés réguliers, ciseler très finement échalote, aneth et ciboulette.",
+      "en": "Finely dice smoked salmon and mince shallot, fresh dill fronds, and chives."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh mượt 45 g bơ mềm với 100 g Crème fraîche (hoặc kem phô mai), vỏ bào và 2 tbsp nước cốt chanh vàng trong 1 bát riêng cho thật nhuyễn.",
+      "fr": "Fouetter 45 g de beurre pommade avec 100 g de crème fraîche, zeste et jus de citron jusqu'à crème lisse.",
+      "en": "Beat soft butter smoothly with crème fraîche, grated lemon zest, and 2 tbsp fresh lemon juice."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Trộn nhẹ nhàng hỗn hợp kem bơ chanh, cá hồi xông khói thái nhỏ, hành tím, thảo mộc và tiêu đen/tiêu hồng đập dập vào tô cá hồi xé sợi; nếm lại độ mặn (cá…",
+      "fr": "Mélanger délicatement les deux saumons, la crème au beurre citronnée, échalote, herbes et baies roses ; ajuster le sel.",
+      "en": "Gently fold lemon butter-cream, diced smoked salmon, shallot, herbs, and crushed pepper into flaked salmon; adjust salt."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Múc nén nhẹ vào hũ sứ hoặc lọ thủy tinh miệng rộng, ướp lạnh tối thiểu 2 giờ cho săn mượt hài hòa; trang trí nhánh thì là + vỏ chanh và dọn kèm bánh mì…",
+      "fr": "Tasser légèrement en terrine ou bocal, réfrigérer 2 h minimum et servir frais sur toasts de baguette grillés !",
+      "en": "Pack gently into a ceramic crock, chill at least 2 hours to firm and meld, garnish with dill, and serve with warm toast!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Lấy hũ Rillettes ra khỏi tủ lạnh 15 phút trước khi đãi khách để phần bơ dịu mềm dễ phết mịn màng lên lát bánh mì nướng giòn!",
+    "fr": "Sortez le pot 15 minutes avant l'apéritif : le beurre s'assouplit juste assez pour tartiner sans effort !",
+    "en": "Set the crock out 15 minutes before guests arrive so the butter softens to effortless spreading perfection!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết dày lên lát bánh mì Baguette nướng giòn ấm hoặc miếng dưa leo thái lát chéo giòn mát — ai ăn cũng mê tít!",
+      "fr": "Tartiner généreusement sur pain de campagne grillé, blinis tièdes ou rondelles de concombre croquant.",
+      "en": "Pile generously onto hot toasted baguette rounds, warm blinis, or crisp cucumber coins!"
+    },
+    {
+      "vi": "Làm sẵn trước 1 ngày cất tủ lạnh (đậy kín giữ ngon suốt 3 ngày) — giải phóng 100% thời gian trước giờ khách tới chơi!",
+      "fr": "Encore meilleures préparées la veille : elles se conservent 3 jours bien filmées au réfrigérateur.",
+      "en": "Make a day ahead for zero-stress hosting—keeps fresh and fragrant up to 3 days chilled!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hũ patê phết bánh mì siêu tốc 15 phút kết hợp cá hồi tươi hấp mềm và cá hồi xông khói thái nhỏ, đánh quyện bơ, kem tươi, chanh vàng và thì là xanh!",
+    "fr": "Terrine tartinable express mêlant saumon frais poché et saumon fumé, beurre doux, crème fraîche, citron et aneth",
+    "en": "15-minute French spread marrying flaky poached salmon and silky smoked salmon with butter, crème fraîche, lemon & dill"
+  },
+  "story": {
+    "vi": "Lấy cảm hứng từ Rillettes thịt heo trứ danh thung lũng Loire nhưng biến tấu thanh lịch cho tiệc Apéritif bờ biển: 'Aux Deux Saumons' (Hai loại cá hồi: tươi + xông khói) tạo nên kết cấu tơi sợi và hương khói nhẹ không thể cưỡng!",
+    "fr": "Star incontournable des apéritifs français : l'alliance du saumon frais fondant et du saumon fumé délicatement salé !",
+    "en": "France's beloved apéritif star—combining flaky fresh poached salmon with smoky cured ribbons takes just 15 minutes!"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "huitres-chaudes-sabayon-champagne",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Hàu Nướng Xốt Kem Sabayon Champagne",
+    "fr": "Huîtres Chaudes au Sabayon de Champagne",
+    "en": "Warm Oysters in Champagne Sabayon"
+  },
+  "phonetic": {
+    "ipa": "/ɥitʁ ʃod o sa.ba.jɔ̃/",
+    "vi_read": "Uy-tơ Sô-đơ ô Xa-ba-dông",
+    "search_ascii": "huitres chaudes sabayon champagne warm gratinated oysters champagne mousse"
+  },
+  "time": "30'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Nhiệt Cách Thủy 70°C & 90 Giây Lửa Trên",
+        "fr": "Sabayon Mousseux & Gratinage Éclair",
+        "en": "70°C Water-Bath Foam & 90-Second Broil"
+      },
+      "note": {
+        "vi": "Đánh bông trứng cách thủy + trộn kem tươi giúp lớp Sabayon nở xốp như mây mà không tách dầu; nướng lửa trên 90 giây giữ hàu không bị teo dai!",
+        "fr": "L'ajout de crème montée stabilise le sabayon sous le gril, dorant la surface en 90 secondes sans trop cuire l'huître.",
+        "en": "Folding whipped cream stabilizes the delicate egg foam so it browns in 90 seconds while leaving the oyster silky!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Hàu sữa tươi lớn đã tách 1 nửa vỏ (giữ nguyên…",
+      "fr": "12 belles huîtres creuses ouvertes (eau filtrée)",
+      "en": "12 large shucked oysters (liquor reserved)",
+      "amount": "12 con"
+    },
+    {
+      "vi": "Lòng đỏ trứng gà tươi (đánh bông bọt Sabayon)",
+      "fr": "Jaunes d'œufs frais",
+      "en": "Fresh egg yolks",
+      "amount": "3 cái"
+    },
+    {
+      "vi": "Champagne / Crémant / Vang trắng (hoặc nước táo…",
+      "fr": "Champagne brut ou vin blanc sec",
+      "en": "Brut Champagne/white wine (or 0% sparkling apple)",
+      "amount": "80 ml"
+    },
+    {
+      "vi": "Kem tươi lạnh đánh bông nhẹ (giữ Sabayon mềm xốp…",
+      "fr": "Crème fraîche liquide montée souple",
+      "en": "Lightly whipped heavy cream",
+      "amount": "60 ml"
+    },
+    {
+      "vi": "Hành tím thái siêu mỏng & 15 g bơ (xào lót dưới…",
+      "fr": "Échalote ciselée & beurre doux",
+      "en": "Finely minced shallot & unsalted butter",
+      "amount": "1 củ + 15 g"
+    },
+    {
+      "vi": "Muối hạt thô (lót khay giữ vỏ đứng vững) & hành…",
+      "fr": "Gros sel (pour caler) & ciboulette fraîche",
+      "en": "Coarse rock salt (bed) & snipped chives",
+      "amount": "1 bát muối"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Hàu sữa Vân Đồn / Long Sơn tại Việt Nam → Béo ngọt xuất sắc cho món này! Mua loại size lớn, nhờ người bán tách vỏ hộ và xin lại chút…",
+      "fr": "Eau des huîtres → Filtrer 2 c. à s. d'eau d'huître au papier filtre pour parfumer le sabayon d'iode subtil !",
+      "en": "Oyster liquor gold → Strain 2 tbsp natural oyster juice through a coffee filter right into the sabayon!"
+    },
+    {
+      "vi": "0% Cồn → Thay 80 ml Champagne bằng 70 ml nước ép táo/nho trắng không ngọt + 1 tbsp nước cốt chanh vàng: đánh cách thủy vẫn nở bọt xốp…",
+      "fr": "Sans alcool → Remplacer le Champagne par 70 ml de jus de raisin blanc sec et 1 c. à s. de jus de citron.",
+      "en": "0% Alcohol → Swap Champagne for 70 ml crisp white grape juice plus 1 tbsp lemon juice—whips into an identical airy cloud!"
+    },
+    {
+      "vi": "Thay lót rau bina (Huîtres Rockefeller kiểu Pháp) → Lót 1 nhúm rau bina (cải bó xôi) xào bơ dưới mỗi con hàu tăng thêm sắc xanh ngọc…",
+      "fr": "Touche verte → Glisser quelques feuilles d'épinards tombés au beurre sous chaque huître avant de napper.",
+      "en": "Emerald touch → Tuck a spoonful of butter-wilted spinach beneath each oyster before spooning on the sabayon!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Bật lò nướng chế độ lửa trên (Broil/Grill) 230°C; trải 1 lớp muối hạt thô (hoặc giấy bạc vo nhăn) trên khay nướng để xếp 12 nửa vỏ hàu rỗng đứng thật thăng…",
+      "fr": "Préchauffer le gril à 230 °C ; tapisser un plat de gros sel pour caler parfaitement les 12 coquilles vides.",
+      "en": "Preheat broiler to 230°C; spread coarse salt across a baking dish to cradle 12 cleaned empty bottom shells level."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Tách riêng thịt 12 con hàu và lọc lấy 2 tbsp nước hàu; xào mềm 1 củ hành tím băm với 15 g bơ trong 3 phút, thả thịt hàu vào chảo ấm lắc nhẹ CHỈ 30 giây (vừa…",
+      "fr": "Suer l'échalote dans 15 g de beurre, y réchauffer les huîtres 30 secondes à peine puis les replacer dans leurs coquilles.",
+      "en": "Sweat minced shallot in 15 g butter, warm oysters gently just 30 seconds (barely warmed!), and nestle back into shells."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh bông mềm 60 ml kem tươi lạnh để riêng trong tủ mát.",
+      "fr": "Monter 60 ml de crème fraîche bien froide en chantilly souple ; réserver au frais.",
+      "en": "Whip 60 ml cold heavy cream to soft peaks and keep chilled."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Làm Sabayon: cho 3 lòng đỏ trứng + 80 ml Champagne (hoặc bản 0%) + 2 tbsp nước hàu lọc + 1 nhúm tiêu trắng vào âu inox; đặt lên nồi nước sôi lăn tăn (đáy âu…",
+      "fr": "Sabayon : fouetter 3 jaunes, Champagne et 2 c. à s. d'eau d'huître au bain-marie doux 4–5 min jusqu'à mousse épaisse en ruban.",
+      "en": "Sabayon: whisk yolks, Champagne, strained oyster liquor, and white pepper over simmering water 4–5 min until tripled into pale ribbon foam!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Nhấc âu Sabayon khỏi hơi nóng, nhẹ tay gập (fold) phần kem tươi đánh bông vào cho kết cấu mịn xốp bền nhiệt; múc 1 thìa lớn phủ kín từng con hàu.",
+      "fr": "Hors du feu, incorporer délicatement la crème fouettée et napper généreusement chaque huître de ce nuage doré.",
+      "en": "Off heat, gently fold whipped cream into the warm sabayon and spoon a generous billow over every oyster."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Đưa khay hàu lên ngăn cao nhất dưới lửa trên (Broil) CHỈ 1.5–2 phút (canh sát mắt!) đến khi chóp kem phồng vàng nâu caramel rực rỡ; rắc hành tăm dọn ngay…",
+      "fr": "Passer sous le gril très chaud 1 min 30 à 2 min à peine jusqu'à belle dorure ; parsemer de ciboulette et servir sur-le-champ !",
+      "en": "Slide under the hot broiler for just 90–120 seconds (watch closely!) until puffed golden brown; scatter chives and serve at once!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nếu có đèn khò gas (giống món Crème Brûlée!), bạn có thể khò trực tiếp mặt kem Sabayon trong 15 giây thay vì lò nướng — cực dễ kiểm soát sắc vàng hoàn hảo!",
+    "fr": "Un chalumeau de cuisine dore le sabayon en 15 secondes chrono avec un contrôle visuel parfait !",
+    "en": "A kitchen blowtorch browns the sabayon tops in 15 seconds flat with pinpoint control and zero risk of overcooking the oysters!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng nĩa nhỏ xúc trọn con hàu ấm mọng nước ngập trong lớp bọt kem Champagne nướng thơm — tan ngay trong khoang miệng!",
+      "fr": "L'huître tout juste tiède conserve son parfum iodé sous le nuage chaud et acidulé du sabayon.",
+      "en": "Lift each barely warmed briny oyster wrapped in toasted Champagne foam—it melts instantly on the palate!"
+    },
+    {
+      "vi": "Nhắc thực khách vỏ hàu rất nóng — đặt trực tiếp khay muối hạt ra bàn hoặc chuyển từng vỏ lên đĩa có nhúm muối giữ…",
+      "fr": "Attention aux coquilles brûlantes : servir directement sur leur lit de gros sel fumant.",
+      "en": "Warn guests that shells are hot—serve directly on the festive salt bed with small cocktail forks."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hàu sữa căng mọng chần ấm nhẹ, phủ lớp bọt kem trứng Champagne (Sabayon) đánh bông nhẹ như mây nướng xém vàng óng trong 2 phút!",
+    "fr": "Huîtres charnues pochées quelques secondes sous un nuage aérien de sabayon au Champagne brièvement doré au gril",
+    "en": "Plump ocean oysters crowned in a cloud-light Champagne egg-yolk sabayon briefly kissed golden under the broiler"
+  },
+  "story": {
+    "vi": "Kiệt tác 3 sao Michelin ra đời từ sự kết hợp giữa hàu vịnh Cancale / Marennes-Oléron và Champagne: những ai e ngại ăn hàu sống sẽ phải lòng ngay từ lần đầu thưởng thức lớp kem Sabayon ấm mịn này!",
+    "fr": "Fleuron des grandes tables françaises : même ceux qui hésitent devant les huîtres crues succombent au sabayon doré !",
+    "en": "A three-Michelin-star French classic—even diners shy of raw oysters fall head over heels for warm golden sabayon!"
+  }
+}

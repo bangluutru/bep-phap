@@ -1,0 +1,216 @@
+{
+  "id": "dinde-farcie-aux-marrons",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Gà Tây Nhồi Hạt Dẻ Đêm Noël (Dinde)",
+    "fr": "Dinde Farcie aux Marrons de Noël",
+    "en": "Roast Christmas Turkey with Chestnuts"
+  },
+  "phonetic": {
+    "ipa": "/dɛ̃d faʁ.si o ma.ʁɔ̃/",
+    "vi_read": "Đanh-đơ Phác-xi ô Ma-rông",
+    "search_ascii": "dinde farcie aux marrons roast christmas turkey chestnut stuffing noel"
+  },
+  "time": "170'",
+  "servings": "8",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Bơ Dưới Da & 25 Phút Nghỉ Thịt",
+        "fr": "Beurre Sous la Peau & Repos Obligatoire",
+        "en": "Under-Skin Butter & 25-Minute Rest"
+      },
+      "note": {
+        "vi": "Nhồi bơ thảo mộc dưới da ức giữ thịt trắng ẩm mượt trong khi nhiệt độ 175°C và 25 phút nghỉ giúp nước thịt rút đều từng thớ!",
+        "fr": "Le beurre glissé sous la peau protège le blanc et les 25 min de repos répartissent uniformément les sucs.",
+        "en": "Under-skin butter self-bastes lean breast meat while a 25-minute rest redistributes every drop of savory juice."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Gà tây nhỏ 3.5 kg (hoặc 1 con gà ta/gà công…",
+      "fr": "Petite dinde (3,5 kg) ou beau chapon/poulet",
+      "en": "Small turkey (3.5 kg) or large roaster (2.2 kg)",
+      "amount": "2.2–3.5 kg"
+    },
+    {
+      "vi": "Hạt dẻ chín tách vỏ (Marrons) bẻ miếng thô",
+      "fr": "Marrons cuits au naturel ou sous vide",
+      "en": "Cooked peeled chestnuts, roughly broken",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Thịt vai heo xay + xúc xích tươi không vỏ & ruột…",
+      "fr": "Chair à saucisse & mie de pain au lait",
+      "en": "Pork sausage meat & milk-soaked bread",
+      "amount": "300 g + 80 g"
+    },
+    {
+      "vi": "Hành tây băm, 1 quả táo cắt hạt lựu, xô thơm &…",
+      "fr": "Oignon, pomme en dés, sauge & thym",
+      "en": "Onion, diced apple, sage & thyme",
+      "amount": "1 củ + 1 quả"
+    },
+    {
+      "vi": "Bơ lạt mềm (xoa dưới da & ngoài da) + 2 tbsp…",
+      "fr": "Beurre mou & Cognac (ou jus de pomme)",
+      "en": "Soft butter & Cognac (or 0% apple juice)",
+      "amount": "80 g + 2 tbsp"
+    },
+    {
+      "vi": "Nước hầm gà nóng (rưới gà & làm xốt Jus) + củ cà…",
+      "fr": "Fond de volaille & garniture aromatique",
+      "en": "Chicken stock & roasting mirepoix",
+      "amount": "400 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Gia đình 4–6 người & lò nướng 35–45 lít tại Việt Nam → Dùng 1 con gà ta/gà trống lớn 2.0–2.3 kg thay gà tây! Rút thời gian nướng xuống…",
+      "fr": "Format familial → Utiliser un beau poulet fermier de 2,2 kg (cuisson 1 h 25) au lieu d'une grosse dinde !",
+      "en": "Home-oven friendly → Swap turkey for a 2.2 kg roasting chicken (roast 85 min) with the exact same festive chestnut stuffing!"
+    },
+    {
+      "vi": "Mua hạt dẻ chín sẵn → Siêu thị & sàn TMĐT bán rất nhiều gói hạt dẻ tách vỏ ăn liền (không đường); tiết kiệm hẳn 1 giờ bóc vỏ!",
+      "fr": "Marrons sous vide → Les bocaux ou sachets de marrons cuits au naturel offrent un fondant parfait sans effort.",
+      "en": "Peeled vacuum-packed chestnuts → Save an hour of peeling while delivering authentic nutty sweetness."
+    },
+    {
+      "vi": "0% Cồn → Thay 2 tbsp Cognac trong nhân nhồi bằng 2 tbsp nước ép táo + 1 nhúm quế nhục đậu khấu!",
+      "fr": "Sans alcool → Remplacer le Cognac par 2 c. à s. de jus de pomme et une pointe de muscade.",
+      "en": "0% Alcohol → Swap Cognac in the stuffing for 2 tbsp pure apple juice and a pinch of nutmeg."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "28'",
+      "image": "steps/step_1.png",
+      "vi": "Xào mềm 1 củ hành tây băm + 1 quả táo hạt lựu với 20 g bơ 5 phút; để nguội rồi trộn đều cùng 300 g thịt heo xay, bánh mì ngâm sữa vắt nhẹ, 200 g hạt dẻ bẻ…",
+      "fr": "Faire suer oignon et pomme au beurre ; mélanger avec chair à saucisse, pain au lait, 200 g de marrons, herbes et épices.",
+      "en": "Sauté onion and diced apple in 20 g butter; cool and mix with sausage meat, milk-soaked bread, 200 g chestnuts, herbs, and seasoning."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "28'",
+      "image": "steps/step_2.png",
+      "vi": "Thấm thật khô gà trong lẫn ngoài; nhồi nhẹ nhàng phần nhân hạt dẻ vào khoang bụng (không nén quá chặt!), buộc gọn 2 đùi gà bằng dây dù bếp.",
+      "fr": "Bien sécher la volaille, garnir la cavité sans tasser et brider proprement les cuisses.",
+      "en": "Pat bird completely dry; loosely spoon chestnut stuffing into the cavity (do not pack tight) and truss legs neatly."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "28'",
+      "image": "steps/step_3.png",
+      "vi": "Luồn tay tách nhẹ lớp da ức gà, xoa 30 g bơ mềm trộn xạ hương trực tiếp lên thịt ức (bí quyết chống khô ức!), xoa 30 g bơ còn lại + muối tiêu ra ngoài da.",
+      "fr": "Glisser 30 g de beurre aux herbes sous la peau des filets puis masser l'extérieur avec le reste de beurre et sel.",
+      "en": "Slide 30 g herb butter gently under the breast skin to keep white meat juicy, then rub outside with remaining butter and salt."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "28'",
+      "image": "steps/step_4.png",
+      "vi": "Đặt gà lên khay lót cà rốt, cần tây, hành tây và 250 ml nước hầm; nướng lò 175°C khoảng 2 giờ – 2 giờ 15 (gà 2.2 kg: 85–90 phút), cứ 25 phút mở lò rưới nước…",
+      "fr": "Rôtir à 175 °C sur lit d'aromates et bouillon (2 h 15 pour dinde, 1 h 25 pour poulet) en arrosant toutes les 25 min.",
+      "en": "Roast at 175°C over aromatics and stock (2h15 turkey / 85m chicken), basting skin with pan juices every 25 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "28'",
+      "image": "steps/step_5.png",
+      "vi": "Khi còn 20 phút cuối, rải 150 g hạt dẻ nguyên còn lại quanh khay nướng cho thấm mỡ gà vàng bóng; kiểm tra nhiệt kế tâm đùi đạt 75°C và ức đạt 72°C.",
+      "fr": "Ajouter les 150 g de marrons restants autour de la volaille 20 min avant la fin ; vérifier 74 °C à cœur.",
+      "en": "Scatter remaining 150 g whole chestnuts into the roasting pan for the final 20 minutes; roast until thigh reads 75°C."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "28'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy gà ra đĩa lớn đậy giấy bạc lỏng cho NGHỈ 25 phút; gạn mỡ nổi trong khay, thêm 150 ml nước hầm đun sôi cô đặc làm xốt Jus bóng mượt rồi rưới khi dọn tiệc!",
+      "fr": "Laisser reposer la volaille 25 min sous papier alu lâche ; déglacer le plat au bouillon pour obtenir un jus corsé.",
+      "en": "Rest bird loosely tented 25 minutes; skim pan fat, simmer drippings with 150 ml stock into glossy jus, and carve tableside!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nếu da gà vàng sớm sau 1 giờ nướng, đậy nhẹ 1 tờ giấy bạc lỏng hình mái nhà lên phần ức để da không bị cháy sậm trong khi đùi tiếp tục chín mềm!",
+    "fr": "Si la peau colore trop vite, couvrez simplement la poitrine d'une feuille d'aluminium en tente jusqu'à la fin.",
+    "en": "If the skin browns early, tent a loose foil shield over the breast so legs finish cooking without scorching the top!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Mang nguyên con gà vàng óng xếp vòng hạt dẻ nướng ra giữa bàn tiệc trước khi cắt lát — ai cũng trầm trồ!",
+      "fr": "Présenter la volaille entière entourée de marrons glacés de jus avant la découpe conviviale à table.",
+      "en": "Present the whole golden roast ringed with glazed chestnuts at the table before carving generous slices."
+    },
+    {
+      "vi": "Ăn kèm khoai tây nghiền bơ mịn hoặc mứt quả lý chua đỏ/nam việt quất chua thanh cân vị béo.",
+      "fr": "Servir avec purée de céleri-rave ou haricots verts persillés et un grand Bourgogne rouge.",
+      "en": "Pair with silky mashed potatoes, haricots verts, and tangy red-currant or cranberry sauce."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chú gà lễ hội da vàng óng giòn căng, ôm trọn nhân hạt dẻ bùi thơm, táo xanh, nấm và thảo mộc — linh hồn bàn tiệc Giáng Sinh Pháp!",
+    "fr": "Volaille de Noël rôtie à la peau dorée et croustillante, farcie aux marrons fondants, pommes et herbes d'hiver",
+    "en": "Crisp golden-skinned holiday roast stuffed with buttery chestnuts, herbs, and sweet orchard apples"
+  },
+  "story": {
+    "vi": "Từ thế kỷ 16 tại bàn tiệc hoàng gia thung lũng Loire, Gà tây nhồi hạt dẻ (hoặc gà trống thiến Chapon/gà ta lớn 2.5 kg cho gia đình nhỏ!) đã trở thành trung tâm đầm ấm của đêm Noël Pháp.",
+    "fr": "Introduite aux tables royales de la Loire au XVIe siècle, la dinde (ou le chapon) aux marrons incarne l'esprit de Noël !",
+    "en": "Gracing Loire royal tables since the 1500s, chestnut-stuffed turkey (or a plump capon/roasting chicken) anchors French Christmas!"
+  }
+}

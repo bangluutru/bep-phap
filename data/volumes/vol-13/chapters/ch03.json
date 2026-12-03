@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 3 · Cá Đại Tây Dương & Kênh Manche",
+    "fr": "Chap. 3 · Grands Poissons de Manche & Atlantique",
+    "en": "Ch.3 · Channel & Atlantic Fine Fish Craft"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Cá Đại Tây Dương & Kênh Manche",
+    "fr": "CH.3 · Grands Poissons de Manche & Atlantique",
+    "en": "CH.3 · Channel & Atlantic Fine Fish Craft"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Cá Đại Tây Dương…",
+    "fr": "Ch.3 · Grands Poissons…",
+    "en": "Ch.3 · Channel &…"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "bar-en-croute-de-sel",
+    "turbot-sauce-hollandaise",
+    "raie-au-beurre-noir-capres",
+    "cabillaud-en-papillote-legumes"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · BẮC & TÂY BẮC BƠ–TÁO",
+      "fr": "CHAPITRE 3 · NORD & OUEST BEURRE–CIDRE",
+      "en": "CHAPTER 3 · NORTH & ATLANTIC BUTTER COAST"
+    },
+    "title": {
+      "vi": "Cá Đại Tây Dương & Kênh Manche",
+      "fr": "Grands Poissons de Manche & Atlantique",
+      "en": "Channel & Atlantic Fine Fish Craft"
+    },
+    "lead": {
+      "vi": "Cá vược nướng bọc muối hạt, cá bơn hấp xốt Hollandaise, cá đuối bơ nâu nụ bạch hoa và cá tuyết bọc giấy nướng rau củ",
+      "fr": "Bar en croûte de sel, Turbot sauce hollandaise, Raie au beurre noisette et Cabillaud en papillote",
+      "en": "Salt-crusted sea bass, poached turbot with Hollandaise, skate in brown butter & capers, and cod en papillote"
+    },
+    "landmark_name": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "landmark_place": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "story": {
+      "vi": "Bốn đại kỹ pháp nấu cá kinh điển Bếp Pháp: Nướng bọc muối, Luộc dịu (Pocher), Áp chảo bơ nâu (Beurre Noisette) và Hấp giấy Papillote!",
+      "fr": "Les quatre grandes cuissons du poisson français : en croûte de sel, poché, au beurre noisette et en papillote !",
+      "en": "France's four timeless fish techniques: salt-crust baking, gentle poaching, brown butter, and parchment papillote!"
+    },
+    "local_ingredients": {
+      "vi": [
+        "1 con cá vược / cá chẽm / cá hồng tươi (MỔ BỤNG…",
+        "Phi-lê hoặc khoanh cá bơn Turbot dày 2.5 cm…",
+        "Cánh cá đuối tươi làm sạch da (hoặc phi-lê cá…"
+      ],
+      "fr": [
+        "1 beau bar ou dorade entier (vidé, NON écaillé !)",
+        "4 pavés ou tronçons de turbot (ou barbue/cabillaud)",
+        "4 petites ailes de raie pelées (800 g)"
+      ],
+      "en": [
+        "1 whole sea bass or snapper (gutted, SCALES ON!)",
+        "4 thick turbot fillets or steaks (or halibut/cod)",
+        "4 skinned skate wings (or thick white fish)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Bốn đại kỹ pháp nấu cá kinh điển Bếp Pháp: Nướng bọc muối, Luộc dịu (Pocher), Áp chảo bơ nâu (Beurre Noisette) và…</span>",
+      "fr": "<b>Note chap. 3 :</b><span>Les quatre grandes cuissons du poisson français : en croûte de sel, poché, au beurre noisette et en papillote !</span>",
+      "en": "<b>Chapter 3 tip:</b><span>France's four timeless fish techniques: salt-crust baking, gentle poaching, brown butter, and parchment papillote!</span>"
+    },
+    "card_descs": {
+      "bar-en-croute-de-sel": {
+        "vi": "Nguyên con cá vược/cá chẽm còn vảy nướng kín trong lớp vỏ muối biển thảo mộc — đập vỡ vỏ muối ngay tại bàn…",
+        "fr": "Bar entier cuit à l'étouffée dans son cocon de gros sel marin aux herbes : chair nacrée, juteuse et jamais trop salée",
+        "en": "Whole unscaled sea bass baked inside an aromatic sea-salt dome—cracked tableside to reveal ultra-moist pearly flesh"
+      },
+      "turbot-sauce-hollandaise": {
+        "vi": "Khoanh cá bơn trắng tuyết 'Vua các loài cá Pháp' chần dịu trong nước thảo mộc Court-Bouillon ở 80°C, phủ áo…",
+        "fr": "Tronçon de turbot poché à frémissement au court-bouillon, sublimé par une sauce hollandaise aérienne au beurre clarifié",
+        "en": "Snow-white poached turbot—France's 'King of Fish'—draped in glossy lemon-butter Hollandaise over steamed potatoes"
+      },
+      "raie-au-beurre-noir-capres": {
+        "vi": "Cánh cá đuối tách sợi mềm ngọt như thịt cua, tắm trong xốt bơ nâu hạt phỉ thơm lừng, giấm vang đỏ chua…",
+        "fr": "Aile de raie tendre aux fibres nacrées, arrosée d'un beurre noisette parfumé aux câpres croquantes, vinaigre et persil",
+        "en": "Silky ribboned skate wing bathed in nutty brown butter, tangy wine vinegar, briny capers & bright parsley"
+      },
+      "cabillaud-en-papillote-legumes": {
+        "vi": "Bốn gói giấy nến phồng căng như gối mở ra ngay tại bàn, bùng nổ hơi thơm cá tuyết trắng tuyết, rau củ thái…",
+        "fr": "Sachets de papier cuisson gonflés au four s'ouvrant à table sur un dos de cabillaud fondant et julienne de légumes…",
+        "en": "Puffed parchment parcels cut open tableside in a fragrant cloud of flaky white cod, julienned vegetables & lemon herbs"
+      }
+    }
+  }
+}

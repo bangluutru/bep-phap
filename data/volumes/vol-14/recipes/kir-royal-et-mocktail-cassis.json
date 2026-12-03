@@ -1,0 +1,225 @@
+{
+  "id": "kir-royal-et-mocktail-cassis",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Kir Royal Lý Chua Đen & Mocktail Pháp",
+    "fr": "Kir Royal au Cassis & Version Sans Alcool",
+    "en": "Burgundy Kir Royal & Cassis Mocktail"
+  },
+  "phonetic": {
+    "ipa": "/kiʁ ʁwa.jal o ka.sis/",
+    "vi_read": "Kia Roa-dan ô Ca-xít",
+    "search_ascii": "kir royal cassis burgundy champagne mocktail blackcurrant syrup aperitif"
+  },
+  "time": "10'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 5,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Tỷ Lệ Vàng 1:8 & Rót Nghiêng 45° Giữ Bọt Tăm",
+        "fr": "Ratio 1/8 & Service Incliné Sans Cuillère",
+        "en": "1:8 Balance & 45° Pour Without Stirring"
+      },
+      "note": {
+        "vi": "Chỉ đúng 15 ml siro cho 120 ml thức uống sủi tăm giúp ly Kir thanh tao, sắc đỏ hồng ngọc dịu mắt và khai mở vị giác thay vì quá ngọt gắt!",
+        "fr": "15 ml de cassis pour 120 ml de bulles sèches ouvrent l'appétit avec fraîcheur sans jamais saturer le palais.",
+        "en": "15 ml berry syrup to 120 ml crisp bubbles awakens the appetite cleanly in luminous ruby without cloying sweetness!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Siro lý chua đen (Sirop/Crème de Cassis) HOẶC…",
+      "fr": "Crème de cassis de Dijon (ou sirop 0 %)",
+      "en": "Crème de cassis (or 0% blackcurrant/berry syrup)",
+      "amount": "60 ml (15 ml/ly)"
+    },
+    {
+      "vi": "Champagne / Crémant de Bourgogne thật lạnh HOẶC…",
+      "fr": "Champagne/Crémant glacé (ou pétillant 0 %)",
+      "en": "Ice-cold Champagne/Crémant (or 0% sparkling)",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Cho bản Mocktail 0% cồn: 350 ml nước ép táo/nho…",
+      "fr": "Base 0 % : jus de raisin/pomme sec & eau gazeuse",
+      "en": "0% Base: apple/white grape juice & soda water",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Cho siro dâu tằm tự nấu (tại VN): 150 g dâu tằm…",
+      "fr": "Option maison : 150 g mûres/cassis + sucre + citron",
+      "en": "Homemade syrup: 150 g dark berries, sugar, lemon",
+      "amount": "1 mẻ nhỏ"
+    },
+    {
+      "vi": "4 quả mâm xôi/việt quất tươi hoặc dải vỏ chanh…",
+      "fr": "Framboises/myrtilles fraîches & zestes citron",
+      "en": "Fresh blackberries/raspberries & lemon twists",
+      "amount": "4 ly"
+    },
+    {
+      "vi": "4 ly flute thủy tinh cao đã ướp lạnh ngăn mát 20…",
+      "fr": "4 flûtes hautes préalablement rafraîchies",
+      "en": "4 chilled tall flute glasses",
+      "amount": "4 ly"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản Mocktail 0% Cồn cực sang cho mọi thành viên gia đình → Dùng 15 ml siro lý chua đen/dâu tằm Đà Lạt (0% cồn) rót đáy ly flute, châm…",
+      "fr": "Kir Royal 0 % → 15 ml sirop de cassis pur jus + jus de raisin blanc sec + eau pétillante glacée : même éclat rubis !",
+      "en": "0% Alcohol Kir Royal → 15 ml blackcurrant/blackberry syrup topped with dry white grape juice and chilled sparkling water!"
+    },
+    {
+      "vi": "Siro Dâu Tằm Đà Lạt / Hà Nội tại Việt Nam → Nước cốt dâu tằm ngâm đường (hoặc siro phúc bồn tử/việt quất) mang sắc đỏ tím đậm và độ…",
+      "fr": "Mûres du Vietnam → Un sirop maison de mûres noires (dâu tằm) rappelle magnifiquement la robe et l'acidité du cassis !",
+      "en": "Vietnam mulberry magic → Local dark mulberry syrup (dâu tằm) mirrors Dijon blackcurrant's ruby hue and tart finish!"
+    },
+    {
+      "vi": "Biến tấu Kir Normand & Kir Breton → Thay Champagne bằng rượu táo khô Cidre Brut (hoặc nước táo có gas) để có phiên bản Kir Normandie…",
+      "fr": "Kir Normand → Remplacer le Champagne par un cidre brut bien glacé pour un apéritif fruité de Normandie !",
+      "en": "Kir Normand twist → Top cassis with ice-cold dry apple cider instead of Champagne for a bright Normandy apéritif!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Ướp thật lạnh (4–6°C) chai Champagne/Crémant (hoặc nước nho trắng/nước táo + soda 0% cồn) và đặt 4 chiếc ly thủy tinh dáng flute cao vào ngăn mát trước 20…",
+      "fr": "Rafraîchir à 4–6 °C le Champagne/Crémant (ou la base 0 %) ainsi que 4 flûtes hautes 20 minutes avant de servir.",
+      "en": "Chill Champagne, Crémant, or 0% sparkling base to 4–6°C and chill 4 tall flute glasses for 20 minutes."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "(Nếu tự nấu siro dâu tằm/quả mọng 0% tại nhà): đun sôi nhỏ lửa 150 g dâu tằm/việt quất + 60 g đường + 50 ml nước + 1 tbsp nước cốt chanh 8 phút, lọc rây mịn…",
+      "fr": "(Si sirop maison) : mijoter 8 min 150 g mûres/cassis, 60 g sucre, 50 ml eau et citron ; filtrer finement et glacer.",
+      "en": "(Optional homemade syrup): simmer 150 g dark berries, 60 g sugar, 50 ml water, and lemon 8 min; strain smooth and chill."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Rót ĐÚNG 15 ml (1 tbsp — tỷ lệ vàng 1:8 để vị thanh không quá ngọt!) Crème de Cassis hoặc siro lý chua/dâu tằm vào tận đáy mỗi chiếc ly flute lạnh (tránh…",
+      "fr": "Verser exactement 15 ml (1 c. à s.) de crème ou sirop de cassis bien au fond de chaque flûte glacée.",
+      "en": "Pour strictly 15 ml (1 tbsp—golden 1:8 ratio!) of cassis or dark berry syrup straight to the bottom of each chilled flute."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Cầm nghiêng ly flute 45 độ rồi rót TỪ TỪ 120 ml Champagne/Crémant (hoặc hỗn hợp nước táo/nho trắng + soda 0% cồn) men theo thành ly để giữ tối đa bọt tăm li…",
+      "fr": "Incliner la flûte à 45° et verser délicatement 120 ml de vin effervescent (ou base 0 %) le long de la paroi pour garder les bulles.",
+      "en": "Tilt each flute at 45° and pour 120 ml chilled sparkling wine (or 0% base) slowly down the glass to preserve fine bubbles."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "KHÔNG CẦN KHUẤY BẰNG THÌA! Chính luồng bọt khí tăm tự nhiên sẽ kéo dải siro hồng ngọc lan đều tạo hiệu ứng chuyển màu ombre lộng lẫy!",
+      "fr": "Ne jamais remuer à la cuillère : l'effervescence naturelle marie harmonieusement le cassis rubis aux bulles fines !",
+      "en": "Never stir with a spoon—rising micro-bubbles naturally swirl the ruby cassis into a luminous sunset gradient!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Thả 1 quả mâm xôi/việt quất tươi (hoặc xoắn nhẹ 1 sợi vỏ chanh vàng thả tinh dầu lên miệng ly) rồi nâng ly chúc mừng 'Santé!' bên đĩa bánh xoắn phô mai &…",
+      "fr": "Déposer une baie fraîche ou un fin zeste de citron torsadé et lever vos verres : Santé !",
+      "en": "Drop in a fresh berry or express a lemon twist over the rim and raise your flutes: Santé!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Luôn rót siro Cassis VÀO TRƯỚC rồi mới rót vang nổ/soda VÀO SAU! Nếu làm ngược lại, siro đặc sẽ chìm thẳng xuống đáy ly tạo thành hai lớp tách biệt không hòa tan!",
+    "fr": "Toujours verser le cassis en premier, puis les bulles par-dessus — jamais l'inverse, sinon le sirop reste collé au fond !",
+    "en": "Always pour cassis first and bubbles second—reversing the order sinks heavy syrup straight to the bottom unmixed!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Nâng ly khai vị lạnh sâu trước bữa tối cùng bánh xoắn phô mai Comté, Gougères hoặc Rillettes cá hồi — sắc đỏ hồng…",
+      "fr": "L'ouverture lumineuse de tout grand repas français, parfaite avec torsades au Comté, gougères ou rillettes !",
+      "en": "A sparkling ruby opening act alongside Comté cheese twists, Burgundy gougères, or salmon rillettes!"
+    },
+    {
+      "vi": "Không bao giờ cho đá viên trực tiếp vào ly Kir Royal kẻo làm loãng bọt tăm — luôn ướp lạnh sâu nguyên liệu trước khi…",
+      "fr": "Jamais de glaçons dans un Kir Royal : seule la fraîcheur préalable des bouteilles préserve la finesse des bulles.",
+      "en": "Never add ice cubes to a Kir Royal—pre-chilling both bottles and flutes keeps the bubbles crisp and vibrant!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Ly khai vị hồng ngọc sủi tăm sang trọng từ Dijon (Bourgogne): siro lý chua đen Crème de Cassis rót đáy ly, phủ vang nổ Champagne HOẶC bản Mocktail 0% cồn thanh mát!",
+    "fr": "L'apéritif rubis mythique de Dijon : crème (ou sirop) de cassis couronnée de Champagne/Crémant — ou version 0 % pétillante !",
+    "en": "Dijon's sparkling ruby-red apéritif: luscious blackcurrant cassis lifted by chilled Champagne, Crémant, or crisp 0% sparkling apple"
+  },
+  "story": {
+    "vi": "Đặt theo tên vị thị trưởng lừng danh Félix Kir của thành phố Dijon (Bourgogne) sau Thế Chiến II, người dùng ly 'Blanc-Cassis' (vang trắng Bourgogne Aligoté + rượu mùi lý chua đen) đón tiếp mọi phái đoàn quốc tế — nâng cấp bằng vang nổ Champagne gọi là 'Kir Royal'!",
+    "fr": "Baptisé en hommage au maire de Dijon Félix Kir : au vin blanc Aligoté c'est le Kir, au Champagne ou Crémant c'est le Kir Royal !",
+    "en": "Named after Dijon's beloved mayor Félix Kir—blackcurrant cassis topped with dry white wine is a Kir; with Champagne or Crémant, a Kir Royal!"
+  }
+}

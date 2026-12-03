@@ -1,0 +1,216 @@
+{
+  "id": "mont-d-or-chaud-au-four",
+  "chapter_id": "ch03",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Phô Mai Mont d'Or Nướng Nóng Hộp Gỗ",
+    "fr": "Mont d'Or Chaud au Four & Vin Blanc",
+    "en": "Baked Spruce-Box Mont d'Or Cheese"
+  },
+  "phonetic": {
+    "ipa": "/mɔ̃ dɔʁ ʃo o fuʁ/",
+    "vi_read": "Mông Đo Sô ô Phua",
+    "search_ascii": "mont d or chaud au four baked cheese spruce box jura white wine garlic"
+  },
+  "time": "35'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.9,
+      "label": {
+        "vi": "Hương Nhựa Vân Sam & Độ Chảy Tự Nhiên",
+        "fr": "Parfum d'Épicéa & Fondue Instantanée",
+        "en": "Spruce-Bark Aroma & Instant Fondue"
+      },
+      "note": {
+        "vi": "Không cần nồi nấu cầu kỳ như Fondue — chính chiếc hộp gỗ tự nhiên đóng vai trò nồi nướng truyền mùi gỗ rừng vào dòng phô mai tan chảy!",
+        "fr": "La boîte en bois d'épicéa sert à la fois de cocotte et d'aromate naturel qui signe le goût unique du Mont d'Or.",
+        "en": "The spruce-bark box doubles as baking vessel and natural aromatic, infusing molten cheese with gentle alpine pine notes."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "1 hộp phô mai Mont d'Or AOP 450–500 g (hoặc…",
+      "fr": "1 Mont d'Or AOP en boîte bois (500 g)",
+      "en": "1 spruce-boxed Mont d'Or (or boxed Camembert)",
+      "amount": "1 hộp (500 g)"
+    },
+    {
+      "vi": "Tỏi tươi cắt lát dày & 1 nhánh hương thảo nhỏ",
+      "fr": "Gousse d'ail en lamelles & romarin",
+      "en": "Sliced garlic clove & tiny rosemary sprig",
+      "amount": "2 tép + 1 nhánh"
+    },
+    {
+      "vi": "Rượu vang trắng khô Jura/Savoie (hoặc nước hầm…",
+      "fr": "Vin blanc sec du Jura (ou bouillon 0%)",
+      "en": "Dry white wine (or 0% broth+lemon)",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Khoai tây bi vỏ mỏng luộc chín nóng hổi",
+      "fr": "Pommes de terre grenaille vapeur",
+      "en": "Hot steamed baby potatoes",
+      "amount": "700 g"
+    },
+    {
+      "vi": "Bánh mì Baguette thái miếng vuông nướng giòn",
+      "fr": "Baguette grillée en morceaux",
+      "en": "Crusty baguette chunks",
+      "amount": "1 ổ"
+    },
+    {
+      "vi": "Xúc xích nguội Morteau/giăm bông & salad xà lách…",
+      "fr": "Charcuterie fine & salade verte croquante",
+      "en": "Cured charcuterie & crisp green salad",
+      "amount": "200 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tìm mua tại Việt Nam → Mont d'Or nhập khẩu thường có theo mùa tháng 11–2 tại cửa hàng phô mai Pháp; ngoài mùa thay bằng 2 hộp phô mai…",
+      "fr": "Hors saison → Un beau Camembert en boîte bois (sans papier ni agrafes) ou un Vacherin fonctionne merveilleusement !",
+      "en": "Out-of-season swap → Two whole wooden-boxed Camembert rounds (wrapper removed) bake into identical molten bliss!"
+    },
+    {
+      "vi": "0% Cồn → Thay 3 tbsp vang trắng bằng 2 tbsp nước ép táo khô không đường + 1/2 tsp nước cốt chanh vàng!",
+      "fr": "Sans alcool → Remplacer le vin blanc par 2 c. à s. de jus de pomme sec et quelques gouttes de citron.",
+      "en": "0% Alcohol → Swap white wine for 2 tbsp dry apple juice and a squeeze of lemon."
+    },
+    {
+      "vi": "Bọc giấy bạc chống cháy hộp gỗ → Luôn bọc kín nửa dưới và đáy hộp gỗ vân sam bằng 2 lớp giấy bạc trước khi cho vào lò để phô mai không…",
+      "fr": "Protection alu → Envelopper la base et les côtés de la boîte bois de papier aluminium pour éviter toute fuite.",
+      "en": "Foil-wrap the box → Wrap the bottom and wooden sides snugly in foil so molten cheese stays safely inside."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 200°C; luộc hoặc hấp 700 g khoai tây bi với chút muối trong 18–20 phút cho chín bở nóng hổi.",
+      "fr": "Préchauffer le four à 200 °C et faire cuire 700 g de pommes de terre grenaille à la vapeur ou à l'eau salée.",
+      "en": "Preheat oven to 200°C and steam or boil 700 g baby potatoes in salted water until tender and piping hot."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Bóc sạch màng bọc nilon (nếu có) khỏi hộp phô mai Mont d'Or (GIỮ NGUYÊN hộp gỗ vân sam!), bọc 2 lớp giấy bạc ôm kín đáy và viền ngoài hộp gỗ rồi đặt lên…",
+      "fr": "Ôter tout film plastique, envelopper le fond et les parois de la boîte bois de papier aluminium et poser sur plaque.",
+      "en": "Remove plastic wrap (keep wooden box intact!), wrap bottom and sides snugly in double-layer foil, and place on a tray."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Dùng mũi dao khứa hình chữ thập (hoặc khoét 1 lỗ nhỏ rộng 3 cm) ngay giữa lớp vỏ mặt phô mai; cắm vài lát tỏi tươi và 1 nhánh nhỏ hương thảo vào trong.",
+      "fr": "Creuser légèrement le centre de la croûte ; y glisser les lamelles d'ail et le brin de romarin.",
+      "en": "Score a cross or small well in the top rind; tuck in garlic slices and a tiny sprig of rosemary."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Rót từ từ 3 tbsp rượu vang trắng (hoặc bản 0% cồn) vào lỗ giữa mặt phô mai, rắc thêm chút tiêu đen xay mới.",
+      "fr": "Verser 3 c. à s. de vin blanc sec dans le creux et donner un tour de moulin à poivre noir.",
+      "en": "Pour 3 tbsp dry white wine (or 0% swap) into the center well and crack fresh black pepper on top."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Đưa vào lò nướng 20–25 phút đến khi lớp mặt phồng vàng nâu lốm đốm và bên trong sôi nhẹ sóng sánh như kem nóng!",
+      "fr": "Enfourner 20–25 min jusqu'à ce que la croûte soit joliment dorée et le cœur totalement liquide et frémissant.",
+      "en": "Bake 20–25 minutes until the top puffs golden-brown and the interior ripples like molten cream!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt nguyên hộp gỗ nóng lên thớt giữa bàn ăn, vén mở lớp vỏ trên mặt rồi dùng thìa múc phô mai chảy sợi chan lên khoai tây bi nóng và bánh mì giòn!",
+      "fr": "Poser la boîte chaude au centre de la table et plonger la cuillère pour napper pommes de terre et pain croustillant !",
+      "en": "Set the steaming wooden box in the center of the table and spoon molten cheese over hot potatoes and crusty bread!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Dùng ĐÚNG 3 tbsp vang trắng (không đổ quá nhiều!) để phô mai chảy béo sánh quyện chứ không bị tách dầu loãng!",
+    "fr": "Respectez 3 cuillères de vin blanc maximum : trop de liquide rendrait la pâte trop fluide au lieu d'onctueuse.",
+    "en": "Limit wine to 3 tablespoons—too much liquid turns the molten cheese soupy instead of luxuriously spoonable!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Múc từng thìa phô mai nóng chảy như dung nham rưới đẫm lên khoai tây bi nóng hổi, ăn kèm vài lát thịt nguội và xà…",
+      "fr": "Chaque convive arrose ses pommes de terre vapeur de fromage fondu, équilibré par une salade verte bien vinaigrée.",
+      "en": "Ladle molten cheese generously over split hot potatoes, balancing its rich warmth with crisp tart green salad."
+    },
+    {
+      "vi": "Đừng bỏ lớp vỏ gỗ có phô mai cháy cạnh dính quanh thành hộp — nạo bằng thìa ăn với bánh mì giòn là phần ngon nhất!",
+      "fr": "Les bords légèrement gratinés contre l'épicéa sont le morceau de choix des vrais connaisseurs !",
+      "en": "Scrape the caramelized crusty bits clinging to the spruce rim onto warm bread—the true connoisseur's bite!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cả hộp phô mai mùa đông Mont d'Or vùng núi Jura cắm tỏi thơm, rót xíu vang trắng nướng chảy sánh như kem lỏng — múc thẳng lên khoai tây nóng!",
+    "fr": "Boîte chaude de Mont d'Or du Jura piquée d'ail et arrosée de vin blanc, fondante à souhait sur pommes de terre vapeur",
+    "en": "Whole spruce-banded Jura winter cheese studded with garlic and white wine, baked into molten spoonable gold"
+  },
+  "story": {
+    "vi": "Báu vật chỉ sản xuất duy nhất từ 15/8 đến 15/3 mỗi năm trên cao nguyên Jura (Franche-Comté): đai gỗ vân sam (Épicéa) bọc quanh bánh phô mai tỏa hương nhựa gỗ thông thanh tao khi nướng nóng — người Pháp gọi trìu mến là 'Boîte chaude' (Hộp nóng)!",
+    "fr": "Trésor saisonnier du Haut-Doubs (15 août–15 mars), sa sangle en bois d'épicéa parfume toute la pâte fondue au four !",
+    "en": "Seasonal winter jewel of the Jura mountains (Aug–Mar)—its spruce-bark belt infuses the molten cheese with delicate forest notes!"
+  }
+}

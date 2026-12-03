@@ -1,0 +1,225 @@
+{
+  "id": "saint-honore-caramel-chiboust",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Xu Kem Caramel Paris (Saint-Honoré)",
+    "fr": "Saint-Honoré Caramel & Crème Chiboust",
+    "en": "Parisian Caramel Puff Saint-Honoré"
+  },
+  "phonetic": {
+    "ipa": "/sɛ̃.t‿ɔ.nɔ.ʁe/",
+    "vi_read": "Xanh Tô-nô-rê",
+    "search_ascii": "saint honore caramel chiboust chantilly choux pastry puff pastry paris cake"
+  },
+  "time": "85'",
+  "servings": "8",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "Tứ Tấu Kết Cấu: Giòn Rụm – Đắng Nhẹ – Mềm Mịn – Xốp Mây",
+        "fr": "Quatuor de Textures Parisiennes",
+        "en": "Four-Texture Parisian Symphony"
+      },
+      "note": {
+        "vi": "Vỏ ngàn lớp giòn xốp + caramel hổ phách đắng thanh + kem trứng vani đậm đà + Chantilly nhẹ bổng tạo nên trải nghiệm hoàn hảo trong 1 chiếc bánh!",
+        "fr": "Feuilletage sec, caramel légèrement amer, crème vanille et chantilly aérienne orchestrent le chef-d'œuvre français.",
+        "en": "Flaky puff pastry, amber bitter-sweet caramel, custard, and cloud-like Chantilly create total texture perfection!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đế bánh ngàn lớp sẵn (Puff pastry) cắt tròn…",
+      "fr": "1 disque de pâte feuilletée pur beurre (22 cm)",
+      "en": "1 chilled all-butter puff pastry round (22 cm)",
+      "amount": "1 tấm (220 g)"
+    },
+    {
+      "vi": "Vỏ xu Pâte à Choux: 125 ml nước/sữa, 55 g bơ, 75…",
+      "fr": "Pâte à choux : eau/lait, beurre, farine, œufs",
+      "en": "Choux dough: 125 ml liquid, 55 g butter, flour",
+      "amount": "12–14 bánh xu"
+    },
+    {
+      "vi": "Kem trứng vani (Pâtissière): 300 ml sữa, 3 lòng…",
+      "fr": "Crème pâtissière : lait, 3 jaunes, sucre, maïzena",
+      "en": "Vanilla pastry cream: milk, 3 yolks, cornstarch",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Kem Chantilly vani: 250 ml kem tươi lạnh + 80 g…",
+      "fr": "Chantilly mascarpone : crème, mascarpone, sucre",
+      "en": "Vanilla Chantilly: cream, mascarpone & sugar",
+      "amount": "360 g"
+    },
+    {
+      "vi": "Caramel hổ phách nhúng xu: 150 g đường cát trắng…",
+      "fr": "Caramel blond : 150 g sucre & 35 ml eau",
+      "en": "Amber dipping caramel: 150 g sugar + 35 ml water",
+      "amount": "185 g"
+    },
+    {
+      "vi": "Tinh chất vani nguyên chất & 1 nhúm muối tinh",
+      "fr": "Gousse ou extrait de vanille & pincée de sel",
+      "en": "Pure vanilla bean/extract & pinch of salt",
+      "amount": "1.5 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản gia đình gọn đẹp với Chantilly Mascarpone → Thay vì làm kem Chiboust lòng trắng nóng phức tạp dễ chảy ở khí hậu nóng Việt Nam…",
+      "fr": "Chantilly Mascarpone → Tient impeccablement par temps chaud tout en gardant la légèreté nuageuse du grand Saint-Honoré !",
+      "en": "Mascarpone Chantilly upgrade → Holds dramatic ruffled peaks even in warm weather while tasting cloud-light!"
+    },
+    {
+      "vi": "Bắt kem bằng đuôi bắt Saint-Honoré (hoặc đuôi sao lớn) → Nếu không có đuôi vát Saint-Honoré chuyên dụng, dùng đuôi tròn/đuôi sao lớn…",
+      "fr": "Pochage libre → Sans douille Saint-Honoré, pocher de belles rosaces à la douille cannelée ou unie fait tout son effet.",
+      "en": "No specialty nozzle needed → Pipe chic domes or stars with any plain round or star pastry tip!"
+    },
+    {
+      "vi": "Làm trước 1 ngày không bị ỉu caramel? → Nướng vỏ xu & làm kem vani từ hôm trước; chỉ nhúng caramel và lắp ráp trong vòng 2–3 giờ trước…",
+      "fr": "Croquant intact → Caraméliser les choux et monter le gâteau 2 à 3 h maximum avant de servir pour un caramel vitreux.",
+      "en": "Glass-crisp caramel → Dip puffs and assemble within 2–3 hours of serving so the amber glaze stays shatteringly crisp!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "14'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu kem trứng vani: đun sôi 300 ml sữa + vani, đổ vào hỗn hợp 3 lòng đỏ + 60 g đường + 25 g bột bắp đánh tan rồi đun lửa nhỏ khuấy đặc bóng 2 phút; bọc màng…",
+      "fr": "Cuire la crème pâtissière (lait vanillé, jaunes, sucre, maïzena) 2 min à ébullition, filmer au contact et refroidir.",
+      "en": "Cook vanilla pastry cream (milk, yolks, sugar, cornstarch) until thick; press plastic directly on surface and chill."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "14'",
+      "image": "steps/step_2.png",
+      "vi": "Nướng đế ngàn lớp: cắt đĩa bột ngàn lớp tròn 22 cm, xăm dày bằng nĩa, phủ thêm 1 tờ giấy nến + khay nướng nhẹ đè lên trên (để đế không phồng quá cao!)…",
+      "fr": "Piquer le disque feuilleté de 22 cm, cuire 20 min à 190 °C entre deux plaques pour un fond plat, doré et croustillant.",
+      "en": "Prick 22 cm puff pastry circle thoroughly, bake 20 min at 190°C weighted between two sheets until flat and crisp gold."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "14'",
+      "image": "steps/step_3.png",
+      "vi": "Làm vỏ xu: đun sôi 125 ml nước/sữa + 55 g bơ + muối; tắt bếp trút 75 g bột mì đảo khô mặt 1 phút trên bếp; để nguội bớt đánh từng quả trứng (2–3 quả) đến…",
+      "fr": "Réaliser la pâte à choux, pocher 12–14 petits choux de 3,5 cm et cuire 22–25 min à 190 °C sans ouvrir le four.",
+      "en": "Make choux paste, pipe 12–14 small puffs (3.5 cm), and bake 22–25 min at 190°C until hollow, puffed, and deep golden."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "14'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh mượt kem trứng vani lạnh rồi bơm đầy vào đáy 12–14 chiếc bánh xu nguội; đánh bông cứng 250 ml kem tươi lạnh + 80 g Mascarpone + 30 g đường bột + vani…",
+      "fr": "Garnir tous les choux refroidis de crème pâtissière vanille ; monter la chantilly mascarpone vanillée en poche.",
+      "en": "Fill cooled choux puffs from underneath with vanilla pastry cream; whip cold cream, mascarpone, sugar & vanilla to firm peaks."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "14'",
+      "image": "steps/step_5.png",
+      "vi": "Nấu caramel khô/ướt: đun 150 g đường + 35 ml nước lửa vừa KHÔNG KHUẤY đến khi hóa màu hổ phách đẹp mắt, tắt bếp ngay; cẩn thận kẹp đầu bánh xu nhúng chóp…",
+      "fr": "Cuire le caramel blond ambré sans remuer ; tremper la tête des choux puis coller leur base en couronne sur le disque feuilleté !",
+      "en": "Boil sugar and water untouched to amber caramel; dip puff tops, let set glossy, then dip bottoms to glue a ring around the puff base!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "14'",
+      "image": "steps/step_6.png",
+      "vi": "Phết 1 lớp mỏng kem vani ở giữa đĩa bánh, rồi bắt đầy những dải kem Chantilly Mascarpone vani phồng trắng muốt vươn cao ở trung tâm vòng xu caramel — ướp…",
+      "fr": "Garnir le centre d'un peu de crème vanille puis pocher généreusement la chantilly mascarpone au cœur de la couronne !",
+      "en": "Spread a thin veil of pastry cream in the center, then pipe lush ruffles of white vanilla Chantilly high inside the caramel crown!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Cẩn thận tay khi nhúng caramel (165°C rất nóng!) — cắm 1 chiếc tăm tre vào đáy mỗi viên bánh xu để cầm nhúng đỉnh xu vào caramel an toàn 100% không bỏng tay!",
+    "fr": "Piquez un cure-dent sous chaque chou pour tremper son sommet dans le caramel brûlant sans jamais vous brûler les doigts !",
+    "en": "Skewer the bottom of each puff with a toothpick to dip tops safely into 165°C molten caramel with zero burned fingers!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng dao răng cưa cắt nhẹ xuyên giữa 2 viên bánh xu caramel để mỗi lát bánh gồm 1–2 viên xu giòn tan, đế ngàn lớp và…",
+      "fr": "Couper entre deux choux au couteau-scie pour réunir feuilletage, chou caramélisé et chantilly dans chaque part.",
+      "en": "Slice between two puffs with a serrated knife so every portion pairs crisp pastry, caramel choux, and Chantilly!"
+    },
+    {
+      "vi": "Món bánh sinh nhật & tiệc kỷ niệm đỉnh cao nhất của Pâtisserie Paris — thưởng thức tốt nhất trong ngày làm!",
+      "fr": "Le gâteau de fête par excellence : à savourer dans les heures qui suivent le montage pour un caramel craquant !",
+      "en": "The ultimate French celebration cake—best savored the day it is assembled while the caramel snaps like glass!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vương miện bánh xu nhân kem vani nhúng caramel hổ phách giòn rụm xếp vòng trên đế ngàn lớp, ôm đỉnh kem Chantilly Mascarpone vani bồng bềnh!",
+    "fr": "Couronne de petits choux caramélisés garnis de vanille posés sur disque feuilleté, cœur de chantilly mascarpone soyeuse",
+    "en": "Crisp puff-pastry base crowned with amber-caramel dipped cream puffs encircling billowy vanilla Chantilly cream"
+  },
+  "story": {
+    "vi": "Sáng tạo năm 1847 bởi tiệm Chiboust trên phố Rue Saint-Honoré (Paris) để tôn vinh Thánh Honoré — vị thánh bảo trợ nghề làm bánh Pháp! Đây là kiệt tác hội tụ đủ 4 kỹ thuật đỉnh cao: Ngàn lớp, Su kem, Caramel giòn và Kem Chantilly!",
+    "fr": "Créé en 1847 rue Saint-Honoré à Paris en hommage au saint patron des boulangers-pâtissiers : le roi des gâteaux français !",
+    "en": "Created in 1847 on Paris's Rue Saint-Honoré honoring bakers' patron saint—uniting puff pastry, choux, crisp caramel, and Chantilly!"
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 12 — Bàn Tiệc Noël, Phô Mai & Rượu Vang",
+    "fr": "Bếp Pháp Vol. 12 — Tables de Noël, Fromages & Vins",
+    "en": "Bếp Pháp Vol. 12 — Noël Banquets, Cheese & Wine Tables"
+  },
+  "subtitle": {
+    "vi": "16 tuyệt phẩm lễ hội: Bûche de Noël, Gà tây hạt dẻ, Filet en Croûte, Khay Phô mai 8 họ, Mont d'Or nướng & Vin Chaud",
+    "fr": "16 mets de fête : Bûche de Noël, Dinde aux marrons, Filet en croûte, Plateau de fromages, Mont d'Or & Vin chaud",
+    "en": "16 festive icons: Bûche de Noël, Chestnut Turkey, Beef en Croûte, 8-Family Cheese Board, Baked Mont d'Or & Vin Chaud"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-champagne",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#A87D28",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 12 · Bàn Tiệc Noël, Phô Mai & Rượu Vang",
+    "badge": {
+      "vi": "TẬP 12 · LỄ HỘI NOËL, PHÔ MAI & VANG",
+      "fr": "TOME 12 · FÊTES DE NOËL, FROMAGES & VINS",
+      "en": "VOL. 12 · NOËL FEASTS, CHEESE & WINE"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 12",
+      "fr": "Bếp Pháp · Volume 12",
+      "en": "Bếp Pháp · Volume 12"
+    },
+    "title_sub": {
+      "vi": "Bàn Tiệc Noël, Phô Mai & Rượu Vang",
+      "fr": "Tables de Noël, Fromages & Vins",
+      "en": "Noël Banquets, Cheese & Wine Tables"
+    },
+    "subtitle": {
+      "vi": "16 tuyệt phẩm lễ hội: Bûche de Noël, Gà tây hạt dẻ, Filet en Croûte, Khay Phô mai 8 họ, Mont d'Or nướng & Vin Chaud",
+      "fr": "16 mets de fête : Bûche de Noël, Dinde aux marrons, Filet en croûte, Plateau de fromages, Mont d'Or & Vin chaud",
+      "en": "16 festive icons: Bûche de Noël, Chestnut Turkey, Beef en Croûte, 8-Family Cheese Board, Baked Mont d'Or & Vin Chaud"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 CÔNG THỨC TẬP 12",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES VOL. 12",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES VOL. 12"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Chào mừng bạn mở trang sách Bếp Pháp!",
+      "fr": "<b>Bon appétit !</b> Bienvenue dans ce carnet de cuisine française !",
+      "en": "<b>Bon appétit!</b> Welcome into this chapter of French home cooking!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 12 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 12",
+      "en": "bếp pháp culinary handbook · volume 12"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "chef_henri_paris",
+      "madame_claire_normandie",
+      "monsieur_paul_lyon"
+    ],
+    "mentor_colors": [
+      "#A87D28",
+      "#233D5E",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#A87D28",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 12 · BÀN TIỆC NOËL, PHÔ MAI & RƯỢU VANG",
+      "q": "Nghệ Thuật Tiệc Réveillon, Khay Phô Mai & Hương Vang Lễ Hội",
+      "story": "Trong văn hóa Pháp, bữa tiệc đêm Giáng Sinh (Le Réveillon) là đỉnh cao của sự hào phóng và tỉ mỉ: khai vị sò điệp gratin, món chính gà tây hạt dẻ hay bò bọc vỏ ngàn lớp, khay phô mai 8 họ xếp theo chiều kim đồng hồ từ nhẹ đến đậm, khép lại bằng bánh khúc cây Bûche de Noël và ly vang nóng quế hồi!",
+      "mentors_head": "3 CỐ VẤN ĐỒNG HÀNH TẬP 12",
+      "mentors": [
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Dẫn dắt kỹ thuật cốt lõi và chuẩn vị vùng miền của tập sách."
+        ],
+        [
+          "Bà Claire · Normandie",
+          "Gợi ý chọn bơ, gia vị và mẹo thay thế nguyên liệu thực tế tại nhà."
+        ],
+        [
+          "Ông Paul · Lyon & Bourgogne",
+          "Khóa nhịp lửa, thời gian nướng–hầm và cách bày biện bàn ăn Pháp."
+        ]
+      ],
+      "b_right": "NGUYÊN TẮC VÀNG KHI THỰC HÀNH",
+      "w_title": "1. Chuẩn Bị Sẵn Sàng (Mise en Place)",
+      "w_rules_title": "3 Bí quyết thành công ngay lần đầu",
+      "w_r1": [
+        "Cân đong chính xác nguyên liệu",
+        "Đọc trọn 6 bước và cân sẵn bơ, bột, gia vị trước khi bật bếp"
+      ],
+      "w_r2": [
+        "Tôn trọng nhiệt độ và thời gian nghỉ",
+        "Nhiệt độ phòng, ủ lạnh hay hầm lửa nhỏ quyết định 80% độ ngon"
+      ],
+      "w_r3": [
+        "Linh hoạt nguyên liệu Việt Nam",
+        "Tận dụng bảng gợi ý thay thế và phiên bản 0% cồn cuối mỗi trang"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Mỗi món đều có phiên âm IPA & cách đọc ngắn để bạn gọi tên chuẩn như người Paris!"
+    },
+    "fr": {
+      "b_left": "VOL. 12 · TABLES DE NOËL, FROMAGES & VINS",
+      "q": "L'Art du Réveillon, du Plateau de Fromages & des Accords",
+      "story": "En France, le Réveillon réunit générosité et savoir-faire : Saint-Jacques gratinées, volaille aux marrons, filet en croûte, plateau de fromages gradué et bûche de Noël.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 12",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Guide les gestes clés et l'équilibre des saveurs."
+        ],
+        [
+          "Madame Claire · Normandie",
+          "Partage ses astuces d'ingrédients et d'équivalences maison."
+        ],
+        [
+          "Monsieur Paul · Lyon",
+          "Veille aux cuissons justes et à l'art de la table française."
+        ]
+      ],
+      "b_right": "RÈGLES D'OR EN CUISINE",
+      "w_title": "1. La Mise en Place avant tout",
+      "w_rules_title": "3 Clés pour réussir dès la première fois",
+      "w_r1": [
+        "Peser avec précision",
+        "Préparer chaque ingrédient avant d'allumer le feu"
+      ],
+      "w_r2": [
+        "Respecter températures et repos",
+        "Chaleur douce ou repos au frais font la texture"
+      ],
+      "w_r3": [
+        "Adapter avec justesse",
+        "Chaque fiche propose des alternatives pratiques sans alcool"
+      ],
+      "an_tip": "<b>Astuce :</b> Chaque recette inclut sa prononciation IPA et son équilibre des 5 notes."
+    },
+    "en": {
+      "b_left": "VOL. 12 · NOËL BANQUETS, CHEESE & WINE TABLES",
+      "q": "The Art of French Réveillon, Cheese Boards & Holiday Wine",
+      "story": "In France, Le Réveillon celebrates culinary generosity: gratinéed scallops, roast poultry with chestnuts, beef en croûte, a clockwise cheese board, and a chocolate Bûche de Noël.",
+      "mentors_head": "YOUR VOLUME 12 MENTORS",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Guides the core French techniques and flavor balance."
+        ],
+        [
+          "Madame Claire · Normandy",
+          "Shares practical ingredient tips and home-cook swaps."
+        ],
+        [
+          "Monsieur Paul · Lyon",
+          "Masters heat timing, finishing touches, and French table craft."
+        ]
+      ],
+      "b_right": "GOLDEN HOME-KITCHEN RULES",
+      "w_title": "1. Start with Calm Mise en Place",
+      "w_rules_title": "Three keys to first-try success",
+      "w_r1": [
+        "Weigh ingredients upfront",
+        "Measure butter, flour, and aromatics before heating the pan"
+      ],
+      "w_r2": [
+        "Honor temperature & resting",
+        "Gentle heat and proper chilling create authentic French texture"
+      ],
+      "w_r3": [
+        "Use practical local swaps",
+        "Every spread includes real Vietnam swaps and 0% alcohol options"
+      ],
+      "an_tip": "<b>Kitchen Tip:</b> Every dish includes IPA phonetics and 5-note balance guidance!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Dẫn Nhập <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Chương Tập 12 <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Intro <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Intro <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "HƯƠNG VỊ XUÂN – HẠ",
+      "sl": "Nguyên liệu tươi sáng, chua thanh, thảo mộc vườn và trái cây chín mọng",
+      "hr": "HƯƠNG VỊ THU – ĐÔNG",
+      "sr": "Nồi hầm ấm áp, bơ cháy thơm nồng, phô mai tan chảy và bánh lò nóng"
+    },
+    "fr": {
+      "hl": "SAVEURS PRINTEMPS–ÉTÉ",
+      "sl": "Produits frais, herbes du jardin, agrumes et fruits de saison",
+      "hr": "SAVEURS AUTOMNE–HIVER",
+      "sr": "Mijotés réconfortants, beurre noisette, fromages et four chaud"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER TABLE",
+      "sl": "Bright herbs, fresh citrus, tender produce, and sunlit flavors",
+      "hr": "AUTUMN–WINTER TABLE",
+      "sr": "Cozy braises, brown butter, melted cheese, and warm oven bakes"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#A87D28",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "BẢN ĐỒ 4 CHƯƠNG TẬP 12",
+      "fr": "CARTE DES 4 CHAPITRES · VOL. 12",
+      "en": "FOUR CHAPTERS OF VOLUME 12"
+    },
+    "right_banner": {
+      "vi": "ĐIỂM NHẤN TERROIR & KỸ PHÁP",
+      "fr": "TERROIR & SAVOIR-FAIRE",
+      "en": "TERROIR & TECHNIQUE HIGHLIGHTS"
+    },
+    "essay_title": {
+      "vi": "Nghệ Thuật Tiệc Réveillon, Khay Phô Mai & Hương Vang Lễ Hội",
+      "fr": "L'Art du Réveillon, du Plateau de Fromages & des Accords",
+      "en": "The Art of French Réveillon, Cheese Boards & Holiday Wine"
+    },
+    "essay_body": {
+      "vi": "Trong văn hóa Pháp, bữa tiệc đêm Giáng Sinh (Le Réveillon) là đỉnh cao của sự hào phóng và tỉ mỉ: khai vị sò điệp gratin, món chính gà tây hạt dẻ hay bò bọc vỏ ngàn lớp, khay phô mai 8 họ xếp theo chiều kim đồng hồ từ nhẹ đến đậm, khép lại bằng bánh khúc cây Bûche de Noël và ly vang nóng quế hồi!",
+      "fr": "En France, le Réveillon réunit générosité et savoir-faire : Saint-Jacques gratinées, volaille aux marrons, filet en croûte, plateau de fromages gradué et bûche de Noël.",
+      "en": "In France, Le Réveillon celebrates culinary generosity: gratinéed scallops, roast poultry with chestnuts, beef en croûte, a clockwise cheese board, and a chocolate Bûche de Noël."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Công Thức Tập 12",
+      "fr": "4 Chapitres · 16 Recettes Vol. 12",
+      "en": "4 Chapters · 16 Recipes Vol. 12"
+    },
+    "table_rows": [
+      {
+        "color": "#A87D28",
+        "cols": {
+          "vi": [
+            "Ch.1 · Khai Vị Lễ Hội…",
+            "Sò Điệp Nướng Kem Nấm, Bánh Blinis Cá Hồi Xông…",
+            "Sò điệp nướng kem nấm, bánh Blinis cá hồi xông khói, bánh ngàn…"
+          ],
+          "fr": [
+            "Ch.1 · Entrées Festives…",
+            "Coquilles Saint-Jacques Gratinées, Blinis au…",
+            "Coquilles Saint-Jacques gratinées, Blinis saumon fumé…"
+          ],
+          "en": [
+            "Ch.1 · Festive Noël…",
+            "Gratinéed Scallops in Cream Sauce, Smoked Salmon…",
+            "Gratinéed scallops, smoked salmon blinis, garlic-herb mushroom…"
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.2 · Món Chính Hoành…",
+            "Gà Tây Nhồi Hạt Dẻ Đêm Noël, Thăn Bò Bọc Bánh Ngàn…",
+            "Gà tây nhồi hạt dẻ, thăn bò bọc vỏ ngàn lớp, đùi cừu hầm 7 giờ…"
+          ],
+          "fr": [
+            "Ch.2 · Grands Rôtis &…",
+            "Dinde Farcie aux Marrons de Noël, Filet de Bœuf en…",
+            "Dinde farcie aux marrons, Filet de bœuf en croûte, Gigot de sept…"
+          ],
+          "en": [
+            "Ch.2 · Grand Holiday…",
+            "Roast Christmas Turkey with Chestnuts, French Beef…",
+            "Chestnut-stuffed turkey, beef tenderloin en croûte, seven-hour…"
+          ]
+        }
+      },
+      {
+        "color": "#233D5E",
+        "cols": {
+          "vi": [
+            "Ch.3 · Bản Đồ Khay Phô…",
+            "Khay Phô Mai Pháp 8 Họ Chuẩn, Phô Mai Mont d'Or…",
+            "Cẩm nang khay phô mai Pháp 8 họ, Mont d'Or nướng nóng hộp gỗ…"
+          ],
+          "fr": [
+            "Ch.3 · Plateau de…",
+            "Plateau de Fromages Français, Mont d'Or Chaud au…",
+            "Plateau des 8 familles, Mont d'Or chaud au four, Brie farci aux…"
+          ],
+          "en": [
+            "Ch.3 · French Cheese…",
+            "Classic 8-Family French Cheese Board, Baked…",
+            "8-family French cheese board guide, baked spruce-box Mont d'Or…"
+          ]
+        }
+      },
+      {
+        "color": "#8C3446",
+        "cols": {
+          "vi": [
+            "Ch.4 · Tráng Miệng Noël…",
+            "Bánh Khúc Cây Giáng Sinh, Bánh Vương Miện Brioche…",
+            "Bánh khúc cây Bûche de Noël sô-cô-la hạt dẻ, bánh vương miện hoa…"
+          ],
+          "fr": [
+            "Ch.4 · Desserts de Noël…",
+            "Bûche de Noël Chocolat & Marrons, Couronne des…",
+            "Bûche de Noël chocolat-marrons, Couronne des Rois briochée, Vin…"
+          ],
+          "en": [
+            "Ch.4 · Noël Desserts &…",
+            "Chocolate & Chestnut Bûche de Noël, Provence…",
+            "Chocolate-chestnut Bûche de Noël, Provence King Crown brioche…"
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hành trình Tập 12:</b> 16 công thức chọn lọc với định lượng gam/ml chuẩn xác, 6 bước minh họa màu nước và hướng dẫn mua nguyên liệu tại Việt Nam.",
+      "fr": "<b>Parcours Vol. 12 :</b> 16 recettes illustrées étape par étape à l'aquarelle avec grammages précis et astuces terroir.",
+      "en": "<b>Volume 12 Journey:</b> 16 curated recipes with gram-accurate ratios, 6 watercolor step panels, and practical swaps."
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ chương để đi thẳng đến nhóm món yêu thích trong Tập 12.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 12.",
+      "en": "Tap any card to jump directly into that Volume 12 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "ch01",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.1 · Khai Vị Lễ Hội…",
+          "fr": "Ch.1 · Entrées Festives…",
+          "en": "Ch.1 · Festive Noël…"
+        },
+        "place": {
+          "vi": "Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Nord & Ouest Beurre–Cidre",
+          "en": "North & Atlantic Butter Coast"
+        },
+        "signature": {
+          "vi": "Sò Điệp Nướng Kem Nấm, Bánh Blinis Cá Hồi Xông…",
+          "fr": "Coquilles Saint-Jacques Gratinées, Blinis au…",
+          "en": "Gratinéed Scallops in Cream Sauce, Smoked…"
+        }
+      },
+      {
+        "chapter_id": "ch02",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.2 · Món Chính Hoành…",
+          "fr": "Ch.2 · Grands Rôtis &…",
+          "en": "Ch.2 · Grand Holiday…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Gà Tây Nhồi Hạt Dẻ Đêm Noël, Thăn Bò Bọc Bánh…",
+          "fr": "Dinde Farcie aux Marrons de Noël, Filet de…",
+          "en": "Roast Christmas Turkey with Chestnuts, French…"
+        }
+      },
+      {
+        "chapter_id": "ch03",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.3 · Bản Đồ Khay Phô…",
+          "fr": "Ch.3 · Plateau de…",
+          "en": "Ch.3 · French Cheese…"
+        },
+        "place": {
+          "vi": "Đông – Trung · Lyon & Alps",
+          "fr": "Est, Bourgogne & Alpes",
+          "en": "East, Burgundy, Lyon & Alps"
+        },
+        "signature": {
+          "vi": "Khay Phô Mai Pháp 8 Họ Chuẩn, Phô Mai Mont…",
+          "fr": "Plateau de Fromages Français, Mont d'Or Chaud…",
+          "en": "Classic 8-Family French Cheese Board, Baked…"
+        }
+      },
+      {
+        "chapter_id": "ch04",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.4 · Tráng Miệng Noël…",
+          "fr": "Ch.4 · Desserts de Noël…",
+          "en": "Ch.4 · Noël Desserts &…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Bánh Khúc Cây Giáng Sinh, Bánh Vương Miện…",
+          "fr": "Bûche de Noël Chocolat & Marrons, Couronne des…",
+          "en": "Chocolate & Chestnut Bûche de Noël, Provence…"
+        }
+      }
+    ]
+  }
+}

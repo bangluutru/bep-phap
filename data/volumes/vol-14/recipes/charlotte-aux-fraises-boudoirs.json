@@ -1,0 +1,216 @@
+{
+  "id": "charlotte-aux-fraises-boudoirs",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Bánh Charlotte Dâu Tây Kem Bavarian",
+    "fr": "Charlotte aux Fraises & Biscuits Cuillère",
+    "en": "Strawberry Ladyfinger Charlotte Royale"
+  },
+  "phonetic": {
+    "ipa": "/ʃaʁ.lɔt o fʁɛz/",
+    "vi_read": "Sa-lót ô Phrê-dơ",
+    "search_ascii": "charlotte aux fraises biscuits cuillere ladyfinger strawberry mousse no bake cake"
+  },
+  "time": "40'",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 2,
+      "herbal": 1,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Nhúng Siro Chỉ 1 Giây & Gập Kem Ở 24°C",
+        "fr": "Trempage Éclair 1 s & Coulis Tiédi à 24 °C",
+        "en": "One-Second Dip & 24°C Purée Fold"
+      },
+      "note": {
+        "vi": "Nhúng bánh quy quá 2 giây sẽ bị nhũn đổ hàng rào; chờ dâu gelatin nguội đúng 24°C giúp kem tươi không bị tan chảy hay đông vón cục!",
+        "fr": "Un trempage éclair garde la tenue du mur de biscuits tandis qu'un coulis à 24 °C s'unit parfaitement à la crème montée.",
+        "en": "A 1-second brush keeps the ladyfinger fence crisp-tall, while cooling purée to 24°C folds smoothly into whipped cream!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bánh quy sâm-panh (Biscuits à la cuillère /…",
+      "fr": "Biscuits à la cuillère (boudoirs souples)",
+      "en": "Soft ladyfinger biscuits (Savoiardi)",
+      "amount": "28–32 chiếc"
+    },
+    {
+      "vi": "Dâu tây tươi chín đỏ (300 g xay nhuyễn làm…",
+      "fr": "Fraises fraîches (300 g coulis + 200 g dés)",
+      "en": "Fresh strawberries (300 g purée + 200 g diced)",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Kem tươi lạnh 35% (Whipping cream) đánh bông mềm",
+      "fr": "Crème fraîche liquide entière bien froide",
+      "en": "Cold heavy whipping cream",
+      "amount": "300 ml"
+    },
+    {
+      "vi": "Đường cát trắng, nước cốt 1/2 quả chanh vàng &…",
+      "fr": "Sucre fin, jus de demi-citron & vanille",
+      "en": "Sugar, juice of 1/2 lemon & vanilla",
+      "amount": "75 g + 1/2 quả"
+    },
+    {
+      "vi": "Gelatin lá hoặc bột gelatin (ngâm nở nước lạnh…",
+      "fr": "Gélatine (3 feuilles = 6 g)",
+      "en": "Unflavored gelatin (6 g / 2 tsp)",
+      "amount": "6 g (3 lá)"
+    },
+    {
+      "vi": "Nước siro nhúng bánh: 80 ml nước ấm + 2 tbsp…",
+      "fr": "Sirop léger fraise-vanille pour tremper",
+      "en": "Light berry-vanilla soaking syrup",
+      "amount": "100 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bánh quy sâm-panh (Savoiardi / Ladyfingers) → Bán sẵn cực kỳ phổ biến tại mọi siêu thị & tiệm nguyên liệu bánh (thường mua làm…",
+      "fr": "Biscuits prêts → Les biscuits à la cuillère du commerce (avec leur face bombée sucrée) sont parfaits pour une charlotte express !",
+      "en": "Store-bought ladyfingers → Crisp Italian/French savoiardi make this majestic royal cake 100% oven-free!"
+    },
+    {
+      "vi": "Phiên bản CHAY (không gelatin động vật) → Thay 6 g gelatin bằng 2 g bột rau câu Agar-agar đun sôi 2 phút cùng 1/3 phần dâu xay rồi để…",
+      "fr": "Version végétale → Remplacer la gélatine par 2 g d'agar-agar bouilli 2 min dans un tiers du coulis de fraises !",
+      "en": "Vegetarian set → Swap gelatin for 2 g agar-agar boiled 2 minutes in a third of the berry purée before folding!"
+    },
+    {
+      "vi": "Biến tấu Xoài chín hoặc Phúc bồn tử → Thay dâu tây bằng xoài cát Hòa Lộc chín thơm + chanh dây tạo phiên bản Charlotte Xoài Nhiệt Đới…",
+      "fr": "Variante mangue → Remplacer les fraises par de la mangue bien mûre et un trait de fruit de la passion !",
+      "en": "Tropical twist → Swap strawberries for fragrant ripe mango and passion fruit for an unforgettable summer Charlotte!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Ngâm nở 6 g gelatin trong 40 ml nước lạnh 10 phút; xay thật nhuyễn 300 g dâu tây với 75 g đường và nước cốt 1/2 quả chanh vàng (lọc qua rây bỏ hạt li ti nếu…",
+      "fr": "Hydrater 6 g de gélatine en eau froide ; mixer 300 g de fraises avec 75 g de sucre et le jus de citron.",
+      "en": "Bloom 6 g gelatin in cold water 10 min; purée 300 g strawberries with 75 g sugar and lemon juice (strain seeds if desired)."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Múc 1/3 lượng dâu xay đun nóng ấm (~65°C), tắt bếp hòa tan hoàn toàn 6 g gelatin đã ngâm rồi đổ ngược lại trộn đều vào 2/3 lượng dâu xay mát; để nguội về…",
+      "fr": "Chauffer un tiers du coulis pour dissoudre la gélatine, mélanger au reste de coulis frais et laisser tiédir à 24 °C.",
+      "en": "Warm a third of the berry purée, dissolve bloomed gelatin off-heat, stir back into cool purée, and cool to 24°C."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh bông chóp mềm 300 ml kem tươi lạnh + 1 tsp vani; nhẹ tay gập (fold) hỗn hợp dâu gelatin đã nguội vào kem tươi tạo dòng Mousse dâu hồng phấn mượt bồng…",
+      "fr": "Monter 300 ml de crème bien froide souple puis incorporer délicatement le coulis de fraises refroidi en mousse légère.",
+      "en": "Whip 300 ml cold cream with vanilla to soft peaks; gently fold in cooled berry purée until fluffy rose-pink mousse forms."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Dùng khuôn tròn đế rời 18–20 cm (hoặc tô tròn lót màng bọc): cắt bằng 1 đầu các chiếc bánh sâm-panh để đứng thẳng; nhúng NHANH 1 giây mặt phẳng vào siro rồi…",
+      "fr": "Couper un bout des biscuits, tremper 1 seconde face interne dans le sirop et tapisser le tour (face sucrée dehors) et le fond du moule.",
+      "en": "Trim one end of ladyfingers flat, dip inner side 1 second in syrup, stand snugly around an 18–20 cm pan (sugared side out!), and line base."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Đổ 1/2 lượng Mousse dâu tây vào khuôn, rải 150 g dâu tây cắt hạt lựu, xếp thêm 1 lớp bánh sâm-panh nhúng siro ở giữa, rồi trút nốt phần Mousse dâu tây còn…",
+      "fr": "Verser moitié de mousse, parsemer 150 g de dés de fraises, poser une couche de biscuits puis finir avec le reste de mousse.",
+      "en": "Pour half the strawberry mousse inside, scatter diced fresh berries, add a middle layer of soaked ladyfingers, and top with rest of mousse."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Ướp lạnh tủ mát tối thiểu 5 giờ (hoặc qua đêm) cho đông mượt; tháo khuôn nhẹ nhàng, buộc 1 dải ruy-băng lụa quanh hàng rào bánh quy và chất đầy dâu tây tươi…",
+      "fr": "Réfrigérer au moins 5 h (ou une nuit), démouler délicatement, nouer un ruban autour et couronner de fraises fraîches !",
+      "en": "Chill at least 5 hours or overnight; unmold gently, tie a festive ribbon around the ladyfingers, and pile fresh berries on top!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Luôn chọn khuôn rộng 18 cm (đừng quá to!) để bánh Charlotte cao ráo dáng vương miện cực sang; nếu bánh sâm-panh cao hơn mặt kem 1.5 cm càng đẹp để hứng tháp dâu tươi trên đỉnh!",
+    "fr": "Un moule de 18 cm donne une silhouette haute et royale, laissant les biscuits dépasser de 1,5 cm pour accueillir les fraises !",
+    "en": "Use an 18 cm springform so the ladyfingers rise 1.5 cm above the mousse like a crown cradling the fresh berry mound!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Bánh mát lạnh, chua dịu vị dâu tây tươi và tan mềm như kem mây — món tráng miệng giải nhiệt số 1 trong mọi bữa tiệc…",
+      "fr": "Fraîche, fruitée et légère comme un nuage : le dessert d'été le plus élégant de toute la table française.",
+      "en": "Cool, tangy, and cloud-light—France's most refreshing celebratory summer cake!"
+    },
+    {
+      "vi": "Tháo dải ruy-băng ngay trước khi dùng dao sắc cắt lát xuyên qua từng kẽ 2 chiếc bánh quy sâm-panh.",
+      "fr": "Dénouer le ruban à table puis trancher net entre deux biscuits à la cuillère.",
+      "en": "Untie the satin ribbon tableside and slice cleanly between pairs of ladyfingers."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hàng rào bánh quy sâm-panh (Ladyfingers) mềm ẩm buộc dải ruy-băng đỏ ôm lấy khối kem mousse dâu tây hồng phấn mát lạnh KHÔNG CẦN LÒ NƯỚNG!",
+    "fr": "Couronne de biscuits à la cuillère moelleux entourant une mousse aérienne aux fraises fraîches — sans aucune cuisson au four !",
+    "en": "No-bake crown of syrup-kissed ladyfingers tied with ribbon around cloud-light fresh strawberry Bavarian mousse"
+  },
+  "story": {
+    "vi": "Được đại sư Antonin Carême sáng tạo đầu thế kỷ 19 và đặt theo tên Hoàng hậu Charlotte (vợ Vua George III) — chiếc bánh tiệc thanh tao nhất mà KHÔNG CẦN BẬT LÒ NƯỚNG, siêu lý tưởng cho mùa hè nóng bức!",
+    "fr": "Imaginée par Antonin Carême au XIXe siècle : un grand dessert spectaculaire, léger et 100 % sans four !",
+    "en": "Perfected by legendary chef Antonin Carême in the 1800s—an iconic ribbon-tied summer showstopper requiring ZERO oven baking!"
+  }
+}

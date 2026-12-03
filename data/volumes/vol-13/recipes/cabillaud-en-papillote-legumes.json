@@ -1,0 +1,216 @@
+{
+  "id": "cabillaud-en-papillote-legumes",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Cá Tuyết Bọc Giấy Nướng Rau Củ (Papillote)",
+    "fr": "Cabillaud en Papillote aux Petits Légumes",
+    "en": "Herb-Steamed Cod en Papillote"
+  },
+  "phonetic": {
+    "ipa": "/ka.bi.jo ɑ̃ pa.pi.jɔt/",
+    "vi_read": "Ca-bi-dô ăng Pa-pi-dót",
+    "search_ascii": "cabillaud en papillote legumes baked cod parchment paper vegetables lemon herbs"
+  },
+  "time": "30'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 5,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Áp Suất Hơi Nhẹ Trong Gói Giấy Kín",
+        "fr": "Vapeur Aromatique Concentrée en Enveloppe",
+        "en": "Self-Basting Aromatic Steam Chamber"
+      },
+      "note": {
+        "vi": "Gói giấy gấp kín biến 1 thìa chất lỏng thành buồng hấp thơm lừng giúp cá chín đều trong 14 phút mà giữ trọn 100% nước ngọt và vitamin!",
+        "fr": "Le pliage hermétique transforme une seule cuillère de liquide en bain de vapeur aromatique ultra-doux.",
+        "en": "Tightly crimped parchment turns a single tablespoon of liquid into a gentle aromatic steam bath!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá tuyết trắng dày (hoặc cá chẽm, cá hồi…",
+      "fr": "4 dos de cabillaud (ou saumon/bar)",
+      "en": "4 thick cod loins (or sea bass/salmon)",
+      "amount": "640 g (4 miếng)"
+    },
+    {
+      "vi": "Cà rốt, bí ngòi xanh & phần trắng boa-rô thái…",
+      "fr": "Carotte, courgette & poireau en julienne",
+      "en": "Carrot, zucchini & leek, finely julienned",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Cà chua bi bổ đôi & 4 lát chanh vàng mỏng",
+      "fr": "Tomates cerises & rondelles de citron",
+      "en": "Halved cherry tomatoes & 4 lemon slices",
+      "amount": "120 g + 4 lát"
+    },
+    {
+      "vi": "Rượu vang trắng khô (hoặc nước hầm cá/nước lọc +…",
+      "fr": "Vin blanc sec (ou bouillon citronné 0 %)",
+      "en": "Dry white wine (or 0% broth+lemon)",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Dầu olive nguyên chất HOẶC 4 miếng nhỏ bơ lạt…",
+      "fr": "Huile d'olive vierge ou 4 noisettes de beurre",
+      "en": "Extra-virgin olive oil or 40 g butter",
+      "amount": "4 tbsp (hoặc 40 g)"
+    },
+    {
+      "vi": "Cỏ xạ hương tươi, thì là, tỏi lát & 4 tờ giấy…",
+      "fr": "Thym, aneth, ail & 4 feuilles papier cuisson",
+      "en": "Fresh thyme, dill, garlic & parchment sheets",
+      "amount": "4 gói"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá phi-lê dễ mua tại Việt Nam → Phi-lê cá chẽm, cá mú, cá hồi hoặc cá diêu hồng tươi cắt dày 2 cm đều cực kỳ mềm mọng khi hấp kín…",
+      "fr": "Tout poisson → Cabillaud, lieu noir, saumon, dorade ou bar réussissent tous à la perfection en papillote !",
+      "en": "Any thick fillet works → Sea bass, snapper, salmon, halibut, or cod all emerge unbelievably silky from parchment!"
+    },
+    {
+      "vi": "0% Cồn → Thay 1 tbsp vang trắng trong mỗi gói bằng 1 tbsp nước lọc + 1 tsp nước cốt chanh vàng tươi (vẫn tạo hơi nước bùng thơm tuyệt…",
+      "fr": "Sans alcool → 1 c. à s. d'eau ou fumet + 1 c. à c. de jus de citron par papillote suffisent pour créer la vapeur.",
+      "en": "0% Alcohol → Use 1 tbsp water or light stock plus 1 tsp fresh lemon juice per packet for fragrant steam!"
+    },
+    {
+      "vi": "Dùng giấy nến (Parchment paper) tốt hơn giấy bạc! → Giấy nến không phản ứng với axit chanh/cà chua và phồng căng thành hình gối trắng…",
+      "fr": "Papier cuisson conseillé → Contrairement à l'aluminium, il ne réagit pas au citron et gonfle magnifiquement au four !",
+      "en": "Parchment beats foil → Parchment never reacts with lemon or tomato acidity and puffs into dramatic dining-table pillows!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 200°C; thái sợi mảnh (Julienne 4 cm) cà rốt, bí ngòi và boa-rô (thái thật mảnh để chín vừa tới cùng lúc với cá trong 14 phút!).",
+      "fr": "Préchauffer à 200 °C ; tailler carotte, courgette et poireau en très fine julienne pour une cuisson express synchrone.",
+      "en": "Preheat oven to 200°C; finely julienne carrot, zucchini, and leek so they steam tender at the exact pace as the fish!"
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Gấp đôi 4 tờ giấy nến (35×40 cm) rồi mở ra, cắt hình trái tim lớn (kiểu Pháp cổ điển) hoặc để chữ nhật; trải 1/4 rau củ thái sợi vào nửa phải mỗi tờ giấy…",
+      "fr": "Plier 4 feuilles en deux (en grand cœur si souhaité) et déposer un lit de julienne assaisonnée sur une moitié.",
+      "en": "Fold 4 large parchment sheets in half (trim into big hearts if desired) and mound seasoned julienned veggies on one side."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Đặt 1 miếng phi-lê cá tuyết (160 g) lên giường rau củ, rắc muối tiêu, xếp 3 nửa quả cà chua bi, 1 lát chanh vàng, 2 lát tỏi mỏng và 1 nhánh xạ hương + thì…",
+      "fr": "Poser un pavé de cabillaud sur les légumes avec sel, poivre, tomates cerises, rondelle de citron, ail et herbes.",
+      "en": "Nestle a cod fillet atop the vegetables; add salt, pepper, cherry tomatoes, a lemon slice, garlic, thyme, and dill."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Rưới 1 tbsp vang trắng (hoặc bản 0% cồn) và 1 tbsp dầu olive (hoặc đặt 10 g bơ) vào từng gói.",
+      "fr": "Arroser chaque pavé d'1 c. à s. de vin blanc (ou jus citronné) et d'1 c. à s. d'huile d'olive ou 10 g de beurre.",
+      "en": "Drizzle 1 tbsp wine (or 0% swap) and 1 tbsp olive oil (or a 10 g knob of butter) over each fillet."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Gập nửa giấy còn lại phủ kín lên cá, rồi gấp cuốn mép từng nếp nhỏ chồng lên nhau liên tục quanh viền thật kín hơi (đảm bảo hơi nước không thoát ra ngoài!).",
+      "fr": "Rabattre le papier et plier soigneusement les bords en petits plis superposés bien hermétiques tout autour.",
+      "en": "Fold the parchment over and crimp the entire edge with tight overlapping pleats so zero aromatic steam can escape."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt 4 gói lên khay nướng ở 200°C trong 13–15 phút (gói giấy phồng căng như chiếc gối là chín hoàn hảo!); đặt nguyên gói ra đĩa và để mỗi người tự rạch mở…",
+      "fr": "Cuire 13–15 min à 200 °C jusqu'à ce que les papillotes gonflent bien ; ouvrir directement dans chaque assiette !",
+      "en": "Bake 13–15 minutes at 200°C until parcels balloon dramatically; place whole on plates and slit open tableside!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Đừng cắt rau củ quá dày! Nếu dùng cà rốt cắt khúc to, cá sẽ chín mà cà rốt vẫn sượng — thái sợi tăm Julienne giúp cả cá lẫn rau chín hoàn hảo ở phút thứ 14!",
+    "fr": "Taillez toujours les carottes en julienne très fine (2 mm) : elles seront tendres exactement au même instant que le poisson !",
+    "en": "Slice carrots paper-thin (2 mm julienne) so they turn tender-crisp at the exact minute the fish finishes flaking!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cẩn thận hơi nước thơm nóng khi rạch chữ X trên đỉnh gói giấy — toàn bộ nước cốt cá + rau củ + chanh thảo mộc tạo…",
+      "fr": "Inciser en croix avec précaution face à la vapeur parfumée et déguster directement dans le papier avec du riz ou pain.",
+      "en": "Carefully cut an X across the puffed top (mind the hot fragrant steam!) and spoon the sweet herb broth over rice!"
+    },
+    {
+      "vi": "Món ăn chuẩn lành mạnh (Healthy) giàu đạm và vitamin, hoàn hảo cho bữa tối thanh nhẹ trong tuần.",
+      "fr": "Un dîner léger, complet et raffiné prêt en moins de 30 minutes sans salir aucun plat !",
+      "en": "A light, wholesome, gourmet dinner ready in under 30 minutes with virtually zero cleanup."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Bốn gói giấy nến phồng căng như gối mở ra ngay tại bàn, bùng nổ hơi thơm cá tuyết trắng tuyết, rau củ thái sợi Julienne, vang trắng và cỏ xạ hương!",
+    "fr": "Sachets de papier cuisson gonflés au four s'ouvrant à table sur un dos de cabillaud fondant et julienne de légumes parfumée",
+    "en": "Puffed parchment parcels cut open tableside in a fragrant cloud of flaky white cod, julienned vegetables & lemon herbs"
+  },
+  "story": {
+    "vi": "Kỹ thuật 'En Papillote' (gói giấy nướng hơi) xuất hiện từ thế kỷ 17 tại Pháp: thanh nhẹ bậc nhất, gần như không dầu mỡ, không ám mùi tanh cả nhà và rửa chén trong 30 giây — món tối ngày thường chuẩn Pháp lý tưởng nhất!",
+    "fr": "Cuisson santé et élégante depuis le XVIIe siècle : zéro odeur de poisson, zéro vaisselle et 100 % des parfums préservés !",
+    "en": "France's cleanest weeknight marvel since the 1600s—zero fish odor, zero greasy pans, and 100% locked-in aroma!"
+  }
+}

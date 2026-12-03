@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 14 — Salon de Thé, Mứt Quả & Apéritif Pháp",
+    "fr": "Bếp Pháp Vol. 14 — Salon de Thé, Confitures & Apéritif",
+    "en": "Bếp Pháp Vol. 14 — Salon de Thé, Preserves & Apéritif"
+  },
+  "subtitle": {
+    "vi": "16 món trà chiều & tủ bếp: Tarte Bourdaloue, Saint-Honoré, Fraisier, Sablés Bretons, Sô-cô-la nóng Paris, Confit hành & Kir Royal",
+    "fr": "16 douceurs et conserves : Bourdaloue, Saint-Honoré, Fraisier, Sablés bretons, Chocolat chaud, Confit d'oignons & Kir Royal",
+    "en": "16 salon & pantry treasures: Pear Bourdaloue, Saint-Honoré, Fraisier, Breton Sablés, Parisian Hot Chocolate & Kir Royal"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-patisserie",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#8C3446",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 14 · Salon de Thé, Mứt Quả & Apéritif Pháp",
+    "badge": {
+      "vi": "TẬP 14 · SALON DE THÉ & GARDE-MANGER",
+      "fr": "TOME 14 · SALON DE THÉ & GARDE-MANGER",
+      "en": "VOL. 14 · SALON DE THÉ & GARDE-MANGER"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 14",
+      "fr": "Bếp Pháp · Volume 14",
+      "en": "Bếp Pháp · Volume 14"
+    },
+    "title_sub": {
+      "vi": "Salon de Thé, Mứt Quả & Apéritif Pháp",
+      "fr": "Salon de Thé, Confitures & Apéritif",
+      "en": "Salon de Thé, Preserves & Apéritif"
+    },
+    "subtitle": {
+      "vi": "16 món trà chiều & tủ bếp: Tarte Bourdaloue, Saint-Honoré, Fraisier, Sablés Bretons, Sô-cô-la nóng Paris, Confit hành & Kir Royal",
+      "fr": "16 douceurs et conserves : Bourdaloue, Saint-Honoré, Fraisier, Sablés bretons, Chocolat chaud, Confit d'oignons & Kir Royal",
+      "en": "16 salon & pantry treasures: Pear Bourdaloue, Saint-Honoré, Fraisier, Breton Sablés, Parisian Hot Chocolate & Kir Royal"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 CÔNG THỨC TẬP 14",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES VOL. 14",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES VOL. 14"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Chào mừng bạn mở trang sách Bếp Pháp!",
+      "fr": "<b>Bon appétit !</b> Bienvenue dans ce carnet de cuisine française !",
+      "en": "<b>Bon appétit!</b> Welcome into this chapter of French home cooking!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 14 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 14",
+      "en": "bếp pháp culinary handbook · volume 14"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "chef_henri_paris",
+      "madame_claire_normandie",
+      "tante_margaux_bordeaux"
+    ],
+    "mentor_colors": [
+      "#8C3446",
+      "#233D5E",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#8C3446",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 14 · SALON DE THÉ, MỨT QUẢ & APÉRITIF PHÁP",
+      "q": "Nghệ Thuật Trà Chiều Paris, Tủ Mứt Mùa & Giờ Vàng Apéritif",
+      "story": "Khép lại hành trình 14 Tập · 224 Món Bếp Pháp bằng những khoảnh khắc đời sống thi vị nhất của người Pháp: buổi chiều ngồi Salon de Thé nhấp sô-cô-la nóng đặc sánh cùng lát Fraisier hay Sablé bơ muối, cất giữ hương mùa hè trong hũ mứt Garde-Manger, và nâng ly Kir buổi chiều tà bên đĩa Apéritif!",
+      "mentors_head": "3 CỐ VẤN ĐỒNG HÀNH TẬP 14",
+      "mentors": [
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Dẫn dắt kỹ thuật cốt lõi và chuẩn vị vùng miền của tập sách."
+        ],
+        [
+          "Bà Claire · Normandie",
+          "Gợi ý chọn bơ, gia vị và mẹo thay thế nguyên liệu thực tế tại nhà."
+        ],
+        [
+          "Cô Margaux · Bordeaux",
+          "Khóa nhịp lửa, thời gian nướng–hầm và cách bày biện bàn ăn Pháp."
+        ]
+      ],
+      "b_right": "NGUYÊN TẮC VÀNG KHI THỰC HÀNH",
+      "w_title": "1. Chuẩn Bị Sẵn Sàng (Mise en Place)",
+      "w_rules_title": "3 Bí quyết thành công ngay lần đầu",
+      "w_r1": [
+        "Cân đong chính xác nguyên liệu",
+        "Đọc trọn 6 bước và cân sẵn bơ, bột, gia vị trước khi bật bếp"
+      ],
+      "w_r2": [
+        "Tôn trọng nhiệt độ và thời gian nghỉ",
+        "Nhiệt độ phòng, ủ lạnh hay hầm lửa nhỏ quyết định 80% độ ngon"
+      ],
+      "w_r3": [
+        "Linh hoạt nguyên liệu Việt Nam",
+        "Tận dụng bảng gợi ý thay thế và phiên bản 0% cồn cuối mỗi trang"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Mỗi món đều có phiên âm IPA & cách đọc ngắn để bạn gọi tên chuẩn như người Paris!"
+    },
+    "fr": {
+      "b_left": "VOL. 14 · SALON DE THÉ, CONFITURES & APÉRITIF",
+      "q": "L'Art du Salon de Thé, des Confitures & de l'Apéritif",
+      "story": "Pour clore nos 14 tomes et 224 recettes : les plaisirs parisiens du goûter au salon de thé, les bocaux du garde-manger et la convivialité de l'apéritif français.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 14",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Guide les gestes clés et l'équilibre des saveurs."
+        ],
+        [
+          "Madame Claire · Normandie",
+          "Partage ses astuces d'ingrédients et d'équivalences maison."
+        ],
+        [
+          "Tante Margaux · Bordeaux",
+          "Veille aux cuissons justes et à l'art de la table française."
+        ]
+      ],
+      "b_right": "RÈGLES D'OR EN CUISINE",
+      "w_title": "1. La Mise en Place avant tout",
+      "w_rules_title": "3 Clés pour réussir dès la première fois",
+      "w_r1": [
+        "Peser avec précision",
+        "Préparer chaque ingrédient avant d'allumer le feu"
+      ],
+      "w_r2": [
+        "Respecter températures et repos",
+        "Chaleur douce ou repos au frais font la texture"
+      ],
+      "w_r3": [
+        "Adapter avec justesse",
+        "Chaque fiche propose des alternatives pratiques sans alcool"
+      ],
+      "an_tip": "<b>Astuce :</b> Chaque recette inclut sa prononciation IPA et son équilibre des 5 notes."
+    },
+    "en": {
+      "b_left": "VOL. 14 · SALON DE THÉ, PRESERVES & APÉRITIF",
+      "q": "The Art of the Parisian Tea Salon, Pantry Preserves & Apéritif",
+      "story": "Closing our 14-volume, 224-recipe journey with France's daily rituals of joy: afternoon pastries in a Parisian Salon de Thé, sunlit pantry jars, and the convivial apéritif hour.",
+      "mentors_head": "YOUR VOLUME 14 MENTORS",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Guides the core French techniques and flavor balance."
+        ],
+        [
+          "Madame Claire · Normandy",
+          "Shares practical ingredient tips and home-cook swaps."
+        ],
+        [
+          "Tante Margaux · Bordeaux",
+          "Masters heat timing, finishing touches, and French table craft."
+        ]
+      ],
+      "b_right": "GOLDEN HOME-KITCHEN RULES",
+      "w_title": "1. Start with Calm Mise en Place",
+      "w_rules_title": "Three keys to first-try success",
+      "w_r1": [
+        "Weigh ingredients upfront",
+        "Measure butter, flour, and aromatics before heating the pan"
+      ],
+      "w_r2": [
+        "Honor temperature & resting",
+        "Gentle heat and proper chilling create authentic French texture"
+      ],
+      "w_r3": [
+        "Use practical local swaps",
+        "Every spread includes real Vietnam swaps and 0% alcohol options"
+      ],
+      "an_tip": "<b>Kitchen Tip:</b> Every dish includes IPA phonetics and 5-note balance guidance!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Dẫn Nhập <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Chương Tập 14 <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Intro <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Intro <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "HƯƠNG VỊ XUÂN – HẠ",
+      "sl": "Nguyên liệu tươi sáng, chua thanh, thảo mộc vườn và trái cây chín mọng",
+      "hr": "HƯƠNG VỊ THU – ĐÔNG",
+      "sr": "Nồi hầm ấm áp, bơ cháy thơm nồng, phô mai tan chảy và bánh lò nóng"
+    },
+    "fr": {
+      "hl": "SAVEURS PRINTEMPS–ÉTÉ",
+      "sl": "Produits frais, herbes du jardin, agrumes et fruits de saison",
+      "hr": "SAVEURS AUTOMNE–HIVER",
+      "sr": "Mijotés réconfortants, beurre noisette, fromages et four chaud"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER TABLE",
+      "sl": "Bright herbs, fresh citrus, tender produce, and sunlit flavors",
+      "hr": "AUTUMN–WINTER TABLE",
+      "sr": "Cozy braises, brown butter, melted cheese, and warm oven bakes"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#8C3446",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "BẢN ĐỒ 4 CHƯƠNG TẬP 14",
+      "fr": "CARTE DES 4 CHAPITRES · VOL. 14",
+      "en": "FOUR CHAPTERS OF VOLUME 14"
+    },
+    "right_banner": {
+      "vi": "ĐIỂM NHẤN TERROIR & KỸ PHÁP",
+      "fr": "TERROIR & SAVOIR-FAIRE",
+      "en": "TERROIR & TECHNIQUE HIGHLIGHTS"
+    },
+    "essay_title": {
+      "vi": "Nghệ Thuật Trà Chiều Paris, Tủ Mứt Mùa & Giờ Vàng Apéritif",
+      "fr": "L'Art du Salon de Thé, des Confitures & de l'Apéritif",
+      "en": "The Art of the Parisian Tea Salon, Pantry Preserves & Apéritif"
+    },
+    "essay_body": {
+      "vi": "Khép lại hành trình 14 Tập · 224 Món Bếp Pháp bằng những khoảnh khắc đời sống thi vị nhất của người Pháp: buổi chiều ngồi Salon de Thé nhấp sô-cô-la nóng đặc sánh cùng lát Fraisier hay Sablé bơ muối, cất giữ hương mùa hè trong hũ mứt Garde-Manger, và nâng ly Kir buổi chiều tà bên đĩa Apéritif!",
+      "fr": "Pour clore nos 14 tomes et 224 recettes : les plaisirs parisiens du goûter au salon de thé, les bocaux du garde-manger et la convivialité de l'apéritif français.",
+      "en": "Closing our 14-volume, 224-recipe journey with France's daily rituals of joy: afternoon pastries in a Parisian Salon de Thé, sunlit pantry jars, and the convivial apéritif hour."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Công Thức Tập 14",
+      "fr": "4 Chapitres · 16 Recettes Vol. 14",
+      "en": "4 Chapters · 16 Recipes Vol. 14"
+    },
+    "table_rows": [
+      {
+        "color": "#8C3446",
+        "cols": {
+          "vi": [
+            "Ch.1 · Tủ Bánh Cao Cấp…",
+            "Bánh Tart Lê Kem Hạnh Nhân, Bánh Xu Kem Caramel…",
+            "Bánh Tart lê hạnh nhân Bourdaloue, bánh xu caramel Saint-Honoré…"
+          ],
+          "fr": [
+            "Ch.1 · Grands Gâteaux…",
+            "Tarte Bourdaloue aux Poires & Amandes…",
+            "Tarte Bourdaloue aux poires, Saint-Honoré caramel, Fraisier…"
+          ],
+          "en": [
+            "Ch.1 · Grand Parisian…",
+            "Pear & Almond Cream Tarte Bourdaloue, Parisian…",
+            "Pear almond Bourdaloue, caramel puff Saint-Honoré, strawberry…"
+          ]
+        }
+      },
+      {
+        "color": "#C99936",
+        "cols": {
+          "vi": [
+            "Ch.2 · Bánh Quy Bơ…",
+            "Bánh Quy Bơ Muối Bretagne, Bánh Tai Heo Ngàn Lớp…",
+            "Bánh quy bơ muối Bretagne, bánh tai heo ngàn lớp Palmiers, bánh…"
+          ],
+          "fr": [
+            "Ch.2 · Biscuits au…",
+            "Sablés Bretons au Beurre Demi-Sel, Palmiers…",
+            "Sablés bretons demi-sel, Palmiers caramélisés, Tuiles aux…"
+          ],
+          "en": [
+            "Ch.2 · Butter Biscuits…",
+            "Salted-Butter Breton Sablé Cookies, Crisp…",
+            "Salted-butter Breton Sablés, caramelized Palmiers, crisp almond…"
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.3 · Mứt Quả, Confit…",
+            "Mứt Dâu Tây Vani Hũ Thủy Tinh, Mứt Vỏ Cam Sợi Óng…",
+            "Mứt dâu tây vani Bourbon, mứt vỏ cam sợi óng ánh, mứt hành tây…"
+          ],
+          "fr": [
+            "Ch.3 · Confitures…",
+            "Confiture de Fraises à la Vanille Bourbon…",
+            "Confiture de fraises vanille, Marmelade d'oranges, Confit…"
+          ],
+          "en": [
+            "Ch.3 · French…",
+            "Vanilla-Bean Strawberry Confiture, French Fine-Cut…",
+            "Vanilla strawberry confiture, fine-cut orange marmalade…"
+          ]
+        }
+      },
+      {
+        "color": "#4A6B54",
+        "cols": {
+          "vi": [
+            "Ch.4 · Bàn Tiệc…",
+            "Patê Rillettes Cá Hồi Thì Là Hai Tầng, Xốt Chấm Cá…",
+            "Patê Rillettes cá hồi hai tầng thì là, xốt chấm cá cơm Provence…"
+          ],
+          "fr": [
+            "Ch.4 · L'Heure…",
+            "Rillettes aux Deux Saumons & Aneth, Anchoïade…",
+            "Rillettes aux deux saumons, Anchoïade provençale, Torsades…"
+          ],
+          "en": [
+            "Ch.4 · The Convivial…",
+            "Two-Salmon & Fresh Dill Rillettes, Provençal…",
+            "Two-salmon dill rillettes, Provençal Anchoïade dip, crisp Comté…"
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hành trình Tập 14:</b> 16 công thức chọn lọc với định lượng gam/ml chuẩn xác, 6 bước minh họa màu nước và hướng dẫn mua nguyên liệu tại Việt Nam.",
+      "fr": "<b>Parcours Vol. 14 :</b> 16 recettes illustrées étape par étape à l'aquarelle avec grammages précis et astuces terroir.",
+      "en": "<b>Volume 14 Journey:</b> 16 curated recipes with gram-accurate ratios, 6 watercolor step panels, and practical swaps."
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ chương để đi thẳng đến nhóm món yêu thích trong Tập 14.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 14.",
+      "en": "Tap any card to jump directly into that Volume 14 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "ch01",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.1 · Tủ Bánh Cao Cấp…",
+          "fr": "Ch.1 · Grands Gâteaux…",
+          "en": "Ch.1 · Grand Parisian…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Bánh Tart Lê Kem Hạnh Nhân, Bánh Xu Kem…",
+          "fr": "Tarte Bourdaloue aux Poires & Amandes…",
+          "en": "Pear & Almond Cream Tarte Bourdaloue, Parisian…"
+        }
+      },
+      {
+        "chapter_id": "ch02",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.2 · Bánh Quy Bơ…",
+          "fr": "Ch.2 · Biscuits au…",
+          "en": "Ch.2 · Butter Biscuits…"
+        },
+        "place": {
+          "vi": "Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Nord & Ouest Beurre–Cidre",
+          "en": "North & Atlantic Butter Coast"
+        },
+        "signature": {
+          "vi": "Bánh Quy Bơ Muối Bretagne, Bánh Tai Heo Ngàn…",
+          "fr": "Sablés Bretons au Beurre Demi-Sel, Palmiers…",
+          "en": "Salted-Butter Breton Sablé Cookies, Crisp…"
+        }
+      },
+      {
+        "chapter_id": "ch03",
+        "image": "landmarks/landmark_bordeaux_perigord.png",
+        "name": {
+          "vi": "Ch.3 · Mứt Quả, Confit…",
+          "fr": "Ch.3 · Confitures…",
+          "en": "Ch.3 · French…"
+        },
+        "place": {
+          "vi": "Tây Nam · Bordeaux & Basque",
+          "fr": "Sud-Ouest · Bordeaux & Basque",
+          "en": "Southwest · Bordeaux & Basque"
+        },
+        "signature": {
+          "vi": "Mứt Dâu Tây Vani Hũ Thủy Tinh, Mứt Vỏ Cam Sợi…",
+          "fr": "Confiture de Fraises à la Vanille Bourbon…",
+          "en": "Vanilla-Bean Strawberry Confiture, French…"
+        }
+      },
+      {
+        "chapter_id": "ch04",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.4 · Bàn Tiệc…",
+          "fr": "Ch.4 · L'Heure…",
+          "en": "Ch.4 · The Convivial…"
+        },
+        "place": {
+          "vi": "Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Nord & Ouest Beurre–Cidre",
+          "en": "North & Atlantic Butter Coast"
+        },
+        "signature": {
+          "vi": "Patê Rillettes Cá Hồi Thì Là Hai Tầng, Xốt…",
+          "fr": "Rillettes aux Deux Saumons & Aneth, Anchoïade…",
+          "en": "Two-Salmon & Fresh Dill Rillettes, Provençal…"
+        }
+      }
+    ]
+  }
+}

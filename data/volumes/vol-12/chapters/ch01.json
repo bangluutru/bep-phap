@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#A87D28",
+  "title": {
+    "vi": "Chương 1 · Khai Vị Lễ Hội Noël & Bàn Tiệc Khởi Đầu",
+    "fr": "Chap. 1 · Entrées Festives du Réveillon",
+    "en": "Ch.1 · Festive Noël Starters & Canapés"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Khai Vị Lễ Hội Noël & Bàn Tiệc Khởi Đầu",
+    "fr": "CH.1 · Entrées Festives du Réveillon",
+    "en": "CH.1 · Festive Noël Starters & Canapés"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Khai Vị Lễ Hội…",
+    "fr": "Ch.1 · Entrées Festives…",
+    "en": "Ch.1 · Festive Noël…"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "coquilles-saint-jacques-gratinees",
+    "blinis-saumon-fume-creme",
+    "feuilletes-escargots-champignons",
+    "boudin-blanc-aux-pommes-noel"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · BẮC & TÂY BẮC BƠ–TÁO",
+      "fr": "CHAPITRE 1 · NORD & OUEST BEURRE–CIDRE",
+      "en": "CHAPTER 1 · NORTH & ATLANTIC BUTTER COAST"
+    },
+    "title": {
+      "vi": "Khai Vị Lễ Hội Noël & Bàn Tiệc Khởi Đầu",
+      "fr": "Entrées Festives du Réveillon",
+      "en": "Festive Noël Starters & Canapés"
+    },
+    "lead": {
+      "vi": "Sò điệp nướng kem nấm, bánh Blinis cá hồi xông khói, bánh ngàn lớp nấm bơ tỏi và xúc xích trắng áp chảo táo",
+      "fr": "Coquilles Saint-Jacques gratinées, Blinis saumon fumé, Feuilletés aux champignons et Boudin blanc aux pommes",
+      "en": "Gratinéed scallops, smoked salmon blinis, garlic-herb mushroom puffs, and boudin blanc with caramel apples"
+    },
+    "landmark_name": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "landmark_place": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "story": {
+      "vi": "Bốn món khai vị tiệc Pháp luôn ưu tiên chuẩn bị sẵn từ chiều — đến giờ khách ngồi vào bàn chỉ mất 10 phút nướng nóng giòn!",
+      "fr": "Quatre entrées de fête pensées pour s'organiser à l'avance et n'enfourner que 10 minutes avant de passer à table.",
+      "en": "Four make-ahead French holiday starters that need only a quick 10-minute warm-up when guests arrive."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Cồi sò điệp tươi lớn (hoặc đông lạnh rã đông…",
+        "Bột mì đa dụng & bột nở (hoặc 40 g bột kiều mạch…",
+        "Đế bánh ngàn lớp sẵn (Puff pastry) giữ lạnh"
+      ],
+      "fr": [
+        "Noix de Saint-Jacques fraîches",
+        "Farine de blé (ou mix sarrasin) & levure",
+        "Pâte feuilletée pur beurre froide"
+      ],
+      "en": [
+        "Large sea scallops, patted dry",
+        "All-purpose flour & baking powder",
+        "Chilled all-butter puff pastry sheet"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Bốn món khai vị tiệc Pháp luôn ưu tiên chuẩn bị sẵn từ chiều — đến giờ khách ngồi vào bàn chỉ mất 10 phút nướng…</span>",
+      "fr": "<b>Note chap. 1 :</b><span>Quatre entrées de fête pensées pour s'organiser à l'avance et n'enfourner que 10 minutes avant de passer à table.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Four make-ahead French holiday starters that need only a quick 10-minute warm-up when guests arrive.</span>"
+    },
+    "card_descs": {
+      "coquilles-saint-jacques-gratinees": {
+        "vi": "Cồi sò điệp ngọt giòn ôm trong xốt kem vang trắng nấm mỡ thơm ngậy, phủ lớp vụn bánh mì phô mai Gruyère…",
+        "fr": "Noix de Saint-Jacques nappées d'une sauce crémeuse aux champignons et vin blanc, gratinées sous chapelure dorée",
+        "en": "Sweet sea scallops bathed in velvety white-wine mushroom cream and broiled under golden Gruyère crumbs"
+      },
+      "blinis-saumon-fume-creme": {
+        "vi": "Những chiếc bánh rán mini mềm xốp phồng ấm áp, phết kem chua chanh thì là mát thanh và cuộn hoa cá hồi xông…",
+        "fr": "Petits blinis maison moelleux garnis de crème fraîche citronnée à l'aneth et de belles lanières de saumon fumé",
+        "en": "Warm fluffy mini buckwheat-wheat pancakes crowned with zesty dill crème fraîche and silky smoked salmon"
+      },
+      "feuilletes-escargots-champignons": {
+        "vi": "Vỏ bánh ngàn lớp nở giòn tan vàng rực như nắng, ôm trọn nhân nấm rừng xào bơ tỏi ngò tây Bourgogne thơm lừng…",
+        "fr": "Pâte feuilletée dorée et croustillante garnie d'une poêlée forestière au beurre d'ail et persil façon Bourgogne",
+        "en": "Crisp golden puff-pastry pillows overflowing with Burgundy garlic-parsley buttered forest mushrooms"
+      },
+      "boudin-blanc-aux-pommes-noel": {
+        "vi": "Xúc xích trắng sữa béo thanh kiểu Pháp (hoặc tự cuộn tại nhà không vỏ ruột!) áp chảo bơ vàng ruộm cùng múi…",
+        "fr": "Boudin blanc délicat à la volaille et crème doré au beurre doux, accompagné de quartiers de pommes caramélisées",
+        "en": "Silky French cream-and-poultry white sausage browned in butter alongside warm caramelized apple wedges"
+      }
+    }
+  }
+}

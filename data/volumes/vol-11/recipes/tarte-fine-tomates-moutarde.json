@@ -1,0 +1,216 @@
+{
+  "id": "tarte-fine-tomates-moutarde",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Tart Cà Chua Mù Tạt (Tarte Fine Tomates)",
+    "fr": "Tarte Fine aux Tomates & Moutarde Dijon",
+    "en": "Crisp French Tomato & Dijon Puff Tart"
+  },
+  "phonetic": {
+    "ipa": "/taʁt fin o tɔ.mat/",
+    "vi_read": "Tác-tơ Phin ô Tô-mát",
+    "search_ascii": "tarte fine aux tomates moutarde dijon puff pastry summer tart"
+  },
+  "time": "37'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 5,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.4,
+      "label": {
+        "vi": "Khay Nóng 210°C & Thấm Khô Cà Chua",
+        "fr": "Plaque Brûlante & Tomates Épongées",
+        "en": "Hot Deck Bake & Blotted Tomatoes"
+      },
+      "note": {
+        "vi": "Ba lớp bảo vệ (thấm cà chua + vụn bánh mì + khay nóng) giúp vỏ ngàn lớp mỏng giòn tan từ viền vào tận tâm bánh.",
+        "fr": "Tomates dégorgées, chapelure et plaque chaude assurent un feuilletage sec et craquant jusqu'au centre.",
+        "en": "Blotted tomatoes, breadcrumb barrier, and hot tray guarantee crisp puff layers all the way to the center."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ ngàn lớp bơ nguyên chất (Pâte Feuilletée)",
+      "fr": "1 pâte feuilletée pur beurre (26 cm)",
+      "en": "1 all-butter puff pastry sheet",
+      "amount": "1 tấm (250 g)"
+    },
+    {
+      "vi": "Cà chua chín đỏ thịt chắc (thái lát 5 mm)",
+      "fr": "Tomates mûres charnues (5 mm)",
+      "en": "Ripe meaty tomatoes, 5 mm slices",
+      "amount": "550 g (4–5 quả)"
+    },
+    {
+      "vi": "Mù tạt Dijon (1.5 tbsp) + Mù tạt hạt (1 tbsp)",
+      "fr": "Moutarde Dijon + à l'ancienne",
+      "en": "Smooth & grainy Dijon mustard",
+      "amount": "2.5 tbsp"
+    },
+    {
+      "vi": "Vụn bánh mì khô hoặc bột hạnh nhân (hút ẩm 100%!)",
+      "fr": "Chapelure ou poudre d'amande",
+      "en": "Breadcrumbs or almond meal",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Cỏ xạ hương tươi, 1 tép tỏi băm & dầu olive EVOO",
+      "fr": "Thym frais, ail & huile d'olive",
+      "en": "Fresh thyme, garlic & olive oil",
+      "amount": "2 tbsp dầu"
+    },
+    {
+      "vi": "Phô mai Comté/Gruyère bào (tùy chọn) & húng quế",
+      "fr": "Comté râpé (facultatif) & basilic",
+      "en": "Optional Comté & fresh basil",
+      "amount": "40 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết VÀNG chống ướt nhão đế ngàn lớp → Rắc muối nhẹ lên lát cà chua đặt trên khăn giấy 12 phút thấm bớt nước thừa + rắc 2 tbsp vụn…",
+      "fr": "Fond ultra-croquant → Faire dégorger les tranches de tomates 12 min sur papier absorbant + voile de chapelure !",
+      "en": "Zero-soggy secret → Salt and blot tomato slices on paper towels 12 min + dust crumbs over the Dijon layer!"
+    },
+    {
+      "vi": "Đừng lo 2.5 tbsp mù tạt Dijon bị cay nồng! → Khi nướng 210°C trong 25 phút, vị cay hăng của mù tạt tan biến hoàn toàn, chỉ còn hậu vị…",
+      "fr": "Magie de la cuisson → Au four, la moutarde de Dijon perd son piquant vif pour devenir douce et profonde.",
+      "en": "Oven alchemy → Baking mellows sharp Dijon into rich, savory-nutty depth with zero harsh burn!"
+    },
+    {
+      "vi": "100% Thuần Chay nếu dùng vỏ ngàn lớp dầu thực vật → Bỏ phô mai Comté, chỉ giữ mù tạt + cà chua + cỏ xạ hương + húng quế tươi vẫn là…",
+      "fr": "Pure tradition → Sans fromage, uniquement moutarde, tomates rôties, thym et basilic frais !",
+      "en": "Purist classic → Skip cheese altogether—classic French tomato tart shines purely with Dijon, tomatoes & herbs!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Thái 550 g cà chua chín thịt chắc thành lát tròn 5 mm; xếp 1 lớp lên khăn giấy rắc nhẹ 1/2 tsp muối biển để 12 phút rồi dùng khăn giấy thấm khô bề mặt!",
+      "fr": "Trancher les tomates à 5 mm, saler légèrement et éponger 12 min sur papier absorbant.",
+      "en": "Slice meaty ripe tomatoes 5 mm thick, salt lightly, and blot dry on paper towels for 12 minutes."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Làm nóng lò 210°C (kèm 1 khay nướng đặt sẵn trong lò cho nóng đáy giúp đế siêu giòn!).",
+      "fr": "Préchauffer le four à 210 °C avec une plaque chaude à l'intérieur pour saisir le dessous.",
+      "en": "Preheat oven to 210°C with a baking sheet heating inside so the bottom crust crisps instantly."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Trải tấm vỏ ngàn lớp bơ lạnh lên tờ giấy nến (cắt tròn 26 cm hoặc để vuông), dùng mũi dao khứa nhẹ viền cách mép 1.5 cm (không cắt đứt!) và châm lỗ nĩa phần…",
+      "fr": "Inciser légèrement un cadre à 1,5 cm du bord sur la pâte feuilletée froide et piquer tout le centre.",
+      "en": "Score a shallow 1.5 cm border around cold puff pastry on parchment and dock the inner center with a fork."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Phết đều 2.5 tbsp mù tạt Dijon (+ mù tạt hạt) kín phần lòng giữa, rắc 2 tbsp vụn bánh mì khô (hoặc phô mai Comté bào) làm lớp màng chống ẩm hoàn hảo.",
+      "fr": "Étaler les 2,5 c. à s. de moutarde au centre et saupoudrer de 2 c. à s. de chapelure (ou Comté râpé).",
+      "en": "Spread Dijon mustard inside the border and scatter 2 tbsp breadcrumbs (or grated Comté) as moisture barrier."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Xếp chồng nhẹ những lát cà chua đã thấm khô thành vòng tròn hoa đồng tâm đẹp mắt; rưới 2 tbsp dầu olive, rắc cỏ xạ hương tươi, chút tỏi băm và tiêu đen.",
+      "fr": "Disposer les tomates en rosace serrée ; arroser d'huile d'olive, thym frais, ail fin et poivre noir.",
+      "en": "Shingle dried tomato slices in a tight rosette; drizzle olive oil, scatter fresh thyme, minced garlic & black pepper."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Trượt tờ giấy nến đặt thẳng lên khay nóng rực trong lò; nướng 210°C trong 24–27 phút tới viền bánh phồng ngàn lớp vàng sậm giòn tan! Rắc lá húng quế tươi ăn…",
+      "fr": "Glisser sur la plaque brûlante et cuire 24–27 min à 210 °C jusqu'à bordure feuilletée bien dorée ; finir au basilic.",
+      "en": "Slide onto the hot baking tray and bake 24–27 min at 210°C until puffed amber-crisp; finish with fresh basil!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Dùng nhiều loại cà chua nhiều màu (đỏ, vàng, cà chua sọc tím) xếp xen kẽ — chiếc bánh Tart sẽ đẹp rực rỡ như tranh sơn dầu Provence!",
+    "fr": "Alternez tomates rouges, jaunes et zébrées : votre tarte fine ressemblera à un tableau de Provence !",
+    "en": "Alternate red, yellow, and heirloom striped tomatoes for a tart that looks straight out of a Provence painting!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt miếng tam giác thưởng thức lúc còn ấm nóng cùng tô salad rau xanh giấm dầu olive — hoàn hảo cho bữa tối nhẹ ngày…",
+      "fr": "Servir tiède ou à température ambiante avec une salade verte croquante.",
+      "en": "Slice warm or room temperature beside crisp green salad for effortless summer elegance!"
+    },
+    {
+      "vi": "Cắt thành 12 ô vuông nhỏ làm món khai vị Apéritif rực rỡ sắc đỏ cực kỳ hút mắt!",
+      "fr": "Découpée en petits carrés dorés, elle fait sensation à l'apéritif.",
+      "en": "Cut into petite crimson squares for an instant, crowd-pleasing apéritif!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chỉ 5 nguyên liệu, 10 phút chuẩn bị: vỏ ngàn lớp bơ mỏng phết mù tạt Dijon, phủ khoanh cà chua chín đỏ, cỏ xạ hương và dầu olive nướng giòn!",
+    "fr": "La merveille de l'été en 5 ingrédients : feuilleté pur beurre, moutarde de Dijon, tomates mûres, thym et huile d'olive",
+    "en": "Summer's 5-ingredient miracle: flaky butter puff pastry swiped with sharp Dijon, ripe tomatoes, thyme & olive oil"
+  },
+  "story": {
+    "vi": "Món ăn mùa hè 'cứu cánh' nổi tiếng nhất mọi gian bếp Pháp: khi cà chua chín mọng vào vụ tháng 7–8, chỉ cần 1 tấm vỏ ngàn lớp, lọ mù tạt Dijon và nhánh cỏ xạ hương là có ngay bữa tối tuyệt phẩm!",
+    "fr": "Le réflexe gourmand de tous les étés français : la puissance de la moutarde de Dijon sublime la douceur de la tomate rôtie !",
+    "en": "Every French home cook's summer reflex—sharp Dijon mustard baked beneath sweet ripe tomatoes is pure alchemy!"
+  }
+}

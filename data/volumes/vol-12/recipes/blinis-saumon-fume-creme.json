@@ -1,0 +1,216 @@
+{
+  "id": "blinis-saumon-fume-creme",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "bretagne"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Blinis Cá Hồi Xông Khói Kem Chanh",
+    "fr": "Blinis au Saumon Fumé & Crème Aneth",
+    "en": "Smoked Salmon Blinis & Dill Cream"
+  },
+  "phonetic": {
+    "ipa": "/bli.ni o so.mɔ̃ fy.me/",
+    "vi_read": "Bli-ni ô Xô-mông Phuy-mê",
+    "search_ascii": "blinis saumon fume creme aneth smoked salmon dill creme fraiche canape"
+  },
+  "time": "35'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 4,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Tương Phản Nóng – Lạnh & Béo – Chua",
+        "fr": "Contraste Tiède–Frais & Gras–Citronné",
+        "en": "Warm–Cool & Rich–Zesty Balance"
+      },
+      "note": {
+        "vi": "Đánh bông riêng lòng trắng trứng giúp Blinis làm tại nhà nhẹ bổng hơn hẳn bánh công nghiệp; vỏ chanh vàng cắt gọn độ béo cá hồi.",
+        "fr": "Le blanc monté en neige allège le blini maison tandis que le zeste de citron réveille le gras du saumon.",
+        "en": "Folding whipped egg white makes homemade blinis feather-light while lemon zest cuts cleanly through rich salmon."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng & bột nở (hoặc 40 g bột kiều mạch…",
+      "fr": "Farine de blé (ou mix sarrasin) & levure",
+      "en": "All-purpose flour & baking powder",
+      "amount": "120 g + 1 tsp"
+    },
+    {
+      "vi": "Trứng gà (tách riêng lòng đỏ & lòng trắng) & sữa…",
+      "fr": "Œuf séparé & lait tiède",
+      "en": "Egg (separated) & warm milk",
+      "amount": "1 quả + 130 ml"
+    },
+    {
+      "vi": "Sữa chua Hy Lạp/Crème fraîche cho vỏ bánh & 15 g…",
+      "fr": "Yaourt grec & beurre fondu",
+      "en": "Greek yogurt & melted butter",
+      "amount": "50 g + 15 g"
+    },
+    {
+      "vi": "Cá hồi xông khói cắt lát mỏng (Smoked salmon)",
+      "fr": "Saumon fumé en fines tranches",
+      "en": "Thinly sliced smoked salmon",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Kem chua Crème fraîche (hoặc kem phô mai + sữa…",
+      "fr": "Crème fraîche épaisse",
+      "en": "Thick crème fraîche",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Thì là tươi băm, vỏ & nước chanh vàng, trứng cá…",
+      "fr": "Aneth frais, citron jaune & œufs de truite",
+      "en": "Fresh dill, lemon zest/juice & roe (opt.)",
+      "amount": "2 tbsp + 1 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tự làm Crème fraîche ăn cá hồi tại Việt Nam → Đánh đều 100 g kem phô mai (Cream cheese) + 60 g sữa chua không đường + 1 tsp nước cốt…",
+      "fr": "Crème express → Fouetter 100 g fromage frais, 60 g yaourt nature et 1 c. à c. de jus de citron.",
+      "en": "Easy cream swap → Whisk 100 g cream cheese with 60 g plain yogurt and 1 tsp lemon juice for silky tang."
+    },
+    {
+      "vi": "Phiên bản chay sang trọng → Thay cá hồi xông khói bằng cà rốt thái sợi mỏng ướp muối xông khói + dầu olive + thì là, hoặc bơ sáp…",
+      "fr": "Option végétarienne → Garnir de lamelles d'avocat citronné, concombre croquant et aneth frais.",
+      "en": "Vegetarian elegance → Crown warm blinis with lemony avocado ribbons, cucumber curls, and fresh dill."
+    },
+    {
+      "vi": "Thì là tươi chợ Việt Nam → Chính là Aneth Pháp! Hương thì là Việt rất thơm, chỉ cần nhặt phần lá tơ non bỏ cọng cứng.",
+      "fr": "Aneth tendre → Ciseler uniquement les pluches fines juste avant de mélanger à la crème.",
+      "en": "Tender dill fronds → Snip only the feathery tips right before folding into the lemon cream."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn 120 g bột mì + 1 tsp bột nở + 1/4 tsp muối trong âu lớn; khoét lỗ giữa cho 1 lòng đỏ trứng, 130 ml sữa ấm, 50 g sữa chua và 15 g bơ chảy khuấy mịn.",
+      "fr": "Mélanger farine, levure et sel ; incorporer jaune d'œuf, lait tiède, yaourt et beurre fondu jusqu'à pâte lisse.",
+      "en": "Whisk flour, baking powder, and salt; stir in egg yolk, warm milk, yogurt, and melted butter until smooth."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh bông cứng 1 lòng trắng trứng với 1 nhúm muối nhỏ, rồi nhẹ tay gập (fold) vào âu bột để tạo độ phồng xốp như mây (nghỉ bột 15 phút).",
+      "fr": "Monter le blanc en neige ferme puis l'incorporer délicatement à la pâte ; laisser reposer 15 min.",
+      "en": "Whip egg white to stiff peaks and gently fold into batter; rest 15 minutes for cloud-like loft."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh đều 150 g Crème fraîche với vỏ bào 1 quả chanh vàng, 1 tbsp nước chanh, 2 tbsp thì là băm nhỏ và tiêu đen xay mới; giữ lạnh.",
+      "fr": "Fouetter la crème fraîche avec zeste et jus de citron, aneth ciselé et poivre du moulin ; réserver au frais.",
+      "en": "Whisk crème fraîche with lemon zest, 1 tbsp lemon juice, snipped dill, and cracked black pepper; chill."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Quét một lớp bơ thật mỏng lên chảo chống dính lửa vừa-nhỏ; múc từng thìa bột nhỏ (đường kính 5–6 cm) rán 1.5 phút đến khi nổi bọt tăm.",
+      "fr": "Sur poêle chaude légèrement beurrée, déposer des cuillerées de pâte (5–6 cm) et cuire 1 min 30 jusqu'aux petites bulles.",
+      "en": "Brush a skillet lightly with butter over medium-low heat; drop spoonfuls (5–6 cm) and cook 90 sec until bubbles form."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Lật mặt rán thêm 45–60 giây cho vàng ươm phồng tròn (được khoảng 18–20 chiếc mini Blinis); xếp lên khay phủ khăn sạch giữ hơi ấm.",
+      "fr": "Retourner 1 minute jusqu'à belle couleur dorée (18 à 20 blinis) et garder tièdes sous un linge propre.",
+      "en": "Flip 45–60 seconds until golden pillows form (yields 18–20 mini blinis); keep warm under a clean towel."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Phết 1 thìa kem chanh thì là lên mỗi chiếc bánh ấm, cuộn 1 dải cá hồi xông khói hình nụ hoa, điểm nhánh thì là xanh và vài hạt trứng cá hồi nếu có!",
+      "fr": "Déposer une quenelle de crème citronnée, une rosette de saumon fumé, un brin d'aneth et quelques œufs de truite !",
+      "en": "Top each warm blini with lemon-dill cream, a folded smoked-salmon rosette, fresh dill sprig, and optional roe!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Có thể rán sẵn toàn bộ Blinis từ sáng — trước giờ khai tiệc chỉ cần đặt lên khay nướng hâm nóng 3 phút ở 150°C rồi mới phết kem và cá hồi!",
+    "fr": "Faites cuire les blinis le matin et réchauffez-les 3 min au four doux (150 °C) juste avant de les garnir.",
+    "en": "Cook blinis hours ahead, warm 3 minutes in a 150°C oven right before topping, and never pre-dress early!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cầm tay ăn trọn trong 1–2 miếng khi bánh Blinis còn hơi ấm nhẹ tương phản với lớp kem chua và cá hồi mát lạnh!",
+      "fr": "Déguster du bout des doigts : le contraste entre le blini tiède et la crème glacée est irrésistible.",
+      "en": "Enjoy as a two-bite finger food—the contrast of warm pillowy pancake and cool tangy salmon is pure magic."
+    },
+    {
+      "vi": "Dọn cùng ly vang nổ Crémant, Champagne hoặc nước nho trắng có gas ướp lạnh thêm vỏ chanh xoắn.",
+      "fr": "Parfait avec un Crémant d'Alsace, un Champagne brut ou un jus de raisin blanc pétillant.",
+      "en": "Serve alongside chilled Champagne, Crémant, or sparkling white grape juice with a lemon twist."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những chiếc bánh rán mini mềm xốp phồng ấm áp, phết kem chua chanh thì là mát thanh và cuộn hoa cá hồi xông khói óng ánh!",
+    "fr": "Petits blinis maison moelleux garnis de crème fraîche citronnée à l'aneth et de belles lanières de saumon fumé",
+    "en": "Warm fluffy mini buckwheat-wheat pancakes crowned with zesty dill crème fraîche and silky smoked salmon"
+  },
+  "story": {
+    "vi": "Du nhập từ làn sóng quý tộc Đông Âu đến Paris thập niên 1920, bánh Blinis cá hồi xông khói đã trở thành 'nghi thức mở chai Champagne' không thể thiếu mọi đêm Noël Pháp!",
+    "fr": "Adoptés par le Paris des années 1920, les blinis au saumon fumé ouvrent aujourd'hui presque tous les Réveillons français !",
+    "en": "Embraced by 1920s Parisian salons, warm homemade blinis with smoked salmon now open nearly every French holiday toast!"
+  }
+}

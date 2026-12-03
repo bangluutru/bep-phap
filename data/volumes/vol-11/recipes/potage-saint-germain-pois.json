@@ -1,0 +1,216 @@
+{
+  "id": "potage-saint-germain-pois",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Súp Đậu Hà Lan Bạc Hà (Saint-Germain)",
+    "fr": "Potage Saint-Germain aux Petits Pois",
+    "en": "Emerald Pea & Mint Potage Saint-Germain"
+  },
+  "phonetic": {
+    "ipa": "/pɔ.taʒ sɛ̃ ʒɛʁ.mɛ̃/",
+    "vi_read": "Pô-tát Xanh Giéc-măng",
+    "search_ascii": "potage saint germain green pea mint soup paris french spring"
+  },
+  "time": "25'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 3,
+      "herbal": 5,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.75,
+      "label": {
+        "vi": "Nấu Mở Nắp 5 Phút Khóa Sắc Xanh Ngọc",
+        "fr": "Cuisson Express à Découvert",
+        "en": "5-Minute Uncovered Emerald Lock"
+      },
+      "note": {
+        "vi": "Nhiệt nhanh mở nắp giúp axit hữu cơ bay đi, giữ nguyên sắc xanh lục bảo và vị ngọt thanh tươi mới của đậu non.",
+        "fr": "Cuire vite sans couvercle préserve toute la chlorophylle et la fraîcheur sucrée des pois nouveaux.",
+        "en": "Fast uncovered cooking lets acids vent so chlorophyll stays dazzling emerald and sweet."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đậu Hà Lan hạt ngọt (tươi hoặc đông lạnh loại…",
+      "fr": "Petits pois doux (frais ou surgelés)",
+      "en": "Sweet green peas (fresh or frozen)",
+      "amount": "550 g"
+    },
+    {
+      "vi": "Lá rau xà lách búp (tạo vị ngọt dịu & màu xanh…",
+      "fr": "Feuilles de laitue tendre",
+      "en": "Tender butter lettuce leaves",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Hành tây non (hoặc hành tím) thái mỏng & 25 g bơ",
+      "fr": "Oignons nouveaux & beurre doux",
+      "en": "Spring onions & unsalted butter",
+      "amount": "3 củ + 25 g"
+    },
+    {
+      "vi": "Nước hầm rau củ chay (hoặc nước hầm gà)",
+      "fr": "Bouillon de légumes ou volaille",
+      "en": "Vegetable or chicken broth",
+      "amount": "750 ml"
+    },
+    {
+      "vi": "Lá bạc hà tươi (12 lá — giữ 4 lá trang trí)",
+      "fr": "Feuilles de menthe fraîche",
+      "en": "Fresh mint leaves",
+      "amount": "12 lá"
+    },
+    {
+      "vi": "Kem tươi Crème fraîche (60 ml) & bánh mì Croûtons",
+      "fr": "Crème fraîche & croûtons dorés",
+      "en": "Crème fraîche & golden croutons",
+      "amount": "60 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Đậu Hà Lan đông lạnh tại VN ngọt HƠN đậu tươi để lâu! → Đậu đông lạnh (Frozen Sweet Peas bán sẵn khắp siêu thị VN) được cấp đông ngay…",
+      "fr": "Petits pois surgelés → Cueillis à maturité et surgelés aussitôt, ils donnent un vert émeraude éclatant !",
+      "en": "Frozen peas win → Flash-frozen sweet peas stay sweeter and brighter emerald than starchy older fresh pods!"
+    },
+    {
+      "vi": "Bí quyết giữ màu XANH NGỌC LỤC BẢO 100% → Chỉ đun đậu Hà Lan MỞ NẮP đúng 5–6 phút (không đậy vung lâu làm axit làm úa vàng màu xanh…",
+      "fr": "Vert éclatant garanti → Cuire 5–6 min à découvert seulement puis mixer aussitôt pour ne pas oxyder la chlorophylle !",
+      "en": "Vivid emerald color → Simmer peas UNCOVERED for only 5–6 min and blend right away so green chlorophyll shines!"
+    },
+    {
+      "vi": "100% Thuần Chay & ăn lạnh ngày hè → Dùng dầu olive + nước rau củ; để lạnh sâu 3 giờ uống như súp lạnh bạc hà cực kỳ sảng khoái!",
+      "fr": "Chaude ou froide → Délicieuse aussi glacée en verrine estivale avec un trait d'huile d'olive !",
+      "en": "Hot or iced → Equally gorgeous served icy-cold in summer glasses with a drizzle of fruity olive oil!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Thái lát mỏng 3 củ hành tây non (hoặc hành tím), rửa sạch xé nhỏ 100 g lá xà lách búp mềm; chuẩn bị sẵn 550 g đậu Hà Lan (giữ riêng 2 tbsp hạt đậu trang trí).",
+      "fr": "Émincer les oignons nouveaux, laver la laitue et réserver 2 c. à s. de petits pois pour la garniture.",
+      "en": "Slice spring onions, tear tender butter lettuce, and reserve 2 tbsp peas for whole garnish."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 25 g bơ lửa nhỏ trong nồi, xào mềm hành tây non 3 phút rồi thả lá xà lách vào đảo dịu 2 phút cho xẹp thơm (không cháy vàng).",
+      "fr": "Suer les oignons 3 min au beurre doux puis faire tomber la laitue 2 min sans colorer.",
+      "en": "Soften spring onions 3 min in butter, then wilt tender lettuce leaves 2 min without browning."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Rót 750 ml nước hầm rau củ/gà đun sôi mạnh; thả toàn bộ 550 g đậu Hà Lan vào đun MỞ NẮP đúng 5–6 phút tới đậu vừa chín ngọt mà vẫn xanh rực rỡ!",
+      "fr": "Porter 750 ml de bouillon à ébullition et cuire les petits pois 5–6 min à découvert seulement !",
+      "en": "Pour in 750 ml broth, bring to a brisk boil, and cook peas UNCOVERED just 5–6 minutes until bright sweet green!"
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Tắt bếp ngay, thả 8–10 lá bạc hà tươi vào nồi rồi xay nhuyễn tốc độ cao 1 phút tới mịn màng (rây lại qua lưới mịn nếu muốn loại sạch 100% vỏ đậu!).",
+      "fr": "Hors du feu ajouter la menthe fraîche, mixer finement 1 min et passer au tamis fin pour un velours pur.",
+      "en": "Cut heat, drop in fresh mint leaves, blend on high 1 min until neon-smooth, and strain through a fine sieve."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Khuấy 40 ml kem tươi Crème fraîche (hoặc 1 tbsp dầu olive chay), nêm muối biển, tiêu trắng và vài giọt nước cốt chanh vàng làm bừng vị ngọt đậu.",
+      "fr": "Incorporer 40 ml de crème, sel, poivre blanc et quelques gouttes de citron qui réveillent le pois.",
+      "en": "Stir in 40 ml cream, sea salt, white pepper, and a tiny squeeze of lemon to make pea sweetness pop."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Múc ra tô nóng, thả vài hạt đậu nguyên, 1 thìa kem Crème fraîche, lá bạc hà thái chỉ và những viên bánh mì Croûtons chiên bơ giòn rụm!",
+      "fr": "Dresser avec petits pois entiers, pointe de crème, menthe ciselée et croûtons dorés au beurre !",
+      "en": "Ladle steaming into bowls topped with whole peas, cream swirl, shredded mint, and crisp buttered croutons!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Lá rau xà lách (Laitue) là nguyên liệu bí mật của Vua Louis XIV — nó giúp nước súp đậu Hà Lan mượt ngọt mà không cần thêm khoai tây làm đục màu!",
+    "fr": "La laitue est le secret royal : elle veloute les petits pois tout en magnifiant leur couleur verte.",
+    "en": "Simmering butter lettuce with peas is a classic royal chef secret—silky sweetness with zero heavy starch!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Hoàn thành từ đầu đến cuối chỉ trong 20 phút — bát súp xanh ngọc rực rỡ mở màn hoàn hảo cho mọi bữa tiệc mùa xuân!",
+      "fr": "Prêt en 20 minutes chrono : l'entrée printanière la plus fraîche et chic du répertoire français.",
+      "en": "Ready in 20 minutes flat—the freshest, most vibrant spring starter in the French repertoire."
+    },
+    {
+      "vi": "Thử rắc thêm vài vụn phô mai dê tươi hoặc 1 lát ba chỉ xông khói rán giòn nếu thích biến tấu bistro đậm vị.",
+      "fr": "Délicieux parsemé de chèvre frais émietté ou d'une tuile de lard grillé.",
+      "en": "Optionally scatter crumbled fresh goat cheese or crisp bacon bits over the emerald soup."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Sắc xanh ngọc lục bảo rực rỡ của mùa xuân Paris: đậu Hà Lan ngọt nấu nhanh với rau xà lách, bạc hà tươi và chút kem lạnh!",
+    "fr": "Velouté vert émeraude printanier aux petits pois doux, cœur de laitue, menthe fraîche et croûtons dorés",
+    "en": "Jewel-green Parisian spring soup of sweet green peas, tender lettuce leaves, fresh mint, and crisp butter croutons"
+  },
+  "story": {
+    "vi": "Mang tên khu phố Saint-Germain-en-Laye phía tây Paris — nơi những vườn đậu Hà Lan non từng phục vụ trực tiếp bàn tiệc Vua Louis XIV tại cung điện Versailles!",
+    "fr": "En hommage aux célèbres potagers de Saint-Germain-en-Laye qui fournissaient la table de Louis XIV en petits pois frais !",
+    "en": "Named for Saint-Germain-en-Laye outside Paris, whose royal kitchen gardens supplied sweet spring peas to King Louis XIV!"
+  }
+}

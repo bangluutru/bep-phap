@@ -1,0 +1,226 @@
+{
+  "id": "plateau-de-fromages-huit-familles",
+  "chapter_id": "ch03",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "auvergne-rhone-alpes",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Khay Phô Mai Pháp 8 Họ Chuẩn (Plateau)",
+    "fr": "Plateau de Fromages Français (8 Familles)",
+    "en": "Classic 8-Family French Cheese Board"
+  },
+  "phonetic": {
+    "ipa": "/pla.to də fʁɔ.maʒ/",
+    "vi_read": "Pla-tô đơ Phrô-ma-giơ",
+    "search_ascii": "plateau de fromages huit familles french cheese board brie comte roquefort chevre"
+  },
+  "time": "25'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Nhiệt Độ Phòng & Trình Tự Từ Nhẹ Đến Đậm",
+        "fr": "Température Ambiante & Progression Gustative",
+        "en": "Room Temperature & Mild-to-Bold Progression"
+      },
+      "note": {
+        "vi": "Phô mai lạnh vừa lấy từ tủ lạnh khóa kín 70% mùi thơm sữa bơ; thưởng thức theo trình tự từ nhẹ đến đậm bảo vệ vị giác tinh tế!",
+        "fr": "Le froid fige les arômes lactés ; la progression douce vers intense évite de saturer le palais dès la première bouchée.",
+        "en": "Cold fridge temperatures mute 70% of milk aromatics; tasting mild-to-bold protects the palate at every step."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Họ 1–2 (Mềm & Dê): Brie de Meaux hoặc Camembert…",
+      "fr": "Brie de Meaux / Camembert & Chèvre (Crottin)",
+      "en": "Soft Brie/Camembert & fresh Goat Cheese",
+      "amount": "150 g + 120 g"
+    },
+    {
+      "vi": "Họ 3–4 (Ép chín): Comté ủ 18 tháng (hoặc…",
+      "fr": "Comté affiné 18 mois & Tomme ou Mimolette",
+      "en": "Aged Comté (18 mo) & Tomme/Mimolette",
+      "amount": "150 g + 120 g"
+    },
+    {
+      "vi": "Họ 5–6 (Mạnh & Xanh): Munster/Époisses (vỏ rửa)…",
+      "fr": "Époisses/Munster (facultatif) & Roquefort",
+      "en": "Washed-rind (opt.) & Roquefort Blue",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Bánh mì ăn kèm: Baguette giòn & Bánh mì hạt óc…",
+      "fr": "Baguette tradition & Pain aux noix ou figues",
+      "en": "Crusty baguette & walnut/fig country loaf",
+      "amount": "2 ổ nhỏ"
+    },
+    {
+      "vi": "Quả tươi & hạt: Nho tươi, lê giòn cắt múi, sung…",
+      "fr": "Raisins, poire, figues sèches & cerneaux de noix",
+      "en": "Grapes, crisp pear, dried figs & walnuts",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Mứt ăn kèm: Mứt sung/mứt anh đào đen (hoặc mật…",
+      "fr": "Confiture de figues ou cerises noires & miel",
+      "en": "Fig or black-cherry jam & floral honey",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Quy tắc 'Số Lẻ Vàng' (3 hoặc 5 loại) tại Việt Nam → Không cần mua cả 8 họ cùng lúc! Chỉ cần 3–5 miếng đại diện (1 Dê Chèvre + 1 Brie…",
+      "fr": "Règle des nombres impairs → Choisir 3 ou 5 fromages de familles variées (chèvre, pâte molle, pâte dure, bleu) suffit amplement !",
+      "en": "Rule of odd numbers → Curate 3 or 5 contrasting cheeses (goat, bloomy Brie, aged Comté, blue) for effortless balance!"
+    },
+    {
+      "vi": "Cặp đôi nước uống 0% cồn thần thánh → Nước ép nho trắng/đỏ lạnh, trà Ô long rang hoặc trà đen Earl Grey nóng kết hợp với Comté & Brie…",
+      "fr": "Accords sans alcool → Thé Oolong, jus de raisin artisanal ou jus de pomme sec accompagnent divinement Comté et Brie !",
+      "en": "0% Alcohol pairings → Roasted Oolong tea, dry apple juice, or crisp grape juice pair spectacularly with aged cheeses!"
+    },
+    {
+      "vi": "Luật cắt phô mai 'Đừng cắt mũi!' → Phô mai tam giác (Brie/Roquefort) luôn cắt tia nan hoa từ mũi ra cạnh để AI CŨNG được phần lõi ngon…",
+      "fr": "Ne jamais couper le nez ! → Trancher les fromages en pointe dans la longueur pour partager équitablement cœur et croûte.",
+      "en": "Never cut off the nose! → Slice wedge cheeses lengthwise in thin slivers so every guest gets equal creamy heart and rind."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "QUAN TRỌNG NHẤT: Lấy toàn bộ phô mai ra khỏi tủ lạnh TRƯỚC 60 PHÚT (bọc giấy nến giữ ẩm không bị khô mặt) để kết cấu mềm mượt và hương sữa nở trọn vẹn…",
+      "fr": "Sortir tous les fromages du réfrigérateur 1 heure avant sous papier sulfurisé afin qu'ils atteignent 18–20 °C.",
+      "en": "Remove all cheeses from the refrigerator 60 minutes ahead (loosely covered) so flavors bloom at 18–20°C."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Chọn khay gỗ sồi, đá phiến đen (Ardoise) hoặc đĩa gốm rộng; xếp phô mai THEO CHIỀU KIM ĐỒNG HỒ từ vị nhẹ nhất (12 giờ: Chèvre dê tươi) → Brie → Comté → vỏ…",
+      "fr": "Disposer sur planche de bois ou ardoise dans le sens des aiguilles d'une montre, du plus doux au plus puissant.",
+      "en": "Arrange on wood or dark slate clockwise from mildest (12 o'clock: fresh goat) → Brie → Comté → boldest blue."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Cắm hoặc đặt thẻ ghi tên + vùng xuất xứ nhỏ bên cạnh từng miếng (tạo trải nghiệm y như tiệm Fromagerie Paris!).",
+      "fr": "Glisser de petites étiquettes manuscrites indiquant nom et région de chaque fromage.",
+      "en": "Tuck tiny handwritten name-and-region cards beside each cheese like a Parisian fromagerie."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Xếp xen kẽ từng chùm nho nhỏ, lát lê tươi (vắt xíu chanh chống thâm), quả sung cắt tư, hạt óc chó rang ấm và 2 chén nhỏ mật ong + mứt sung/anh đào đen.",
+      "fr": "Intercaler grappes de raisin, quartiers de poire, noix torréfiées et petits bols de miel et confiture de figues.",
+      "en": "Tuck in small grape clusters, crisp pear wedges, toasted walnuts, and tiny bowls of floral honey and fig jam."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Bố trí ít nhất 2–3 con dao riêng (1 dao chuyên phô mai mềm, 1 dao cho phô mai cứng, 1 dao riêng cho phô mai xanh Roquefort để không ám mùi sang loại nhẹ!).",
+      "fr": "Prévoir 2 à 3 couteaux distincts : toujours un couteau dédié au fromage bleu pour ne pas contaminer les pâtes douces.",
+      "en": "Set out 2–3 separate knives—especially a dedicated knife for blue cheese so strong veins never transfer to mild Brie."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt giỏ bánh mì Baguette thái lát chéo và bánh mì óc chó bên cạnh; hướng dẫn khách thưởng thức đúng chiều kim đồng hồ từ nhẹ đến đậm!",
+      "fr": "Servir avec baguette croustillante et pain aux noix ; déguster dans l'ordre du cadran, du doux vers le corsé !",
+      "en": "Serve alongside sliced baguette and walnut bread, tasting clockwise from delicate goat cheese to bold Roquefort!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Tính khẩu phần tiệc chuẩn Pháp: tổng cộng 80–100 g phô mai mỗi khách (chia đều cho 3–5 loại) nếu dùng sau bữa chính, hoặc 150 g nếu là tiệc rượu & phô mai!",
+    "fr": "Comptez 80 à 100 g de fromage par convive après un repas complet, ou 150 g pour un apéritif dînatoire !",
+    "en": "Budget 80–100 g total cheese per guest after dinner, or 150 g per person for a dedicated cheese-and-wine soirée!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thử cặp đôi kinh điển: Comté + mật ong/hạt óc chó; Phô mai dê + mật ong xạ hương; Roquefort xanh + lát lê tươi hoặc…",
+      "fr": "Accords magiques : Comté + noix, Chèvre + miel, Roquefort + poire fraîche ou confiture de figues.",
+      "en": "Classic duos: aged Comté + walnut, goat cheese + honey, and tangy Roquefort + crisp pear or fig jam!"
+    },
+    {
+      "vi": "Mẹo vang bất ngờ của người Pháp: VANG TRẮNG KHÔ (Sancerre, Chablis, Jura) thực ra hợp với khay phô mai hơn vang đỏ…",
+      "fr": "Secret de sommelier : un vin blanc sec (Sancerre, Chablis) s'accorde bien mieux aux fromages qu'un rouge tannique !",
+      "en": "Sommelier secret: crisp dry white wine (Chablis, Sancerre) pairs far better with most cheeses than tannic reds!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Cẩm nang chọn, cắt hình học chuẩn Pháp và xếp khay phô mai từ nhẹ đến đậm (Chèvre → Brie → Comté → Roquefort) kèm 3 đồ ăn kèm tự làm!",
+    "fr": "L'art de composer, découper et déguster un vrai plateau de fromages du plus doux au plus corsé avec ses garnitures",
+    "en": "Master guide to curating, properly cutting, and pairing a clockwise mild-to-bold French cheese board"
+  },
+  "story": {
+    "vi": "Tổng thống Charles de Gaulle từng đùa: 'Làm sao cai trị nổi một đất nước có hơn 246 loại phô mai?' (Thực tế nước Pháp có hơn 1.200 loại chia thành 8 họ!). Bữa tiệc Pháp chuẩn luôn ăn Khay Phô mai SAU món chính và TRƯỚC tráng miệng!",
+    "fr": "La France compte plus de 1 200 fromages classés en 8 grandes familles — servis traditionnellement entre le plat et le dessert !",
+    "en": "France boasts over 1,200 cheeses across 8 classic families—traditionally served between the main course and dessert!"
+  }
+}

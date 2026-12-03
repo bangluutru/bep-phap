@@ -1,0 +1,216 @@
+{
+  "id": "marmelade-d-oranges-ameres",
+  "chapter_id": "ch03",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "corse",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Mứt Vỏ Cam Sợi Óng Ánh (Marmelade)",
+    "fr": "Marmelade d'Oranges aux Fines Écorces",
+    "en": "French Fine-Cut Orange Marmalade"
+  },
+  "phonetic": {
+    "ipa": "/maʁ.mə.lad dɔ.ʁɑ̃ʒ/",
+    "vi_read": "Mác-mơ-lát Đo-răng-giơ",
+    "search_ascii": "marmelade d oranges fine cut orange marmalade zest french preserve breakfast"
+  },
+  "time": "75'",
+  "servings": "12",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 5,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": 0.2,
+      "label": {
+        "vi": "Ninh Vỏ Mềm Trước — Cho Đường Sau!",
+        "fr": "Attendrir l'Écorce Avant le Sucre",
+        "en": "Soften Citrus Peel Fully Before Adding Sugar"
+      },
+      "note": {
+        "vi": "Đường có tác dụng khóa cứng sợi vỏ: nếu đổ đường từ đầu sợi vỏ cam sẽ dai cứng mãi mãi; ninh mềm trong nước trước 35 phút giúp sợi vỏ dẻo tan trong miệng!",
+        "fr": "Le sucre durcit définitivement les écorces : les cuire tendres à l'eau avant de sucrer est la clé d'une marmelade fondante.",
+        "en": "Sugar permanently firms citrus peel—simmering peel tender in water first guarantees jewel-soft ribbons!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cam vàng tươi vỏ dày sạch (hoặc cam sành/cam…",
+      "fr": "Oranges bio non traitées (ou bigarades)",
+      "en": "Untreated fresh oranges (Seville or navel)",
+      "amount": "750 g (4–5 quả)"
+    },
+    {
+      "vi": "Chanh vàng tươi (1 quả — giàu pectin tự nhiên &…",
+      "fr": "1 beau citron jaune bio",
+      "en": "1 fresh lemon (pectin & brightness)",
+      "amount": "1 quả (120 g)"
+    },
+    {
+      "vi": "Đường cát trắng (hoặc 1/2 đường trắng + 1/2…",
+      "fr": "Sucre cristallisé",
+      "en": "Granulated sugar",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Nước lọc sạch (ninh mềm sợi vỏ cam trước khi cho…",
+      "fr": "Eau filtrée (cuisson des écorces)",
+      "en": "Filtered water (simmers peel tender)",
+      "amount": "900 ml"
+    },
+    {
+      "vi": "1/2 quả vani hoặc 1 hoa hồi nhỏ (bí quyết hương…",
+      "fr": "1/2 gousse vanille ou 1 étoile de badiane",
+      "en": "1/2 vanilla bean or 1 tiny star anise (opt.)",
+      "amount": "1/2 quả"
+    },
+    {
+      "vi": "3 hũ thủy tinh nắp vặn kín đã tiệt trùng nước sôi",
+      "fr": "3 bocaux en verre stérilisés",
+      "en": "3 sterilized glass jars",
+      "amount": "3 hũ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cam vàng Úc/Mỹ HOẶC Cam Vinh / Quất (Tắc) Việt Nam → Cam vàng vỏ dày dễ thái sợi mảnh nhất; pha thêm 1 quả chanh vàng (hoặc 3 quả…",
+      "fr": "Remplacer les bigarades → Associer 4 oranges douces + 1 citron jaune + 1 demi-pamplemousse recrée l'amertume élégante !",
+      "en": "No bitter Seville oranges? → Combine sweet navel oranges with 1 lemon and a strip of grapefruit peel for authentic tang!"
+    },
+    {
+      "vi": "KHÔNG bỏ hạt cam/chanh vội! → Bọc toàn bộ hạt cam và cùi trắng trong 1 miếng vải màn nhỏ thả vào ninh chung: hạt cam chứa cực nhiều…",
+      "fr": "Nouet de pépins → Enfermer les pépins dans une gaze pendant la cuisson : ils libèrent toute la pectine gélifiante !",
+      "en": "Natural pectin pouch → Tie orange & lemon seeds in cheesecloth and simmer in the pot—instant crystal-clear set!"
+    },
+    {
+      "vi": "Giảm vị đắng cho người thích ngọt dịu → Luộc sơ sợi vỏ cam đã thái qua 1 lần nước sôi trong 3 phút rồi xả nước lạnh trước khi ninh sẽ…",
+      "fr": "Moins d'amertume → Blanchir les fines écorces 3 min dans l'eau bouillante puis égoutter avant la cuisson principale.",
+      "en": "Gentler bitterness → Blanch sliced orange peel 3 minutes in boiling water and drain before starting Step 3!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa chà thật sạch vỏ cam & chanh bằng nước muối loãng; vắt lấy toàn bộ nước cốt cam chanh vào bát riêng, GIỮ LẠI TOÀN BỘ HẠT và màng xơ trắng gói gọn vào 1…",
+      "fr": "Laver les agrumes, presser le jus et rassembler pépins et membranes blanches dans un petit nouet de gaze.",
+      "en": "Scrub citrus clean, squeeze all juice into a bowl, and tie ALL seeds and white membranes in a tight cheesecloth pouch."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Cạo bỏ phần cùi trắng dày bên trong vỏ cam (chừa lớp vỏ cam vàng thơm), rồi dùng dao sắc THÁI SỢI SIÊU MẢNH (1.5–2 mm) toàn bộ vỏ cam và 1/2 vỏ chanh vàng.",
+      "fr": "Retirer l'excès de peau blanche puis tailler les écorces en très fines lamelles régulières de 1,5–2 mm.",
+      "en": "Scrape excess bitter white pith from peel interiors, then slice orange peel and half the lemon peel into razor-thin 2 mm strips."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Cho sợi vỏ cam chanh, nước cốt vắt, túi vải hạt cam và 900 ml nước lọc vào nồi rộng; đun sôi nhỏ lửa 30–35 phút đến khi kẹp thử 1 sợi vỏ cam giữa 2 ngón tay…",
+      "fr": "Mijoter écorces, jus, nouet de pépins et 900 ml d'eau 30–35 min jusqu'à ce que les écorces s'écrasent aisément sous les doigts !",
+      "en": "Simmer peel strips, juice, seed pouch, and 900 ml water 30–35 min until peel squishes easily between fingers (MUST soften before sugar!)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Vớt túi vải hạt cam ra, vắt thật mạnh nước thạch sệt từ túi vải chảy ngược vào nồi (tinh hoa Pectin nằm hết ở đây!).",
+      "fr": "Retirer le nouet refroidi un instant et le presser fortement au-dessus de la bassine pour récolter toute la pectine.",
+      "en": "Pull out the seed pouch, let cool a moment, and squeeze every drop of thick pectin gel back into the pot!"
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Đổ 750 g đường (và 1/2 quả vani nếu thích) vào khuấy tan hoàn toàn, rồi BẬT LỬA LỚN đun sôi mạnh mở nắp 12–16 phút đến khi nhiệt kế đạt 105°C (hoặc thử đĩa…",
+      "fr": "Ajouter 750 g sucre, dissoudre puis bouillir vivement 12–16 min jusqu'à 105 °C (test de l'assiette glacée plissée).",
+      "en": "Stir in 750 g sugar until dissolved, then boil briskly uncovered 12–16 min until 105°C or chilled-plate test wrinkles!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Tắt bếp chờ đúng 5 phút (khuấy nhẹ 1 vòng để sợi vỏ cam lơ lửng đều không nổi dồn hết lên nắp!), rồi rót nóng vào 3 hũ thủy tinh tiệt trùng vặn chặt nắp!",
+      "fr": "Attendre 5 min hors du feu en remuant doucement pour que les écorces restent en suspension, puis mettre en pots stérilisés !",
+      "en": "Rest 5 minutes off heat and stir gently (keeps peel evenly suspended!), then ladle hot into sterilized glass jars and seal!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Nhớ ĐỢI 5 PHÚT sau khi tắt bếp rồi khuấy nhẹ 1 vòng trước khi múc vào hũ! Mứt hơi sệt lại sẽ giữ hàng trăm sợi vỏ cam lơ lửng đều tăm tắp từ đáy đến nắp hũ!",
+    "fr": "Laissez reposer 5 minutes avant d'empoter : la gelée qui commence à prendre maintient les écorces réparties dans tout le pot !",
+    "en": "Let marmalade cool 5 minutes before ladling into jars so the thickening jelly suspends orange ribbons evenly from top to bottom!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết trên lát bánh mì nướng giòn đã thoa lớp bơ mặn lạnh — cặp đôi điểm tâm bất hủ bên tách trà đen hoặc cà phê!",
+      "fr": "Sur pain grillé bien beurré de beurre demi-sel : le petit-déjeuner français par excellence.",
+      "en": "Spread over crisp toast layered with cool salted butter—an iconic European breakfast!"
+    },
+    {
+      "vi": "Bí quyết đầu bếp: lấy 2 thìa Marmelade cam quét bóng lên thịt vịt nướng, gà nướng hoặc làm nhân bánh Crêpes Suzette…",
+      "fr": "Astuce salée : sert de glaçage royal pour un magret de canard rôti ou des crêpes Suzette express !",
+      "en": "Savory chef hack: whisk 2 tbsp orange marmalade into pan jus for roast duck, pork glaze, or instant Crêpes Suzette!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hũ mứt cam vàng hổ phách trong như mật ong lơ lửng hàng trăm sợi vỏ cam cắt mảnh dẻo thơm vị đắng dịu thanh lịch — đỉnh cao bàn điểm tâm Pháp!",
+    "fr": "Gelée ambrée cristalline constellée de très fines aiguilles d'écorces d'orange confites, subtilement amères et parfumées",
+    "en": "Crystal-amber citrus jelly suspended with paper-thin ribbons of tender candied orange peel—subtle bitter-sweet luxury"
+  },
+  "story": {
+    "vi": "Từ những vườn cam nắng vùng Menton (Côte d'Azur) và đảo Corse, hũ mứt Marmelade sợi mảnh thanh tao luôn có mặt trên bàn điểm tâm của mọi khách sạn 5 sao Paris — vị đắng nhẹ tinh tế cân bằng hoàn hảo với bơ mặn trên bánh mì nướng!",
+    "fr": "Soleil en bocal des vergers de Menton et de Corse : la légère amertume de l'écorce sublime le beurre salé du petit-déjeuner !",
+    "en": "Bottled Riviera sunshine from Menton and Corsica—its graceful bittersweet finish elevates salted butter on warm morning toast!"
+  }
+}

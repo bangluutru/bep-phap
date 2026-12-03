@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 4 · Hải Sản Địa Trung Hải & Sông Hồ",
+    "fr": "Chap. 4 · Saveurs Marines du Midi & Rivières",
+    "en": "Ch.4 · Mediterranean Sea & Alpine Stream Fish"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Hải Sản Địa Trung Hải & Sông Hồ",
+    "fr": "CH.4 · Saveurs Marines du Midi & Rivières",
+    "en": "CH.4 · Mediterranean Sea & Alpine Stream Fish"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Hải Sản Địa…",
+    "fr": "Ch.4 · Saveurs Marines…",
+    "en": "Ch.4 · Mediterranean…"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "encornets-farcis-a-la-setoise",
+    "loup-de-mer-grille-fenouil",
+    "rougets-grilles-sauce-vierge",
+    "truite-aux-amandes-meuniere"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · NAM ĐỊA TRUNG HẢI & CORSE",
+      "fr": "CHAPITRE 4 · MIDI MÉDITERRANÉEN & CORSE",
+      "en": "CHAPTER 4 · MEDITERRANEAN SOUTH & CORSICA"
+    },
+    "title": {
+      "vi": "Hải Sản Địa Trung Hải & Sông Hồ",
+      "fr": "Saveurs Marines du Midi & Rivières",
+      "en": "Mediterranean Sea & Alpine Stream Fish"
+    },
+    "lead": {
+      "vi": "Mực ống nhồi thịt sốt cà Sète, cá chẽm nướng thì là tây, cá phèn áp chảo xốt cà tươi Sauce Vierge và cá hồi suối hạnh nhân",
+      "fr": "Encornets farcis à la sétoise, Loup grillé au fenouil, Rougets sauce vierge et Truite aux amandes",
+      "en": "Sète stuffed squid, grilled sea bass with fennel, red mullet with Sauce Vierge, and crisp trout amandine"
+    },
+    "landmark_name": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "landmark_place": {
+      "vi": "Nam Địa Trung Hải & Corse",
+      "fr": "Midi Méditerranéen & Corse",
+      "en": "Mediterranean South & Corsica"
+    },
+    "story": {
+      "vi": "Miền Nam Địa Trung Hải thay bơ kem bằng dầu olive nguyên chất, củ thì là tây, cà chua chín mọng và vị thơm nhẹ húng quế!",
+      "fr": "Au bord de la Méditerranée, huile d'olive fruitée, fenouil sauvage et tomates mûres remplacent crème et beurre.",
+      "en": "Along the sunlit Mediterranean, fruity olive oil, wild fennel, and ripe tomatoes take the place of butter and cream."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Mực ống tươi nguyên con cỡ trung (làm sạch giữ…",
+        "1 con cá chẽm / cá vược nguyên con (đã đánh vảy…",
+        "Phi-lê cá phèn đỏ/cá hồng/cá chẽm còn da (thấm…"
+      ],
+      "fr": [
+        "8 encornets/calamars moyens entiers nettoyés",
+        "1 beau loup de mer entier écaillé et vidé",
+        "8 filets de rouget barbet (ou dorade/bar)"
+      ],
+      "en": [
+        "8 medium whole squid tubes + tentacles",
+        "1 whole sea bass, scaled & gutted",
+        "8 skin-on red mullet or snapper fillets"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Miền Nam Địa Trung Hải thay bơ kem bằng dầu olive nguyên chất, củ thì là tây, cà chua chín mọng và vị thơm nhẹ…</span>",
+      "fr": "<b>Note chap. 4 :</b><span>Au bord de la Méditerranée, huile d'olive fruitée, fenouil sauvage et tomates mûres remplacent crème et beurre.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>Along the sunlit Mediterranean, fruity olive oil, wild fennel, and ripe tomatoes take the place of butter and…</span>"
+    },
+    "card_descs": {
+      "encornets-farcis-a-la-setoise": {
+        "vi": "Mực ống nguyên con nhồi nhân thịt băm, râu mực, tỏi ngò tây thơm nức, om chậm mềm tan trong nồi sốt cà chua…",
+        "fr": "Calamars entiers farcis de chair parfumée aux tentacules et persil, mijotés lentement en sauce tomate-vin blanc et aïoli",
+        "en": "Whole tender squid stuffed with savory pork-tentacle herb farce, slow-braised in Provençal tomato sauce with a swirl…"
+      },
+      "loup-de-mer-grille-fenouil": {
+        "vi": "Cá chẽm nguyên con da nướng giòn xém thơm lừng đặt trên giường cành thì là tây, chanh vàng, dầu olive và…",
+        "fr": "Loup méditerranéen entier grillé à peau croustillante sur branches de fenouil, citron, ail et huile d'olive de Provence",
+        "en": "Crisp-skinned whole Mediterranean sea bass roasted over fragrant fennel, garlic, lemon & sunny Provençal olive oil"
+      },
+      "rougets-grilles-sauce-vierge": {
+        "vi": "Phi-lê cá phèn hồng áp chảo da giòn như bánh quy, chan xốt lạnh ấm 'Sauce Vierge' Địa Trung Hải từ cà chua…",
+        "fr": "Filets de rouget barbet saisis côté peau croustillante, nappés d'une sauce vierge tiédie aux tomates, basilic, citron…",
+        "en": "Crisp-skinned red mullet fillets drizzled with warm Provençal Sauce Vierge of diced tomatoes, olive oil, basil &…"
+      },
+      "truite-aux-amandes-meuniere": {
+        "vi": "Cá hồi suối (hoặc cá tầm/cá hồng) lăn mỏng áo bột áp chảo vàng ruộm hai mặt, phủ mưa hạnh nhân lát rang bơ…",
+        "fr": "Truite de rivière farinée et dorée façon meunière, couronnée d'amandes effilées grillées au beurre noisette et citron",
+        "en": "Lightly floured pan-fried trout crowned with crunchy toasted sliced almonds, nutty brown butter & bright lemon"
+      }
+    }
+  }
+}

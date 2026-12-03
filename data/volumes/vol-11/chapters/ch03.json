@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 3 · Rau Củ Om Bơ Bóng & Khay Nướng Mềm",
+    "fr": "Chap. 3 · Légumes Glacés au Beurre & Gratins",
+    "en": "Ch.3 · Butter-Glazed Vegetables & Golden Gratins"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Rau Củ Om Bơ Bóng & Khay Nướng Mềm",
+    "fr": "CH.3 · Légumes Glacés au Beurre & Gratins",
+    "en": "CH.3 · Butter-Glazed Vegetables & Golden Gratins"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Rau Củ Om Bơ…",
+    "fr": "Ch.3 · Légumes Glacés…",
+    "en": "Ch.3 · Butter-Glazed…"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "carottes-vichy-glacees",
+    "petits-pois-a-la-francaise",
+    "gratin-de-chou-fleur-mornay",
+    "clafoutis-sale-courgettes-chevre"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · ĐÔNG – TRUNG · LYON & ALPS",
+      "fr": "CHAPITRE 3 · EST, BOURGOGNE & ALPES",
+      "en": "CHAPTER 3 · EAST, BURGUNDY, LYON & ALPS"
+    },
+    "title": {
+      "vi": "Rau Củ Om Bơ Bóng & Khay Nướng Mềm",
+      "fr": "Légumes Glacés au Beurre & Gratins",
+      "en": "Butter-Glazed Vegetables & Golden Gratins"
+    },
+    "lead": {
+      "vi": "Cà rốt om bóng Vichy, đậu Hà Lan om xà lách kiểu Pháp, súp lơ nướng Mornay và Clafoutis mặn bí ngòi phô mai dê",
+      "fr": "Carottes Vichy glacées, Petits pois à la française, Gratin de chou-fleur et Clafoutis salé courgettes",
+      "en": "Glazed Vichy carrots, braised French peas, bubbling cauliflower Mornay, and savory zucchini clafoutis"
+    },
+    "landmark_name": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "landmark_place": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "story": {
+      "vi": "Kỹ thuật om bóng 'Glacer à blanc' chỉ dùng ít nước, bơ và 1 nhúm đường biến rau củ óng ánh như ngọc.",
+      "fr": "Le glaçage à blanc enrobe les légumes d'une fine pellicule brillante de beurre et de jus naturel.",
+      "en": "Classic French 'glacer à blanc' coats tender vegetables in a mirror-bright butter-and-juice glaze."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Cà rốt tươi ngọt (củ vừa, thái khoanh đều 4 mm)",
+        "Đậu Hà Lan hạt ngọt (tươi hoặc đông lạnh)",
+        "Súp lơ trắng tươi tách bông đều nhau"
+      ],
+      "fr": [
+        "Carottes tendres en rondelles 4 mm",
+        "Petits pois frais ou surgelés",
+        "1 beau chou-fleur en fleurettes"
+      ],
+      "en": [
+        "Sweet carrots, 4 mm coins",
+        "Sweet green peas (fresh or frozen)",
+        "1 large white cauliflower, florets"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Kỹ thuật om bóng 'Glacer à blanc' chỉ dùng ít nước, bơ và 1 nhúm đường biến rau củ óng ánh như ngọc.</span>",
+      "fr": "<b>Note chap. 3 :</b><span>Le glaçage à blanc enrobe les légumes d'une fine pellicule brillante de beurre et de jus naturel.</span>",
+      "en": "<b>Chapter 3 tip:</b><span>Classic French 'glacer à blanc' coats tender vegetables in a mirror-bright butter-and-juice glaze.</span>"
+    },
+    "card_descs": {
+      "carottes-vichy-glacees": {
+        "vi": "Bài học kinh điển trường bếp Pháp (Glacer à blanc): từng khoanh cà rốt om cạn trong nước khoáng, bơ lạt và…",
+        "fr": "Technique reine du glaçage : rondelles de carottes cuites dans un voile d'eau gazeuse et beurre jusqu'à brillance miroir",
+        "en": "Classic French glazing mastery: coin-cut carrots simmered dry in sparkling water, butter & pinch of sugar to mirror…"
+      },
+      "petits-pois-a-la-francaise": {
+        "vi": "Hạt đậu Hà Lan xanh non om mềm trong nước tiết tự nhiên từ búp xà lách giòn, hành bi ngọt, bơ lên men và bó…",
+        "fr": "Petits pois mijotés à l'étouffée avec cœur de laitue fondante, petits oignons grelots, beurre doux et sarriette",
+        "en": "Sweet spring peas gently braised in the tender juices of butter lettuce, pearl onions, cultured butter & garden herbs"
+      },
+      "gratin-de-chou-fleur-mornay": {
+        "vi": "Những bông súp lơ trắng Bretagne hấp vừa giòn ngọt, phủ ngập xốt phô mai Mornay (từ Xốt Mẹ Béchamel!) nướng…",
+        "fr": "Fleurettes de chou-fleur croquantes nappées de sauce Mornay au Comté et gratinées dorées au four",
+        "en": "Tender-crisp white cauliflower florets bathed in velvety Comté Mornay sauce beneath a bubbling golden-brown crust"
+      },
+      "clafoutis-sale-courgettes-chevre": {
+        "vi": "Phiên bản mặn siêu gọn 1 tô của bánh Clafoutis: bí ngòi áp chảo tỏi vàng xém, phô mai dê béo thanh và lá…",
+        "fr": "Flan salé aérien sans pâte : courgettes poêlées à l'ail, rondelles de chèvre frais, basilic et pignons dorés",
+        "en": "Crustless savory French custard bake studded with garlicky seared zucchini, tangy goat cheese, basil & pine nuts"
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "champignons-farcis-herbes",
+  "chapter_id": "ch04",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Nấm Mỡ Nhồi Bơ Tỏi (Champignons Farcis)",
+    "fr": "Champignons Farcis au Beurre Persillé",
+    "en": "French Garlic-Herb Stuffed Mushrooms"
+  },
+  "phonetic": {
+    "ipa": "/ʃɑ̃.pi.ɲɔ̃ faʁ.si/",
+    "vi_read": "Săng-pi-nhông Phác-xi",
+    "search_ascii": "champignons farcis garlic herb butter cream cheese stuffed mushrooms"
+  },
+  "time": "33'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.3,
+      "label": {
+        "vi": "Tận Dụng 100% Chân Nấm Làm Nhân Duxelles",
+        "fr": "Zéro Gaspi : Pieds en Duxelles Persillée",
+        "en": "Zero-Waste Stem Duxelles Stuffing"
+      },
+      "note": {
+        "vi": "Băm nhỏ chân nấm xào khô trước khi trộn bơ tỏi vừa không bỏ phí chút nấm nào vừa tăng gấp đôi hương umami đất rừng.",
+        "fr": "Sauter les pieds hachés à sec double l'umami forestier et lie parfaitement la farce au beurre d'ail.",
+        "en": "Sautéing minced stems dry doubles woodland umami while leaving zero kitchen waste behind."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Nấm mỡ Paris cỡ lớn (chọn mũ tròn đều 5–6 cm)",
+      "fr": "Gros champignons de Paris (12 pièces)",
+      "en": "Large stuffing mushrooms (12 caps)",
+      "amount": "550 g (12 cây)"
+    },
+    {
+      "vi": "Bơ lạt mềm (50 g) + Phô mai kem/Boursin/Dê (80 g)",
+      "fr": "Beurre mou & fromage frais aux herbes",
+      "en": "Soft butter & herb cream cheese",
+      "amount": "50 g + 80 g"
+    },
+    {
+      "vi": "Hành tím Échalote băm nhỏ & 3 tép tỏi băm mịn",
+      "fr": "Échalotes & 3 gousses d'ail hachés",
+      "en": "Minced shallots & 3 garlic cloves",
+      "amount": "2 củ"
+    },
+    {
+      "vi": "Ngò tây lá dẹp tươi băm thật nhỏ",
+      "fr": "Persil plat frais ciselé",
+      "en": "Finely chopped flat parsley",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Vụn bánh mì giòn Panko (4 tbsp) & Parmesan/Comté",
+      "fr": "Chapelure (4 c. à s.) & Comté râpé",
+      "en": "4 tbsp crumbs & grated Comté",
+      "amount": "4 tbsp + 40 g"
+    },
+    {
+      "vi": "Dầu olive, cỏ xạ hương, muối biển & tiêu đen",
+      "fr": "Huile d'olive, thym, sel & poivre",
+      "en": "Olive oil, thyme, salt & pepper",
+      "amount": "2 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 100% Thuần Chay (Vegan) → Thay bơ và phô mai kem bằng 4 tbsp dầu olive + 50 g hạt óc chó giã nhỏ + 4 tbsp vụn bánh mì tỏi…",
+      "fr": "100 % végétal → Remplacer beurre et fromage par huile d'olive, noix concassées et chapelure aillée !",
+      "en": "100% Vegan swap → Replace butter and cheese with olive oil, finely chopped toasted walnuts & garlic crumbs!"
+    },
+    {
+      "vi": "Chọn nấm tại Việt Nam → Chọn nấm mỡ trắng/nâu cỡ lớn (Portobello mini / Champignons size lớn bán tại Annam, AEON, Đà Lạt Hasfarm) hoặc…",
+      "fr": "Choix des champignons → Champignons de Paris blancs ou bruns (cremini) à gros chapeaux bien fermes.",
+      "en": "Mushroom pick → Large firm white button, cremini, or baby Portobello caps hold generous stuffing cleanly."
+    },
+    {
+      "vi": "Nướng siêu nhanh bằng Nồi Chiên Không Dầu → Đặt 12 mũ nấm nhồi nhân vào nồi chiên 190°C đúng 12 phút — mũ nấm chín mọng và lớp mặt vụn…",
+      "fr": "Air Fryer express → 12 min à 190 °C pour une croûte dorée ultra-croquante.",
+      "en": "Air fryer shortcut → Roast stuffed caps 12 minutes at 190°C for juicy bottoms and crisp golden tops!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Lau sạch 12 cây nấm lớn bằng khăn ẩm (không ngâm nước!), nhẹ tay vặn tách phần chân nấm ra khỏi mũ nấm; băm thật nhỏ toàn bộ phần chân nấm.",
+      "fr": "Brosser les 12 gros champignons, détacher délicatement les pieds et les hacher très finement.",
+      "en": "Wipe 12 large mushrooms clean, gently twist out stems, and finely mince all the mushroom stems."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Xào khô nước phần chân nấm băm cùng 2 củ hành tím băm, 3 tép tỏi, cỏ xạ hương và 1 tbsp dầu olive trên lửa vừa lớn trong 5 phút tới thơm ráo; để nguội ấm 3…",
+      "fr": "Faire sauter pieds hachés, échalotes, ail et thym 5 min à l'huile d'olive jusqu'à sec ; tiédir.",
+      "en": "Sauté minced stems, shallots, garlic, and thyme 5 min in olive oil until dry and fragrant; cool slightly."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn đều phần nấm xào với 50 g bơ mềm, 80 g phô mai kem (hoặc phô mai dê tươi), 4 tbsp ngò tây băm, 2 tbsp vụn bánh mì, 25 g phô mai bào, muối và tiêu đen…",
+      "fr": "Mélanger les pieds revenus avec beurre mou, fromage frais, persil, 2 c. à s. chapelure, 25 g Comté, sel et poivre.",
+      "en": "Mix cooled sautéed stems with soft butter, herb cream cheese, parsley, 2 tbsp crumbs, 25 g Comté, salt & pepper."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Làm nóng lò 200°C. Phết nhẹ 1 tbsp dầu olive bên ngoài 12 mũ nấm, rắc chút muối vào lòng mũ rồi xếp ngửa lên khay nướng.",
+      "fr": "Préchauffer à 200 °C ; huiler légèrement l'extérieur des chapeaux et les ranger creux vers le haut.",
+      "en": "Preheat oven to 200°C; lightly brush outsides of caps with olive oil, season insides, and arrange hollow-side up."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Múc nhồi vun đầy ụ nhân bơ tỏi thảo mộc vào từng mũ nấm; trộn 2 tbsp vụn Panko + 15 g phô mai bào còn lại rắc kín lên đỉnh tạo lớp vỏ giòn.",
+      "fr": "Garnir en dôme généreux chaque chapeau et couvrir du reste de chapelure et Comté râpé.",
+      "en": "Mound garlic-herb stuffing generously into every cap and crown with remaining breadcrumbs and Comté."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở 200°C trong 16–18 phút đến khi mũ nấm chín mềm mọng nước ngọt và chóp nhân vàng nâu giòn sủi bọt; rắc ngò tây tươi dọn nóng ngay lập tức!",
+      "fr": "Enfourner 16–18 min à 200 °C jusqu'à chapeaux juteux et dessus bien gratiné ; servir aussitôt !",
+      "en": "Roast 16–18 min at 200°C until caps turn succulent and crowns sizzle crisp gold; garnish and serve hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Chỉ nướng đúng 16–18 phút ở nhiệt cao 200°C — nướng lâu ở nhiệt thấp sẽ khiến mũ nấm ra quá nhiều nước bị teo quắt lại!",
+    "fr": "Cuisez vite à four chaud (200 °C) : une cuisson trop lente fait rendre toute leur eau aux champignons.",
+    "en": "Roast briskly at 200°C so tops crisp before the mushroom caps release too much liquid!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Gắp nguyên từng mũ nấm nóng hổi thưởng thức cùng bánh mì Baguette giòn chấm phần nước nấm bơ tỏi tiết ra trên đĩa!",
+      "fr": "Déguster brûlants en entrée ou apéritif avec du pain frais pour recueillir le jus aillé.",
+      "en": "Serve bubbling hot as a starter or party bite with crusty bread to catch the savory garlic-butter juices!"
+    },
+    {
+      "vi": "Dùng kèm bít-tết bò nướng hoặc làm món chính chay nhẹ bên cạnh đĩa salad rau xanh và cơm gạo lứt.",
+      "fr": "Magnifiques aussi en garniture d'une belle viande grillée ou avec une salade verte.",
+      "en": "Equally awesome as a steakhouse side dish or light vegetarian dinner over crisp greens."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Mũ nấm mỡ to nướng mọng nước ôm trọn nhân chân nấm xào hành tím, bơ tỏi ngò tây kiểu Bourgogne, phô mai kem và vụn bánh mì giòn rụm!",
+    "fr": "Gros champignons de Paris rôtis garnis de leurs pieds sautés aux échalotes, beurre d'ail persillé et chapelure dorée",
+    "en": "Juicy roasted mushroom caps overflowing with shallot-sautéed stems, Burgundy garlic-parsley butter, cheese & crisp crumbs"
+  },
+  "story": {
+    "vi": "Hương vị bơ tỏi ngò tây Persillade kinh điển của món Ốc Bourgogne nhưng ở phiên bản 100% rau củ chay dễ làm nhất: chỉ 15 phút chuẩn bị là có khay khai vị nóng hổi thơm nức cả nhà!",
+    "fr": "Tout le parfum irrésistible du beurre d'ail persillé bourguignon en version végétarienne express pour l'apéritif ou l'entrée !",
+    "en": "All the intoxicating garlic-parsley butter magic of Escargots de Bourgogne in an effortless 100% vegetarian starter!"
+  }
+}

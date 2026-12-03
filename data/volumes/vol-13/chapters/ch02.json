@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 2 · Tôm Hùm, Sò Điệp & Giáp Xác Quý Tộc",
+    "fr": "Chap. 2 · Homard, Saint-Jacques & Crustacés",
+    "en": "Ch.2 · Lobster, Scallops & Prized Crustaceans"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Tôm Hùm, Sò Điệp & Giáp Xác Quý Tộc",
+    "fr": "CH.2 · Homard, Saint-Jacques & Crustacés",
+    "en": "CH.2 · Lobster, Scallops & Prized Crustaceans"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Tôm Hùm, Sò Điệp…",
+    "fr": "Ch.2 · Homard…",
+    "en": "Ch.2 · Lobster…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "homard-thermidor-gratine",
+    "saint-jacques-a-la-normande",
+    "bisque-de-homard-crevettes",
+    "crevettes-flambees-pastis-fenouil"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 2 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 2 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Tôm Hùm, Sò Điệp & Giáp Xác Quý Tộc",
+      "fr": "Homard, Saint-Jacques & Crustacés",
+      "en": "Lobster, Scallops & Prized Crustaceans"
+    },
+    "lead": {
+      "vi": "Tôm hùm đút lò Thermidor, sò điệp áp chảo kem táo, súp kem Bisque vỏ tôm và tôm sú áp chảo hồi hương Pastis",
+      "fr": "Homard Thermidor, Saint-Jacques à la normande, Bisque de homard et Crevettes flambées au Pastis",
+      "en": "Lobster Thermidor, pan-seared Normandy scallops, velvety lobster-prawn bisque, and fennel Pastis prawns"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Đừng bao giờ vứt vỏ và đầu tôm — chính lớp vỏ nướng thơm cùng cà chua và rau củ mới tạo nên dòng nước cốt Bisque ngọt sâu vô đối!",
+      "fr": "Ne jetez jamais têtes et carapaces : torréfiées avec légumes et tomate, elles donnent l'âme de la bisque !",
+      "en": "Never discard shrimp or lobster shells—roasting them with aromatics unlocks liquid gold for unforgettable bisque!"
+    },
+    "local_ingredients": {
+      "vi": [
+        "Tôm hùm bông/tôm hùm xanh lớn (1 con 800 g hoặc…",
+        "Cồi sò điệp lớn tươi hoặc rã đông thấm khô tuyệt…",
+        "Tôm sú lớn nguyên đầu vỏ (hoặc vỏ 1 con tôm hùm…"
+      ],
+      "fr": [
+        "1 beau homard (800 g) ou 2 queues",
+        "12–16 grosses noix de Saint-Jacques sèches",
+        "Grosses crevettes entières (ou carapace homard)"
+      ],
+      "en": [
+        "1 large whole lobster (800 g) or 2 big tails",
+        "12–16 large dry sea scallops",
+        "Whole head-on prawns (or lobster shells + prawns)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Đừng bao giờ vứt vỏ và đầu tôm — chính lớp vỏ nướng thơm cùng cà chua và rau củ mới tạo nên dòng nước cốt Bisque…</span>",
+      "fr": "<b>Note chap. 2 :</b><span>Ne jetez jamais têtes et carapaces : torréfiées avec légumes et tomate, elles donnent l'âme de la bisque !</span>",
+      "en": "<b>Chapter 2 tip:</b><span>Never discard shrimp or lobster shells—roasting them with aromatics unlocks liquid gold for unforgettable bisque!</span>"
+    },
+    "card_descs": {
+      "homard-thermidor-gratine": {
+        "vi": "Thịt tôm hùm ngọt giòn xào bơ vàng, ôm trọn xốt kem mù tạt Dijon ngải giấm thơm nồng, nhồi lại nửa vỏ phủ…",
+        "fr": "Chair de homard nacrée nappée d'une sauce crémeuse à la moutarde de Dijon, estragon et Comté gratinée en carapace",
+        "en": "Sweet butter-kissed lobster nestled back in its shell under Dijon-tarragon cream sauce and bubbling golden Comté"
+      },
+      "saint-jacques-a-la-normande": {
+        "vi": "Cồi sò điệp áp chảo xém nâu caramel hai mặt giòn thơm, đặt trên nền hành boa-rô xào bơ mềm như lụa và vòng…",
+        "fr": "Noix de Saint-Jacques snackées dorées posées sur une fondue de poireaux soyeuse et sauce crémeuse au cidre",
+        "en": "Caramel-seared sea scallops perched over silky butter-braised leeks encircled by velvety Normandy cider cream"
+      },
+      "bisque-de-homard-crevettes": {
+        "vi": "Bát súp cam san hô sánh nhung dậy hương biển sâu lắng chiết xuất từ đầu vỏ tôm rang cháy cạnh, cà chua, hành…",
+        "fr": "Velouté corail intense extrait des carapaces torréfiées avec tomate, aromates, pointe de riz et crème fraîche",
+        "en": "Coral-hued velvety shellfish soup extracted from roasted shells, ripe tomatoes, aromatics, rice thickener & cream"
+      },
+      "crevettes-flambees-pastis-fenouil": {
+        "vi": "Tôm sú/tôm càng áp chảo dầu olive tỏi thơm xém vỏ đỏ rực, bùng hương thảo mộc hồi hương Pastis, củ thì là…",
+        "fr": "Grosses crevettes saisies à l'huile d'olive, ail, tomates cerises et fenouil croquant, parfumées au Pastis de Marseille",
+        "en": "Plump Mediterranean prawns seared with sweet fennel, blistered cherry tomatoes, garlic & fragrant aniseed Pastis"
+      }
+    }
+  }
+}

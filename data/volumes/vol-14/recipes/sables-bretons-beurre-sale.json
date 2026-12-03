@@ -1,0 +1,225 @@
+{
+  "id": "sables-bretons-beurre-sale",
+  "chapter_id": "ch02",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Quy Bơ Muối Bretagne (Sablés Bretons)",
+    "fr": "Sablés Bretons au Beurre Demi-Sel",
+    "en": "Salted-Butter Breton Sablé Cookies"
+  },
+  "phonetic": {
+    "ipa": "/sa.ble bʁə.tɔ̃/",
+    "vi_read": "Xa-blê Brơ-tông",
+    "search_ascii": "sables bretons beurre demi sel salted butter french shortbread cookies brittany"
+  },
+  "time": "36'",
+  "servings": "12",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.8,
+      "label": {
+        "vi": "Thuần Lòng Đỏ Trứng & Hoa Muối Biển Bretagne",
+        "fr": "100 % Jaunes d'Œufs & Beurre Demi-Sel",
+        "en": "All-Yolk Tenderness & Breton Sea Salt"
+      },
+      "note": {
+        "vi": "Không dùng lòng trắng trứng (vốn tạo độ cứng dai) mà dùng 100% lòng đỏ giàu lecithin giúp bánh nướng dày 1 cm vẫn tan vụn mịn như cát!",
+        "fr": "L'absence de blanc d'œuf et la richesse des jaunes assurent ce friable sablé inimitable à la première bouchée.",
+        "en": "Skipping egg whites altogether while loading rich egg yolks yields an astonishingly sandy, melt-in-mouth crumb!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bơ muối Pháp ngon (hoặc bơ lạt + 3 g hoa muối…",
+      "fr": "Beurre demi-sel de qualité bien mou",
+      "en": "Soft salted cultured butter (or unsalted + salt)",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Lòng đỏ trứng gà tươi (CHỈ dùng lòng đỏ cho độ…",
+      "fr": "Jaunes d'œufs frais",
+      "en": "Fresh egg yolks (yolks only!)",
+      "amount": "3 cái"
+    },
+    {
+      "vi": "Đường cát mịn (hoặc đường bột cho kết cấu siêu…",
+      "fr": "Sucre semoule fin",
+      "en": "Fine caster sugar",
+      "amount": "115 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55 / Số 11) rây mịn",
+      "fr": "Farine de blé T55 tamisée",
+      "en": "All-purpose flour, sifted",
+      "amount": "210 g"
+    },
+    {
+      "vi": "Bột nở (Baking powder) giúp bánh xốp nhẹ không…",
+      "fr": "Levure chimique",
+      "en": "Baking powder",
+      "amount": "1 tsp (4 g)"
+    },
+    {
+      "vi": "Tinh chất vani (hoặc vỏ chanh vàng bào nhẹ tùy…",
+      "fr": "Extrait de vanille (ou zeste citron)",
+      "en": "Vanilla extract (or lemon zest)",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bơ muối (Beurre Demi-Sel) tại Việt Nam → Mua bơ mặn Président / Elle & Vire / Anchor (Salted) tại siêu thị, HOẶC dùng 150 g bơ lạt…",
+      "fr": "Beurre doux + fleur de sel → Si vous utilisez du beurre doux, ajoutez 3 g (1/2 c. à c.) de fleur de sel pour le vrai goût breton !",
+      "en": "Unsalted butter swap → Add 1/2 tsp flaky sea salt to 150 g cultured unsalted butter for authentic Breton sparkle!"
+    },
+    {
+      "vi": "Nướng trong khuôn vòng (hoặc khay Muffin!) → Bột Sablé Breton rất nhiều bơ nên sẽ chảy xòe khi nướng; đặt từng khoanh bột vào 12 ô…",
+      "fr": "Astuce moule à muffins → Cuire les disques dans un moule à muffins beurré les empêche de s'étaler et assure une belle épaisseur !",
+      "en": "Muffin-tin secret → Baking rounds inside a 12-cup muffin tin stops butter spread and yields tall, uniform bakery pucks!"
+    },
+    {
+      "vi": "Đế bánh cho mọi món Tart hiện đại → Cán thành 1 đĩa lớn đường kính 20 cm nướng trong vòng khuôn để làm đế bánh giòn rụm đặt kem tươi…",
+      "fr": "Fond de tarte express → Cuit en grand disque de 20 cm, le sablé breton devient une base divine pour fruits frais et chantilly !",
+      "en": "Instant tart base → Bake as one giant 20 cm round to top with whipped cream and fresh berries!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Đánh đều 3 lòng đỏ trứng với 115 g đường cát và 1 tsp vani trong 2 phút đến khi chuyển màu vàng nhạt mịn sáng (Blanchir).",
+      "fr": "Blanchir 3 jaunes d'œufs avec 115 g de sucre et la vanille 2 min jusqu'à mélange pâle et crémeux.",
+      "en": "Whisk 3 egg yolks, 115 g sugar, and vanilla for 2 minutes until pale and creamy."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Cho 150 g bơ muối mềm (hoặc bơ lạt + 1/2 tsp hoa muối) vào đánh quyện mượt thành kem bơ vàng óng.",
+      "fr": "Incorporer les 150 g de beurre demi-sel mou jusqu'à obtenir une pommade lisse et homogène.",
+      "en": "Beat in 150 g soft salted butter until completely smooth and velvety."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Rây 210 g bột mì + 1 tsp bột nở vào âu kem bơ, dùng phới dẹt trộn ép nhẹ vừa quyện thành khối bột mềm (TUYỆT ĐỐI KHÔNG nhào mạnh tay kẻo bột bị dai mất độ…",
+      "fr": "Tamiser farine et levure chimique puis mélanger délicatement à la spatule sans jamais pétrir la pâte.",
+      "en": "Sift flour and baking powder over batter; fold gently with a spatula just until combined (never over-knead!)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Kẹp khối bột giữa 2 tờ giấy nến, cán phẳng dày ĐÚNG 8–10 mm (độ dày đặc trưng của bánh Bretagne!), đặt vào ngăn mát tủ lạnh ủ cứng 45–60 phút.",
+      "fr": "Étaler la pâte entre deux papiers cuisson sur 8 à 10 mm d'épaisseur et réfrigérer 45–60 min jusqu'à fermeté.",
+      "en": "Roll dough between parchment sheets to 8–10 mm thick and chill firmly in the refrigerator for 45–60 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng lò 175°C; dùng khuôn tròn (đường kính 6 cm) cắt thành 12–14 miếng bánh tròn, đặt từng miếng vào ô khay Muffin (hoặc vòng tròn nướng bánh) và kẻ nhẹ…",
+      "fr": "Préchauffer à 175 °C ; détailler 12–14 cercles de 6 cm et les glisser dans des empreintes à muffins (ou cercles métalliques).",
+      "en": "Preheat oven to 175°C; stamp 12–14 rounds (6 cm) and drop into a greased 12-cup muffin pan or baking rings."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 15–17 phút đến khi viền bánh chuyển vàng nâu caramel thơm nức cả nhà; để nguội nguyên trong khuôn 10 phút cho cứng định hình rồi nhấc lên giá thoáng!",
+      "fr": "Cuire 15–17 min à 175 °C jusqu'à belle couleur dorée ; laisser tiédir 10 min dans le moule avant de démouler sur grille !",
+      "en": "Bake 15–17 minutes until rich golden brown; cool 10 minutes inside the tin to firm up before lifting onto a rack!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Khi vừa lấy ra khỏi lò bánh sẽ còn khá mềm — đừng vội lấy tay nhấc kẻo vỡ! Đợi đúng 10 phút bánh nguội bớt sẽ tự săn giòn cực kỳ hoàn hảo!",
+    "fr": "À la sortie du four, les sablés sont encore fragiles : attendez 10 minutes qu'ils cristallisent avant de les démouler !",
+    "en": "Cookies feel delicate fresh from the oven—wait 10 minutes in the pan so the butter sets crisp before lifting!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức cùng tách trà đen, cà phê sữa hoặc sô-cô-la nóng — từng tinh thể muối biển nhẹ bật lên vị ngọt ngậy của…",
+      "fr": "Divins au goûter avec un thé noir, un café ou un chocolat chaud : la pointe de sel réveille la rondeur du beurre !",
+      "en": "Irresistible beside black tea, coffee, or hot chocolate—tiny sea-salt crystals electrify the buttery richness!"
+    },
+    {
+      "vi": "Bảo quản trong hộp thiếc kín nơi khô thoáng giữ nguyên độ giòn xốp tuyệt hảo suốt 10 ngày (món quà tặng siêu sang!).",
+      "fr": "Se conservent parfaitement 10 jours en boîte métallique hermétique — cadeau maison toujours applaudi.",
+      "en": "Stays shatteringly crisp for 10 days in an airtight tin—France's ultimate homemade gift cookie."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những chiếc bánh quy dày dặn vàng óng từ lòng đỏ trứng và bơ muối biển Bretagne — cắn một miếng vỡ tan mịn như cát nắng, mặn ngọt quyến rũ khó dừng!",
+    "fr": "Palets épais dorés aux jaunes d'œufs et beurre demi-sel de Bretagne : friables, sablés et irrésistiblement parfumés",
+    "en": "Thick golden Brittany butter rounds made with egg yolks and sea-salted butter—crumbling sandy-crisp in every bite"
+  },
+  "story": {
+    "vi": "Tên 'Sablé' bắt nguồn từ chữ 'sable' (cát mịn) — và phiên bản xứ Bretagne dùng bơ lên men pha hoa muối biển Guérande cùng thuần lòng đỏ trứng tạo nên chiếc bánh quy bơ trứ danh bậc nhất thế giới!",
+    "fr": "Le vrai palet breton marie beurre demi-sel de baratte, jaunes d'œufs dorés et levure chimique pour un croquant sablé unique !",
+    "en": "Named after 'sable' (fine sand), Brittany's salted-butter egg-yolk cookies are France's ultimate melt-in-the-mouth shortbread!"
+  }
+}

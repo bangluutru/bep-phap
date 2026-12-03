@@ -1,0 +1,222 @@
+{
+  "id": "vin-chaud-aux-epices-alsace",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Vang Đỏ Nóng Quế Hồi (Vin Chaud Alsace)",
+    "fr": "Vin Chaud aux Épices de Noël d'Alsace",
+    "en": "Alsace Spiced Mulled Wine (Vin Chaud)"
+  },
+  "phonetic": {
+    "ipa": "/vɛ̃ ʃo o.z‿e.pis/",
+    "vi_read": "Vanh Sô ô Dê-pít",
+    "search_ascii": "vin chaud aux epices alsace mulled wine cinnamon star anise christmas market"
+  },
+  "time": "30'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.2,
+      "label": {
+        "vi": "Đun Siro Gia Vị Trước — Tuyệt Đối Không Đun Sôi Vang",
+        "fr": "Infusion en Sirop & Zéro Ébullition",
+        "en": "Simmer Spice Syrup First, Never Boil the Wine"
+      },
+      "note": {
+        "vi": "Nấu riêng nước cam + gia vị thành siro sôi trước giúp chiết xuất 100% tinh dầu quế hồi mà khi rót vang vào chỉ cần ủ ấm 72°C!",
+        "fr": "Extraire les épices dans un petit sirop d'orange évite de faire bouillir le vin et garde tout son velouté fruité.",
+        "en": "Boiling spices in orange juice first extracts peak aroma so the wine only needs a gentle 72°C warm steep!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Rượu vang đỏ vị quả chín dịu (Merlot/Pinot Noir)…",
+      "fr": "Vin rouge fruité (ou jus de raisin/pomme 0 %)",
+      "en": "Fruity red wine (or 0% red grape/apple juice)",
+      "amount": "750 ml (1 chai)"
+    },
+    {
+      "vi": "Cam vàng tươi (1 quả thái khoanh + 1 quả vắt…",
+      "fr": "Oranges bio (tranches, zeste et jus)",
+      "en": "Fresh oranges (sliced, zested & juiced)",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Chanh vàng (chỉ lấy 2 dải vỏ mỏng không dính cùi…",
+      "fr": "Zeste de citron jaune non traité",
+      "en": "Wide lemon zest strips (no pith)",
+      "amount": "2 dải"
+    },
+    {
+      "vi": "Gia vị nguyên hạt: 2 thanh quế, 2 hoa hồi, 4 nụ…",
+      "fr": "Cannelle, badiane, clous de girofle & gingembre",
+      "en": "2 cinnamon sticks, 2 star anise, 4 cloves, ginger",
+      "amount": "1 bộ gia vị"
+    },
+    {
+      "vi": "Đường nâu vàng hoặc mật ong hoa rừng (nêm theo…",
+      "fr": "Cassonade ou miel de montagne",
+      "en": "Brown sugar or mountain honey",
+      "amount": "60–80 g"
+    },
+    {
+      "vi": "1 nhúm nhục đậu khấu xay & 1/2 quả vani (tùy chọn)",
+      "fr": "Pointe de muscade & vanille (facultatif)",
+      "en": "Pinch of nutmeg & vanilla bean (opt.)",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% Cồn cực ngon (Jus de Pomme / Raisin Chaud) → Thay chai vang đỏ bằng 500 ml nước ép nho đỏ đậm + 250 ml nước ép táo + 1…",
+      "fr": "Version 0 % enfants & famille → 500 ml jus de raisin rouge + 250 ml jus de pomme + 1 sachet d'hibiscus (25 g de miel).",
+      "en": "0% Alcohol Christmas punch → Use 500 ml dark grape juice + 250 ml apple juice + 1 hibiscus tea bag (cut sugar to 25 g)!"
+    },
+    {
+      "vi": "Biến tấu Vin Chaud Blanc (Vang trắng Alsace) → Người dân Alsace thực thụ cực mê phiên bản vang trắng khô Riesling/Pinot Blanc đun vỏ…",
+      "fr": "Vin Chaud Blanc d'Alsace → Les Alsaciens adorent aussi la version au vin blanc sec, agrumes, gingembre et miel !",
+      "en": "Alsace White Vin Chaud → Locals equally adore white mulled wine made with dry Riesling, lemon, ginger, and honey!"
+    },
+    {
+      "vi": "GIA VỊ PHỞ VIỆT NAM → Quế thanh, hoa hồi, đinh hương, gừng nướng trong Vin Chaud trùng khớp đến 90% bộ hương liệu nước dùng Phở Việt…",
+      "fr": "Pont aromatique → Cannelle, badiane, clous de girofle et gingembre unissent directement le Vin Chaud alsacien au bouillon du Phở !",
+      "en": "Pantry shortcut → Cinnamon, star anise, cloves, and ginger are the exact same aromatic quartet sitting in every Vietnamese kitchen!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch cam và chanh; dùng dao bào gọt 3 dải vỏ cam + 2 dải vỏ chanh thật mỏng (tránh phần cùi trắng gây đắng!), vắt nước 1 quả cam và thái khoanh tròn quả…",
+      "fr": "Prélever finement les zestes sans partie blanche, presser 1 orange et trancher la seconde en rondelles.",
+      "en": "Peel thin zest strips (no bitter white pith), juice 1 orange, and slice the second orange into thin rounds."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "KỸ THUẬT SIRO GIA VỊ: Cho nước cam vắt, 70 g đường nâu/mật ong, 2 thanh quế, 2 hoa hồi, 4 đinh hương, 2 lát gừng và vỏ cam chanh vào nồi nhỏ với 80 ml nước…",
+      "fr": "Technique du sirop d'épices : mijoter 6 min jus d'orange, sucre, épices et zestes dans 80 ml d'eau pour concentrer les arômes.",
+      "en": "Spice-syrup secret: simmer orange juice, sugar, spices, zest, and 80 ml water 6 minutes to extract intense aromatic essence!"
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Hạ lửa xuống MỨC NHỎ NHẤT rồi mới rót 750 ml rượu vang đỏ (hoặc nước nho/táo 0% cồn) và các khoanh cam tươi vào nồi siro gia vị.",
+      "fr": "Baisser au minimum puis verser les 750 ml de vin rouge (ou jus 0 %) et les rondelles d'orange.",
+      "en": "Drop heat to lowest setting, then pour in red wine (or 0% grape-apple blend) and fresh orange wheels."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Hâm nóng thật chậm 12–15 phút ở 70–75°C (thấy làn khói mỏng bốc lên, TUYỆT ĐỐI KHÔNG ĐỂ SÔI ùng ục kẻo bay hơi hương vang và sinh vị chát đắng!).",
+      "fr": "Chauffer doucement 12–15 min à 70–75 °C sans JAMAIS faire bouillir pour préserver fruité et arômes !",
+      "en": "Steep gently 12–15 minutes at 70–75°C (steaming softly, NEVER boiling or wine turns harsh and bitter!)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp, đậy vung ủ thêm 10 phút cho gia vị hòa quyện sâu; nếm lại độ ngọt rồi lọc qua rây lưới loại bỏ đinh hương và vỏ.",
+      "fr": "Couper le feu, laisser infuser 10 min à couvert, goûter puis filtrer au chinois.",
+      "en": "Turn off heat, cover 10 minutes to finish steeping, adjust honey/sugar, and strain out whole cloves and zest."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Rót nóng vào ly thủy tinh chịu nhiệt hoặc cốc gốm, trang trí 1 khoanh cam tươi + 1 thanh quế và thưởng thức ấm áp!",
+      "fr": "Servir bien chaud en verres épais ou mugs avec une rondelle d'orange fraîche et un bâton de cannelle !",
+      "en": "Ladle steaming into heatproof mugs garnished with a fresh orange slice and cinnamon stick!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "KHÔNG cần mua rượu vang quá đắt cho Vin Chaud! Chỉ cần 1 chai vang đỏ trẻ mềm mượt, ít chát (Merlot, Grenache, Côtes du Rhône) giá phải chăng là lý tưởng nhất!",
+    "fr": "Inutile d'ouvrir un grand cru : un vin rouge jeune, fruité et souple (Côtes du Rhône, Merlot) est parfait !",
+    "en": "Skip pricey bottles—an affordable, fruity, low-tannin Merlot or Côtes du Rhône makes the finest Vin Chaud!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Uống ấm vào buổi tối se lạnh mùa đông cùng bánh gừng Pain d'Épices, bánh quy bơ Sablés hoặc bánh khúc cây Noël!",
+      "fr": "Irrésistible accompagné de tranches de pain d'épices de Dijon, bredele alsaciens ou mendiants au chocolat.",
+      "en": "Sip steaming hot alongside spiced gingerbread, butter shortbread, or dark chocolate mendiants!"
+    },
+    {
+      "vi": "Nếu còn dư có thể bảo quản lạnh 3 ngày và hâm nhẹ lại trên lửa nhỏ (không sôi) — hôm sau mùi quế hồi còn đằm thắm hơn!",
+      "fr": "Se conserve 3 jours au frais et se réchauffe doucement à feu très doux : encore plus parfumé le lendemain !",
+      "en": "Keeps 3 days chilled and tastes even deeper the next evening when gently rewarmed without boiling!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Ly thức uống đỏ ruby bốc khói thơm ngào ngạt vỏ cam vàng, quế thanh, hoa hồi, đinh hương và mật ong — linh hồn chợ Giáng Sinh Strasbourg!",
+    "fr": "Breuvage rubis fumant aux agrumes, cannelle, badiane, clous de girofle et miel : le parfum des marchés de Noël d'Alsace",
+    "en": "Steaming ruby-red spiced mulled wine infused with fresh orange, cinnamon, star anise, cloves & honey"
+  },
+  "story": {
+    "vi": "Tại chợ Giáng Sinh cổ nhất nước Pháp ở Strasbourg (Christkindelsmärik, từ năm 1570), mùi hương ấm áp đầu tiên chào đón bạn giữa trời tuyết chính là nồi Vin Chaud (cùng bản nước táo nóng quế hồi Jus de Pomme Chaud 0% cồn cho trẻ em!).",
+    "fr": "Au célèbre marché de Noël de Strasbourg (depuis 1570), le parfum du vin chaud aux épices réchauffe chaque ruelle !",
+    "en": "At Strasbourg's historic Christmas market (since 1570), fragrant cauldrons of spiced Vin Chaud greet every winter stroll!"
+  },
+  "viet_bridge": {
+    "vi": "Bốn vị thảo mộc cốt lõi của Vin Chaud Alsace (quế thanh, hoa hồi, đinh hương, gừng) chính là bộ 'tứ linh gia vị' làm nên linh hồn nước Phở Việt Nam!",
+    "fr": "Cannelle, badiane, girofle et gingembre : le Vin Chaud d'Alsace partage les quatre épices reines du Phở vietnamien !",
+    "en": "Cinnamon, star anise, cloves, and ginger unite Alsace's Christmas Vin Chaud directly with Vietnam's iconic Phở spice quartet!"
+  }
+}
