@@ -1,0 +1,221 @@
+{
+  "id": "pot-au-feu",
+  "chapter_id": "02-classic-braises",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "bourgogne-franche-comte",
+    "grand-est"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "braise_cocotte",
+    "viet_bridge",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Khắp Nước Pháp · Bàn Ăn Gia Đình Paris",
+    "fr": "France entière · Table de Paris",
+    "en": "All France · Parisian Hearth"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Quốc Hồn Pháp",
+    "fr": "Paris & France · Plat National",
+    "en": "Paris & All France · National Classic"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bò Hầm Rau Củ Pot-au-Feu",
+    "fr": "Pot-au-Feu de Famille",
+    "en": "Classic French Pot-au-Feu"
+  },
+  "phonetic": {
+    "ipa": "/pɔ.t‿o fø/",
+    "vi_read": "Pô-tô-Phơ",
+    "search_ascii": "pot au feu bo ham rau cu pho bo viet nam nuoc dung trong dinh huong"
+  },
+  "viet_bridge": {
+    "vi": "Cuộc gặp gỡ lịch sử cùng Phở Bò Việt Nam: cả hai cùng hầm xương bò trong veo từ nước lạnh với hành tây nướng xém và nụ đinh hương — Bếp Việt tiếp biến thêm quế, hồi, gừng nướng, nước mắm và bánh phở!",
+    "fr": "Rencontre historique avec le Phở vietnamien : même bouillon clair de bœuf, oignon brûlé et clous de girofle, enrichis au Vietnam par la badiane, la cannelle et le nuoc-mâm.",
+    "en": "Historic cousin of Vietnamese Phở: both simmer beef bones from cold water with charred onion and cloves—Vietnam later infused star anise, cinnamon, charred ginger, fish sauce, and rice noodles!"
+  },
+  "time": "180'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.1,
+      "label": {
+        "vi": "Thanh Trong & Ấm Bụng Cổ Điển",
+        "fr": "Bouillon Clair & Réconfortant",
+        "en": "Clear Broth & Hearth Comfort"
+      },
+      "note": {
+        "vi": "Nghệ thuật hầm nước dùng trong veo không bao giờ sôi mạnh — cho 2 món từ 1 nồi: chén nước súp khai vị và đĩa thịt bò rau củ chấm mù tạt Dijon.",
+        "fr": "L'art du bouillon limpide sans jamais bouillir : un plat en deux temps, bouillon brûlant puis viandes et légumes au gros sel.",
+        "en": "Clear-broth mastery without a single boil: one pot yields both a golden starter consommé and a generous platter of beef and vegetables."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bắp bò, nạm gầu & xương ống tủy bò",
+      "fr": "Gîte, plat-de-côtes et os à moelle",
+      "en": "Beef shin, brisket & marrow bones",
+      "amount": "1.3 kg"
+    },
+    {
+      "vi": "Hành tây bổ đôi nướng xém mặt găm 4 đinh hương",
+      "fr": "Oignon brûlé piqué de 4 clous de girofle",
+      "en": "Charred onion studded with 4 cloves",
+      "amount": "1 củ lớn"
+    },
+    {
+      "vi": "Cà rốt, củ cải trắng & cần tây cắt khúc",
+      "fr": "Carottes, navets et céleri en tronçons",
+      "en": "Carrots, turnips & celery chunks",
+      "amount": "600 g"
+    },
+    {
+      "vi": "Hành boa-rô (tỏi tây) bó gọn dây gai",
+      "fr": "Poireaux ficelés en botte",
+      "en": "Leeks tied cleanly with twine",
+      "amount": "2 cây"
+    },
+    {
+      "vi": "Khoai tây ruột vàng gọt vỏ để nguyên củ",
+      "fr": "Pommes de terre fermes pelées",
+      "en": "Whole peeled waxy potatoes",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Bó Bouquet Garni, tiêu hạt & muối hạt",
+      "fr": "Bouquet garni, poivre en grains, gros sel",
+      "en": "Bouquet garni, peppercorns & coarse salt",
+      "amount": "1 bó + 1 tbsp"
+    },
+    {
+      "vi": "Mù tạt Dijon & dưa bao tử Cornichons ăn kèm",
+      "fr": "Moutarde de Dijon et cornichons",
+      "en": "Dijon mustard & cornichons to serve",
+      "amount": "vừa đủ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Củ cải tròn Pháp (Navet) → Dùng củ cải trắng Việt Nam hoặc su hào gọt vỏ cắt miếng dày, vị ngọt thanh hòa quyện hoàn hảo.",
+      "fr": "Navets → Le radis blanc ou le chou-rave en gros morceaux donne une douceur parfaite au bouillon.",
+      "en": "Turnips → Daikon radish or kohlrabi cut into thick wedges sweetens the clear broth nicely."
+    },
+    {
+      "vi": "Hành boa-rô (Poireau) → Dễ mua ở siêu thị/chợ Đà Lạt; nhớ chẻ dọc rửa sạch cát giữa các bẹ rồi buộc dây để không bị bung khi hầm.",
+      "fr": "Poireaux → Rincez bien entre les feuilles puis ficelez-les pour les servir entiers sans les briser.",
+      "en": "Leeks → Rinse grit from between layers and tie with kitchen twine so they lift out intact."
+    },
+    {
+      "vi": "Xương ống tủy bò → Đặt hàng thịt bò quen tại chợ Việt cắt khúc ngắn 6 cm; rắc chút muối lên mặt tủy trước khi thả để tủy không rơi ra.",
+      "fr": "Os à moelle → Frottez les extrémités au gros sel avant de pocher 20 min pour retenir la moelle.",
+      "en": "Marrow bones → Rub cut ends with coarse salt before simmering the last 20 min so marrow stays inside."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "15'",
+      "image": "steps/step_1.png",
+      "vi": "Cho thịt bò và xương vào nồi lớn ngập nước LẠNH (2.8 L), đun sôi rất chậm và hớt sạch bọt liên tục trong 10 phút để nước trong vắt.",
+      "fr": "Placez viandes et os en eau FROIDE (2,8 L), montez doucement et écumez soigneusement 10 min.",
+      "en": "Submerge beef and bones in COLD water (2.8 L), heat slowly, and skim foam thoroughly for 10 min."
+    },
+    {
+      "num": 2,
+      "icon": "flame",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Áp mặt cắt củ hành tây không dầu trên chảo khô 3 phút cho xém nâu đậm rồi găm 4 nụ đinh hương vào — bí mật tạo màu vàng hổ phách.",
+      "fr": "Faites noircir l'oignon coupé à sec à la poêle 3 min puis piquez-y 4 clous de girofle.",
+      "en": "Dry-char halved onion cut-side down in a skillet 3 min until dark brown, then stud with 4 cloves."
+    },
+    {
+      "num": 3,
+      "icon": "cocotte",
+      "badge": "105'",
+      "image": "steps/step_3.png",
+      "vi": "Thả hành nướng đinh hương, Bouquet Garni, tiêu hạt và 1 tbsp muối hạt; hạ lửa nhỏ nhất hầm mở hé vung (chỉ lăn tăn tăm nước) 1 giờ 45 phút.",
+      "fr": "Ajoutez l'oignon clouté, bouquet garni, poivre et gros sel ; frémissez très doucement 1h45 sans bouillir.",
+      "en": "Add clove-studded onion, bouquet garni, peppercorns, and salt; barely simmer uncovered 1 hr 45 min."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "35'",
+      "image": "steps/step_4.png",
+      "vi": "Thả cà rốt, củ cải trắng, cần tây và bó hành boa-rô vào hầm nhẹ thêm 35 phút cho rau củ thấm ngọt vị bò.",
+      "fr": "Plongez carottes, navets, céleri et botte de poireaux pour 35 min de cuisson douce.",
+      "en": "Add carrots, turnips, celery, and tied leeks; gently poach 35 min until tender."
+    },
+    {
+      "num": 5,
+      "icon": "pot",
+      "badge": "20'",
+      "image": "steps/step_5.png",
+      "vi": "Cho khoai tây và xương ống tủy vào nồi (hoặc luộc khoai riêng bằng 2 muôi nước hầm) trong 20 phút cuối để giữ nước dùng trong veo.",
+      "fr": "Ajoutez pommes de terre et os à moelle les 20 dernières minutes (ou cuisez les pommes à part).",
+      "en": "Simmer potatoes and marrow bones the final 20 min (or poach potatoes in ladled broth to keep soup crystal clear)."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Múc nước dùng nóng ra chén khai vị; xếp thịt bò thái lát dày cùng rau củ và xương tủy lên đĩa lớn rắc hoa muối ăn nóng.",
+      "fr": "Servez d'abord le bouillon brûlant, puis disposez viandes tranchées, légumes et moelle sur un grand plat.",
+      "en": "Ladle clear hot broth as a starter, then arrange sliced beef, tender vegetables, and marrow on a warm platter."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Quy tắc bất di bất dịch: LUÔN bắt đầu bằng nước lạnh và KHÔNG BAO GIỜ để nồi sôi sùng sục — đó là bí quyết chung của cả Pot-au-Feu lẫn Phở bò Hà Nội!",
+    "fr": "Toujours partir à l'eau froide et ne jamais laisser bouillir à gros bouillons : c'est la clé d'un bouillon cristallin !",
+    "en": "Always start in cold water and never let the pot boil hard—the shared golden secret of both Pot-au-Feu and Phở!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết tủy bò béo ngậy lên lát Baguette nướng giòn rắc hoa muối biển, chấm thịt bò cùng mù tạt Dijon và Cornichons.",
+      "fr": "Étalez la moelle sur du pain grillé à la fleur de sel, puis savourez la viande avec Dijon et cornichons.",
+      "en": "Spread hot marrow onto toasted baguette with sea salt, and dip tender beef into Dijon mustard and cornichons."
+    },
+    {
+      "vi": "Nước hầm dư hôm sau thả thêm chút mì sợi nhỏ hoặc bún/phở là có ngay bữa sáng ấm bụng tuyệt vời.",
+      "fr": "Le bouillon restant fait le lendemain un délicieux potage aux vermicelles.",
+      "en": "Simmer leftover clear broth the next day with fine vermicelli or rice noodles for a comforting bowl."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

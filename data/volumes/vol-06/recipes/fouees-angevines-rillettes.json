@@ -1,0 +1,225 @@
+{
+  "id": "fouees-angevines-rillettes",
+  "chapter_id": "ch04",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "pays-de-la-loire"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "viennoiserie",
+    "patisserie"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mì Túi Phồng Loire (Fouées Angevines)",
+    "fr": "Fouées Angevines Chaudes aux Rillettes",
+    "en": "Puffed Loire Pocket Breads (Fouées)"
+  },
+  "phonetic": {
+    "ipa": "/fu.e ɑ̃ʒ.vin/",
+    "vi_read": "Phu-ê Ăng-dơ-vin",
+    "search_ascii": "fouees angevines saumur anjou pocket bread rillettes loire"
+  },
+  "time": "33'",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.1,
+      "label": {
+        "vi": "Hơi Nước Nhiệt Cao Tạo Túi Rỗng",
+        "fr": "Choc Thermique à 250 °C",
+        "en": "250°C Steam-Pocket Physics"
+      },
+      "note": {
+        "vi": "Nhiệt đáy rực nóng biến nước trong bột thành hơi tức thì đẩy hai mặt vỏ tách đôi tạo chiếc túi tự nhiên kỳ diệu.",
+        "fr": "La chaleur intense transforme l'eau en vapeur instantanée qui sépare les deux parois en poche creuse.",
+        "en": "Blazing deck heat flashes dough moisture into steam instantly, puffing the round into a clean hollow pocket."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng (T55 hoặc T65)",
+      "fr": "Farine T55 ou T65",
+      "en": "All-purpose or bread flour",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Nước ấm (35°C)",
+      "fr": "Eau tiède",
+      "en": "Warm water",
+      "amount": "240 ml"
+    },
+    {
+      "vi": "Men nở khô instant (Levure sèche)",
+      "fr": "Levure boulangère sèche",
+      "en": "Instant dry yeast",
+      "amount": "5 g"
+    },
+    {
+      "vi": "Dầu olive (hoặc bơ chảy)",
+      "fr": "Huile d'olive",
+      "en": "Olive oil",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Muối biển tinh",
+      "fr": "Sel fin",
+      "en": "Fine sea salt",
+      "amount": "8 g"
+    },
+    {
+      "vi": "Nhân kẹp tùy chọn: Rillettes, phô mai dê, bơ mặn",
+      "fr": "Garnitures : rillettes, chèvre, beurre",
+      "en": "Fillings: rillettes, goat cheese, butter",
+      "amount": "tùy thích"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có đá nướng Pizza → Đặt úp ngược một khay nướng kim loại dày vào lò làm nóng trước 250°C suốt 20 phút — bánh chạm khay nóng sẽ…",
+      "fr": "Sans pierre à pizza → Préchauffer une plaque métallique retournée à 250 °C pour un gonflage éclair.",
+      "en": "No baking stone → Preheat an inverted heavy sheet pan at 250°C for 20 min so pockets balloon instantly."
+    },
+    {
+      "vi": "Nướng không cần lò bằng chảo gang dày → Áp từng đĩa bột trên chảo gang thật nóng đậy vung 2 phút mỗi mặt cũng phồng túi y như bánh pita!",
+      "fr": "Cuisson à la poêle → Saisir à sec sur fonte très chaude à couvert 2 min par face.",
+      "en": "Skillet alternative → Cook each round dry in a screaming-hot covered cast-iron skillet 2 min per side."
+    },
+    {
+      "vi": "Bữa tiệc 'Tự Nhồi Fouées' siêu vui → Dọn giữa bàn đĩa Rillettes, phô mai dê mật ong, nấm xào bơ tỏi và bơ muối cho cả nhà tự kẹp bánh…",
+      "fr": "Repas convivial → Poser rillettes, chèvre frais, champignons à l'ail et beurre salé au centre de la table.",
+      "en": "Interactive feast → Set bowls of rillettes, honeyed goat cheese, garlic mushrooms, and salted butter for DIY stuffing."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Hòa 5 g men khô trong 240 ml nước ấm 5 phút; trộn cùng 400 g bột mì, 8 g muối và 1 tbsp dầu olive, nhồi 8 phút thành khối bột mịn mượt.",
+      "fr": "Pétrir farine, eau tiède, levure, sel et huile 8 min jusqu'à pâte lisse et souple.",
+      "en": "Knead flour, warm water, yeast, salt, and olive oil 8 minutes into a smooth, elastic dough."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Đậy khăn ẩm ủ bột 1 giờ ở nơi ấm đến khi nở gấp đôi thể tích.",
+      "fr": "Couvrir d'un torchon humide et laisser lever 1 heure jusqu'à doublement de volume.",
+      "en": "Cover with a damp towel and proof 1 hour in a warm spot until doubled."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Làm nóng lò ở mức CAO NHẤT (250°C) cùng 1 khay nướng úp ngược bên trong suốt 20 phút.",
+      "fr": "Préchauffer le four au maximum (250 °C) avec une plaque vide à l'intérieur pendant 20 min.",
+      "en": "Preheat oven to maximum heat (250°C) with a heavy baking tray heating inside for 20 minutes."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Chia bột thành 8 viên tròn (~80 g/viên), để nghỉ 10 phút rồi cán nhẹ thành đĩa tròn dày 4–5 mm (đường kính ~13 cm — tránh cán quá mỏng!).",
+      "fr": "Diviser en 8 boules, reposer 10 min puis étaler en disques réguliers de 4–5 mm d'épaisseur.",
+      "en": "Divide into 8 balls, rest 10 min, and roll gently into even 4–5 mm thick rounds (~13 cm wide)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Đặt nhanh 4 đĩa bột lên khay nóng đang rực nhiệt trong lò, đóng ngay cửa lò nướng đúng 5–7 phút đến khi bánh phồng căng như chiếc gối vàng nhạt!",
+      "fr": "Poser 4 disques directement sur la plaque brûlante et cuire 5–7 min jusqu'à ce qu'ils gonflent en ballons.",
+      "en": "Transfer 4 rounds straight onto the scorching tray; bake 5–7 min until they puff into hollow golden pillows!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy bánh bọc khăn giữ nóng (nướng nốt mẻ 2); dùng dao rạch nhẹ 1 mép hông khi đang bốc khói và nhồi đầy Rillettes, phô mai dê hoặc bơ muối ăn ngay!",
+      "fr": "Garder au chaud dans un torchon, fendre sur le côté encore brûlantes et garnir généreusement.",
+      "en": "Wrap warm in a cloth; slit one edge while steaming and stuff generously with rillettes or melted goat cheese!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Cán bột đều tay dày 4–5 mm và tuyệt đối không chọc thủng mặt bột — lỗ rách nhỏ sẽ làm hơi thoát ra không phồng túi!",
+    "fr": "Étalez régulièrement à 4–5 mm sans percer la pâte : la moindre fissure empêcherait la fouée de gonfler.",
+    "en": "Roll evenly to 4–5 mm without tearing the skin—any pinhole leaks steam and stops the balloon puff!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng bỏng tay ngay khi vừa ra lò — cảm giác bơ mặn hay Rillettes tan chảy bên trong túi bánh rỗng thật khó cưỡng!",
+      "fr": "À déguster sortant du four, quand le beurre ou les rillettes fondent au creux de la poche chaude.",
+      "en": "Eat piping hot right from the oven so butter, goat cheese, or rillettes melt inside the pocket."
+    },
+    {
+      "vi": "Tráng miệng ngay bằng chiếc Fouée cuối cùng nhồi mứt quả, mật ong hay Caramen Bơ Muối Bretagne!",
+      "fr": "Garder la dernière fouée chaude pour le dessert garnie de confiture ou caramel au beurre salé !",
+      "en": "Save the last warm pocket for dessert stuffed with jam or Breton salted-butter caramel!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những chiếc bánh mì dẹt nướng nhiệt cao phồng căng như quả bóng rỗng ruột, xẻ nóng nhồi Rillettes, phô mai dê hoặc bơ tỏi",
+    "fr": "Petits pains soufflés cuits à four vif, ouverts brûlants et garnis à table de rillettes, chèvre ou beurre salé",
+    "en": "Blistered pocket breads puffed hollow in high oven heat, split steaming hot and stuffed with rillettes or goat cheese"
+  },
+  "story": {
+    "vi": "Truyền thống hàng thế kỷ tại các nhà hàng hang đá (Troglodytes) vùng Saumur – Anjou (Pays de la Loire): thợ bánh thả đĩa bột thử độ nóng lò củi ('fouée' = ngọn lửa), ăn nóng hổi kẹp đủ món địa phương.",
+    "fr": "Tradition des restaurants troglodytes de Saumur et d'Anjou, où les fouées gonflent en quelques minutes au feu vif.",
+    "en": "Centuries-old signature of Saumur's limestone cave restaurants—originally baked to test wood-oven heat ('fouée')."
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "id": "fond-blanc-de-volaille",
+  "chapter_id": "01-stocks-mirepoix-roux",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "braise_cocotte"
+  ],
+  "origin_place": {
+    "vi": "Trường Bếp Cổ Điển · Paris",
+    "fr": "Cuisine Classique · Paris",
+    "en": "Classical Kitchen · Paris"
+  },
+  "region": {
+    "vi": "Paris · Nền Tảng Bếp Pháp",
+    "fr": "Paris · Bases Françaises",
+    "en": "Paris · French Foundations"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Nước Hầm Gà Trong Fond Blanc",
+    "fr": "Fond Blanc de Volaille",
+    "en": "Classic White Chicken Stock"
+  },
+  "phonetic": {
+    "ipa": "/fɔ̃ blɑ̃ də vɔ.laj/",
+    "vi_read": "Phông Bờ-lăng đơ Vô-lai",
+    "search_ascii": "fond blanc de volaille nuoc ham ga trong mirepoix bouquet garni"
+  },
+  "time": "135'",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 0,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.35,
+      "label": {
+        "vi": "Trong Veo & Ngọt Dịu Tự Nhiên",
+        "fr": "Limpide & Doux en Collagène",
+        "en": "Crystal-Clear & Collagen-Rich"
+      },
+      "note": {
+        "vi": "Nước hầm gà không nêm muối, khởi đầu bằng nước lạnh và giữ lửa chỉ lăn tăn tăm nước — nền tảng của Velouté, súp và Risotto.",
+        "fr": "Bouillon non salé départ eau froide à frémissement doux : l'âme des veloutés et blanquettes.",
+        "en": "Unsalted chicken stock started cold and barely shivered—the pure backbone of Velouté and soups."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Xương gà, cổ, cánh gà ta chặt khúc",
+      "fr": "Carcasses, ailerons et cous de volaille",
+      "en": "Chicken backs, wings & necks",
+      "amount": "1.2 kg"
+    },
+    {
+      "vi": "Hành tây bổ tư & Phần trắng hành boa-rô",
+      "fr": "Oignon et blanc de poireau",
+      "en": "Quartered onion & white leek",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Cà rốt & Cần tây cắt khúc lớn",
+      "fr": "Carotte et céleri en tronçons",
+      "en": "Roughly chopped carrot & celery",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Nước lọc lạnh ngập xương",
+      "fr": "Eau froide filtrée",
+      "en": "Cold filtered water",
+      "amount": "2.5 L"
+    },
+    {
+      "vi": "Bó Bouquet Garni & 10 hạt tiêu đen",
+      "fr": "Bouquet garni et 10 grains de poivre",
+      "en": "Bouquet garni & 10 peppercorns",
+      "amount": "1 bó"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Xương gà chợ Việt → Mua 2 bộ khung xương + cánh gà ta cực rẻ, chặt miếng vừa rồi ngâm nước lạnh 10 phút xả sạch giúp nước hầm trong veo.",
+      "fr": "Carcasses → Demandez 2 carcasses et ailerons chez le volailler, rincez bien à l'eau froide avant cuisson.",
+      "en": "Bones → Ask the butcher for 2 chicken frames and wing tips; rinse well in cold water first."
+    },
+    {
+      "vi": "Không cho muối → Giữ Fond hoàn toàn nhạt để khi cô đặc làm xốt Velouté hay Blanquette không bao giờ bị quá mặn.",
+      "fr": "Sans sel → Ne salez jamais un fond afin de pouvoir le réduire librement dans vos futures sauces.",
+      "en": "Skip salt → Keeping stock unsalted lets you reduce it down into sauces without oversalting."
+    },
+    {
+      "vi": "Bảo quản tiện lợi → Đổ nước hầm nguội vào khay đá viên cấp đông 3 tháng; mỗi lần làm xốt chỉ lấy 4–6 viên thả chảo cực nhanh!",
+      "fr": "Congélation → Versez en bacs à glaçons pour disposer de cubes de fond pur pendant 3 mois !",
+      "en": "Freezer cubes → Freeze cooled stock in ice trays for 3 months of instant gourmet pan sauces!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Chặt xương gà thành khúc 5 cm, rửa sạch trong nước lạnh và cắt thô Mirepoix theo tỷ lệ chuẩn 2 hành : 1 cà rốt : 1 cần tây.",
+      "fr": "Concassez les carcasses, rincez à l'eau froide et taillez la mirepoix 2:1:1 en gros morceaux.",
+      "en": "Chop chicken bones into 5 cm pieces, rinse cold, and coarsely chop 2:1:1 mirepoix."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Cho xương vào nồi ngập 2.5 L nước LẠNH, đun lửa vừa tăng nhiệt chậm đến khi bọt nổi dày thì hớt sạch nhẹ tay trong 8 phút.",
+      "fr": "Couvrez d'eau FROIDE, chauffez doucement et écumez soigneusement toutes les impuretés pendant 8 min.",
+      "en": "Submerge bones in 2.5 L COLD water, heat gently, and skim rising foam cleanly for 8 min."
+    },
+    {
+      "num": 3,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Thả hành tây, boa-rô, cà rốt, cần tây, bó Bouquet Garni và 10 hạt tiêu nguyên vào nồi (tuyệt đối không khuấy đảo mạnh).",
+      "fr": "Ajoutez oignon, poireau, carotte, céleri, bouquet garni et poivre en grains sans jamais remuer fort.",
+      "en": "Slip in onion, leek, carrot, celery, bouquet garni, and peppercorns without stirring vigorously."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "105'",
+      "image": "steps/step_4.png",
+      "vi": "Hạ lửa nhỏ nhất để mặt nước chỉ sủi tăm lăn tăn liu riu không đậy nắp suốt 1 giờ 45 phút; hớt nhẹ lớp mỡ nổi trên mặt.",
+      "fr": "Laissez frémir à découvert à feu très doux pendant 1h45 en dégraissant doucement en surface.",
+      "en": "Barely simmer uncovered for 1 hr 45 min with tiny surface bubbles; skim fat gently."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp nghỉ 10 phút rồi múc nhẹ nước qua rây mịn lót khăn xô (không ép mạnh rau củ để nước trong sáng màu vàng nhạt).",
+      "fr": "Filtrez délicatement au chinois étamine sans écraser les légumes pour préserver la limpidité.",
+      "en": "Rest 10 min, then ladle through a fine mesh sieve without pressing solids so stock stays clear."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt nồi nước hầm vào chậu nước đá làm nguội nhanh rồi chia hộp/khay đá cất tủ lạnh (dùng trong 4 ngày) hoặc cấp đông 3 tháng.",
+      "fr": "Refroidissez rapidement en bain d'eau glacée puis conservez 4 jours au frais ou 3 mois congelé.",
+      "en": "Chill rapidly in an ice-water bath; store chilled 4 days or frozen in cubes up to 3 months."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Khi để lạnh qua đêm thấy nước hầm gà đông mềm lại như thạch rau câu nhẹ — xin chúc mừng, đó là dấu hiệu nồi Fond giàu collagen tự nhiên đỉnh cao!",
+    "fr": "Si votre fond fige en gelée souple au frigo, bravo : c'est la preuve d'une richesse naturelle en collagène !",
+    "en": "When chilled stock wobbles like soft jelly overnight, celebrate—that is pure natural culinary gelatin!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng trực tiếp làm Xốt Mẹ #2 Velouté, Blanquette, Risotto hay súp kem rau củ ngọt thanh.",
+      "fr": "Base immédiate de vos veloutés, blanquettes, risottos et potages maison.",
+      "en": "Use immediately for Mother Sauce #2 Velouté, Blanquette, pilaf, or silky soups."
+    },
+    {
+      "vi": "Đun nóng 1 chén thêm chút muối biển và hành tăm uống ấm ngày trở gió cực khỏe.",
+      "fr": "Délicieux aussi nature bien chaud avec une pincée de sel et ciboulette.",
+      "en": "Sip hot with sea salt and snipped chives as a restorative winter broth."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

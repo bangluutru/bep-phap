@@ -1,0 +1,216 @@
+{
+  "id": "baguette-de-tradition",
+  "chapter_id": "04-classic-patisserie",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "normandie",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Tiệm Bánh Boulangerie Paris · Di Sản UNESCO",
+    "fr": "Boulangeries de Paris · Patrimoine UNESCO",
+    "en": "Paris Bakeries · UNESCO Heritage"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Di Sản Bánh Mì Pháp",
+    "fr": "Paris & France · Savoir-Faire UNESCO",
+    "en": "Paris & All France · UNESCO Heritage"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mì Baguette Truyền Thống",
+    "fr": "Baguette de Tradition Française",
+    "en": "Traditional French Baguette"
+  },
+  "phonetic": {
+    "ipa": "/ba.ɡɛt də tʁa.di.sjɔ̃/",
+    "vi_read": "Ba-ghét đơ Tờ-ra-đi-xiông",
+    "search_ascii": "baguette de tradition banh mi phap banh mi viet nam bot t65 unesco"
+  },
+  "viet_bridge": {
+    "vi": "Từ ổ Baguette truyền thống vỏ dày giòn và ruột đặc thơm lúa mì, người thợ bánh Việt Nam sáng tạo nên ổ Bánh Mì vỏ siêu mỏng giòn tan, ruột xốp nhẹ vừa tay cầm cho nhân patê và đồ chua!",
+    "fr": "La Baguette française a inspiré le Bánh Mì vietnamien : croûte ultra-fine, mie aérienne et format court pensé pour le pâté et les pickles.",
+    "en": "The crusty French Baguette inspired Vietnam's iconic Bánh Mì—adapted with an ultra-thin shattering crust and airy crumb tailored for pâté and pickles."
+  },
+  "time": "45' (+ủ)",
+  "servings": "3",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 2,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.2,
+      "label": {
+        "vi": "Vỏ Giòn Vàng & Ruột Tổ Ong Thơm",
+        "fr": "Croûte Craquante & Mie Alvéolée",
+        "en": "Crackling Crust & Open Crumb"
+      },
+      "note": {
+        "vi": "Nghị định Bánh Mì Pháp 1993 quy định Baguette de Tradition chỉ gồm đúng 4 nguyên liệu: bột mì, nước, muối, men — ủ lạnh chậm tạo hương lúa mì ngọt sâu.",
+        "fr": "Décret de 1993 : uniquement farine, eau, sel et levure — la fermentation lente à froid crée tout l'arôme.",
+        "en": "French law permits only four ingredients—flour, water, salt, yeast—relying on slow cold fermentation for flavor."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì T65 Pháp (hoặc bột bánh mì số 11/13)",
+      "fr": "Farine de blé T65 de tradition",
+      "en": "French T65 or bread flour",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Nước lọc mát (khoảng 20°C)",
+      "fr": "Eau fraîche (environ 20°C)",
+      "en": "Cool filtered water (20°C)",
+      "amount": "350 ml"
+    },
+    {
+      "vi": "Men khô nở nhanh (Instant yeast)",
+      "fr": "Levure boulangère sèche",
+      "en": "Instant dry baker's yeast",
+      "amount": "2.5 g (3/4 tsp)"
+    },
+    {
+      "vi": "Muối biển hạt mịn",
+      "fr": "Sel fin de mer",
+      "en": "Fine sea salt",
+      "amount": "10 g (1.75 tsp)"
+    },
+    {
+      "vi": "Bột áo rắc mặt bàn khi tạo hình",
+      "fr": "Farine de fleuretage",
+      "en": "Extra flour for dusting bench",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bột mì Pháp T65 → Trộn 350 g bột mì số 13 (Bread Flour) + 150 g bột mì số 11 (đa dụng) để đạt độ dai và vỏ giòn gần nhất với T65.",
+      "fr": "Farine T65 → Mélangez 70% farine riche en gluten et 30% farine tout usage pour un bel équilibre.",
+      "en": "T65 flour → Blend 70% bread flour with 30% all-purpose flour to mirror T65 strength and extensibility."
+    },
+    {
+      "vi": "Tạo hơi nước lò nhà → Đặt khay kim loại dưới đáy khi làm nóng lò; khi cho bánh vào, rót 100 ml nước sôi vào khay rồi đóng cửa.",
+      "fr": "Buée au four domestique → Versez 100 ml d'eau bouillante sur une lèchefrite brûlante au fond du four dès l'enfournement.",
+      "en": "Home oven steam → Preheat an empty metal tray at the bottom and pour 100 ml boiling water into it on loading."
+    },
+    {
+      "vi": "Dao rạch bánh (Lame) → Dùng lưỡi dao lam mới thật sắc hoặc dao gọt mỏng rạch nghiêng góc 30° dọc thân bánh tạo tai bánh nở đẹp.",
+      "fr": "Lame de boulanger → Une lame de rasoir neuve tenue à 30° ouvre de belles grignes bien dorées.",
+      "en": "Baker's lame → A fresh razor blade angled at 30° scores crisp, blooming ears cleanly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn đều bột mì và 350 ml nước cho hết bột khô (Autolyse), đậy khăn nghỉ 30 phút để gluten tự hình thành mà không cần nhồi máy.",
+      "fr": "Mélangez farine et eau (autolyse) et laissez reposer 30 min à couvert pour développer le gluten naturellement.",
+      "en": "Mix flour and water until shaggy (autolyse); rest covered 30 min so gluten builds effortlessly."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Rắc muối và men khô, gấp kéo bột nhẹ tay 3 phút; cứ mỗi 30 phút kéo-gập (Stretch & Fold) 1 vòng (lặp 3 lần) rồi đậy kín ủ lạnh 12–16 giờ.",
+      "fr": "Ajoutez sel et levure, faites 3 séries de rabats toutes les 30 min puis laissez pointer 12–16 h au frigo.",
+      "en": "Work in salt and yeast, perform 3 stretch-and-fold sets 30 min apart, then cold-ferment 12–16 hrs."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Đưa khối bột ra bàn rắc ít bột áo, chia làm 3 phần đều (~280 g), gấp nhẹ thành trụ ngắn và đậy khăn nghỉ 20 phút cho bột thư giãn.",
+      "fr": "Divisez la pâte froide en 3 pâtons (~280 g), préfaçonnez en cylindres souples et détendez 20 min.",
+      "en": "Divide chilled dough into 3 pieces (~280 g), pre-shape into loose logs, and rest covered 20 min."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Vỗ nhẹ tạo hình chữ nhật, gấp mép trên xuống giữa, miết kín rồi cuộn lăn nhẹ hai tay từ giữa ra hai đầu thành ổ Baguette dài 32–35 cm.",
+      "fr": "Aplatissez doucement, rabattez, soudez et roulez du centre vers les pointes en baguettes de 32–35 cm.",
+      "en": "Pat gently, fold and seal lengthwise, then roll outward from center into 32–35 cm batons."
+    },
+    {
+      "num": 5,
+      "icon": "clock",
+      "badge": "45'",
+      "image": "steps/step_5.png",
+      "vi": "Đặt các ổ lên khăn lanh xếp nếp rắc bột ủ nở 45 phút; đồng thời bật lò 245°C kèm khay đá/khay nướng ngược và khay tạo hơi bên dưới.",
+      "fr": "Laissez apprêter 45 min sur couche farinée ; préchauffez le four à 245°C avec plaque et lèchefrite.",
+      "en": "Proof 45 min in pleated floured linen while preheating oven and baking steel/sheet to 245°C."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "22'",
+      "image": "steps/step_6.png",
+      "vi": "Lăn bánh lên giấy nến, rạch 5 đường chéo chồng nhẹ dọc thân; trượt vào lò cùng 100 ml nước sôi tạo hơi, nướng 20–22 phút cho vỏ nâu vàng giòn tan.",
+      "fr": "Grignez 5 entailles en biais, enfournez avec buée et cuisez 20–22 min jusqu'à croûte dorée qui chante.",
+      "en": "Score 5 overlapping slashes, load with steam, and bake 20–22 min until deep golden and crackling."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Khi lấy Baguette ra khỏi lò đặt lên vỉ lưới, hãy lắng nghe tiếng vỏ bánh kêu 'lách tách' — người Pháp gọi đó là 'bánh mì đang hát' (Le pain chante)!",
+    "fr": "À la sortie du four, écoutez la croûte craqueler doucement sur la grille : en France, on dit que le pain chante !",
+    "en": "Set baked baguettes on a rack and listen for gentle crackles—French bakers call it 'le pain chante' (the bread singing)!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Bẻ tay khúc bánh ấm phết bơ muối lên men Bretagne và nhâm nhi cùng cà phê sáng hoặc mứt quả.",
+      "fr": "Rompez un morceau tiède avec du beurre demi-sel et de la confiture au petit-déjeuner.",
+      "en": "Tear warm chunks to slather with salted French butter and jam at breakfast."
+    },
+    {
+      "vi": "Chấm ngập xốt Bœuf Bourguignon, Ratatouille hoặc kẹp phô mai Brie, patê và rau củ muối chua.",
+      "fr": "Indispensable pour saucer un Bourguignon ou garnir de fromage et de pâté.",
+      "en": "Essential for mopping up Bourguignon sauces or layering with Brie and pâté."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

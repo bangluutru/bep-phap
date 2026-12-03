@@ -1,0 +1,222 @@
+{
+  "id": "jambon-persille-bourgogne",
+  "chapter_id": "ch02",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Giăm Bông Thạch Ngò Tây (Jambon Persillé)",
+    "fr": "Jambon Persillé de Bourgogne en Gelée",
+    "en": "Burgundy Parsleyed Ham Terrine in Aspic"
+  },
+  "phonetic": {
+    "ipa": "/ʒɑ̃.bɔ̃ pɛʁ.si.je/",
+    "vi_read": "Dăm-bông Péc-xi-dê",
+    "search_ascii": "jambon persille bourgogne dijon ham parsley aspic terrine"
+  },
+  "time": "145'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Nêm Đậm Nhẹ Vì Món Ăn Lạnh",
+        "fr": "Assaisonnement Franc Pour Plat Froid",
+        "en": "Season Boldly for Chilled Service"
+      },
+      "note": {
+        "vi": "Nhiệt độ lạnh làm dịu cảm giác mặn và chua — luôn nêm nước thạch hơi sắc hơn lúc ăn nóng một chút để miếng thạch lạnh vừa vặn!",
+        "fr": "Le froid atténue les saveurs : goûtez la gelée tiède légèrement vive en sel et vinaigre.",
+        "en": "Cold temperatures mute seasoning—make the warm broth slightly brighter in salt and vinegar before chilling."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt chân giò heo muối hoặc thịt bắp giò tươi",
+      "fr": "Jarret ou épaule de porc demi-sel",
+      "en": "Cured or fresh pork hock/shoulder",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Vang trắng khô Bourgogne (hoặc nước hầm gà)",
+      "fr": "Vin blanc sec (Aligoté/Chardonnay)",
+      "en": "Dry white wine",
+      "amount": "350 ml"
+    },
+    {
+      "vi": "Ngò tây lá dẹp tươi băm nhỏ (thật nhiều!)",
+      "fr": "Persil plat frais haché",
+      "en": "Fresh flat-leaf parsley, chopped",
+      "amount": "2 bó lớn (60 g)"
+    },
+    {
+      "vi": "Hành tím băm (3 củ) & tỏi băm (2 tép)",
+      "fr": "Échalotes & ail finement hachés",
+      "en": "Finely minced shallots & garlic",
+      "amount": "3 củ"
+    },
+    {
+      "vi": "Giấm vang trắng (hoặc giấm táo) & lá gelatin",
+      "fr": "Vinaigre de vin & gélatine (10 g)",
+      "en": "White wine vinegar & 10 g gelatin",
+      "amount": "2 tbsp + 10 g"
+    },
+    {
+      "vi": "Cà rốt, hành tây, Bouquet Garni & tiêu hạt",
+      "fr": "Carotte, oignon, herbes & poivre",
+      "en": "Aromatics & peppercorns",
+      "amount": "1 phần"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản nấu nhanh 35 phút dùng thịt nguội/chân giò chín → Mua 600 g thịt giăm bông khối (hoặc chân giò luộc sẵn) thái quân cờ 2 cm…",
+      "fr": "Version express 35 min → Utiliser 600 g de jambon blanc épais coupé en dés et préparer juste la gelée parfumée.",
+      "en": "35-min express version → Cube 600 g thick cooked ham and simply make the aromatic wine-parsley aspic!"
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Dùng 600 ml nước hầm xương heo/gà trong + 3 tbsp giấm táo ngon thay rượu vang trắng — thạch đông giòn thanh mát…",
+      "fr": "Sans alcool → Remplacer le vin par du bouillon clair relevé de 3 c. à s. de vinaigre de cidre.",
+      "en": "0% alcohol swap → Use crystal-clear pork or chicken broth brightened with 3 tbsp apple cider vinegar."
+    },
+    {
+      "vi": "Tạo đông tự nhiên không cần gelatin → Ninh thêm 1 cái móng giò hoặc 200 g bì heo sạch cùng thịt trong 2 giờ, nước hầm sẽ tự đông mịn y…",
+      "fr": "Gelée 100 % naturelle → Ajouter un pied de porc ou couenne au bouillon pour une prise sans gélatine.",
+      "en": "Natural collagen set → Simmer 200 g clean pork skin or a trotter with the meat for gelatin-free setting."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "24'",
+      "image": "steps/step_1.png",
+      "vi": "Chần sơ 1 kg thịt bắp giò heo (nếu dùng thịt muối thì ngâm nước lạnh 2 giờ xả bớt mặn), cho vào nồi cùng hành tây, cà rốt, Bouquet Garni, tiêu hạt, 350 ml…",
+      "fr": "Mettre le jarret dans un faitout avec aromates, poivre, 350 ml de vin blanc et eau froide à hauteur.",
+      "en": "Place pork hock in a pot with carrot, onion, bouquet garni, peppercorns, white wine, and water to cover."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "24'",
+      "image": "steps/step_2.png",
+      "vi": "Hầm lửa nhỏ lăn tăn (không sôi mạnh để nước trong veo) trong 1 giờ 45 phút đến khi thịt chín mềm rục dễ tách thớ.",
+      "fr": "Mijoter doucement 1 h 45 à petits frémissements jusqu'à viande très tendre ; écumer régulièrement.",
+      "en": "Simmer gently 1 hr 45 min skimming occasionally so broth stays crystal clear and pork turns tender."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "24'",
+      "image": "steps/step_3.png",
+      "vi": "Vớt thịt ra để nguội ấm rồi tách tay thành những miếng lớn 2–3 cm (giữ chút gân giòn, bỏ mỡ thừa). Lọc lấy 650 ml nước hầm trong veo qua khăn xô.",
+      "fr": "Effilocher la viande tiède en gros morceaux de 2–3 cm ; filtrer 650 ml de bouillon limpide à l'étamine.",
+      "en": "Cool pork slightly and break into generous 2–3 cm chunks; strain 650 ml crystal-clear broth."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "24'",
+      "image": "steps/step_4.png",
+      "vi": "Ngâm 10 g gelatin trong nước lạnh 5 phút rồi hòa tan vào 650 ml nước hầm ấm (60°C) cùng 2 tbsp giấm vang trắng, hành tím băm nhỏ và 2 tép tỏi băm; nêm muối…",
+      "fr": "Dissoudre 10 g de gélatine réhydratée dans le bouillon tiède avec vinaigre, échalote et ail ; assaisonner franc.",
+      "en": "Dissolve bloomed gelatin in warm broth with vinegar, minced shallot, and garlic; season boldly (cold mutes salt)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "24'",
+      "image": "steps/step_5.png",
+      "vi": "Lót màng bọc thực phẩm khuôn bánh chữ nhật (hoặc tô sứ), rải xen kẽ lớp thịt chân giò hồng và lớp ngò tây lá dẹp băm thật hào phóng rồi rót thạch ngập kín…",
+      "fr": "Alterner dans une terrine chemisée morceaux de jambon et pluie de persil ciselé ; couvrir de gelée tiède.",
+      "en": "Layer rosy pork chunks and abundant chopped parsley in a lined terrine mold; pour warm aspic to submerge."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "24'",
+      "image": "steps/step_6.png",
+      "vi": "Để nguội rồi cất tủ lạnh ít nhất 12 giờ (qua đêm) cho khối thạch kết cấu chắc đẹp; úp ra đĩa cắt lát dày 1.5 cm dọn lạnh!",
+      "fr": "Réfrigérer au moins 12 heures puis démouler et trancher en belles tranches de 1,5 cm.",
+      "en": "Chill at least 12 hours until firmly set; unmold and slice into crisp 1.5 cm marbled slabs!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Trộn ngò tây vào khi nước thạch đã hạ về 35°C (chỉ hơi ấm) để lá ngò tây giữ màu xanh ngọc bích không bị thâm đen!",
+    "fr": "Ajoutez le persil dans une gelée à peine tiède (35 °C) pour qu'il garde son vert émeraude éclatant.",
+    "en": "Wait until the aspic cools to lukewarm (~35°C) before adding parsley so every leaf stays vivid emerald!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn lạnh cùng bánh mì đồng quê nướng giòn, dưa chuột bao tử Cornichons, hành muối nhỏ và 1 muỗng mù tạt Dijon cay…",
+      "fr": "Servir bien frais avec pain de campagne grillé, cornichons croquants et moutarde de Dijon.",
+      "en": "Serve chilled alongside toasted country bread, crunchy cornichons, and sharp Dijon mustard."
+    },
+    {
+      "vi": "Món khai vị giải nhiệt lý tưởng cho mùa hè Việt Nam nhờ độ mát giòn của thạch và hương ngò tây tỏi thanh tao!",
+      "fr": "Entrée fraîcheur idéale par temps chaud, légère et parfumée.",
+      "en": "An astonishingly refreshing hot-weather starter thanks to cool herb-studded aspic."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Khối thịt chân giò hồng mềm lấp lánh trong thạch vang trắng Aligoté trong veo điểm đẫm lá ngò tây xanh ngọc — gợi nhớ thịt đông Việt!",
+    "fr": "Dés de jambon fondant pris dans une gelée cristalline au vin blanc, vinaigre, ail et persil plat abondant",
+    "en": "Tender rosy ham chunks suspended in crystal-clear white-wine garlic jelly studded generously with emerald parsley"
+  },
+  "story": {
+    "vi": "Món nguội lễ Phục Sinh kinh điển của vùng Bourgogne từ thế kỷ 19 — cắt từng lát cắt lát cắt cẩm thạch đẹp như tranh khảm xanh trắng hồng!",
+    "fr": "Terrine pascale emblématique de Bourgogne offrant une mosaïque rose, blanche et vert émeraude à la coupe.",
+    "en": "Burgundy's iconic Easter terrine slicing into an edible stained-glass mosaic of rosy ham and emerald herbs."
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Đây chính là người anh em song sinh của món Thịt Đông miền Bắc Việt Nam! Thay mộc nhĩ, nước mắm bằng vang trắng, giấm táo và ngập ngò tây tươi thanh mát.",
+    "fr": "Pont Vietnam–France : cousin direct du thịt đông (porc en gelée) du Nord Vietnam, revisité au vin blanc et persil !",
+    "en": "Franco-Vietnamese bridge: A true culinary cousin to northern Vietnam's chilled pork aspic (thịt đông), brightened with wine and fresh parsley!"
+  }
+}

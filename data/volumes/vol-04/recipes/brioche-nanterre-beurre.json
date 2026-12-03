@@ -1,0 +1,216 @@
+{
+  "id": "brioche-nanterre-beurre",
+  "chapter_id": "03-brioche-regional-sweet-breads",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Nanterre · Ngoại Ô Tây Paris (Île-de-France)",
+    "fr": "Nanterre · Île-de-France",
+    "en": "Nanterre · Greater Paris"
+  },
+  "region": {
+    "vi": "Paris · Bánh Mì Hoa Cúc Brioche",
+    "fr": "Paris · Brioche Nanterre",
+    "en": "Paris · Classic Butter Brioche"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mì Hoa Cúc Brioche Nanterre",
+    "fr": "Brioche Nanterre Pur Beurre",
+    "en": "Feathery All-Butter Brioche Nanterre"
+  },
+  "phonetic": {
+    "ipa": "/bʁi.jɔʃ nɑ̃.tɛʁ/",
+    "vi_read": "Bờ-ri-ốt Năng-te",
+    "search_ascii": "brioche nanterre beurre banh mi hoa cuc xe soi bo trung paris"
+  },
+  "time": "55' (+ủ)",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 0,
+      "umami": 2,
+      "herbal": 1,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.35,
+      "label": {
+        "vi": "Xé Từng Thớ Lụa Vàng Ươm Bơ Trứng",
+        "fr": "Mie Filante Dorée & Fondante",
+        "en": "Golden Tear-Apart Silk & Butter"
+      },
+      "note": {
+        "vi": "Bí quyết Brioche Pháp ('bánh mì hoa cúc'): tỷ lệ bơ lên tới 50% khối lượng bột, nhồi lạnh từng đợt cho thớ bánh kéo sợi dai mềm như bông.",
+        "fr": "L'icône des petits-déjeuners français : 50% de beurre incorporé à froid pour une mie dorée incroyablement filante.",
+        "en": "French breakfast royalty: 50% butter kneaded in cold for impossibly golden, feathery, tear-apart strands."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì số 13 / T45 giàu đạm (Gruau)",
+      "fr": "Farine de gruau ou T45 riche en gluten",
+      "en": "Strong bread or T45 pastry flour",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Trứng gà LẠNH nguyên quả (từ tủ lạnh)",
+      "fr": "Œufs entiers bien froids (3 gros)",
+      "en": "Cold whole large eggs",
+      "amount": "3 quả (165 g)"
+    },
+    {
+      "vi": "Sữa tươi LẠNH & Men khô ngọt",
+      "fr": "Lait froid et levure sèche",
+      "en": "Cold milk & instant dry yeast",
+      "amount": "40 ml + 5 g"
+    },
+    {
+      "vi": "Đường cát mịn & Muối biển mịn",
+      "fr": "Sucre semoule et sel fin",
+      "en": "Fine sugar & fine salt",
+      "amount": "40 g + 6 g"
+    },
+    {
+      "vi": "Bơ lạt lên men LẠNH cắt khối nhỏ",
+      "fr": "Beurre doux froid en petits dés",
+      "en": "Cold cultured butter, cubed",
+      "amount": "140 g"
+    },
+    {
+      "vi": "1 lòng đỏ + 1 tbsp sữa & Đường hạt (tùy chọn)",
+      "fr": "Dorure et sucre perlé (facultatif)",
+      "en": "Egg wash & optional pearl sugar",
+      "amount": "1 bộ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Hương hoa cam bánh mì hoa cúc → Thêm 1 tsp nước hoa cam (Eau de fleur d'oranger, Baker's Mart/Annam) cùng sữa lạnh cho mùi chuẩn Pháp.",
+      "fr": "Fleur d'oranger → Ajoutez 1 c.à.c d'eau de fleur d'oranger pour le parfum irrésistible de brioche vendéenne !",
+      "en": "Orange blossom note → Add 1 tsp orange blossom water to capture beloved French-Vietnamese 'hoa cúc' aroma!"
+    },
+    {
+      "vi": "Không có máy nhồi → Dùng máy đánh trứng que xoắn hoặc đập tay Slap & Fold 10 phút, thêm bơ từng đợt, ủ lạnh qua đêm bột tự dẻo bóng.",
+      "fr": "Sans robot → Le pétrissage manuel suivi d'une nuit au frigo donne un résultat bluffant et facile à bouler !",
+      "en": "No stand mixer → Hand slap-and-fold plus overnight cold proofing builds silky strands effortlessly!"
+    },
+    {
+      "vi": "Lỡ dư Brioche sau 2 ngày → Cắt lát dày 2.5 cm nhúng sữa trứng vani áp chảo bơ tạo món Pain Perdu (French Toast) tuyệt đỉnh!",
+      "fr": "Brioche de la veille → Transformez-la en Pain Perdu doré au beurre : encore meilleur avec une brioche rassie !",
+      "en": "Day-old Brioche → Slice 2.5 cm thick for the richest caramelized French Toast (Pain Perdu) imaginable!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Cho bột mì, đường, muối, men khô, 3 quả trứng LẠNH và 40 ml sữa LẠNH vào tô; nhồi 8 phút đến khi khối bột quyện dẻo, róc khỏi thành tô.",
+      "fr": "Pétrissez farine, sucre, sel, levure, œufs FROIDS et lait FROID 8 min jusqu'à pâte élastique décollée du bol.",
+      "en": "Knead flour, sugar, salt, yeast, COLD eggs, and COLD milk 8 min until elastic and clearing the bowl."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Thả từng đợt 1/4 lượng bơ LẠNH cắt nhỏ vào nhồi tiếp 8–10 phút (chờ đợt bơ trước tan hết mới cho đợt sau) đến khi bột bóng mịn kéo màng mỏng.",
+      "fr": "Incorporez les 140 g de beurre froid en 4 fois en pétrissant 8–10 min jusqu'à pâte satinée formant un voile.",
+      "en": "Knead 140 g cold cubed butter in 4 additions over 8–10 min until glossy and passing the windowpane test."
+    },
+    {
+      "num": 3,
+      "icon": "clock",
+      "badge": "12h",
+      "image": "steps/step_3.png",
+      "vi": "Bọc kín tô bột ủ phòng 45 phút cho hơi nở, ấn xẹp khí rồi cất tủ lạnh ủ qua đêm (8–14 giờ) để bơ đông chắc giúp tạo hình không dính tay.",
+      "fr": "Laissez pointer 45 min, dégazez puis réfrigérez toute une nuit (8–14 h) pour façonner sans coller.",
+      "en": "Proof 45 min at room temp, deflate, then chill overnight (8–14 hrs) so butter firms up for clean shaping."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Lấy bột lạnh chia 8 viên bằng nhau (~85 g/viên), vê tròn căng mịn rồi xếp thành 2 hàng song song (4×2) trong khuôn chữ nhật 24 cm phết bơ.",
+      "fr": "Divisez la pâte froide en 8 boules égales (~85 g) et rangez-les sur deux rangs dans un moule de 24 cm beurré.",
+      "en": "Divide cold dough into 8 equal balls (~85 g), roll taut, and arrange in two neat rows in a buttered 24 cm tin."
+    },
+    {
+      "num": 5,
+      "icon": "clock",
+      "badge": "90'",
+      "image": "steps/step_5.png",
+      "vi": "Ủ nở ấm dịu (~26°C) khoảng 1.5–2 giờ đến khi 8 viên bột nở dính khít nhau và vồng lên cao hơn miệng khuôn 2 cm.",
+      "fr": "Laissez pousser 1h30–2h à 26°C jusqu'à ce que les 8 boules dépassent nettement le bord du moule.",
+      "en": "Proof gently at ~26°C for 1.5–2 hrs until the 8 pillows fuse and rise 2 cm above the rim."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "28'",
+      "image": "steps/step_6.png",
+      "vi": "Quét nhẹ lòng đỏ trứng pha sữa lên các chỏm tròn (rắc đường hạt nếu thích), nướng 175°C trong 26–28 phút vàng hổ phách; lấy ra vỉ để nguội.",
+      "fr": "Dorez doucement au jaune-lait et enfournez 26–28 min à 175°C (couvrez d'alu si ça dore trop vite).",
+      "en": "Brush lightly with egg wash, bake 26–28 min at 175°C until deep amber-gold, and unmold onto a rack."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Bí quyết kéo sợi của Brioche là KHÔNG VỘI cho bơ sớm và luôn giữ khối bột mát dưới 24°C — nếu thấy bột ấm lên khi nhồi, dừng cất ngăn mát 15 phút rồi nhồi tiếp!",
+    "fr": "Gardez toujours la pâte fraîche sous 24°C pendant le pétrissage : c'est le secret absolu de la mie filante !",
+    "en": "Keep dough cool under 24°C while kneading—chill 15 min mid-mix if it warms, and you will get silk ribbons!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xé từng múi bánh ấm mịn màng thơm mùi bơ và hoa cam ăn nguyên bản hay phết mứt dâu, mật ong.",
+      "fr": "Effeuillez les boules tièdes nature ou avec confiture de fraises et beurre frais.",
+      "en": "Pull apart warm feathery segments plain or with strawberry jam and fresh butter."
+    },
+    {
+      "vi": "Ăn sáng cuối tuần bên ly ca cao nóng hoặc cà phê sữa là niềm vui giản dị chuẩn Pháp.",
+      "fr": "Le bonheur du dimanche matin avec un chocolat chaud ou un café crème.",
+      "en": "Pure French Sunday morning bliss alongside hot cocoa or Café Crème."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

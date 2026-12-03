@@ -1,0 +1,225 @@
+{
+  "id": "macaron-parisien-ganache",
+  "chapter_id": "ch03",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Macaron Paris (Macaron Parisien)",
+    "fr": "Macarons Parisiens à la Ganache Chocolat",
+    "en": "Parisian Macarons with Dark Ganache"
+  },
+  "phonetic": {
+    "ipa": "/ma.ka.ʁɔ̃ pa.ʁi.zjɛ̃/",
+    "vi_read": "Ma-ca-rông Pa-ri-diêng",
+    "search_ascii": "macaron parisien ganache chocolate almond meringue collerette"
+  },
+  "time": "69'",
+  "servings": "18",
+  "difficulty_level": 4,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Macaronage & Ủ Chín 24 Giờ",
+        "fr": "Macaronage & Maturation 24 h",
+        "en": "Macaronage & 24-Hour Maturation"
+      },
+      "note": {
+        "vi": "Độ ẩm từ nhân thấm nhẹ vào vỏ hạnh nhân sau 1 đêm tạo kết cấu giòn vỏ–dẻo ruột độc nhất vô nhị.",
+        "fr": "En 24 heures, l'humidité de la ganache transforme la coque en écrin croquant-moelleux.",
+        "en": "Over 24 hours, ganache moisture gently softens the inner shell into that signature crisp-chewy bite."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột hạnh nhân siêu mịn (rây kỹ)",
+      "fr": "Poudre d'amande extra-fine",
+      "en": "Superfine almond flour",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Đường bột (Sucre glace)",
+      "fr": "Sucre glace",
+      "en": "Powdered sugar",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Lòng trắng trứng để nhiệt độ phòng",
+      "fr": "Blancs d'œufs tempérés",
+      "en": "Room-temp egg whites",
+      "amount": "90 g (~3 quả)"
+    },
+    {
+      "vi": "Đường cát trắng (đánh meringue)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "95 g"
+    },
+    {
+      "vi": "Sô-cô-la đen 65% + 100 ml kem tươi (nhân)",
+      "fr": "Chocolat 65 % + crème",
+      "en": "65% dark chocolate + cream",
+      "amount": "120 g + 100 ml"
+    },
+    {
+      "vi": "Bột ca cao (hoặc trà xanh/vani tạo màu nhẹ)",
+      "fr": "Cacao ou extrait naturel",
+      "en": "Cocoa or natural tint",
+      "amount": "1 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Khí hậu ẩm Việt Nam dễ làm vỏ lâu khô → Bật điều hòa hoặc quạt nhẹ trong phòng khi hong khô vỏ (Croûtage) 30–45 phút đến khi chạm tay…",
+      "fr": "Temps humide → Laisser croûter en pièce sèche/climatisée jusqu'au toucher sec avant d'enfourner.",
+      "en": "Humid Vietnam tip → Dry piped shells in an air-conditioned room 30–45 min until dry to a light touch."
+    },
+    {
+      "vi": "Nhân biến tấu siêu sang → Thay ganache sô-cô-la bằng mứt chanh dây, trà bá tước (Earl Grey), dâu tây hoặc hạt dẻ cười cực hợp khẩu vị Á!",
+      "fr": "Autres garnitures → Ganache fruit de la passion, thé Earl Grey, pistache ou framboise.",
+      "en": "Flavor twists → Swap dark ganache for passionfruit curd, Earl Grey ganache, pistachio, or raspberry."
+    },
+    {
+      "vi": "Bột hạnh nhân tự xay tại nhà → Dùng hạnh nhân lát trắng không vỏ, xay cùng đường bột thành từng nhịp ngắn (tránh xay lâu ra dầu!).",
+      "fr": "Poudre maison → Mixer amandes émondées avec le sucre glace par impulsions brèves.",
+      "en": "DIY almond flour → Pulse blanched almonds with icing sugar in short bursts so oils never separate."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nhân trước: đun sôi 100 ml kem tươi đổ lên 120 g sô-cô-la băm, khuấy mịn với 15 g bơ rồi cất lạnh 1 giờ cho sệt dẻo dễ bắt.",
+      "fr": "Verser la crème bouillante sur le chocolat, lisser au beurre et laisser raffermir 1 h au frais.",
+      "en": "Make ganache with 100 ml hot cream, 120 g chocolate, and 15 g butter; chill 1 hour to piping firmness."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Xay nhuyễn nhanh 110 g bột hạnh nhân + 110 g đường bột (+ 1 tbsp ca cao nếu làm vỏ nâu) trong 10 giây rồi rây thật mịn (bỏ vụn to).",
+      "fr": "Mixer brièvement poudre d'amande, sucre glace et cacao puis tamiser finement (Tant pour tant).",
+      "en": "Pulse almond flour, powdered sugar, and optional cocoa 10 seconds, then sift finely discarding coarse bits."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh 90 g lòng trắng trứng nổi bọt nhỏ, thêm từ từ 95 g đường cát làm 3 đợt đến khi meringue bóng đặc nhấc lên có mỏ chim cong chắc.",
+      "fr": "Monter 90 g de blancs en ajoutant 95 g de sucre en trois fois jusqu'au bec d'oiseau brillant.",
+      "en": "Whip 90 g egg whites adding 95 g sugar in 3 stages to stiff, glossy meringue with a firm curved peak."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Kỹ thuật Macaronage: trộn nhẹ bột hạnh nhân vào meringue theo kiểu ép nhẹ thành tô đến khi bột chảy liền mạch như dải ruy-băng vẽ được số 8 không đứt.",
+      "fr": "Macaronner délicatement en écrasant contre la paroi jusqu'à pâte en ruban formant un 8 sans casser.",
+      "en": "Fold dry mix into meringue (Macaronage), gently pressing air out until batter ribbons smoothly in a figure-8."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Bắt 36 hình tròn 3.5 cm lên khay lót giấy nến, đập đáy khay 3 cái vỡ bọt khí; hong khô mặt (Croûtage) 30–45 phút đến khi chạm tay không dính.",
+      "fr": "Pocher 36 disques de 3,5 cm, taper la plaque et laisser croûter 30–45 min au sec.",
+      "en": "Pipe 36 uniform 3.5 cm rounds, rap tray 3 times to pop air bubbles, and dry 30–45 min until skin forms."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 145–150°C trong 13–14 phút (chân bánh nở ren đẹp); để nguội hẳn mới gỡ vỏ, bắt nhân ganache kẹp đôi và ủ tủ lạnh 24 giờ cho dẻo mềm hoàn hảo.",
+      "fr": "Cuire 13–14 min à 145–150 °C ; garnir refroidis et maturer 24 h au frais (indispensable !).",
+      "en": "Bake 13–14 min at 145–150°C until ruffled feet set; cool completely, fill, and mature 24 h chilled."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Dùng nhiệt kế lò nướng riêng! Lò nóng hơn 155°C là nứt vỏ, còn dưới 140°C vỏ sẽ dính giấy không lên chân ren.",
+    "fr": "Un thermomètre de four change tout : trop chaud la coque fend, trop froid la collerette ne monte pas.",
+    "en": "Use an oven thermometer—above 155°C shells crack; below 140°C feet never rise."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Bắt buộc ủ lạnh 24 giờ sau khi kẹp nhân, lấy ra ngoài 15 phút trước khi ăn để đạt chuẩn 'ngoài giòn mỏng, trong dẻo…",
+      "fr": "Après 24 h de maturation, sortir 15 min avant de savourer le croquant-fondant parfait.",
+      "en": "Always mature 24 hours chilled, then temper 15 minutes before serving for crisp-chewy perfection."
+    },
+    {
+      "vi": "Bảo quản hộp kín trong ngăn mát tới 4 ngày hoặc cấp đông tới 1 tháng — càng ủ kỹ vỏ càng dẻo ngon.",
+      "fr": "Se conserve 4 jours en boîte hermétique au frais ou 1 mois au congélateur.",
+      "en": "Keeps 4 days airtight chilled or 1 month frozen—flavor deepens beautifully over time."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hai chiếc vỏ hạnh nhân bóng mượt có viền chân ren (Collerette) đều tăm tắp, kẹp nhân ganache sô-cô-la mềm dẻo",
+    "fr": "Deux coques lisses aux amandes ornées de leur collerette dentelée, soudées par une ganache fondante",
+    "en": "Smooth almond-meringue shells with delicate ruffled feet sandwiching velvety dark chocolate ganache"
+  },
+  "story": {
+    "vi": "Vốn là bánh quy hạnh nhân đơn vùng Lorraine và Basque từ thế kỷ 16, đến những năm 1930 nhà Ladurée ở Paris đã ghép đôi hai vỏ bằng nhân ganache, khai sinh biểu tượng sang trọng toàn cầu.",
+    "fr": "Biscuit simple dès le XVIe siècle, le macaron devient double et garni de ganache à Paris dans les années 1930 chez Ladurée.",
+    "en": "Originally a single almond cookie in Lorraine and Basque towns, 1930s Paris paired two shells with ganache into a global icon."
+  }
+}

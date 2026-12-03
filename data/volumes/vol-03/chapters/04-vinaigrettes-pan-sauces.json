@@ -1,0 +1,111 @@
+{
+  "id": "04-vinaigrettes-pan-sauces",
+  "number": 4,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 4 · Bốn Xốt Nguội Đánh Tay Bàn Ăn Pháp",
+    "fr": "Chap. 4 · Les Quatre Grandes Sauces Froides",
+    "en": "Ch.4 · Four Classic Cold French Sauces"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Vinaigrette Dijon, Mayonnaise, Aïoli & Sauce Gribiche",
+    "fr": "CH.4 · Vinaigrette, Mayonnaise, Aïoli & Sauce Gribiche",
+    "en": "CH.4 · Dijon Vinaigrette, Mayonnaise, Aïoli & Gribiche"
+  },
+  "pill_label": {
+    "vi": "Ch.4 Xốt Nguội",
+    "fr": "Ch.4 Froides",
+    "en": "Ch.4 Cold Sauces"
+  },
+  "region": {
+    "vi": "Dijon · Provence · Khắp Nước Pháp",
+    "fr": "Dijon · Provence · France",
+    "en": "Dijon · Provence · All France"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "vinaigrette-dijon-echalote",
+    "mayonnaise-maison-dijon",
+    "aioli-provencal-classique",
+    "sauce-gribiche-herbes"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · XỐT NGUỘI TƯƠI KHÔNG CẦN NẤU LỬA",
+      "fr": "CHAPITRE 4 · ÉMULSIONS FROIDES DU QUOTIDIEN",
+      "en": "CHAPTER 4 · ESSENTIAL NO-COOK FRENCH EMULSIONS"
+    },
+    "title": {
+      "vi": "Bốn Xốt Nguội Kinh Điển\nNâng Tầm Mọi Đĩa Rau & Hải Sản",
+      "fr": "Quatre Sauces Froides\npour Sublimer Légumes & Mer",
+      "en": "Four Cold Classics\nfor Greens, Eggs & Seafood"
+    },
+    "lead": {
+      "vi": "Từ dầu giấm mù tạt Dijon 3:1 đến Mayonnaise đánh tay, Aïoli tỏi vàng Provence và xốt trứng luộc thảo mộc Gribiche thanh tao.",
+      "fr": "Vinaigrette 3:1 de Dijon, Mayonnaise au fouet, Aïoli provençal doré et Sauce Gribiche aux câpres.",
+      "en": "From 3:1 Dijon vinaigrette and hand-whisked mayonnaise to golden Provençal Aïoli and herbed Sauce Gribiche."
+    },
+    "landmark_name": {
+      "vi": "Vườn Ô-Liu & Thảo Mộc Miền Nam Pháp",
+      "fr": "Oliveraies de Provence",
+      "en": "Provence Olive Groves"
+    },
+    "landmark_place": {
+      "vi": "Dijon · Provence · Paris",
+      "fr": "Dijon · Provence · Paris",
+      "en": "Dijon · Provence · Paris"
+    },
+    "story": {
+      "vi": "Người Pháp hầu như không bao giờ mua xốt salad đóng chai: chỉ 2 phút với phới lồng, mù tạt Dijon, giấm vang và dầu ngon đã đủ làm tươi mới cả bữa cơm.",
+      "fr": "En France, une bonne vinaigrette maison ne prend que deux minutes et surpasse tous les flacons du commerce.",
+      "en": "French cooks rarely buy bottled dressing: two minutes with a whisk, Dijon, vinegar, and good oil transforms any meal."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Mù tạt Dijon nguyên bản",
+        "Dầu Olive EVOO & Dầu hướng dương",
+        "Tỏi, Nụ bạch hoa & Cornichons"
+      ],
+      "fr": [
+        "Moutarde de Dijon",
+        "Huile d'olive & Tournesol",
+        "Ail, Câpres & Cornichons"
+      ],
+      "en": [
+        "Authentic Dijon Mustard",
+        "EVOO & Sunflower Oil",
+        "Garlic, Capers & Cornichons"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Mọi nguyên liệu làm Mayonnaise/Aïoli phải cùng nhiệt độ phòng!</b><span>Trứng quá lạnh từ tủ lạnh là nguyên nhân số 1 khiến xốt khó kết nhũ.</span>",
+      "fr": "<b>Tout à température ambiante !</b><span>Un jaune trop froid est la première cause d'une mayonnaise ratée.</span>",
+      "en": "<b>Keep eggs and oil at room temperature!</b><span>Ice-cold yolks are the #1 reason homemade mayonnaise refuses to emulsify.</span>"
+    },
+    "card_descs": {
+      "vinaigrette-dijon-echalote": {
+        "vi": "Tỷ lệ vàng 3 Dầu : 1 Giấm cùng mù tạt Dijon và hành tím cho mọi loại salad Pháp.",
+        "fr": "Ratio d'or 3 huiles : 1 vinaigre émulsionné à la Dijon et échalote.",
+        "en": "Golden 3:1 oil-to-vinegar emulsion with Dijon mustard and minced shallot."
+      },
+      "mayonnaise-maison-dijon": {
+        "vi": "Mayonnaise Pháp đánh tay 3 phút từ lòng đỏ, mù tạt Dijon và dầu trung tính sánh mượt.",
+        "fr": "Mayonnaise française montée au fouet en 3 min, ferme et satinée.",
+        "en": "Three-minute hand-whisked French Dijon mayonnaise, glossy and firm."
+      },
+      "aioli-provencal-classique": {
+        "vi": "Xốt tỏi giã nhuyễn quyện lòng đỏ và dầu olive vàng óng ăn kèm rau củ luộc và cá hấp.",
+        "fr": "Aïoli doré à l'ail pilé et huile d'olive, soleil des tables provençales.",
+        "en": "Sun-gold crushed-garlic olive oil emulsion for steamed vegetables and poached fish."
+      },
+      "sauce-gribiche-herbes": {
+        "vi": "Xốt Bistro dùng lòng đỏ trứng LUỘC đánh dầu giấm cùng nụ bạch hoa, Cornichons và thảo mộc.",
+        "fr": "Sauce bistro aux œufs durs, câpres, cornichons et fines herbes.",
+        "en": "Bistro cold sauce emulsified from hard-boiled yolks with capers, cornichons, and herbs."
+      }
+    }
+  }
+}

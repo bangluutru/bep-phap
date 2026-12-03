@@ -1,0 +1,208 @@
+{
+  "id": "kougelhopf-alsacien",
+  "chapter_id": "03-brioche-regional-sweet-breads",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "regional",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Colmar & Strasbourg · Alsace (Grand Est)",
+    "fr": "Colmar & Strasbourg · Alsace",
+    "en": "Colmar & Strasbourg · Alsace"
+  },
+  "region": {
+    "vi": "Đông – Trung · Grand Est (Alsace)",
+    "fr": "Est & Centre · Alsace",
+    "en": "East-Central · Alsace"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Đông · Lễ Hội Noël",
+    "fr": "Hiver · Fêtes de Noël",
+    "en": "Winter · Festive Season"
+  },
+  "title": {
+    "vi": "Bánh Vương Miện Kougelhopf Alsace",
+    "fr": "Kougelhopf Traditionnel d'Alsace",
+    "en": "Alsace Fluted Kougelhopf Brioche"
+  },
+  "phonetic": {
+    "ipa": "/ku.ɡəl.ɔpf al.za.sjɛ̃/",
+    "vi_read": "Cu-gơn-ốp An-da-xiên",
+    "search_ascii": "kougelhopf kugelhopf alsacien banh vuong mien hanh nhan nho kho alsace"
+  },
+  "time": "55' (+ủ)",
+  "servings": "10",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 2,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.35,
+      "label": {
+        "vi": "Vương Miện Hạnh Nhân & Nho Ngọt Ấm",
+        "fr": "Couronne Dorée, Amandes & Raisins",
+        "en": "Fluted Crown, Almonds & Plump Raisins"
+      },
+      "note": {
+        "vi": "Biểu tượng sáng Chủ nhật và mùa Giáng Sinh xứ Alsace: ổ Brioche nướng trong khuôn gốm khía xoắn vương miện, mỗi rãnh gài 1 hạt hạnh nhân nguyên và rắc đường tuyết.",
+        "fr": "Symbole des dimanches et marchés de Noël d'Alsace : brioche moulée en couronne cannelée aux raisins et amandes entières.",
+        "en": "Symbol of Alsace Sundays and Christmas markets: tall fluted crown brioche topped with whole almonds and snow sugar."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì số 13 / T45",
+      "fr": "Farine de blé T45 ou gruau",
+      "en": "Bread or strong T45 flour",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Sữa tươi ấm vừa & Men khô nở nhanh",
+      "fr": "Lait tiède et levure sèche",
+      "en": "Warm milk & instant dry yeast",
+      "amount": "140 ml + 6 g"
+    },
+    {
+      "vi": "Trứng gà tươi (2 quả) & Đường cát 55 g",
+      "fr": "2 œufs frais et 55 g de sucre",
+      "en": "2 fresh eggs & 55 g sugar",
+      "amount": "2 quả + 55 g"
+    },
+    {
+      "vi": "Bơ lạt lên men mềm & 1 tsp muối biển",
+      "fr": "Beurre doux mou et sel fin",
+      "en": "Softened butter & fine salt",
+      "amount": "110 g + 1 tsp"
+    },
+    {
+      "vi": "Nho khô vàng ngâm nước cam/trà (hoặc Kirsch)",
+      "fr": "Raisins secs macérés (jus d'orange ou Kirsch)",
+      "en": "Soaked golden raisins",
+      "amount": "90 g"
+    },
+    {
+      "vi": "Hạnh nhân nguyên hạt còn vỏ lụa & Đường bột",
+      "fr": "Amandes entières et sucre glace",
+      "en": "Whole almonds & powdered sugar",
+      "amount": "18 hạt + 2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng rượu Kirsch → Ngâm 90 g nho khô trong 4 tbsp nước cam ấm + 1/2 tsp vỏ cam bào 20 phút cho nho căng mọng thơm hương lễ hội.",
+      "fr": "Sans alcool (Kirsch) → Faites macérer les raisins 20 min dans du jus d'orange chaud avec un peu de zeste !",
+      "en": "Alcohol-free (no Kirsch) → Soak raisins 20 min in warm fresh orange juice and zest for festive brightness!"
+    },
+    {
+      "vi": "Không có khuôn gốm Alsace → Dùng khuôn bánh Bundt có ống trụ giữa (20–22 cm) phết dày bơ và xếp 1 hạt hạnh nhân vào từng rãnh đáy!",
+      "fr": "Sans moule en terre → Un moule à savarin ou Bundt cannelé (20–22 cm) bien beurré donne la même couronne !",
+      "en": "No ceramic mold → A well-buttered 20–22 cm fluted Bundt pan with whole almonds pressed into each groove works great!"
+    },
+    {
+      "vi": "Biến tấu Kougelhopf Mặn → Giảm đường còn 10 g, thay nho bằng ba chỉ khói rán giòn và hạt óc chó — món khai vị trứ danh Strasbourg.",
+      "fr": "Kougelhopf salé → 10 g de sucre, lardons fumés et noix à la place des raisins : un classique alsacien d'apéritif !",
+      "en": "Savory Alsace twist → Cut sugar to 10 g and swap raisins for crispy lardons and walnuts for wine pairings!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Ngâm 90 g nho khô trong nước cam ấm (hoặc rượu Kirsch) 20 phút rồi vắt thật ráo; hòa men khô vào sữa ấm 35°C nghỉ 5 phút cho nổi bọt.",
+      "fr": "Faites gonfler les raisins 20 min puis égouttez ; diluez la levure dans le lait tiède 5 min.",
+      "en": "Soak raisins 20 min and drain dry; bloom instant yeast in lukewarm milk 5 min."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Nhồi bột mì, đường, muối, 2 quả trứng và sữa men trong 8 phút cho dẻo mịn; sau đó thả từng miếng 110 g bơ mềm vào nhồi tiếp 7 phút cho bột bóng đàn hồi.",
+      "fr": "Pétrissez farine, sucre, sel, œufs et lait-levure 8 min, puis incorporez le beurre en morceaux 7 min.",
+      "en": "Knead flour, sugar, salt, eggs, and milk-yeast 8 min, then knead in 110 g soft butter 7 min until satin-smooth."
+    },
+    {
+      "num": 3,
+      "icon": "clock",
+      "badge": "70'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn đều nho khô ráo nước (và chút vỏ chanh/cam bào nếu thích) vào bột; bọc kín ủ 70 phút cho nở gấp đôi (hoặc ủ lạnh qua đêm).",
+      "fr": "Incorporez les raisins égouttés ; couvrez et laissez lever 1h10 (ou une nuit au frais) jusqu'à volume doublé.",
+      "en": "Fold drained raisins into dough; cover and rise 70 min (or overnight chilled) until doubled."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Phết một lớp bơ mềm thật dày khắp các rãnh khuôn Bundt/Kougelhopf, gắn 1 hạt hạnh nhân nguyên vào đáy mỗi rãnh khuôn thật gọn đẹp.",
+      "fr": "Beurrez généreusement toutes les cannelures du moule et collez une amande entière dans chaque creux.",
+      "en": "Butter every flute of a Bundt/Kougelhopf pan thickly and press one whole almond into each base groove."
+    },
+    {
+      "num": 5,
+      "icon": "clock",
+      "badge": "60'",
+      "image": "steps/step_5.png",
+      "vi": "Đập nhẹ xẹp khí khối bột, khoét lỗ tròn ở giữa tạo hình vòng nhẫn thả nhẹ vào khuôn (cẩn thận không xô lệch hạt hạnh nhân); ủ nở 60 phút gần đầy miệng khuôn.",
+      "fr": "Dégazez, formez une couronne et déposez dans le moule sans déplacer les amandes ; poussez 60 min.",
+      "en": "Deflate dough, poke a center ring, lower gently into pan without shifting almonds, and proof 60 min."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "38'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò nóng sẵn 175°C trong 35–38 phút (phủ giấy bạc sau phút 22 nếu mặt nâu nhanh); úp ngược ra vỉ để nguội rồi rắc lớp đường bột trắng như tuyết Alsace!",
+      "fr": "Cuisez 35–38 min à 175°C ; démoulez tiède sur grille et poudrez généreusement de sucre glace comme la neige !",
+      "en": "Bake 35–38 min at 175°C (tent with foil if browning fast); unmold onto rack and dust with snow-white icing sugar!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Kougelhopf Alsace khác bánh bông lan ở chỗ ít ngọt và nhẹ bơ hơn Brioche Nanterre một chút — chính sự thanh nhẹ đó giúp bạn ăn liền hai lát ấm cùng trà nóng không hề ngán!",
+    "fr": "Moins sucré qu'un gâteau, le Kougelhopf révèle tout son charme légèrement tiède, poudré de sucre glace !",
+    "en": "Less sweet than cake and lighter than heavy brioche, Kougelhopf shines slightly warm under snowy icing sugar!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt lát theo từng múi rãnh khía vương miện, ăn sáng Chủ nhật cùng cà phê, ca cao nóng hoặc mứt quả.",
+      "fr": "Tranchez en suivant les cannelures au petit-déjeuner ou au goûter d'hiver.",
+      "en": "Slice along the tall flutes for Sunday breakfast or festive winter afternoon tea."
+    },
+    {
+      "vi": "Làm bánh Giáng Sinh tặng bạn bè cực kỳ ấn tượng nhờ dáng vương miện rắc đường tuyết cổ điển.",
+      "fr": "Un cadeau gourmand magnifique pour les fêtes de fin d'année.",
+      "en": "Makes a showstopping holiday centerpiece or homemade gift."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 6 — Bắc & Tây Bắc: Xứ Bơ, Rượu Táo & Biển",
+    "fr": "Bếp Pháp Vol. 6 — Terroirs du Nord & de l'Ouest : Beurre & Cidre",
+    "en": "Bếp Pháp Vol. 6 — North & Atlantic: Butter, Cider & Sea"
+  },
+  "subtitle": {
+    "vi": "16 đặc sản Hauts-de-France, Normandie, Bretagne & Loire: Sole Meunière, Far Breton, Teurgoule, Crêpes Suzette & Rillettes",
+    "fr": "16 spécialités du Nord, Normandie, Bretagne et Loire : Sole Meunière, Far Breton, Teurgoule, Crêpes Suzette & Rillettes",
+    "en": "16 classics across Flanders, Normandy, Brittany & Loire: Sole Meunière, Far Breton, Crêpes Suzette & Tours Rillettes"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-manche",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#2F5D7A",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 6 · Bắc & Tây Bắc: Xứ Bơ, Rượu Táo & Biển",
+    "badge": {
+      "vi": "TẬP 6 · BẮC & TÂY BẮC XỨ BƠ – TÁO",
+      "fr": "TOME 6 · NORD, NORMANDIE & BRETAGNE",
+      "en": "VOL. 6 · NORTH, NORMANDY & BRITTANY"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 6",
+      "fr": "Bếp Pháp · Volume 6",
+      "en": "Bếp Pháp · Volume 6"
+    },
+    "title_sub": {
+      "vi": "Bắc & Tây Bắc: Xứ Bơ, Rượu Táo & Biển",
+      "fr": "Terroirs du Nord & de l'Ouest : Beurre & Cidre",
+      "en": "North & Atlantic: Butter, Cider & Sea"
+    },
+    "subtitle": {
+      "vi": "16 đặc sản Hauts-de-France, Normandie, Bretagne & Loire: Sole Meunière, Far Breton, Teurgoule, Crêpes Suzette & Rillettes",
+      "fr": "16 spécialités du Nord, Normandie, Bretagne et Loire : Sole Meunière, Far Breton, Teurgoule, Crêpes Suzette & Rillettes",
+      "en": "16 classics across Flanders, Normandy, Brittany & Loire: Sole Meunière, Far Breton, Crêpes Suzette & Tours Rillettes"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 CÔNG THỨC TẬP 6",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES VOL. 6",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES VOL. 6"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Chào mừng bạn mở trang sách Bếp Pháp!",
+      "fr": "<b>Bon appétit !</b> Bienvenue dans ce carnet de cuisine française !",
+      "en": "<b>Bon appétit!</b> Welcome into this chapter of French home cooking!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 6 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 6",
+      "en": "bếp pháp culinary handbook · volume 6"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "madame_claire_normandie",
+      "chef_henri_paris",
+      "monsieur_paul_lyon"
+    ],
+    "mentor_colors": [
+      "#2F5D7A",
+      "#233D5E",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#2F5D7A",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 6 · BẮC & TÂY BẮC: XỨ BƠ, RƯỢU TÁO & BIỂN",
+      "q": "Vương Quốc Bơ Lên Men, Kem Tươi & Gió Biển",
+      "story": "Trải dài từ đồng bằng Flandre qua đồng cỏ xanh Normandie tới bờ đá Bretagne và thung lũng Loire, vùng Bắc–Tây Bắc Pháp thăng hoa nhờ bơ lên men Isigny, hoa muối biển Guérande, kem Crème fraîche sánh mịn, rượu táo Cidre và hải sản lạnh ngọt.",
+      "mentors_head": "3 CỐ VẤN ĐỒNG HÀNH TẬP 6",
+      "mentors": [
+        [
+          "Bà Claire · Normandie",
+          "Dẫn dắt kỹ thuật cốt lõi và chuẩn vị vùng miền của tập sách."
+        ],
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Gợi ý chọn bơ, gia vị và mẹo thay thế nguyên liệu thực tế tại nhà."
+        ],
+        [
+          "Ông Paul · Lyon & Bourgogne",
+          "Khóa nhịp lửa, thời gian nướng–hầm và cách bày biện bàn ăn Pháp."
+        ]
+      ],
+      "b_right": "NGUYÊN TẮC VÀNG KHI THỰC HÀNH",
+      "w_title": "1. Chuẩn Bị Sẵn Sàng (Mise en Place)",
+      "w_rules_title": "3 Bí quyết thành công ngay lần đầu",
+      "w_r1": [
+        "Cân đong chính xác nguyên liệu",
+        "Đọc trọn 6 bước và cân sẵn bơ, bột, gia vị trước khi bật bếp"
+      ],
+      "w_r2": [
+        "Tôn trọng nhiệt độ và thời gian nghỉ",
+        "Nhiệt độ phòng, ủ lạnh hay hầm lửa nhỏ quyết định 80% độ ngon"
+      ],
+      "w_r3": [
+        "Linh hoạt nguyên liệu Việt Nam",
+        "Tận dụng bảng gợi ý thay thế và phiên bản 0% cồn cuối mỗi trang"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Mỗi món đều có phiên âm IPA & cách đọc ngắn để bạn gọi tên chuẩn như người Paris!"
+    },
+    "fr": {
+      "b_left": "VOL. 6 · TERROIRS DU NORD & DE L'OUEST : BEURRE & CIDRE",
+      "q": "Royaume du Beurre, de la Crème & des Marées",
+      "story": "Des plaines des Flandres aux vergers normands et côtes bretonnes, le Nord-Ouest célèbre le beurre de baratte, la crème fraîche, la fleur de sel et le cidre.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 6",
+      "mentors": [
+        [
+          "Madame Claire · Normandie",
+          "Guide les gestes clés et l'équilibre des saveurs."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Partage ses astuces d'ingrédients et d'équivalences maison."
+        ],
+        [
+          "Monsieur Paul · Lyon",
+          "Veille aux cuissons justes et à l'art de la table française."
+        ]
+      ],
+      "b_right": "RÈGLES D'OR EN CUISINE",
+      "w_title": "1. La Mise en Place avant tout",
+      "w_rules_title": "3 Clés pour réussir dès la première fois",
+      "w_r1": [
+        "Peser avec précision",
+        "Préparer chaque ingrédient avant d'allumer le feu"
+      ],
+      "w_r2": [
+        "Respecter températures et repos",
+        "Chaleur douce ou repos au frais font la texture"
+      ],
+      "w_r3": [
+        "Adapter avec justesse",
+        "Chaque fiche propose des alternatives pratiques sans alcool"
+      ],
+      "an_tip": "<b>Astuce :</b> Chaque recette inclut sa prononciation IPA et son équilibre des 5 notes."
+    },
+    "en": {
+      "b_left": "VOL. 6 · NORTH & ATLANTIC: BUTTER, CIDER & SEA",
+      "q": "Kingdom of Cultured Butter, Cream & Atlantic Tides",
+      "story": "Stretching from Flanders to Normandy orchards, rocky Brittany, and the Loire, northwest France celebrates cultured butter, crème fraîche, sea salt, and crisp apple cider.",
+      "mentors_head": "YOUR VOLUME 6 MENTORS",
+      "mentors": [
+        [
+          "Madame Claire · Normandy",
+          "Guides the core French techniques and flavor balance."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Shares practical ingredient tips and home-cook swaps."
+        ],
+        [
+          "Monsieur Paul · Lyon",
+          "Masters heat timing, finishing touches, and French table craft."
+        ]
+      ],
+      "b_right": "GOLDEN HOME-KITCHEN RULES",
+      "w_title": "1. Start with Calm Mise en Place",
+      "w_rules_title": "Three keys to first-try success",
+      "w_r1": [
+        "Weigh ingredients upfront",
+        "Measure butter, flour, and aromatics before heating the pan"
+      ],
+      "w_r2": [
+        "Honor temperature & resting",
+        "Gentle heat and proper chilling create authentic French texture"
+      ],
+      "w_r3": [
+        "Use practical local swaps",
+        "Every spread includes real Vietnam swaps and 0% alcohol options"
+      ],
+      "an_tip": "<b>Kitchen Tip:</b> Every dish includes IPA phonetics and 5-note balance guidance!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Dẫn Nhập <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Chương Tập 6 <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Intro <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Intro <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "HƯƠNG VỊ XUÂN – HẠ",
+      "sl": "Nguyên liệu tươi sáng, chua thanh, thảo mộc vườn và trái cây chín mọng",
+      "hr": "HƯƠNG VỊ THU – ĐÔNG",
+      "sr": "Nồi hầm ấm áp, bơ cháy thơm nồng, phô mai tan chảy và bánh lò nóng"
+    },
+    "fr": {
+      "hl": "SAVEURS PRINTEMPS–ÉTÉ",
+      "sl": "Produits frais, herbes du jardin, agrumes et fruits de saison",
+      "hr": "SAVEURS AUTOMNE–HIVER",
+      "sr": "Mijotés réconfortants, beurre noisette, fromages et four chaud"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER TABLE",
+      "sl": "Bright herbs, fresh citrus, tender produce, and sunlit flavors",
+      "hr": "AUTUMN–WINTER TABLE",
+      "sr": "Cozy braises, brown butter, melted cheese, and warm oven bakes"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#2F5D7A",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "BẢN ĐỒ 4 CHƯƠNG TẬP 6",
+      "fr": "CARTE DES 4 CHAPITRES · VOL. 6",
+      "en": "FOUR CHAPTERS OF VOLUME 6"
+    },
+    "right_banner": {
+      "vi": "ĐIỂM NHẤN TERROIR & KỸ PHÁP",
+      "fr": "TERROIR & SAVOIR-FAIRE",
+      "en": "TERROIR & TECHNIQUE HIGHLIGHTS"
+    },
+    "essay_title": {
+      "vi": "Vương Quốc Bơ Lên Men, Kem Tươi & Gió Biển",
+      "fr": "Royaume du Beurre, de la Crème & des Marées",
+      "en": "Kingdom of Cultured Butter, Cream & Atlantic Tides"
+    },
+    "essay_body": {
+      "vi": "Trải dài từ đồng bằng Flandre qua đồng cỏ xanh Normandie tới bờ đá Bretagne và thung lũng Loire, vùng Bắc–Tây Bắc Pháp thăng hoa nhờ bơ lên men Isigny, hoa muối biển Guérande, kem Crème fraîche sánh mịn, rượu táo Cidre và hải sản lạnh ngọt.",
+      "fr": "Des plaines des Flandres aux vergers normands et côtes bretonnes, le Nord-Ouest célèbre le beurre de baratte, la crème fraîche, la fleur de sel et le cidre.",
+      "en": "Stretching from Flanders to Normandy orchards, rocky Brittany, and the Loire, northwest France celebrates cultured butter, crème fraîche, sea salt, and crisp apple cider."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Công Thức Tập 6",
+      "fr": "4 Chapitres · 16 Recettes Vol. 6",
+      "en": "4 Chapters · 16 Recipes Vol. 6"
+    },
+    "table_rows": [
+      {
+        "color": "#2F5D7A",
+        "cols": {
+          "vi": [
+            "Ch.1 · Xứ Flandre & Bếp…",
+            "Rau Diếp Cuộn Giăm Bông Nướng Phô Mai, Bánh Mì Phô…",
+            "Bốn món ấm bụng từ Lille đến Amiens: rau diếp cuộn nướng, phô…"
+          ],
+          "fr": [
+            "Ch.1 · Flandres &…",
+            "Endives au Jambon Gratinées, Welsh Complet Lillois…",
+            "Endives gratinées, Welsh lillois, Waterzoï crémeux et Ficelle…"
+          ],
+          "en": [
+            "Ch.1 · Flanders &…",
+            "Gratinated Ham-Wrapped Endives, Lille Beer-Cheddar…",
+            "Gratinated endives, Lille beer-cheese Welsh, creamy chicken…"
+          ]
+        }
+      },
+      {
+        "color": "#C99936",
+        "cols": {
+          "vi": [
+            "Ch.2 · Normandie: Bơ…",
+            "Cá Bơn Áp Chảo Bơ Nâu, Thịt Bê Áp Chảo Kem Nấm…",
+            "Cá bơn Sole Meunière huyền thoại, thịt bê xốt kem nấm, Camembert…"
+          ],
+          "fr": [
+            "Ch.2 · Normandie …",
+            "Sole Meunière au Beurre Noisette, Escalope de Veau…",
+            "Sole Meunière dorée, escalope à la crème, Camembert rôti et…"
+          ],
+          "en": [
+            "Ch.2 · Normandy: Brown…",
+            "Classic Sole Meunière in Brown Butter, Normandy…",
+            "Iconic Sole Meunière, creamy Norman veal escalope, baked…"
+          ]
+        }
+      },
+      {
+        "color": "#233D5E",
+        "cols": {
+          "vi": [
+            "Ch.3 · Bretagne: Bơ…",
+            "Bánh Crêpe Xốt Bơ Cam, Bánh Flan Nướng Mận Khô…",
+            "Crêpes Suzette xốt cam, bánh Far Breton mận khô, nồi súp cá…"
+          ],
+          "fr": [
+            "Ch.3 · Bretagne …",
+            "Crêpes Suzette au Beurre d'Orange, Far Breton aux…",
+            "Crêpes Suzette flambées, Far Breton aux pruneaux, Cotriade de…"
+          ],
+          "en": [
+            "Ch.3 · Brittany: Salted…",
+            "Classic Orange-Butter Crêpes Suzette, Breton Prune…",
+            "Orange-butter Crêpes Suzette, prune Far Breton, coastal Cotriade…"
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.4 · Thung Lũng Loire…",
+            "Thịt Heo Nấu Chậm Xé Sợi, Bánh Hạnh Nhân Nantes…",
+            "Rillettes Tours béo tan, bánh hạnh nhân Gâteau Nantais, bánh mì…"
+          ],
+          "fr": [
+            "Ch.4 · Pays de la Loire…",
+            "Rillettes de Tours Fondantes au Vin Blanc, Gâteau…",
+            "Rillettes de Tours, Gâteau Nantais aux amandes, Fouées angevines…"
+          ],
+          "en": [
+            "Ch.4 · Nantes & The…",
+            "Slow-Confited Tours Pork Rillettes, Nantes Almond…",
+            "Slow-cooked Tours rillettes, almond Gâteau Nantais, puffed…"
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hành trình Tập 6:</b> 16 công thức chọn lọc với định lượng gam/ml chuẩn xác, 6 bước minh họa màu nước và hướng dẫn mua nguyên liệu tại Việt Nam.",
+      "fr": "<b>Parcours Vol. 6 :</b> 16 recettes illustrées étape par étape à l'aquarelle avec grammages précis et astuces terroir.",
+      "en": "<b>Volume 6 Journey:</b> 16 curated recipes with gram-accurate ratios, 6 watercolor step panels, and practical swaps."
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ chương để đi thẳng đến nhóm món yêu thích trong Tập 6.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 6.",
+      "en": "Tap any card to jump directly into that Volume 6 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "ch01",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.1 · Xứ Flandre & Bếp…",
+          "fr": "Ch.1 · Flandres &…",
+          "en": "Ch.1 · Flanders &…"
+        },
+        "place": {
+          "vi": "Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Nord & Ouest Beurre–Cidre",
+          "en": "North & Atlantic Butter Coast"
+        },
+        "signature": {
+          "vi": "Rau Diếp Cuộn Giăm Bông Nướng Phô Mai, Bánh Mì…",
+          "fr": "Endives au Jambon Gratinées, Welsh Complet…",
+          "en": "Gratinated Ham-Wrapped Endives, Lille…"
+        }
+      },
+      {
+        "chapter_id": "ch02",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.2 · Normandie: Bơ…",
+          "fr": "Ch.2 · Normandie …",
+          "en": "Ch.2 · Normandy: Brown…"
+        },
+        "place": {
+          "vi": "Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Nord & Ouest Beurre–Cidre",
+          "en": "North & Atlantic Butter Coast"
+        },
+        "signature": {
+          "vi": "Cá Bơn Áp Chảo Bơ Nâu, Thịt Bê Áp Chảo Kem…",
+          "fr": "Sole Meunière au Beurre Noisette, Escalope de…",
+          "en": "Classic Sole Meunière in Brown Butter…"
+        }
+      },
+      {
+        "chapter_id": "ch03",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.3 · Bretagne: Bơ…",
+          "fr": "Ch.3 · Bretagne …",
+          "en": "Ch.3 · Brittany: Salted…"
+        },
+        "place": {
+          "vi": "Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Nord & Ouest Beurre–Cidre",
+          "en": "North & Atlantic Butter Coast"
+        },
+        "signature": {
+          "vi": "Bánh Crêpe Xốt Bơ Cam, Bánh Flan Nướng Mận…",
+          "fr": "Crêpes Suzette au Beurre d'Orange, Far Breton…",
+          "en": "Classic Orange-Butter Crêpes Suzette, Breton…"
+        }
+      },
+      {
+        "chapter_id": "ch04",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.4 · Thung Lũng Loire…",
+          "fr": "Ch.4 · Pays de la Loire…",
+          "en": "Ch.4 · Nantes & The…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Thịt Heo Nấu Chậm Xé Sợi, Bánh Hạnh Nhân…",
+          "fr": "Rillettes de Tours Fondantes au Vin Blanc…",
+          "en": "Slow-Confited Tours Pork Rillettes, Nantes…"
+        }
+      }
+    ]
+  }
+}

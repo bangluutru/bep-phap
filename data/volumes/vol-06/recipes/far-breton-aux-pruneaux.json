@@ -1,0 +1,216 @@
+{
+  "id": "far-breton-aux-pruneaux",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Bánh Flan Nướng Mận Khô (Far Breton)",
+    "fr": "Far Breton aux Pruneaux d'Agen",
+    "en": "Breton Prune Custard Cake (Far Breton)"
+  },
+  "phonetic": {
+    "ipa": "/faʁ bʁə.tɔ̃/",
+    "vi_read": "Pha Bơ-rơ-tông",
+    "search_ascii": "far breton aux pruneaux bretagne custard flan prunes"
+  },
+  "time": "60'",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Đổ Bột Vào Khuôn Bơ Sôi Xèo",
+        "fr": "Plat Brûlant au Beurre Demi-Sel",
+        "en": "Sizzling Salted-Butter Pan"
+      },
+      "note": {
+        "vi": "Đổ bột lạnh vào khuôn bơ đang nóng xèo tạo viền đáy caramen giòn thơm không dính và đẩy bơ muối nổi lên tạo màu bánh đẹp.",
+        "fr": "Le beurre grésillant caramélise les bords et parfume toute la pâte d'une note salée irrésistible.",
+        "en": "Pouring batter into sizzling salted butter caramelizes the rim and perfumes every bite."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Mận khô tách hạt (Pruneaux) ngâm ấm",
+      "fr": "Pruneaux dénoyautés",
+      "en": "Pitted prunes",
+      "amount": "220 g"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem ấm",
+      "fr": "Lait entier tiède",
+      "en": "Warm whole milk",
+      "amount": "650 ml"
+    },
+    {
+      "vi": "Trứng gà tươi",
+      "fr": "Œufs frais",
+      "en": "Fresh eggs",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55)",
+      "fr": "Farine T55",
+      "en": "All-purpose flour",
+      "amount": "175 g"
+    },
+    {
+      "vi": "Đường cát trắng & vani Bourbon",
+      "fr": "Sucre semoule & vanille",
+      "en": "Sugar & vanilla",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Bơ mặn nhẹ Bretagne (hoặc bơ lạt + 1/4 tsp muối)",
+      "fr": "Beurre demi-sel",
+      "en": "Salted Breton butter",
+      "amount": "45 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Ngâm mận khô không cồn siêu thơm → Ngâm 220 g mận khô trong 150 ml trà đen Earl Grey nóng (hoặc trà hoa cúc) 20 phút thay vì rượu Rhum!",
+      "fr": "Sans alcool → Réhydrater les pruneaux 20 min dans un thé noir Earl Grey bien chaud.",
+      "en": "0% alcohol soak → Plump prunes 20 minutes in hot Earl Grey tea instead of dark rum."
+    },
+    {
+      "vi": "Không thích mận khô → Thay bằng táo cắt miếng áp bơ, quả mơ khô hoặc nho khô vàng — đều ngon đúng chuẩn bánh gia đình Bretagne!",
+      "fr": "Variantes fruits → Délicieux aussi aux pommes poêlées, poires ou abricots secs.",
+      "en": "Fruit swaps → Caramelized apples, pears, or dried apricots work beautifully in this custard batter."
+    },
+    {
+      "vi": "Bí quyết mận không dính đáy → Rắc nhẹ 1 tbsp bột mì xóc đều mận khô đã thấm ráo rồi thả vào khuôn nóng tráng bơ xèo!",
+      "fr": "Pruneaux bien répartis → Rouler les pruneaux égouttés dans 1 c. à s. de farine avant montage.",
+      "en": "Even prune distribution → Toss drained prunes lightly in 1 tbsp flour so they nestle cleanly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Ngâm 220 g mận khô tách hạt trong trà đen nóng 20 phút cho căng mọng, sau đó vớt ra thấm ráo và xóc nhẹ 1 tbsp bột mì.",
+      "fr": "Faire gonfler les pruneaux 20 min dans le thé chaud, égoutter et fariner légèrement.",
+      "en": "Soak 220 g pitted prunes in hot black tea 20 min until plump; drain well and dust lightly with flour."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Làm nóng lò 200°C. Đặt khuôn gốm chữ nhật 22×28 cm (có sẵn 45 g bơ muối bên trong) vào lò 5 phút cho bơ tan xèo thơm lừng!",
+      "fr": "Préchauffer à 200 °C ; faire fondre les 45 g de beurre demi-sel directement dans le plat au four 5 min.",
+      "en": "Preheat oven to 200°C; place 45 g salted butter inside a 22×28 cm ceramic dish in the oven 5 min until sizzling."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh đều 4 trứng, 120 g đường và vani; rây 175 g bột mì vào khuấy mịn đặc không vón cục.",
+      "fr": "Fouetter œufs, sucre et vanille, puis incorporer la farine tamisée jusqu'à pâte lisse.",
+      "en": "Whisk 4 eggs, 120 g sugar, and vanilla, then whisk in 175 g sifted flour until completely smooth."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Rót từ từ 650 ml sữa tươi ấm vào khuấy quyện thành dòng bột lỏng mịn (để nghỉ 10 phút).",
+      "fr": "Verser le lait tiède progressivement en fouettant jusqu'à appareil fluide ; reposer 10 min.",
+      "en": "Gradually stream in 650 ml warm milk to make a smooth pourable batter; rest 10 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Lấy khuôn bơ nóng ra khỏi lò, nghiêng tráng bơ đều thành khuôn, rải mận khô khắp đáy rồi đổ nhẹ hỗn hợp bột ngập khuôn.",
+      "fr": "Sortir le plat brûlant, répartir les pruneaux dans le beurre grésillant et verser délicatement la pâte.",
+      "en": "Pull sizzling buttered dish from oven, scatter prunes across base, and pour batter gently over top."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 200°C trong 15 phút cho phồng viền rồi hạ 180°C nướng tiếp 30 phút tới mặt vàng nâu cánh gián; để nguội ấm mới cắt miếng vuông.",
+      "fr": "Cuire 15 min à 200 °C puis 30 min à 180 °C jusqu'à croûte dorée ; laisser tiédir avant de découper.",
+      "en": "Bake 15 min at 200°C, then 30 min at 180°C until deeply caramelized golden; cool to warm before slicing."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Lấy khuôn ra thấy bánh phồng to rồi từ từ hạ phẳng xuống khi nguội là HOÀN TOÀN BÌNH THƯỜNG — đúng chuẩn Far Breton đấy!",
+    "fr": "Le far gonfle au four puis retombe en refroidissant pour devenir fondant : c'est tout à fait normal !",
+    "en": "Far Breton puffs dramatically in the oven and settles as it cools into dense silk—totally normal!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon nhất khi cắt vuông lúc còn hơi ấm hoặc để nguội ở nhiệt độ phòng — độ dẻo đặc như bánh flan nướng cực đã!",
+      "fr": "Délicieux tiède ou à température ambiante, avec un verre de cidre doux ou un thé noir.",
+      "en": "Best enjoyed warm or room temperature—dense, silky, and richly satisfying with black tea."
+    },
+    {
+      "vi": "Rưới thêm 1 thìa xốt Caramen Bơ Muối Bretagne lên mặt nếu muốn phiên bản tráng miệng tiệc sang trọng.",
+      "fr": "Sublimé par un filet de caramel au beurre salé pour les grandes occasions.",
+      "en": "Drizzle with warm salted-butter caramel for an unforgettable Breton dessert."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Mặt bánh phồng vàng nâu rám mật, ruột đặc mịn dẻo thơm hương bơ muối Bretagne quyện trái mận khô ngâm trà ngọt thanh",
+    "fr": "Gâteau-flan dense et fondant au beurre demi-sel, constellé de pruneaux moelleux infusés au thé noir",
+    "en": "Dense, silky salted-butter baked custard cake studded with tea-plumped prunes beneath a caramelized top"
+  },
+  "story": {
+    "vi": "Món bánh thủy thủ truyền thống xứ Bretagne từ thế kỷ 18 (tên gốc 'Farz' nghĩa là lúa mì) — sánh dẻo hơn Clafoutis nhờ tỷ lệ bột mì cao hơn và luôn đẫm hương bơ muối đại dương.",
+    "fr": "Spécialité bretonne du XVIIIe siècle (du breton farz), plus dense qu'un clafoutis et toujours marqué par le beurre demi-sel.",
+    "en": "An 18th-century Brittany staple (from Breton 'farz')—denser and custardy than clafoutis, anchored by salted butter."
+  }
+}

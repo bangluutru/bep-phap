@@ -1,0 +1,225 @@
+{
+  "id": "tarte-aux-pralines-roses",
+  "chapter_id": "ch03",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Tart Hạnh Nhân Hồng Lyon (Pralines Roses)",
+    "fr": "Tarte Lyonnaise aux Pralines Roses",
+    "en": "Lyon Pink Almond Praline Cream Tart"
+  },
+  "phonetic": {
+    "ipa": "/taʁt o pʁa.lin ʁoz/",
+    "vi_read": "Tác-tơ ô Pờ-ra-lin Rô-dơ",
+    "search_ascii": "tarte aux pralines roses lyon pink almond caramel cream tart"
+  },
+  "time": "55'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Nhiệt Độ 112°C Quyết Định Độ Dẻo",
+        "fr": "Cuisson Précise à 112 °C",
+        "en": "Exact 112°C Caramel-Cream Point"
+      },
+      "note": {
+        "vi": "Dưới 108°C nhân bị chảy khi cắt, trên 116°C nhân cứng như kẹo — đúng 110–112°C nhân dẻo tan bóng mịn hoàn hảo.",
+        "fr": "En dessous de 108 °C la garniture coule, au-delà de 116 °C elle durcit : 112 °C est le point d'or.",
+        "en": "Under 108°C the filling runs; above 116°C it sets hard—110–112°C creates perfect Lyon chew."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ Pâte Sucrée nướng mù (khuôn tart 22 cm)",
+      "fr": "Fond de pâte sucrée cuit (22 cm)",
+      "en": "Blind-baked sweet shell (22 cm)",
+      "amount": "1 đế"
+    },
+    {
+      "vi": "Hạnh nhân bọc đường hồng (hoặc tự sên hạnh nhân)",
+      "fr": "Pralines roses concassées",
+      "en": "Crushed pink praline almonds",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream 35% béo)",
+      "fr": "Crème liquide entière 35 %",
+      "en": "Heavy cream (35%)",
+      "amount": "260 ml"
+    },
+    {
+      "vi": "Bơ lạt mềm (tạo độ mượt dịu ngọt)",
+      "fr": "Beurre doux",
+      "en": "Unsalted butter",
+      "amount": "25 g"
+    },
+    {
+      "vi": "Nước cốt chanh (1 tsp cân vị ngọt thanh)",
+      "fr": "Jus de citron (équilibre)",
+      "en": "Lemon juice (balance)",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "Hoa muối biển (tăng hậu vị hạnh nhân)",
+      "fr": "Fleur de sel",
+      "en": "Flaky sea salt",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tự làm Pralines hồng tự nhiên tại nhà ở VN → Sên 150 g hạnh nhân nguyên vỏ rang giòn với 150 g đường + 3 tbsp nước ép củ dền đỏ/thanh…",
+      "fr": "Pralines maison naturelles → Enrober 150 g d'amandes grillées avec 150 g de sucre coloré au jus de betterave/hibiscus.",
+      "en": "Natural DIY pink pralines → Candy 150 g toasted almonds with 150 g sugar tinted naturally with hibiscus or beetroot juice!"
+    },
+    {
+      "vi": "Giảm ngọt hợp khẩu vị Á → Thêm 25 g bơ + 1 nhúm hoa muối biển + 1 tsp nước cốt chanh hoặc dùng vỏ tart không đường (Pâte Brisée) để…",
+      "fr": "Moins sucrée → Utiliser une pâte brisée peu sucrée et une pincée de fleur de sel.",
+      "en": "Less-sweet balance → Bake in lightly salted Pâte Brisée crust and finish with a pinch of sea salt."
+    },
+    {
+      "vi": "Không có nhiệt kế kẹo 112°C → Đun sôi nhẹ khuấy đều tay khoảng 12–15 phút đến khi nhấc muỗng thấy kem caramen kéo giọt sánh chậm bám…",
+      "fr": "Sans thermomètre → Cuire 12–15 min à feu doux jusqu'à consistance de confiture nappante brillante.",
+      "en": "No candy thermometer → Simmer stirring 12–15 min until glossy pink caramel coats a spoon thickly like jam."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Cán vỏ Pâte Sucrée (hoặc Pâte Brisée ít đường) lót khuôn tart 22 cm, châm đáy cất lạnh 20 phút rồi nướng mù có đậu nén ở 175°C trong 22 phút tới vàng giòn…",
+      "fr": "Foncer le moule de 22 cm et cuire le fond à blanc 22 min à 175 °C jusqu'à belle dorure ; refroidir.",
+      "en": "Line a 22 cm tart pan, chill 20 min, and blind-bake weighted 22 min at 175°C until crisp gold; cool."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Giã dập nhẹ 300 g hạnh nhân bọc đường hồng Pralines Roses (hoặc tự sên hạnh nhân đường nhuộm hồng tự nhiên) thành miếng vỡ vừa ~4–6 mm (đừng xay thành bột!).",
+      "fr": "Concasser grossièrement les 300 g de pralines roses en éclats de 4–6 mm (sans pulvériser).",
+      "en": "Coarsely crush 300 g pink praline almonds into crunchy 4–6 mm chunks (keep distinct pieces!)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Cho hạnh nhân hồng đập dập cùng 260 ml kem tươi 35% vào nồi đáy dày đun sôi lăn tăn lửa vừa nhỏ, khuấy đều tay bằng phới dẹt để đường tan dần hòa vào kem.",
+      "fr": "Porter pralines concassées et crème entière à frémissement doux dans une casserole épaisse en remuant.",
+      "en": "Combine crushed pralines and 260 ml heavy cream in a heavy pot; simmer gently stirring constantly."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Tiếp tục nấu liu riu khuấy liên tục 12–15 phút (nhiệt độ đạt đúng 110–112°C) đến khi lớp kem chuyển màu hồng ruby sâu sánh đặc bám dày lưng muỗng.",
+      "fr": "Poursuivre 12–15 min en remuant jusqu'à 110–112 °C : l'appareil devient brillant, rubis et nappant.",
+      "en": "Continue simmering 12–15 min to 110–112°C until deep ruby-pink, shiny, and thick enough to coat a spoon."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp khuấy tan 25 g bơ, 1 nhúm hoa muối biển và 1 tsp nước cốt chanh giúp nhân bóng mượt và tròn vị không gắt ngọt.",
+      "fr": "Hors du feu, incorporer 25 g de beurre, la fleur de sel et le trait de citron pour l'équilibre.",
+      "en": "Pull off heat and stir in 25 g butter, flaky salt, and lemon juice for silky sheen and balanced sweetness."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Rót ngay nhân hạnh nhân hồng nóng vào vỏ tart nguội, lắc nhẹ phẳng mặt; để nguội rồi cất tủ lạnh tối thiểu 3 giờ cho nhân dẻo mịn cắt sắc nét!",
+      "fr": "Couler aussitôt dans le fond de tarte refroidi, lisser et réfrigérer au moins 3 heures avant découpe.",
+      "en": "Pour hot praline cream into cooled shell, jiggle smooth, and chill at least 3 hours until sliceably fudgy!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Thử nhanh không cần nhiệt kế: nhỏ 1 giọt nhân lên đĩa lạnh 30 giây, ấn ngón tay thấy dẻo mềm đứng dáng không chảy loang là tắt bếp ngay!",
+    "fr": "Test de l'assiette froide : une goutte refroidie 30 s doit rester souple et ne plus couler.",
+    "en": "Cold-plate test: drop a dab onto a chilled saucer—if it holds soft and thick after 30 sec, pull off heat!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt lát thanh mảnh ăn kèm một thìa kem Crème fraîche lạnh không đường (hoặc sữa chua Hy Lạp) và tách trà đen nóng!",
+      "fr": "Servir en fines parts avec une cuillerée de crème fraîche froide non sucrée et un café noir.",
+      "en": "Slice slender wedges and pair with cold unsweetened crème fraîche and hot bitter black tea or coffee."
+    },
+    {
+      "vi": "Lấy bánh khỏi tủ lạnh 10 phút trước khi cắt bằng dao nóng để nhân caramen dẻo mượt như kẹo mềm.",
+      "fr": "Sortir 10 min avant service : la garniture retrouve son fondant caramel irrésistible.",
+      "en": "Temper 10 minutes before slicing with a warm knife so the praline center cuts like glossy fudge."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Biểu tượng sắc hồng rực rỡ tủ kính thành phố Lyon: vỏ tart bơ giòn ôm lớp kem caramen hạnh nhân rang dẻo bóng đẹp mê hồn",
+    "fr": "Icône gourmande de Lyon : pâte sucrée croquante garnie d'un caramel crémeux aux pralines roses d'amandes",
+    "en": "Lyon's unmistakable ruby-pink bakery icon: crisp butter pastry brimming with glossy roasted-almond praline cream"
+  },
+  "story": {
+    "vi": "Không thể đặt chân đến phố cổ Vieux-Lyon mà không bắt gặp những ổ Tarte aux Pralines Roses óng ánh màu hồng san hô — nhân chỉ gồm đúng 2 nguyên liệu: hạnh nhân bọc đường hồng và kem tươi nấu tới 112°C!",
+    "fr": "Impossible de traverser le Vieux-Lyon sans succomber à sa tarte rubis : seulement des pralines concassées et de la crème !",
+    "en": "Walk through Old Lyon and every bakery gleams with ruby tarts made from just two ingredients: crushed pink candied almonds and heavy cream!"
+  }
+}

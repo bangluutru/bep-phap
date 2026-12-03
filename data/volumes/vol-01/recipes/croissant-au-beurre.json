@@ -1,0 +1,216 @@
+{
+  "id": "croissant-au-beurre",
+  "chapter_id": "04-classic-patisserie",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Tiệm Viennoiserie Paris",
+    "fr": "Viennoiseries de Paris",
+    "en": "Paris Viennoiserie"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Viennoiserie",
+    "fr": "Paris & Val de Loire · Viennoiserie",
+    "en": "Paris & Loire · Viennoiserie"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Sừng Bò Ngàn Lớp Croissant",
+    "fr": "Croissant au Beurre Feuilleté",
+    "en": "All-Butter French Croissant"
+  },
+  "phonetic": {
+    "ipa": "/kʁwa.sɑ̃ o bœʁ/",
+    "vi_read": "Cờ-roa-xăng ô Bơ",
+    "search_ascii": "croissant au beurre banh sung bo ngan lop bo phap viennoiserie paris"
+  },
+  "time": "65' (+ủ)",
+  "servings": "10",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 2,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.35,
+      "label": {
+        "vi": "27 Lớp Bơ Lạnh & Ruột Tổ Ong",
+        "fr": "Feuilletage 27 Couches & Beurre",
+        "en": "27 Cold-Butter Layers & Honeycomb"
+      },
+      "note": {
+        "vi": "Đỉnh cao kỹ nghệ cán gập Viennoiserie (Tourage): giữ khối bột Détrempe và tấm bơ 84% dẻo lạnh đồng đều ở 14°C tạo ruột tổ ong xốp thơm lừng.",
+        "fr": "Sommet du tourage : garder détrempe et beurre sec 84% à la même plasticité froide crée une mie en nid d'abeille.",
+        "en": "Pinnacle of pastry lamination: matching cold dough and 84% butter pliability at 14°C creates an airy honeycomb crumb."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì số 11–13 (T55 trộn T45)",
+      "fr": "Farine T55/T45 (force moyenne)",
+      "en": "Bread + all-purpose flour blend",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Bơ khô 84% để cán lớp (Tourage) + 40 g trộn bột",
+      "fr": "Beurre sec 84% de tourage + 40 g",
+      "en": "84% dry pastry butter + 40 g",
+      "amount": "250 g + 40 g"
+    },
+    {
+      "vi": "Sữa tươi lạnh + Nước lạnh",
+      "fr": "Lait froid et eau fraîche",
+      "en": "Cold milk & cold water",
+      "amount": "140 ml + 120 ml"
+    },
+    {
+      "vi": "Đường cát trắng & Muối biển mịn",
+      "fr": "Sucre semoule et sel fin",
+      "en": "Granulated sugar & fine salt",
+      "amount": "55 g + 10 g"
+    },
+    {
+      "vi": "Men khô ngọt (Instant yeast)",
+      "fr": "Levure boulangère sèche",
+      "en": "Instant dry yeast",
+      "amount": "7 g"
+    },
+    {
+      "vi": "Trứng đánh tan + 1 tbsp sữa (quét mặt)",
+      "fr": "Dorure : 1 œuf + 1 c.à.s de lait",
+      "en": "Egg wash (1 egg + 1 tbsp milk)",
+      "amount": "1 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bơ cán lớp 84% → Mua bơ tấm Elle & Vire, President hoặc Anchor lạt 82.9% tại Baker's Mart/Annam; đập dẻo lạnh giữa giấy nến.",
+      "fr": "Beurre de tourage → Utilisez un beurre sec 82–84% bien froid mais souple (jamais cassant ni mou).",
+      "en": "Laminating butter → Use 82–84% European-style butter pounded flat between parchment in a cool room."
+    },
+    {
+      "vi": "Làm bánh ở khí hậu nóng VN → Mở điều hòa ~22°C khi cán bột; hễ thấy bơ hơi mềm lập tức cất ngăn mát 20 phút rồi mới cán tiếp.",
+      "fr": "Climat chaud → Travaillez en pièce fraîche (~22°C) et remettez 20 min au frigo dès que le beurre s'assouplit.",
+      "en": "Warm climate tip → Laminate in an air-conditioned room (~22°C) and chill 20 min whenever butter softens."
+    },
+    {
+      "vi": "Biến tấu Pain au Chocolat → Cắt khối bột cán xong thành hình chữ nhật 9×14 cm thay vì tam giác, đặt 2 thanh sô-cô-la đen cuộn tròn lại.",
+      "fr": "Pain au Chocolat → Détaillez des rectangles de 9×14 cm garnis de deux bâtons de chocolat noir.",
+      "en": "Pain au Chocolat → Cut 9×14 cm rectangles instead of triangles and roll around two dark chocolate batons."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Nhồi bột mì, đường, muối, men, sữa, nước và 40 g bơ mềm khoảng 8 phút tới khi khối bột mịn dẻo; ép hình chữ nhật bọc kín ủ lạnh 4 giờ (hoặc qua đêm).",
+      "fr": "Pétrissez farine, sucre, sel, levure, liquides et 40 g de beurre 8 min ; aplatissez en rectangle et réfrigérez 4 h.",
+      "en": "Knead flour, sugar, salt, yeast, liquids, and 40 g butter 8 min; press into a rectangle and chill 4 hrs."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đập cán 250 g bơ lạnh giữa giấy nến thành tấm vuông đều 18×18 cm, giữ lạnh sao cho bơ dẻo uốn cong được mà không gãy nứt.",
+      "fr": "Façonnez 250 g de beurre froid en carré de 18×18 cm entre deux papiers ; il doit rester froid mais souple.",
+      "en": "Pound 250 g cold butter between parchment into an even 18×18 cm square—cool yet pliable."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Cán khối bột dài 36×19 cm, đặt tấm bơ vào giữa gói kín mép (Enchâssement); cán dài 60 cm rồi gấp 4 (Tour double), ủ lạnh 30 phút.",
+      "fr": "Enfermez le beurre dans la pâte, allongez à 60 cm et donnez un tour double (pliage en 4) ; réfrigérez 30 min.",
+      "en": "Enclose butter inside dough, roll to 60 cm, fold in a book/double turn, and chill 30 min."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Xoay góc 90°, cán dài 55 cm và gấp 3 kiểu phong thư (Tour simple) để tạo 27 lớp bơ chuẩn; bọc kín ủ lạnh thêm 40 phút.",
+      "fr": "Tournez d'un quart de tour, allongez à 55 cm et faites un tour simple (pliage en 3) ; reposez 40 min au frais.",
+      "en": "Rotate 90°, roll to 55 cm, fold in a letter/single turn for 27 layers, and chill 40 min."
+    },
+    {
+      "num": 5,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Cán tấm bột mỏng 4 mm, cắt tam giác cân đáy 9 cm cao 24 cm; rạch khía nhỏ ở đáy và cuộn tròn chắc tay, đặt đầu nhọn xuống dưới khay.",
+      "fr": "Abaissez à 4 mm, détaillez des triangles de 9×24 cm, incisez la base et roulez pointe dessous sur plaque.",
+      "en": "Roll dough to 4 mm, cut 9×24 cm triangles, notch bases, and roll into crescents with tips tucked underneath."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "18'",
+      "image": "steps/step_6.png",
+      "vi": "Ủ nở ở 26°C khoảng 2 giờ đến khi bánh rung rinh gấp đôi kích thước; quét trứng sữa mỏng và nướng 200°C trong 16–18 phút vàng hổ phách.",
+      "fr": "Poussez 2 h à 26°C jusqu'à volume doublé et tremblotant ; dorez à l'œuf et cuisez 16–18 min à 200°C.",
+      "en": "Proof 2 hrs at 26°C until doubled and jiggly; brush lightly with egg wash and bake 16–18 min at 200°C."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Khi ủ nở bước cuối, tuyệt đối giữ nhiệt dưới 27°C! Nếu ủ quá nóng 30°C, các lớp bơ 84% sẽ tan chảy ra khay thay vì đẩy bánh phồng tổ ong.",
+    "fr": "Ne dépassez jamais 27°C à l'apprêt : au-delà, le beurre fond hors du feuilletage au lieu de faire lever la mie !",
+    "en": "Keep final proofing strictly below 27°C—any warmer and butter leaks onto the tray instead of puffing the layers!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chờ bánh nguội 15 phút cho cấu trúc lớp giòn ổn định, thưởng thức nguyên bản cùng cà phê sữa Café au Lait.",
+      "fr": "Attendez 15 min après le four et dégustez nature avec un café au lait ou un espresso.",
+      "en": "Cool 15 min so flaky layers set, then enjoy warm beside morning Café au Lait."
+    },
+    {
+      "vi": "Xé đôi thấy từng lỗ khí tổ ong xếp tầng đều đặn và mùi bơ lên men lan tỏa là đạt chuẩn tiệm bánh Paris.",
+      "fr": "Ouvrez en deux pour admirer la mie en nid d'abeille dorée au parfum de beurre.",
+      "en": "Tear open to admire airy honeycomb spirals glowing with cultured butter aroma."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

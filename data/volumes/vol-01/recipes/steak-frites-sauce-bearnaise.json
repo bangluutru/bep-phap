@@ -1,0 +1,222 @@
+{
+  "id": "steak-frites-sauce-bearnaise",
+  "chapter_id": "01-mother-sauces-bistro",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "normandie"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic",
+    "confit_roast"
+  ],
+  "origin_place": {
+    "vi": "Quán Brasserie Saint-Germain · Paris",
+    "fr": "Brasserie Parisienne · Saint-Germain",
+    "en": "Saint-Germain Brasserie · Paris"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Île-de-France",
+    "fr": "Paris & Val de Loire · Île-de-France",
+    "en": "Paris & Loire · Île-de-France"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bít-Tết Chảo Gang & Xốt Béarnaise",
+    "fr": "Steak-Frites & Sauce Béarnaise",
+    "en": "Paris Steak-Frites & Béarnaise"
+  },
+  "phonetic": {
+    "ipa": "/stɛk fʁit sos be.aʁ.nɛz/",
+    "vi_read": "Xtếch-phờ-rít Xốt Bê-ác-ne",
+    "search_ascii": "steak frites sauce bearnaise hollandaise xot me 4 bit tet chao gang paris"
+  },
+  "time": "35'",
+  "servings": "2",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.55,
+      "label": {
+        "vi": "Đậm Đà Chảo Gang & Nhũ Hóa Mượt",
+        "fr": "Saisi & Émulsion Veloutée",
+        "en": "Seared Crust & Silky Emulsion"
+      },
+      "note": {
+        "vi": "Xốt Béarnaise — đứa con lừng danh nhất của Xốt Mẹ #4 Hollandaise — kết hợp lòng đỏ trứng, bơ trong và giấm ngải giấm nâng tầm miếng thăn bò.",
+        "fr": "Dérivée reine de la Sauce Mère #4 Hollandaise, la Béarnaise marie beurre clarifié, jaunes d'œufs et estragon.",
+        "en": "Crowned child of Mother Sauce #4 Hollandaise, tarragon Béarnaise elevates butter-basted steak to bistro royalty."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thăn lưng hoặc thăn ngoại bò dày 2.5 cm",
+      "fr": "Entrecôte ou faux-filet épais",
+      "en": "Thick ribeye or sirloin steaks",
+      "amount": "2 miếng (450 g)"
+    },
+    {
+      "vi": "Khoai tây ruột vàng cắt thanh chiên giòn",
+      "fr": "Pommes de terre coupées en frites",
+      "en": "Yellow potatoes cut into fries",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Bơ lạt lên men (làm bơ trong + rưới thịt)",
+      "fr": "Beurre doux (clarifié + arrosage)",
+      "en": "Cultured butter (clarified + baste)",
+      "amount": "130 g"
+    },
+    {
+      "vi": "Lòng đỏ trứng gà tươi (nhiệt độ phòng)",
+      "fr": "Jaunes d'œufs frais",
+      "en": "Room-temp egg yolks",
+      "amount": "2 cái"
+    },
+    {
+      "vi": "Hành tím băm, giấm vang trắng & vang khô",
+      "fr": "Échalote, vinaigre et vin blanc",
+      "en": "Shallot, white wine vinegar & wine",
+      "amount": "1 củ + 4 tbsp"
+    },
+    {
+      "vi": "Lá ngải giấm tươi (Estragon) hoặc khô",
+      "fr": "Estragon frais ou séché haché",
+      "en": "Chopped fresh or dried tarragon",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Tỏi đập dập, xạ hương, muối biển & tiêu",
+      "fr": "Ail, thym, fleur de sel et poivre",
+      "en": "Garlic, thyme, sea salt & pepper",
+      "amount": "vừa đủ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Ngải giấm Estragon → Mua lá khô tại Annam/Shopee (giảm nửa lượng), hoặc thay bằng lá thì là non + 1 nhúm nhỏ mùi tây tươi.",
+      "fr": "Estragon → Utilisez de l'estragon séché réhydraté dans la réduction ou du cerfeuil/aneth fin.",
+      "en": "Tarragon → Dried tarragon steeped in the vinegar reduction works well, or swap with chervil and parsley."
+    },
+    {
+      "vi": "Không dùng rượu vang trắng → Dùng 2 tbsp giấm táo + 2 tbsp nước lọc cô cạn cùng hành tím và tiêu đen giã vỡ.",
+      "fr": "Sans alcool → Réduisez 2 c.à.s de vinaigre de cidre avec 2 c.à.s d'eau, échalote et poivre concassé.",
+      "en": "Alcohol-free → Reduce 2 tbsp cider vinegar + 2 tbsp water with minced shallot and cracked pepper."
+    },
+    {
+      "vi": "Khoai tây chiên Frites → Có thể nướng nồi chiên không dầu 195°C trong 18 phút sau khi trụng nước nóng 4 phút và xóc 1 tbsp dầu.",
+      "fr": "Frites plus légères → Blanchissez 4 min, huilez légèrement et passez 18 min à la friteuse à air à 195°C.",
+      "en": "Lighter frites → Parboil 4 min, toss with 1 tbsp oil, and air-fry at 195°C for 18 min until crisp."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt khoai tây thanh 8 mm, ngâm nước lạnh xả bớt tinh bột, lau khô rồi chiên lửa vừa 150°C trong 5 phút vớt ra để ráo.",
+      "fr": "Taillez les frites, rincez, séchez et faites un premier bain à 150°C pendant 5 min ; égouttez.",
+      "en": "Cut potatoes into 8 mm fries, rinse, dry well, and par-fry at 150°C for 5 min; drain."
+    },
+    {
+      "num": 2,
+      "icon": "flame",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Cô cạn hành tím băm, nửa chỗ ngải giấm, tiêu giã cùng giấm & vang trắng còn lại 1.5 tbsp cốt thơm, lọc lấy nước để nguội ấm.",
+      "fr": "Réduisez échalote, moitié d'estragon, poivre, vinaigre et vin à 1,5 c.à.s ; filtrez et laissez tiédir.",
+      "en": "Reduce shallot, half the tarragon, pepper, vinegar, and wine to 1.5 tbsp; strain and cool slightly."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Đặt tô chịu nhiệt lên nồi nước sôi liu riu (cách thủy), đánh lòng đỏ với cốt giấm thành kem mịn rồi rót chậm 100 g bơ chảy ấm vào đánh sánh.",
+      "fr": "Au bain-marie doux, fouettez jaunes et réduction puis montez en filet avec 100 g de beurre fondu tiède.",
+      "en": "Over gentle simmering water, whisk yolks and reduction, then drizzle in 100 g warm melted butter until thick."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "1'",
+      "image": "steps/step_4.png",
+      "vi": "Nhấc tô xốt Béarnaise khỏi hơi nước, trộn nốt lá ngải giấm băm tươi, muối biển và giữ ấm nhẹ (nhiệt độ khoảng 50°C).",
+      "fr": "Hors du feu, incorporez le reste d'estragon ciselé et le sel ; gardez tiède sans jamais rechauffer fort.",
+      "en": "Remove Béarnaise from heat, fold in remaining chopped tarragon and salt, and hold warm off-heat."
+    },
+    {
+      "num": 5,
+      "icon": "flame",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Áp chảo gang nóng rực miếng thăn bò đã lau khô mỗi mặt 2 phút; hạ lửa thả 30 g bơ, tỏi, xạ hương rưới liên tục (Arroser) 1 phút rồi cho thịt nghỉ 5 phút.",
+      "fr": "Saisissez le steak sec 2 min par face, ajoutez beurre, ail et thym, arrosez 1 min puis laissez reposer 5 min.",
+      "en": "Sear patted-dry steak 2 min per side, add butter, garlic, and thyme, baste 1 min, then rest 5 min."
+    },
+    {
+      "num": 6,
+      "icon": "flame",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Chiên khoai tây lần 2 ở 185°C trong 3 phút cho vàng giòn rụm, rắc muối biển; thái lát bò và dọn cùng chén Xốt Béarnaise vàng óng.",
+      "fr": "Saisissez les frites 3 min à 185°C, salez ; tranchez le steak et servez avec la Béarnaise tiède.",
+      "en": "Crisp fries a second time at 185°C for 3 min, salt well; slice steak and serve with warm Béarnaise."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nếu Xốt Béarnaise lỡ hơi tách dầu do quá nóng, đánh 1 thìa nước ấm vào tô sạch rồi nhỏ từng giọt xốt hỏng vào đánh đều — xốt sẽ mịn mượt trở lại ngay!",
+    "fr": "Si la Béarnaise tranche, fouettez 1 c.à.s d'eau tiède dans un bol propre et incorporez la sauce goutte à goutte : elle reprendra !",
+    "en": "If Béarnaise ever splits, whisk 1 tbsp warm water in a clean bowl and slowly drizzle the broken sauce back in to rescue it!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chấm từng miếng thăn bò hồng đào (Medium-Rare) và khoai chiên giòn vào lớp xốt Béarnaise thơm lừng vị ngải giấm.",
+      "fr": "Trempez steak saignant et frites croustillantes directement dans la Béarnaise parfumée.",
+      "en": "Dip rosy medium-rare steak and crisp frites directly into the tarragon-scented Béarnaise."
+    },
+    {
+      "vi": "Nên dùng ngay khi đĩa vừa dọn nóng; một chút hoa muối Guérande rắc mặt thịt làm bùng vị ngọt bò.",
+      "fr": "Une pincée de fleur de sel au service sublime la croûte grillée de la viande.",
+      "en": "Finish the sliced steak with flaky sea salt right before serving."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

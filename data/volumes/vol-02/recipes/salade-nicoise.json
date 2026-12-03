@@ -1,0 +1,215 @@
+{
+  "id": "salade-nicoise",
+  "chapter_id": "04-mediterranean-corsica",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "seasonal",
+  "heritage_tags": [
+    "bistro_classic",
+    "seafood_soup"
+  ],
+  "origin_place": {
+    "vi": "Thành phố biển Nice · Côte d'Azur",
+    "fr": "Nice · Côte d'Azur (Provence)",
+    "en": "Nice · French Riviera"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Provence-PACA",
+    "fr": "Midi Méditerranéen · Côte d'Azur",
+    "en": "Mediterranean South · French Riviera"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "vi": "Xuân – Hè",
+    "fr": "Printemps – Été",
+    "en": "Spring – Summer"
+  },
+  "title": {
+    "vi": "Salad Địa Trung Hải Salade Niçoise",
+    "fr": "Salade Niçoise Fraîcheur d'Été",
+    "en": "Classic Salade Niçoise"
+  },
+  "phonetic": {
+    "ipa": "/sa.lad ni.swaz/",
+    "vi_read": "Xa-lát Ni-xoa-dơ",
+    "search_ascii": "salade nicoise salad ca ngu trung luoc o liu nice provence"
+  },
+  "time": "22'",
+  "servings": "2",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.95,
+      "label": {
+        "vi": "Tươi Mát Bờ Biển Côte d'Azur",
+        "fr": "Frais, Croquant & Méditerranéen",
+        "en": "Crisp, Vibrant & Sunlit Riviera"
+      },
+      "note": {
+        "vi": "Bữa trưa rực rỡ nhất của bờ biển Nice: sắc đỏ cà chua, xanh đậu que, vàng lòng đào trứng gà, cá ngừ dầu olive và ô-liu đen mặn dịu.",
+        "fr": "Déjeuner d'été emblématique de Nice : thon, œufs mollets, haricots verts croquants, tomates mûres et olives noires.",
+        "en": "Riviera summer on a platter: olive-oil tuna, jammy eggs, crisp green beans, sweet tomatoes, and briny black olives."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cá ngừ ngâm dầu olive nguyên miếng (hoặc áp chảo)",
+      "fr": "Thon à l'huile d'olive (ou mi-cuit)",
+      "en": "Olive-oil packed tuna (or seared)",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Trứng gà tươi luộc lòng đào dẻo (7.5 phút)",
+      "fr": "Œufs mollets (7,5 min) coupés en quartiers",
+      "en": "Jammy boiled eggs (7.5 min)",
+      "amount": "3 quả"
+    },
+    {
+      "vi": "Đậu cô-ve (đậu que) chần giòn & Khoai tây bi luộc",
+      "fr": "Haricots verts croquants et pommes vapeur",
+      "en": "Crisp green beans & baby potatoes",
+      "amount": "150 g + 200 g"
+    },
+    {
+      "vi": "Cà chua chín mọng, dưa leo & củ cải đỏ",
+      "fr": "Tomates mûres, concombre et radis",
+      "en": "Ripe tomatoes, cucumber & radishes",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Ô-liu đen (Niçoise / Kalamata) & Cá cơm Anchovy",
+      "fr": "Olives noires et filets d'anchois",
+      "en": "Black olives & anchovy fillets (opt.)",
+      "amount": "50 g + 4 lát"
+    },
+    {
+      "vi": "Xốt giấm Dijon (3 EVOO : 1 giấm vang : 1 tsp Dijon)",
+      "fr": "Vinaigrette (EVOO, vinaigre, Dijon, échalote)",
+      "en": "Dijon-shallot EVOO vinaigrette",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Lá húng quế tươi & Xà lách non",
+      "fr": "Basilic frais et jeunes pousses",
+      "en": "Fresh sweet basil & tender greens",
+      "amount": "1 nắm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá cơm Anchovy → Nếu không quen mùi cá cơm mặn, nhỏ thêm 1/2 tsp nước mắm ngon VN vào dầu giấm Dijon tạo vị Umami thanh!",
+      "fr": "Anchois → Si vous n'en avez pas, quelques gouttes de bon nuoc-mâm dans la vinaigrette recréent l'umami marin !",
+      "en": "Anchovies → Skip fillets and whisk 1/2 tsp quality fish sauce into the Dijon vinaigrette for clean marine umami!"
+    },
+    {
+      "vi": "Ô-liu đen Niçoise → Dùng ô-liu đen không hạt hoặc ô-liu Kalamata bán sẵn hũ tại siêu thị Việt Nam (WinMart, AEON, Annam).",
+      "fr": "Olives de Nice → Remplacez facilement par des olives noires Kalamata ou dénoyautées en bocal.",
+      "en": "Niçoise olives → Kalamata or any briny pitted black olives from the grocery jar work seamlessly."
+    },
+    {
+      "vi": "Cá ngừ tươi áp chảo → Áp chảo phi-lê cá ngừ đại dương VN mỗi mặt 45 giây (ngoài chín trong hồng tái) thái lát dày cực ngon!",
+      "fr": "Thon frais mi-cuit → Saisissez un pavé de thon frais 45 s par face en tataki pour une version bistronomique.",
+      "en": "Seared fresh tuna → Sear fresh tuna loin 45 sec per side for a ruby-centered restaurant upgrade!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Luộc khoai tây bi nguyên vỏ trong nước muối 12 phút vừa chín bùi, vớt ra để ấm rồi cắt đôi (rưới 1 thìa xốt dầu giấm ngay khi khoai còn ấm để thấm vị).",
+      "fr": "Cuisez les pommes grenaille 12 min, coupez en deux et arrosez tièdes d'un peu de vinaigrette.",
+      "en": "Boil baby potatoes 12 min until tender, halve, and dress lightly while warm so they absorb flavor."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Chần đậu cô-ve trong nước sôi có muối đúng 3 phút rồi vớt thả ngay vào tô nước đá lạnh để giữ màu xanh ngọc và độ giòn sần sật.",
+      "fr": "Blanchissez les haricots verts 3 min à l'eau bouillante salée puis plongez en eau glacée pour garder le croquant.",
+      "en": "Blanch green beans 3 min in salted water, then shock immediately in ice water for bright snap."
+    },
+    {
+      "num": 3,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Luộc 3 quả trứng gà trong nước sôi vừa đúng 7.5 phút rồi ngâm nước lạnh bóc vỏ bổ tư — lòng đỏ sẽ dẻo vàng óng không bị khô bột.",
+      "fr": "Cuisez les œufs 7 min 30 en eau frémissante, rafraîchissez, écalez et coupez en quartiers.",
+      "en": "Simmer eggs exactly 7.5 min, chill, peel, and quarter for lush golden jammy yolks."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh nhũ hóa xốt Vinaigrette Pháp chuẩn tỷ lệ: 1 tsp mù tạt Dijon + 1 tbsp giấm vang đỏ + hành tím băm + muối tiêu, rồi rót dần 3 tbsp dầu olive EVOO.",
+      "fr": "Émulsionnez Dijon, vinaigre de vin rouge, échalote, sel et poivre puis montez avec 3 c.à.s d'huile d'olive.",
+      "en": "Whisk Dijon, red wine vinegar, minced shallot, salt, and pepper, then drizzle in 3 tbsp EVOO."
+    },
+    {
+      "num": 5,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Cắt múi cau cà chua chín, thái lát dưa leo và củ cải đỏ; rải lớp xà lách non xuống đáy đĩa lớn.",
+      "fr": "Coupez tomates en quartiers, concombre et radis en fines rondelles ; tapissez un grand plat de salade.",
+      "en": "Wedge ripe tomatoes, slice cucumber and radishes thinly, and line a wide platter with tender greens."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Bày tách từng nhóm sắc màu (cá ngừ, trứng, đậu que, khoai tây, cà chua, ô-liu đen) thay vì trộn nát; rưới dầu giấm Dijon và rắc lá húng quế tươi.",
+      "fr": "Disposez harmonieusement chaque groupe d'ingrédients, arrosez de vinaigrette et parsemez de basilic frais.",
+      "en": "Compose each ingredient in colorful clusters rather than tossing mushy; drizzle vinaigrette and scatter basil."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Bí quyết cho đĩa Salade Niçoise đẹp như tranh màu nước Provence: bày riêng từng nhóm màu sắc (composed salad) và chỉ rưới xốt ngay lúc mang ra bàn!",
+    "fr": "Ne mélangez pas tout d'avance : composez des touches de couleurs franches et nappez de vinaigrette au dernier moment !",
+    "en": "Arrange ingredients in bright, distinct color bands and drizzle the Dijon vinaigrette right at the table!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Rất lý tưởng cho bữa trưa mùa hè nắng nóng tại Việt Nam — đủ đạm, rau giòn mà nhẹ bụng mát lành.",
+      "fr": "Déjeuner d'été complet, équilibré et rafraîchissant, idéal sous les chaleurs tropicales.",
+      "en": "A complete, refreshing summer meal—rich in protein and crisp vegetables without heaviness."
+    },
+    {
+      "vi": "Ăn kèm 1–2 lát bánh mì Baguette nướng chà tỏi và dầu olive.",
+      "fr": "Accompagnez de quelques tranches de baguette fraîche ou frottée à l'ail.",
+      "en": "Serve alongside crisp baguette slices rubbed lightly with fresh garlic."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

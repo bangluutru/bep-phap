@@ -1,0 +1,216 @@
+{
+  "id": "cake-sale-olives-jambon",
+  "chapter_id": "04-savory-boulangerie",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france",
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "occitanie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "folk",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie"
+  ],
+  "origin_place": {
+    "vi": "Bếp Gia Đình Khắp Nước Pháp",
+    "fr": "Tables & Pique-Niques de France",
+    "en": "French Home Tables & Picnics"
+  },
+  "region": {
+    "vi": "Toàn Quốc · Bánh Mặn Khai Vị Pháp",
+    "fr": "France · Cake Salé Classique",
+    "en": "All France · Savory Loaf Cake"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mặn Ô-Liu Giăm Bông Cake Salé",
+    "fr": "Cake Salé aux Olives & Jambon",
+    "en": "French Olive & Ham Savory Cake"
+  },
+  "phonetic": {
+    "ipa": "/kɛk sa.le o.z‿ɔ.liv/",
+    "vi_read": "Kếch Xa-lê ô-dô-líp",
+    "search_ascii": "cake sale olives jambon emmental banh man o liu giam bong phap"
+  },
+  "time": "55'",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.2,
+      "label": {
+        "vi": "Ẩm Mềm Xốp & Tiện Lợi Mọi Bữa Tiệc",
+        "fr": "Moelleux, Convivial & Inratable",
+        "en": "Moist, Foolproof & Party-Ready"
+      },
+      "note": {
+        "vi": "Món bánh mặn bất bại có mặt ở mọi buổi tiệc tối hay chuyến dã ngoại Pháp: chỉ 10 phút trộn tô không cần máy, nở vàng rộm thơm phô mai Emmental và ô-liu xanh.",
+        "fr": "L'incontournable des pique-niques et apéritifs français : 10 minutes de préparation sans batteur pour un cake ultra-moelleux !",
+        "en": "France's foolproof picnic and apéritif hero: 10 minutes of bowl mixing with zero mixer for a plush olive-cheese loaf!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng T55 & 1.5 tsp bột nở Baking Powder",
+      "fr": "Farine T55 et levure chimique",
+      "en": "All-purpose flour & baking powder",
+      "amount": "180 g + 1.5 tsp"
+    },
+    {
+      "vi": "Trứng gà tươi nhiệt độ phòng",
+      "fr": "Œufs frais tempérés",
+      "en": "Room-temp fresh eggs",
+      "amount": "3 quả"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem + Dầu olive dịu",
+      "fr": "Lait entier et huile d'olive douce",
+      "en": "Whole milk & mild olive oil",
+      "amount": "100 ml + 80 ml"
+    },
+    {
+      "vi": "Giăm bông cắt hạt lựu 1 cm",
+      "fr": "Dés de jambon blanc",
+      "en": "Diced cooked ham (1 cm)",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Ô-liu xanh tách hạt xả ráo cắt đôi",
+      "fr": "Olives vertes dénoyautées coupées",
+      "en": "Drained halved green olives",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Phô mai Emmental/Comté bào sợi, tiêu & xạ hương",
+      "fr": "Emmental ou Comté râpé, poivre, thym",
+      "en": "Grated Emmental/Comté, pepper & thyme",
+      "amount": "100 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Áo bột nhân chống chìm → Xóc nhẹ giăm bông và ô-liu thấm khô với 1 tbsp bột mì trước khi trộn giúp nhân lơ lửng đều khắp ổ bánh.",
+      "fr": "Garniture bien répartie → Roulez olives séchées et jambon dans 1 c.à.s de farine pour qu'ils ne tombent pas au fond !",
+      "en": "No-sink trick → Toss blotted olives and diced ham with 1 tbsp flour so every slice stays evenly studded!"
+    },
+    {
+      "vi": "Biến tấu nhân tủ lạnh → Địa Trung Hải: phô mai dê + cà chua sấy + húng quế; Biển: cá hồi khói + thì là; Chay: bí ngòi + phô mai Feta.",
+      "fr": "Variations infinies → Chèvre-tomates séchées, saumon fumé-aneth, ou courgettes grillées-Feta en version végé !",
+      "en": "Endless riffs → Goat cheese & sun-dried tomato, smoked salmon & dill, or roasted zucchini & feta!"
+    },
+    {
+      "vi": "Pha vang trắng khô → Bản gốc Pháp dùng 50 ml sữa + 50 ml vang trắng khô giúp bánh thơm nồng (trẻ em dùng 100% sữa tươi vẫn rất ngon).",
+      "fr": "Touche vin blanc → Remplacez 50 ml de lait par du vin blanc sec pour l'apéritif des adultes (100% lait pour enfants).",
+      "en": "Classic wine note → Swap half the milk for dry white wine for adult apéritifs, or keep 100% milk for families."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt giăm bông thành hạt lựu 1 cm, xả ráo nước ô-liu xanh thấm thật khô bằng giấy bếp cắt đôi; xóc cả hai với 1 tbsp bột mì.",
+      "fr": "Coupez le jambon en dés, séchez parfaitement les olives vertes coupées et enrobez-les d'1 c.à.s de farine.",
+      "en": "Dice ham into 1 cm cubes, blot halved green olives bone-dry, and toss both with 1 tbsp flour."
+    },
+    {
+      "num": 2,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh tan 3 quả trứng gà với 1/4 tsp muối, tiêu đen mới xay và chút lá xạ hương tươi bằng phới lồng trong tô lớn.",
+      "fr": "Fouettez les 3 œufs avec une pincée de sel, poivre noir et thym frais dans un saladier.",
+      "en": "Whisk 3 eggs with a pinch of salt, cracked black pepper, and fresh thyme in a large bowl."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Rây 180 g bột mì và 1.5 tsp bột nở vào tô trứng khuấy nhẹ; vừa khuấy vừa rót từ từ 80 ml dầu olive và 100 ml sữa ấm đến khi bột mịn mượt.",
+      "fr": "Ajoutez farine et levure tamisées, puis incorporez progressivement l'huile d'olive et le lait tiède en pâte lisse.",
+      "en": "Fold in sifted flour and baking powder, then gradually whisk in olive oil and warm milk until smooth."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Trộn nhẹ nhàng 100 g phô mai Emmental bào, giăm bông và ô-liu xanh đã áo bột vào hỗn hợp (tránh khuấy quá lâu làm bánh bị chai).",
+      "fr": "Incorporez délicatement l'Emmental râpé, le jambon et les olives farinées sans trop travailler la pâte.",
+      "en": "Gently fold grated Emmental, floured ham, and green olives into the batter without overmixing."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "42'",
+      "image": "steps/step_5.png",
+      "vi": "Đổ bột vào khuôn chữ nhật 24 cm đã phết bơ lót giấy nến; nướng lò nóng sẵn 180°C trong 40–45 phút đến khi bánh nở nứt đỉnh vàng óng và xiên tăm rút ra khô ráo.",
+      "fr": "Versez en moule à cake 24 cm chemisé ; cuisez 40–45 min à 180°C jusqu'à lame de couteau sèche et belle dorure.",
+      "en": "Pour into a lined 24 cm loaf pan and bake 40–45 min at 180°C until domed golden and a skewer emerges clean."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "15'",
+      "image": "steps/step_6.png",
+      "vi": "Để bánh nghỉ trong khuôn 10 phút rồi nhấc ra vỉ lưới nguội bớt; cắt lát dày 1.5 cm hoặc cắt quân cờ vuông đãi khách.",
+      "fr": "Laissez tiédir 10 min dans le moule puis démoulez sur grille ; tranchez ou coupez en cubes d'apéritif.",
+      "en": "Rest 10 min in pan before turning onto a rack; slice thick or cube for cocktail bites."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Chỉ cho rất ít muối (1/4 tsp) vì cả ô-liu xanh, giăm bông lẫn phô mai Emmental đều đã mặn dịu — mẹo nhỏ giúp ổ Cake Salé luôn vừa vặn thanh tao!",
+    "fr": "Attention au sel : olives vertes, jambon et fromage salent déjà naturellement toute la pâte !",
+    "en": "Go very light on extra salt—green olives, ham, and Emmental already season the tender crumb!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt lát ăn ấm kèm salad xà lách xanh trộn dầu giấm Dijon cho bữa tối nhẹ hoặc hộp cơm trưa văn phòng.",
+      "fr": "Parfait en dîner léger avec une salade verte vinaigrée ou en pique-nique.",
+      "en": "Perfect as a light dinner with Dijon-dressed salad greens or packed cleanly for picnics."
+    },
+    {
+      "vi": "Cắt thành viên vuông nhỏ cắm tăm đãi tiệc trà mặn hoặc khai vị cuối tuần.",
+      "fr": "Coupé en cubes, c'est la star conviviale de tout apéritif maison.",
+      "en": "Cubed onto a wooden platter, it's the easiest crowd-pleaser for any weekend gathering."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

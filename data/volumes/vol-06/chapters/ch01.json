@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#2F5D7A",
+  "title": {
+    "vi": "Chương 1 · Xứ Flandre & Bếp Ấm Hauts-de-France",
+    "fr": "Chap. 1 · Flandres & Picardie : Tables Chaleureuses",
+    "en": "Ch.1 · Flanders & Picardy Hearth Classics"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Xứ Flandre & Bếp Ấm Hauts-de-France",
+    "fr": "CH.1 · Flandres & Picardie : Tables Chaleureuses",
+    "en": "CH.1 · Flanders & Picardy Hearth Classics"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Xứ Flandre & Bếp…",
+    "fr": "Ch.1 · Flandres &…",
+    "en": "Ch.1 · Flanders &…"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "endives-au-jambon-gratin",
+    "welsh-rarebit-lillois",
+    "waterzoi-de-volaille",
+    "ficelle-picarde-crepe"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · BẮC & TÂY BẮC BƠ–TÁO",
+      "fr": "CHAPITRE 1 · NORD & OUEST BEURRE–CIDRE",
+      "en": "CHAPTER 1 · NORTH & ATLANTIC BUTTER COAST"
+    },
+    "title": {
+      "vi": "Xứ Flandre & Bếp Ấm Hauts-de-France",
+      "fr": "Flandres & Picardie : Tables Chaleureuses",
+      "en": "Flanders & Picardy Hearth Classics"
+    },
+    "lead": {
+      "vi": "Bốn món ấm bụng từ Lille đến Amiens: rau diếp cuộn nướng, phô mai bia Welsh, gà hầm kem Waterzoï & Ficelle Picarde",
+      "fr": "Endives gratinées, Welsh lillois, Waterzoï crémeux et Ficelle Picarde au four",
+      "en": "Gratinated endives, Lille beer-cheese Welsh, creamy chicken Waterzoï, and Picardy mushroom crêpes"
+    },
+    "landmark_name": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "landmark_place": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "story": {
+      "vi": "Ẩm thực miền Bắc Pháp chuộng bia hổ phách, rau diếp xoăn Endive và xốt Béchamel nướng vàng phủ phô mai đậm đà.",
+      "fr": "La cuisine du Nord marie bières ambrées, endives fondantes et gratins généreux.",
+      "en": "Northern French cooking pairs amber ale, tender endives, and golden bubbling gratins."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Rau diếp trắng (Endive) hoặc cải thảo búp nhỏ",
+        "Phô mai Cheddar ủ già bào nhỏ (màu cam/vàng)",
+        "Đùi và ức gà ta (có xương càng ngọt)"
+      ],
+      "fr": [
+        "Endives (chicons) fermes",
+        "Cheddar affiné râpé",
+        "Cuisses et blancs de poulet fermier"
+      ],
+      "en": [
+        "Firm Belgian endives",
+        "Aged Cheddar, grated",
+        "Bone-in chicken thighs & breasts"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Ẩm thực miền Bắc Pháp chuộng bia hổ phách, rau diếp xoăn Endive và xốt Béchamel nướng vàng phủ phô mai đậm đà.</span>",
+      "fr": "<b>Note chap. 1 :</b><span>La cuisine du Nord marie bières ambrées, endives fondantes et gratins généreux.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Northern French cooking pairs amber ale, tender endives, and golden bubbling gratins.</span>"
+    },
+    "card_descs": {
+      "endives-au-jambon-gratin": {
+        "vi": "Búp rau diếp xoăn om bơ đường dịu đắng, cuộn lát giăm bông Paris phủ kín xốt Béchamel và phô mai Gruyère…",
+        "fr": "Endives braisées fondantes roulées dans le jambon blanc, nappées de béchamel et gratinées au gruyère",
+        "en": "Butter-braised endives wrapped in Paris ham, smothered in nutmeg Béchamel and bubbling golden Gruyère"
+      },
+      "welsh-rarebit-lillois": {
+        "vi": "Lát bánh mì đồng quê thấm bia hổ phách và mù tạt, ngập tràn dòng phô mai Cheddar nấu chảy và trứng ốp-la…",
+        "fr": "Pain de campagne imbibé de bière ambrée, jambon, cascade de cheddar fondu et œuf au plat coulant",
+        "en": "Country toast soaked in amber ale, topped with ham, molten beer-Cheddar lava, and a runny fried egg"
+      },
+      "waterzoi-de-volaille": {
+        "vi": "Thịt gà mềm ngọt ninh cùng sợi boa-rô, cà rốt, cần tây thái chỉ mảnh trong nước dùng kem lòng đỏ trứng vàng…",
+        "fr": "Volaille tendre mijotée avec julienne de poireaux, carottes et céleri dans un bouillon lié à la crème et au jaune",
+        "en": "Tender chicken simmered with fine julienne leeks, carrots, and celery in a silky cream-and-egg-yolk broth"
+      },
+      "ficelle-picarde-crepe": {
+        "vi": "Lá bánh crêpe mặn mỏng mềm cuộn nhân nấm xào hành tím Duxelles và giăm bông, nướng phồng phô mai kem béo",
+        "fr": "Crêpe fine garnie d'une duxelles de champignons aux échalotes et de jambon, gratinée à la crème",
+        "en": "Delicate savory crêpes rolled around shallot-mushroom duxelles and ham, baked under bubbling Gruyère cream"
+      }
+    }
+  }
+}

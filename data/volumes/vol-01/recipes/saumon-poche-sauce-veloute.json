@@ -1,0 +1,217 @@
+{
+  "id": "saumon-poche-sauce-veloute",
+  "chapter_id": "01-mother-sauces-bistro",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "centre-val-de-loire",
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "pays-de-la-loire",
+    "bretagne"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "seafood_soup",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Thung lũng Loire & Paris",
+    "fr": "Val de Loire & Paris",
+    "en": "Loire Valley & Paris"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Centre-Val de Loire",
+    "fr": "Paris & Val de Loire · Centre-Val de Loire",
+    "en": "Paris & Loire · Centre-Val de Loire"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "vi": "Xuân – Hè",
+    "fr": "Printemps – Été",
+    "en": "Spring – Summer"
+  },
+  "title": {
+    "vi": "Cá Hồi Áp Chảo Xốt Velouté Thảo Mộc",
+    "fr": "Saumon Poêlé Sauce Velouté",
+    "en": "Seared Salmon with Herb Velouté"
+  },
+  "phonetic": {
+    "ipa": "/so.mɔ̃ sos və.lu.te/",
+    "vi_read": "Xô-mông Xốt Vơ-lu-tê",
+    "search_ascii": "saumon poche sauce veloute xot me 2 ca hoi ap chao thao moc loire"
+  },
+  "time": "25'",
+  "servings": "2",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.55,
+      "label": {
+        "vi": "Thanh Nhã · Xốt Mẹ #2 Velouté",
+        "fr": "Délicat · Sauce Mère #2",
+        "en": "Delicate Mother Sauce #2"
+      },
+      "note": {
+        "vi": "Velouté nghĩa là 'mượt như nhung' — kết hợp Roux vàng nhạt với nước dùng cá Fumet và rượu vang trắng Loire thanh tao.",
+        "fr": "Velouté signifie soyeux : un roux blond lié au fumet de poisson et parfumé au vin blanc de Loire.",
+        "en": "Velouté literally means velvety—blond roux whisked with delicate fish stock and crisp Loire white wine."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá hồi tươi còn da dày 2.5 cm",
+      "fr": "Pavés de saumon frais avec peau",
+      "en": "Skin-on salmon fillets",
+      "amount": "2 miếng (340 g)"
+    },
+    {
+      "vi": "Nước hầm cá / gà trong (Fumet)",
+      "fr": "Fumet de poisson ou bouillon clair",
+      "en": "Light fish or chicken stock",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men & Bột mì đa dụng",
+      "fr": "Beurre doux et farine (Roux blond)",
+      "en": "Butter & flour (Blond Roux)",
+      "amount": "20 g + 20 g"
+    },
+    {
+      "vi": "Hành tím băm nhỏ & Vang trắng khô",
+      "fr": "Échalote ciselée et vin blanc sec",
+      "en": "Minced shallot & dry white wine",
+      "amount": "1 củ + 60 ml"
+    },
+    {
+      "vi": "Kem Crème fraîche / Whipping cream",
+      "fr": "Crème fraîche épaisse",
+      "en": "Crème fraîche or heavy cream",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Thì là tươi, hành tăm & nước cốt chanh",
+      "fr": "Aneth, ciboulette et jus de citron",
+      "en": "Fresh dill, chives & lemon juice",
+      "amount": "2 tbsp + 1 tsp"
+    },
+    {
+      "vi": "Măng tây xanh hoặc đậu Hà Lan ăn kèm",
+      "fr": "Asperges vertes ou petits pois",
+      "en": "Green asparagus or sweet peas",
+      "amount": "180 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Nước hầm cá Fumet → Hầm nhanh 200 g đầu/xương cá hoặc đầu tôm với hành tây, cần tây 15 phút, hoặc dùng nước hầm gà trong không bột ngọt.",
+      "fr": "Fumet de poisson → Faites frémir parures de poisson ou bouillon de volaille clair 15 min avec poireau.",
+      "en": "Fish fumet → Simmer fish bones or shrimp shells 15 min with onion, or use light unsalted chicken stock."
+    },
+    {
+      "vi": "Không dùng vang trắng → Thay 60 ml vang bằng 50 ml nước lọc + 1.5 tsp nước cốt chanh vàng + vỏ chanh bào để giữ vị thanh của Loire.",
+      "fr": "Sans alcool → Remplacez le vin par 50 ml d'eau + jus et zeste d'un demi-citron jaune.",
+      "en": "Alcohol-free → Replace white wine with 50 ml water + 1.5 tsp fresh lemon juice and a strip of zest."
+    },
+    {
+      "vi": "Cá hồi → Có thể áp dụng Xốt Mẹ Velouté này cho cá chẽm (cá vược), cá tuyết hoặc ức gà áp chảo cực kỳ hợp vị.",
+      "fr": "Saumon → Cette sauce Velouté sublime aussi le bar, le cabillaud ou un suprême de volaille.",
+      "en": "Salmon → This herb Velouté also pairs effortlessly with sea bass, cod, or pan-seared chicken breast."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm thật khô miếng cá hồi, khía nhẹ mặt da 2 đường nông, ướp muối biển và tiêu trắng; cắt gốc già măng tây.",
+      "fr": "Séchez les pavés de saumon, incisez légèrement la peau, salez ; parez les asperges vertes.",
+      "en": "Pat salmon dry, score skin lightly, season with salt and white pepper; trim woody asparagus ends."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Phi hành tím với 20 g bơ lửa nhỏ 2 phút, rưới vang trắng cô còn một nửa rồi rắc 20 g bột mì khuấy đều 2 phút tạo Roux vàng nhạt.",
+      "fr": "Suez l'échalote au beurre, déglacez au vin blanc, réduisez de moitié puis ajoutez la farine pour un roux blond.",
+      "en": "Sweat shallot in butter, reduce white wine by half, then whisk in flour 2 min for a pale blond roux."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Châm từ từ nước hầm cá nóng, đánh liên tục cho Xốt Velouté sôi liu riu 5 phút đến khi phủ mượt lưng thìa gỗ.",
+      "fr": "Versez le fumet chaud progressivement et laissez mijoter 5 min en fouettant jusqu'à texture nappante.",
+      "en": "Gradually whisk in hot stock and simmer gently 5 min until the Velouté coats the back of a spoon."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Hạ lửa nhỏ nhất, khuấy kem Crème fraîche, thì là băm, hành tăm và vài giọt nước cốt chanh vàng; tắt bếp đậy vung giữ ấm.",
+      "fr": "Hors du feu, liez avec la crème fraîche, l'aneth, la ciboulette et un filet de citron ; réservez au chaud.",
+      "en": "Off heat, stir in crème fraîche, chopped dill, chives, and lemon juice; cover to keep warm."
+    },
+    {
+      "num": 5,
+      "icon": "flame",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Áp chảo mặt da cá hồi trước với 1 tsp dầu ở lửa vừa 4 phút cho da giòn vàng, lật mặt áp thêm 1.5–2 phút cho lõi hồng ẩm.",
+      "fr": "Poêlez le saumon côté peau 4 min pour le rendre croustillant, puis 1,5 min côté chair pour un cœur nacré.",
+      "en": "Sear salmon skin-side down 4 min until crisp, flip, and cook 1.5–2 min until center stays moist and rosy."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Áp chảo nhanh măng tây trên chảo cá còn bơ thơm 2 phút; rưới lớp Xốt Velouté thảo mộc lên đĩa ấm và đặt miếng cá da giòn lên trên.",
+      "fr": "Sautez les asperges 2 min dans le beurre du poisson ; nappez l'assiette de Velouté et posez le saumon peau dessus.",
+      "en": "Quick-sauté asparagus 2 min in the pan; pool warm herb Velouté on plates and set crispy-skin salmon atop."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Đặt miếng cá hồi lên trên lớp xốt thay vì đổ xốt lên da cá — bạn sẽ thưởng thức đồng thời lớp da giòn tan và thịt cá quyện xốt nhung!",
+    "fr": "Posez toujours le pavé sur la sauce, peau vers le haut, pour préserver tout son croustillant !",
+    "en": "Always rest the salmon atop the Velouté skin-side up so the crackling skin never turns soggy!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng nóng cùng măng tây xanh, khoai tây bi luộc bơ hoặc cơm trắng dẻo đều vô cùng thanh lịch.",
+      "fr": "Servez avec asperges, pommes vapeur au beurre ou riz blanc nature.",
+      "en": "Serve hot alongside green asparagus, buttered baby potatoes, or steamed rice."
+    },
+    {
+      "vi": "Vắt thêm 1 lát chanh vàng tươi nếu thích vị chua thanh mở hậu vị béo của cá hồi.",
+      "fr": "Ajoutez un trait de citron frais à table pour réveiller le velouté.",
+      "en": "Add an extra squeeze of fresh lemon at the table for crisp citrus brightness."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

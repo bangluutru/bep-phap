@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 2 · Bánh Bột Choux & Ngàn Lớp Danh Tiếng",
+    "fr": "Chap. 2 · Pâte à Choux & Grands Feuilletés Parisiens",
+    "en": "Ch.2 · Iconic Choux Pastries & Crisp Mille-Feuille"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Bánh Bột Choux & Ngàn Lớp Danh Tiếng",
+    "fr": "CH.2 · Pâte à Choux & Grands Feuilletés Parisiens",
+    "en": "CH.2 · Iconic Choux Pastries & Crisp Mille-Feuille"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Bánh Bột Choux &…",
+    "fr": "Ch.2 · Pâte à Choux &…",
+    "en": "Ch.2 · Iconic Choux…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "eclair-au-chocolat-paris",
+    "paris-brest-praline",
+    "profiteroles-sauce-chocolat",
+    "mille-feuille-vanille"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 2 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 2 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Bánh Bột Choux & Ngàn Lớp Danh Tiếng",
+      "fr": "Pâte à Choux & Grands Feuilletés Parisiens",
+      "en": "Iconic Choux Pastries & Crisp Mille-Feuille"
+    },
+    "lead": {
+      "vi": "Từ Éclair sô-cô-la, bánh vòng Paris-Brest nhân hạt phỉ đến Profiteroles và tháp ngàn lớp Mille-Feuille",
+      "fr": "De l'éclair au chocolat et du Paris-Brest praliné aux profiteroles et au mille-feuille vanille",
+      "en": "From chocolate éclairs and hazelnut Paris-Brest to profiteroles and crisp vanilla mille-feuille"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Bí quyết bột Choux không xẹp: sấy ráo đáy nồi đủ 90 giây và KHÔNG mở cửa lò trong 20 phút đầu nướng.",
+      "fr": "Pour des choux bien creux : dessécher la panade 90 s et ne jamais ouvrir le four durant les 20 premières minutes.",
+      "en": "Never-collapse choux secret: dry the paste 90 seconds in the pot and keep the oven shut for the first 20 minutes."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Nước lọc + sữa tươi (65 ml mỗi loại)",
+        "Bột Choux (nước/sữa 130 ml, bơ 60 g, bột 75 g…",
+        "Bột Choux (nước/sữa 130 ml, bơ 60 g, bột 75 g…"
+      ],
+      "fr": [
+        "Eau + lait entier (65 ml chacun)",
+        "Pâte à choux (1 fournée)",
+        "Pâte à choux (18 petits choux)"
+      ],
+      "en": [
+        "Water + milk (65 ml each)",
+        "Choux pastry batch",
+        "Choux pastry (18 puffs)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Bí quyết bột Choux không xẹp: sấy ráo đáy nồi đủ 90 giây và KHÔNG mở cửa lò trong 20 phút đầu nướng.</span>",
+      "fr": "<b>Note chap. 2 :</b><span>Pour des choux bien creux : dessécher la panade 90 s et ne jamais ouvrir le four durant les 20 premières minutes.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>Never-collapse choux secret: dry the paste 90 seconds in the pot and keep the oven shut for the first 20 minutes.</span>"
+    },
+    "card_descs": {
+      "eclair-au-chocolat-paris": {
+        "vi": "Vỏ Choux thon dài nở rỗng ruột, bơm đẫm kem trứng sô-cô-la đen 70% và nhúng lớp men bóng như gương",
+        "fr": "Coque de pâte à choux bien creuse, garnie de crème pâtissière au chocolat noir et glacée miroir",
+        "en": "Hollow oblong choux shells filled with dark chocolate pastry cream and dipped in glossy glaze"
+      },
+      "paris-brest-praline": {
+        "vi": "Vòng bánh Choux hình bánh xe đạp rắc hạnh nhân lát giòn, kẹp kem bơ hạt phỉ Praliné béo thơm ngất ngây",
+        "fr": "Couronne de pâte à choux aux amandes effilées, garnie d'une crème mousseline au praliné noisette",
+        "en": "Almond-crusted choux pastry wheel piped tall with velvety toasted-hazelnut praline mousseline cream"
+      },
+      "profiteroles-sauce-chocolat": {
+        "vi": "Tháp bánh su nhỏ giòn rụm nhồi kem vani lạnh buốt, rưới dòng xốt sô-cô-la đen nóng hổi ngay tại bàn ăn",
+        "fr": "Petits choux croquants garnis de glace vanille, arrosés à table d'une sauce chocolat noir brûlante",
+        "en": "Crisp choux puffs stuffed with cold vanilla ice cream, drenched tableside in hot dark chocolate sauce"
+      },
+      "mille-feuille-vanille": {
+        "vi": "Ba tầng vỏ ngàn lớp ép nướng caramen giòn tan, xen kẽ hai lớp kem trứng vani nhẹ mây và mặt vân lông vũ kinh…",
+        "fr": "Trois feuillets caramélisés ultra-croustillants alternant avec deux étages de crème diplomate vanille",
+        "en": "Three caramelized flaky puff-pastry sheets layered with airy vanilla crème diplomate and feathered icing"
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "escalope-de-veau-normande",
+  "chapter_id": "ch02",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "pays-de-la-loire",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Thịt Bê Áp Chảo Kem Nấm (Escalope Normande)",
+    "fr": "Escalope de Veau à la Normande",
+    "en": "Normandy Veal Escalope in Cider-Cream"
+  },
+  "phonetic": {
+    "ipa": "/ɛs.ka.lɔp nɔʁ.mɑ̃d/",
+    "vi_read": "Ét-ca-lốp Noóc-măng",
+    "search_ascii": "escalope de veau normande mushroom cream cider apple normandy"
+  },
+  "time": "28'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.35,
+      "label": {
+        "vi": "Kỹ Pháp Cạo Chảo Déglacer Bằng Táo",
+        "fr": "Déglaçage au Cidre & Crème",
+        "en": "Cider Pan-Deglazing"
+      },
+      "note": {
+        "vi": "Vị chua nhẹ của rượu táo cạo trọn tinh chất áp chảo đáy chảo rồi gặp kem béo tạo xốt sánh mượt trong 5 phút.",
+        "fr": "L'acidité fruitée du cidre dissout les sucs rôtis et allège la richesse de la crème fraîche.",
+        "en": "Crisp apple cider lifts caramelized pan juices and brightens thick crème fraîche in five minutes."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bê thăn cắt lát mỏng (hoặc thăn heo/ức gà)",
+      "fr": "Escalopes de veau (ou volaille)",
+      "en": "Thin veal, pork, or chicken cutlets",
+      "amount": "600 g"
+    },
+    {
+      "vi": "Nấm mỡ Paris (Champignons) thái lát",
+      "fr": "Champignons de Paris émincés",
+      "en": "Sliced button mushrooms",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Hành tím Échalote băm nhỏ",
+      "fr": "Échalotes finement ciselées",
+      "en": "Finely minced shallots",
+      "amount": "2 củ"
+    },
+    {
+      "vi": "Rượu táo khô Cidre Brut (hoặc nước ép táo)",
+      "fr": "Cidre brut de Normandie",
+      "en": "Dry apple cider",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Kem tươi béo Crème fraîche đặc",
+      "fr": "Crème fraîche épaisse",
+      "en": "Thick crème fraîche",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Bơ lạt Normandie, nước cốt chanh & ngò tây",
+      "fr": "Beurre, filet de citron & persil",
+      "en": "Butter, lemon & parsley",
+      "amount": "40 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thịt thay thế siêu ngon tại VN → Dùng thăn nội heo cắt lát 1 cm đập nhẹ hoặc ức gà ta thái lát mỏng — mềm ngọt y hệt thịt bê Pháp!",
+      "fr": "Alternatives → Les escalopes de dinde, de poulet ou de filet mignon de porc réussissent magnifiquement.",
+      "en": "Vietnam meat swap → Tender pork tenderloin medallions or thin chicken breast cutlets cook identically."
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Thay 150 ml Cidre bằng 130 ml nước ép táo không đường + 1 tbsp giấm táo (Apple Cider Vinegar) chua thanh chuẩn vị!",
+      "fr": "Sans alcool → Remplacer le cidre par 130 ml de jus de pomme non sucré + 1 c. à s. de vinaigre de cidre.",
+      "en": "0% alcohol swap → Use 130 ml unsweetened apple juice plus 1 tbsp apple cider vinegar."
+    },
+    {
+      "vi": "Thêm lát táo áp chảo → Xào thêm 1 quả táo xanh Granny Smith cắt múi cau áp bơ vàng xếp cạnh thịt cho đúng điệu Normandie!",
+      "fr": "Touche verger → Ajouter une pomme poêlée au beurre en quartiers dorés dans l'assiette.",
+      "en": "Orchard upgrade → Pan-sauté crisp green apple wedges in butter to garnish the creamy skillet."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm khô 4 lát thịt (dày ~1 cm), rắc muối và tiêu đen hai mặt; thái lát nấm mỡ và băm nhỏ 2 củ hành tím.",
+      "fr": "Éponger et assaisonner les escalopes ; émincer champignons et échalotes.",
+      "en": "Pat cutlets dry and season with salt and pepper; slice mushrooms and mince shallots."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đun nóng chảo rộng với 25 g bơ + 1 tbsp dầu; áp chảo thịt lửa vừa lớn 2.5 phút mỗi mặt cho vàng đẹp rồi gắp ra đĩa giữ ấm.",
+      "fr": "Saisir les escalopes 2,5 min par face dans beurre et huile jusqu'à belle coloration ; réserver au chaud.",
+      "en": "Sear cutlets 2.5 min per side in butter and oil until golden; transfer to a warm plate."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Thêm 15 g bơ vào chảo, xào 280 g nấm lát lửa lớn 5 phút tới xém vàng thơm, rồi thả hành tím băm đảo thơm thêm 1 phút.",
+      "fr": "Sauter les champignons 5 min à feu vif dans 15 g de beurre jusqu'à dorure, puis ajouter les échalotes.",
+      "en": "Add 15 g butter, sauté mushrooms briskly 5 min until golden, then soften shallots 1 minute."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Rót 150 ml rượu táo Cidre (hoặc nước ép táo + giấm táo) cạo sạch lớp cháy nâu thơm đáy chảo, đun cô đặc còn 1/2 lượng nước (~3 phút).",
+      "fr": "Déglacer au cidre brut en grattant les sucs, puis laisser réduire de moitié environ 3 min.",
+      "en": "Deglaze with dry cider scraping browned fond, and reduce by half (~3 min)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Hạ lửa nhỏ, cho 200 ml kem Crème fraîche vào khuấy tan sánh mượt 3 phút đến khi xốt bám nhẹ lưng muỗng; nêm muối tiêu và vài giọt chanh.",
+      "fr": "Baisser le feu, incorporer la crème fraîche 3 min pour napper la cuillère ; ajuster sel, poivre et citron.",
+      "en": "Lower heat, stir in crème fraîche and simmer 3 min until velvety; balance with salt, pepper, and lemon."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Thả thịt và nước thịt tiết trên đĩa trở lại chảo đun ấm 1 phút cho thấm xốt kem nấm, rắc ngò tây băm và dọn nóng.",
+      "fr": "Remettre les escalopes et leur jus 1 min dans la sauce, parsemer de persil et servir aussitôt.",
+      "en": "Return cutlets and resting juices to pan 1 min to glaze; shower with fresh parsley and serve."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nhớ đổ cả phần nước ngọt chảy ra trên đĩa nghỉ thịt trở lại chảo kem — đó là tinh túy hương vị miễn phí!",
+    "fr": "Ajoutez toujours le jus rendu par la viande dans l'assiette : c'est un concentré de saveur !",
+    "en": "Always pour the resting meat juices back into the cream sauce—that is liquid gold."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Trộn cùng mì Tagliatelle tươi bơ hoặc cơm trắng dẻo nóng — xốt kem nấm táo cực kỳ đưa cơm!",
+      "fr": "Parfait avec des tagliatelles fraîches au beurre ou un riz pilaf nature.",
+      "en": "Serve over buttered tagliatelle or steamed rice—every spoonful of cider-mushroom sauce shines."
+    },
+    {
+      "vi": "Rắc thêm chút tiêu đen mới xay và dùng kèm rượu táo Cidre ướp lạnh hoặc trà đen táo quế.",
+      "fr": "Servir avec un verre de cidre brut bien frais de Normandie.",
+      "en": "Pair with chilled dry Normandy cider or iced spiced apple tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Thịt bê (hoặc ức gà/thăn heo) áp chảo bơ mềm mọng, tắm trong xốt kem nấm mỡ, hành tím và hương táo rượu Cidre",
+    "fr": "Escalopes dorées au beurre dans une sauce veloutée aux champignons, échalotes, cidre brut et crème fraîche",
+    "en": "Golden butter-seared escalopes glazed in velvety mushrooms, shallots, dry apple cider, and crème fraîche"
+  },
+  "story": {
+    "vi": "Món cơm nhà ngày Chủ nhật yêu thích bậc nhất khắp Normandie: nhanh gọn trong 25 phút trên đúng một chiếc chảo rộng mà đậm trọn hồn đồng cỏ và vườn táo.",
+    "fr": "Le plat du dimanche par excellence en Normandie : prêt en 25 minutes dans une seule poêle, riche et réconfortant.",
+    "en": "Normandy's beloved 25-minute Sunday skillet supper—capturing lush pastures and apple orchards in one pan."
+  }
+}

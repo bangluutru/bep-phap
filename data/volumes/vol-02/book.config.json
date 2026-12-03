@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 2 — Hành Trình 5 Cụm & 13 Vùng Pháp",
+    "fr": "Bếp Pháp Vol. 2 — Tour de France des 13 Régions",
+    "en": "Bếp Pháp Vol. 2 — Grand Tour of 13 French Regions"
+  },
+  "subtitle": {
+    "vi": "16 đặc sản định danh từ Biển Manche, Normandie, Bretagne, Alsace, Bourgogne, Bordeaux đến Provence & Đảo Corse",
+    "fr": "16 spécialités emblématiques des Flandres et Normandie jusqu'à l'Alsace, Bordeaux, Marseille et la Corse",
+    "en": "16 regional icons from Flanders, Normandy & Brittany through Alsace, Burgundy & Bordeaux to Provence & Corsica"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "01-north-northwest-butter",
+    "02-loire-east-alps",
+    "03-southwest-terroir",
+    "04-mediterranean-corsica"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-navy",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#233D5E",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 2 · Hành Trình 5 Cụm · 13 Vùng Pháp & Corse",
+    "badge": {
+      "vi": "TẬP 2 · 13 VÙNG PHÁP",
+      "fr": "VOLUME 2 · 13 RÉGIONS",
+      "en": "VOLUME 2 · 13 REGIONS"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 2",
+      "fr": "Bếp Pháp · Volume 2",
+      "en": "Bếp Pháp · Volume 2"
+    },
+    "title_sub": {
+      "vi": "Hành Trình 13 Vùng & Đảo Corse",
+      "fr": "Tour des 13 Régions & Corse",
+      "en": "Tour of 13 Regions & Corsica"
+    },
+    "subtitle": {
+      "vi": "Khám phá Tam Giác Chất Béo Pháp (Bơ – Mỡ Vịt – Dầu Olive) qua 16 đặc sản định danh phủ trọn 13 Régions",
+      "fr": "Explorez la carte des terroirs (Beurre, Canard, Huile d'Olive) en 16 recettes couvrant les 13 Régions",
+      "en": "Discover France's Great Fat Triangle (Butter, Duck Fat, Olive Oil) across 16 icons spanning all 13 Regions"
+    },
+    "footer": {
+      "vi": "5 CỤM · 13 RÉGIONS (+ CORSE) · 16 ĐẶC SẢN",
+      "fr": "5 TERRITOIRES · 13 RÉGIONS · 16 SPÉCIALITÉS",
+      "en": "5 CLUSTERS · 13 REGIONS · 16 SPECIALTIES"
+    },
+    "hello": {
+      "vi": "<b>En route!</b> Cùng đi dọc 13 vùng Pháp từ Biển Bắc đến đảo Corse nào!",
+      "fr": "<b>En route !</b> Embarquons pour un tour gourmand des 13 Régions de France !",
+      "en": "<b>En route!</b> Let's tour all 13 French Regions from the Channel to Corsica!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 2 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 2",
+      "en": "bếp pháp culinary handbook · volume 2"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "madame_claire_normandie",
+      "tante_margaux_bordeaux",
+      "mamie_solange_provence"
+    ],
+    "mentor_colors": [
+      "#3B6282",
+      "#9C4A2D",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#233D5E",
+    "banner_right_color": "#4A6B54",
+    "vi": {
+      "b_left": "TẬP 2 · TAM GIÁC CHẤT BÉO & 13 VÙNG PHÁP",
+      "q": "Bắc nấu Bơ – Tây Nam nấu Mỡ Vịt – Nam nấu Dầu Olive",
+      "story": "Tập 2 đưa bạn đi trọn <b>13 Vùng Chính Quốc Pháp + Đảo Corse</b>: từ bò hầm bia Flandre, gà rượu táo Normandie, Tarte Tatin Loire, vịt Confit Périgord đến Bouillabaisse Marseille và bánh Fiadone đảo Corse.",
+      "mentors_head": "ĐỒNG HÀNH CÙNG 3 CỐ VẤN VÙNG MIỀN TẬP 2",
+      "mentors": [
+        [
+          "Bà Claire · Normandie & Tây Bắc",
+          "Giới thiệu thế giới bơ lên men Isigny, kem Crème fraîche, rượu táo Cidre, Galette kiều mạch và Beurre Blanc."
+        ],
+        [
+          "Cô Margaux · Bordeaux & Tây Nam",
+          "Truyền bí quyết Confit đùi vịt da giòn, Cassoulet Toulouse, gà xứ Basque và bánh Canelé caramel."
+        ],
+        [
+          "Bà Nội Solange · Marseille & Corse",
+          "Chia sẻ súp cá nghệ tây Bouillabaisse, salad Niçoise, thịt hầm ô-liu và bánh phô mai chanh đảo Corse."
+        ]
+      ],
+      "b_right": "BẢN ĐỒ HƯƠNG VỊ 5 CỤM VÙNG PHÁP",
+      "w_title": "1. Khí Hậu, Thổ Nhưỡng & Dấu Ấn Vùng Miền",
+      "w_rules_title": "3 Bí kíp chinh phục ẩm thực 13 vùng Pháp",
+      "w_r1": [
+        "Chọn đúng chất béo bản địa",
+        "Dùng bơ cho món Tây Bắc, mỡ vịt/dầu nhẹ cho Tây Nam và dầu olive EVOO cho món Địa Trung Hải"
+      ],
+      "w_r2": [
+        "Đọc đúng tên vùng & món bằng IPA",
+        "Mỗi trang sách kèm phiên âm IPA & cách đọc ngắn tiếng Việt giúp tự tin khi gọi món Pháp"
+      ],
+      "w_r3": [
+        "Biến tấu thông minh tại Việt Nam",
+        "Tất cả món rượu bia/phô mai hiếm đều có phương án thay thế sát vị nhất tại siêu thị & chợ Việt"
+      ],
+      "an_tip": "<b>Mẹo khám phá:</b> Chạm tab <b>5 Cụm · 13 Vùng</b> để nhấn từng vùng trên bản đồ vector liền mạch 0.00px!"
+    },
+    "fr": {
+      "b_left": "VOL. 2 · LA CARTE DES MATIÈRES GRASSES & 13 RÉGIONS",
+      "q": "Beurre au Nord, Canard au Sud-Ouest, Huile d'Olive au Midi",
+      "story": "Le Volume 2 parcourt les <b>13 Régions métropolitaines et la Corse</b> : de la Carbonnade flamande au Poulet Vallée d'Auge, Tarte Tatin, Confit de Canard, Bouillabaisse et Fiadone corse.",
+      "mentors_head": "LES 3 MENTORS RÉGIONAUX DU VOLUME 2",
+      "mentors": [
+        [
+          "Madame Claire · Normandie & Ouest",
+          "Beurre de baratte, cidre, crème fraîche, galettes de sarrasin et beurre blanc nantais."
+        ],
+        [
+          "Tante Margaux · Bordeaux & Sud-Ouest",
+          "Confit de canard croustillant, cassoulet toulousain, poulet basquaise et canelés."
+        ],
+        [
+          "Mamie Solange · Marseille & Corse",
+          "Bouillabaisse au safran, salade niçoise, veau aux olives et fiadone au citron."
+        ]
+      ],
+      "b_right": "ATLAS GUSTATIF DES 5 TERRITOIRES",
+      "w_title": "1. Climat, Terroir & Identité Régionale",
+      "w_rules_title": "3 Clés pour Voyager par la Cuisine",
+      "w_r1": [
+        "Respecter la matière grasse locale",
+        "Beurre au Nord-Ouest, graisse de canard au Sud-Ouest et huile d'olive sur la Méditerranée"
+      ],
+      "w_r2": [
+        "Maîtriser les accords de terroir",
+        "Bière brune en Flandre, cidre en Normandie, vin blanc en Alsace et herbes du maquis en Corse"
+      ],
+      "w_r3": [
+        "Substitutions locales & 0% alcool",
+        "Chaque spécialité régionale reste parfaitement réalisable au Vietnam"
+      ],
+      "an_tip": "<b>Explorez la carte :</b> Ouvrez l'onglet <b>13 Régions</b> pour zoomer sur chaque terroir !"
+    },
+    "en": {
+      "b_left": "VOL. 2 · FRANCE'S FAT TRIANGLE & ALL 13 REGIONS",
+      "q": "Butter in the North, Duck Fat in the Southwest, Olive Oil in the South",
+      "story": "Volume 2 tours all <b>13 Metropolitan Régions plus Corsica</b>: from Flemish beer braises, Normandy cider chicken, and Loire Tarte Tatin to Périgord duck confit, Marseille Bouillabaisse, and Corsican Fiadone.",
+      "mentors_head": "MEET YOUR VOLUME 2 REGIONAL MENTORS",
+      "mentors": [
+        [
+          "Madame Claire · Normandy & West",
+          "Cultured butter, dry cider, crème fraîche, buckwheat galettes, and Nantais beurre blanc."
+        ],
+        [
+          "Aunt Margaux · Bordeaux & Southwest",
+          "Crisp duck confit, Toulouse cassoulet, Basque Espelette chicken, and caramelized canelés."
+        ],
+        [
+          "Mamie Solange · Marseille & Corsica",
+          "Saffron Bouillabaisse, Salade Niçoise, Corsican olive braise, and lemon Fiadone cake."
+        ]
+      ],
+      "b_right": "TASTE ATLAS OF FRANCE'S 5 CLUSTERS",
+      "w_title": "1. Climate, Terroir & Regional Signatures",
+      "w_rules_title": "Three Keys to Regional French Cooking",
+      "w_r1": [
+        "Honor the Regional Fat",
+        "Butter on the Atlantic coast, duck fat in the Southwest, fruity EVOO on the Mediterranean"
+      ],
+      "w_r2": [
+        "Match Liquid to Terroir",
+        "Flemish dark beer, Normandy cider, Burgundy wine, and fragrant maquis herbs in Corsica"
+      ],
+      "w_r3": [
+        "Vietnam & Alcohol-Free Ready",
+        "Every regional wine, beer, or cheese specialty has practical local equivalents"
+      ],
+      "an_tip": "<b>Interactive Map:</b> Open the <b>13 Regions</b> Atlas tab to zoom seamlessly into every territory!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa & Tên <b>p.1–2</b> · Tam Giác Chất Béo <b>p.3–4</b> · Lịch Mùa Vụ <b>p.7–8</b> · 13 Vùng & 4 Chương <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Terroirs & Mentors <b>p.3–4</b> · Saisons <b>p.7–8</b> · 13 Régions <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover & Title <b>p.1–2</b> · Fat Triangle & Mentors <b>p.3–4</b> · Seasons <b>p.7–8</b> · 13 Regions <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "MÙA XUÂN – HẠ (PRINTEMPS · ÉTÉ)",
+      "sl": "Tháng 3–8 · Cá Beurre Blanc, Salade Niçoise, Bouillabaisse, Galette",
+      "hr": "MÙA THU – ĐÔNG (AUTOMNE · HIVER)",
+      "sr": "Tháng 9–2 · Carbonnade bia, Gà rượu táo, Tartiflette, Cassoulet, Tarte Tatin"
+    },
+    "fr": {
+      "hl": "PRINTEMPS & ÉTÉ (Mars–Août)",
+      "sl": "Beurre Blanc, Salade Niçoise, Bouillabaisse, Galettes bretonnes",
+      "hr": "AUTOMNE & HIVER (Sept–Fév)",
+      "sr": "Carbonnade, Poulet Vallée d'Auge, Tartiflette, Cassoulet, Tarte Tatin"
+    },
+    "en": {
+      "hl": "SPRING & SUMMER (Mar–Aug)",
+      "sl": "Beurre Blanc fish, Salade Niçoise, Bouillabaisse, Brittany Galettes",
+      "hr": "AUTUMN & WINTER (Sep–Feb)",
+      "sr": "Flemish Carbonnade, Normandy cider chicken, Tartiflette, Cassoulet"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#233D5E",
+    "right_banner_color": "#4A6B54",
+    "left_banner": {
+      "vi": "TAM GIÁC CHẤT BÉO PHÁP · 13 RÉGIONS",
+      "fr": "CARTE DES TERROIRS · 13 RÉGIONS",
+      "en": "FRANCE'S GREAT FAT TRIANGLE · 13 REGIONS"
+    },
+    "right_banner": {
+      "vi": "4 HÀNH TRÌNH ĐẶC SẢN PHỦ TRỌN NƯỚC PHÁP",
+      "fr": "4 ITINÉRAIRES À TRAVERS LA FRANCE",
+      "en": "FOUR REGIONAL JOURNEYS ACROSS FRANCE"
+    },
+    "essay_title": {
+      "vi": "Bản đồ đất trời tạo nên 13 bản sắc ẩm thực khác biệt",
+      "fr": "La géographie façonne treize cuisines uniques",
+      "en": "How Geography Shapes Thirteen Distinct Kitchens"
+    },
+    "essay_body": {
+      "vi": "Từ đồng cỏ bò sữa xanh rì Normandie, thung lũng táo sông Loire, dãy núi tuyết Alps, rừng sồi nấm cục Périgord đến vịnh xanh Địa Trung Hải và đảo Corse — chỉ cần đổi vùng địa lý, cả hương vị lẫn nguyên liệu nền đều đổi khác ngoạn mục.",
+      "fr": "Des pâturages normands aux sommets alpins, des chênaies du Périgord aux calanques corses, chaque région signe une cuisine profondément enracinée dans son paysage.",
+      "en": "From emerald Normandy pastures and Alpine peaks to Périgord oak woods and Corsican coves, crossing a regional border transforms the pantry and soul of every dish."
+    },
+    "table_title": {
+      "vi": "4 Chương · Phủ Đủ 13/13 Régions Ngay Wave 1",
+      "fr": "4 Chapitres · Couverture Complète des 13 Régions",
+      "en": "4 Chapters · Full 13/13 Region Coverage"
+    },
+    "table_rows": [
+      {
+        "color": "#3B6282",
+        "cols": {
+          "vi": [
+            "Ch.1 · Bắc & Tây Bắc",
+            "Hauts-de-France · Normandie · Bretagne · Loire",
+            "Bò hầm bia, gà rượu táo kem, bánh Galette và cá xốt Beurre Blanc."
+          ],
+          "fr": [
+            "Ch.1 · Nord & Ouest",
+            "Hauts-de-France · Normandie · Bretagne · Loire",
+            "Carbonnade, Poulet Vallée d'Auge, Galette et Beurre Blanc."
+          ],
+          "en": [
+            "Ch.1 · North & West",
+            "Hauts-de-France · Normandy · Brittany · Loire",
+            "Flemish Carbonnade, Cider Chicken, Galette & Beurre Blanc."
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.2 · Loire & Đông–Alps",
+            "Centre-Loire · Grand Est · Bourgogne · Alps",
+            "Tarte Tatin táo, Flammekueche Alsace, Ốc bơ tỏi & Tartiflette Alps."
+          ],
+          "fr": [
+            "Ch.2 · Loire & Est–Alpes",
+            "Centre-Loire · Grand Est · Bourgogne · Alpes",
+            "Tarte Tatin, Flammekueche, Escargots et Tartiflette."
+          ],
+          "en": [
+            "Ch.2 · Loire & East–Alps",
+            "Centre-Loire · Grand Est · Burgundy · Alps",
+            "Tarte Tatin, Flammekueche, Escargots & Tartiflette."
+          ]
+        }
+      },
+      {
+        "color": "#9C4A2D",
+        "cols": {
+          "vi": [
+            "Ch.3 · Tây Nam & Toulouse",
+            "Nouvelle-Aquitaine · Occitanie",
+            "Vịt Confit Périgord, gà xứ Basque, Cassoulet Toulouse & Canelé Bordeaux."
+          ],
+          "fr": [
+            "Ch.3 · Sud-Ouest",
+            "Nouvelle-Aquitaine · Occitanie",
+            "Confit de Canard, Poulet Basquaise, Cassoulet et Canelé."
+          ],
+          "en": [
+            "Ch.3 · Southwest",
+            "Nouvelle-Aquitaine · Occitanie",
+            "Duck Confit, Basque Chicken, Toulouse Cassoulet & Canelé."
+          ]
+        }
+      },
+      {
+        "color": "#4A6B54",
+        "cols": {
+          "vi": [
+            "Ch.4 · Provence & Corse",
+            "Provence-Alpes-Côte d'Azur · Đảo Corse",
+            "Súp hải sản Bouillabaisse, Salade Niçoise, bò hầm ô-liu & Fiadone Corse."
+          ],
+          "fr": [
+            "Ch.4 · Midi & Corse",
+            "Provence-Côte d'Azur · Corse",
+            "Bouillabaisse, Salade Niçoise, Veau aux olives et Fiadone."
+          ],
+          "en": [
+            "Ch.4 · Provence & Corsica",
+            "Provence-Côte d'Azur · Corsica",
+            "Bouillabaisse, Salade Niçoise, Corsican Olive Braise & Fiadone."
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hoàn thiện bản đồ 13/13 Régions:</b> Cùng với Tập 1, toàn bộ 13 vùng chính quốc Pháp và đảo Corse đều đã có đặc sản bản địa ★ trên Sổ Tay!",
+      "fr": "<b>13/13 Régions couvertes :</b> Avec le Volume 1, chaque région de France métropolitaine possède déjà ses plats signatures !",
+      "en": "<b>All 13/13 Régions Covered:</b> Paired with Volume 1, every metropolitan French Region plus Corsica shines with signature dishes!"
+    },
+    "right_note": {
+      "vi": "Chạm vào từng thẻ danh thắng để nhảy thẳng tới chương tương ứng của Tập 2.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre correspondant du Volume 2.",
+      "en": "Tap any landmark card above to jump straight to that Volume 2 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "01-north-northwest-butter",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.1 · Bắc & Tây Bắc Bơ–Táo",
+          "fr": "Ch.1 · Nord & Ouest",
+          "en": "Ch.1 · Butter & Cider Coast"
+        },
+        "place": {
+          "vi": "Flandre · Normandie · Bretagne · Nantes",
+          "fr": "Flandre · Normandie · Bretagne · Nantes",
+          "en": "Flanders · Normandy · Brittany · Nantes"
+        },
+        "signature": {
+          "vi": "Carbonnade, Gà Cidre, Galette, Beurre Blanc",
+          "fr": "Carbonnade, Vallée d'Auge, Galette, Beurre Blanc",
+          "en": "Carbonnade, Cider Chicken, Galette & Beurre Blanc"
+        }
+      },
+      {
+        "chapter_id": "02-loire-east-alps",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.2 · Loire, Alsace & Alps",
+          "fr": "Ch.2 · Loire, Est & Alpes",
+          "en": "Ch.2 · Loire, Alsace & Alps"
+        },
+        "place": {
+          "vi": "Sologne · Alsace · Bourgogne · Savoie",
+          "fr": "Sologne · Alsace · Bourgogne · Savoie",
+          "en": "Loire · Alsace · Burgundy · Savoie"
+        },
+        "signature": {
+          "vi": "Tarte Tatin, Flammekueche, Ốc bơ tỏi, Tartiflette",
+          "fr": "Tarte Tatin, Flammekueche, Escargots, Tartiflette",
+          "en": "Tarte Tatin, Flammekueche, Escargots & Tartiflette"
+        }
+      },
+      {
+        "chapter_id": "03-southwest-terroir",
+        "image": "landmarks/landmark_bordeaux_perigord.png",
+        "name": {
+          "vi": "Ch.3 · Tây Nam & Bordeaux",
+          "fr": "Ch.3 · Sud-Ouest & Bordeaux",
+          "en": "Ch.3 · Southwest & Bordeaux"
+        },
+        "place": {
+          "vi": "Périgord · Basque · Toulouse · Bordeaux",
+          "fr": "Périgord · Basque · Toulouse · Bordeaux",
+          "en": "Périgord · Basque · Toulouse · Bordeaux"
+        },
+        "signature": {
+          "vi": "Vịt Confit, Gà Basque, Cassoulet, Canelé",
+          "fr": "Confit, Basquaise, Cassoulet, Canelé",
+          "en": "Duck Confit, Basque Chicken, Cassoulet & Canelé"
+        }
+      },
+      {
+        "chapter_id": "04-mediterranean-corsica",
+        "image": "landmarks/landmark_provence_corse.png",
+        "name": {
+          "vi": "Ch.4 · Provence & Đảo Corse",
+          "fr": "Ch.4 · Provence & Corse",
+          "en": "Ch.4 · Provence & Corsica"
+        },
+        "place": {
+          "vi": "Marseille · Nice · Đảo Corse",
+          "fr": "Marseille · Nice · Corse",
+          "en": "Marseille · Nice · Corsica"
+        },
+        "signature": {
+          "vi": "Bouillabaisse, Niçoise, Bò hầm ô-liu, Fiadone",
+          "fr": "Bouillabaisse, Niçoise, Veau aux olives, Fiadone",
+          "en": "Bouillabaisse, Niçoise, Olive Braise & Fiadone"
+        }
+      }
+    ]
+  }
+}

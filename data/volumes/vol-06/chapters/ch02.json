@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 2 · Normandie: Bơ Nâu, Kem Tươi & Táo Vàng",
+    "fr": "Chap. 2 · Normandie : Beurre, Crème & Vergers",
+    "en": "Ch.2 · Normandy: Brown Butter, Cream & Apples"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Normandie: Bơ Nâu, Kem Tươi & Táo Vàng",
+    "fr": "CH.2 · Normandie : Beurre, Crème & Vergers",
+    "en": "CH.2 · Normandy: Brown Butter, Cream & Apples"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Normandie: Bơ…",
+    "fr": "Ch.2 · Normandie …",
+    "en": "Ch.2 · Normandy: Brown…"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "sole-meuniere-beurre-noisette",
+    "escalope-de-veau-normande",
+    "camembert-roti-au-miel",
+    "teurgoule-riz-cannelle"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · BẮC & TÂY BẮC BƠ–TÁO",
+      "fr": "CHAPITRE 2 · NORD & OUEST BEURRE–CIDRE",
+      "en": "CHAPTER 2 · NORTH & ATLANTIC BUTTER COAST"
+    },
+    "title": {
+      "vi": "Normandie: Bơ Nâu, Kem Tươi & Táo Vàng",
+      "fr": "Normandie : Beurre, Crème & Vergers",
+      "en": "Normandy: Brown Butter, Cream & Apples"
+    },
+    "lead": {
+      "vi": "Cá bơn Sole Meunière huyền thoại, thịt bê xốt kem nấm, Camembert nướng chảy và chè gạo quế Teurgoule",
+      "fr": "Sole Meunière dorée, escalope à la crème, Camembert rôti et teurgoule à la cannelle",
+      "en": "Iconic Sole Meunière, creamy Norman veal escalope, baked Camembert, and spiced Teurgoule rice pudding"
+    },
+    "landmark_name": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "landmark_place": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "story": {
+      "vi": "Tại Normandie, bộ ba Bơ – Kem – Táo (Beurre, Crème, Pomme) biến những nguyên liệu mộc mạc thành bữa ăn sang trọng.",
+      "fr": "En Normandie, le trio beurre, crème fraîche et pomme transforme chaque plat en fête.",
+      "en": "In Normandy, cultured butter, crème fraîche, and crisp apples elevate everyday ingredients effortlessly."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Phi-lê cá bơn (hoặc cá chẽm/cá tuyết/cá mú)",
+        "Thịt bê thăn cắt lát mỏng (hoặc thăn heo/ức gà)",
+        "Bánh phô mai Camembert (hoặc Brie) nguyên hộp gỗ"
+      ],
+      "fr": [
+        "Filets de sole (ou bar/cabillaud)",
+        "Escalopes de veau (ou volaille)",
+        "1 Camembert de Normandie (250 g)"
+      ],
+      "en": [
+        "Dover sole or sea bass fillets",
+        "Thin veal, pork, or chicken cutlets",
+        "1 whole Camembert (250 g)"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Tại Normandie, bộ ba Bơ – Kem – Táo (Beurre, Crème, Pomme) biến những nguyên liệu mộc mạc thành bữa ăn sang trọng.</span>",
+      "fr": "<b>Note chap. 2 :</b><span>En Normandie, le trio beurre, crème fraîche et pomme transforme chaque plat en fête.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>In Normandy, cultured butter, crème fraîche, and crisp apples elevate everyday ingredients effortlessly.</span>"
+    },
+    "card_descs": {
+      "sole-meuniere-beurre-noisette": {
+        "vi": "Món cá làm Julia Child phải lòng nước Pháp: phi-lê cá trắng áo bột mỏng chiên bơ vàng, rưới bơ nâu hạt dẻ…",
+        "fr": "Filets de sole farinés dorés au beurre moussant, arrosés de beurre noisette, citron frais et persil",
+        "en": "Delicately flour-dusted white fish sautéed golden and bathed in foaming hazelnut brown butter, lemon & parsley"
+      },
+      "escalope-de-veau-normande": {
+        "vi": "Thịt bê (hoặc ức gà/thăn heo) áp chảo bơ mềm mọng, tắm trong xốt kem nấm mỡ, hành tím và hương táo rượu Cidre",
+        "fr": "Escalopes dorées au beurre dans une sauce veloutée aux champignons, échalotes, cidre brut et crème fraîche",
+        "en": "Golden butter-seared escalopes glazed in velvety mushrooms, shallots, dry apple cider, and crème fraîche"
+      },
+      "camembert-roti-au-miel": {
+        "vi": "Cả hộp phô mai Camembert Normandie nướng tan chảy như dòng kem ấm, thơm hương tỏi nướng, mật ong và cỏ xạ…",
+        "fr": "Camembert entier rôti au four en son bois, cœur coulant parfumé au miel, ail doux, thym et noix croquantes",
+        "en": "Whole Normandy Camembert baked molten in its wooden box with roasted garlic, honey, thyme, and toasted walnuts"
+      },
+      "teurgoule-riz-cannelle": {
+        "vi": "Gạo tròn nướng chậm trong sữa tươi nguyên kem và quế thơm suốt 2.5 giờ tạo lớp da caramen nâu óng bao ruột…",
+        "fr": "Riz rond cuit lentement au four dans du lait entier à la cannelle sous une croûte caramélisée dorée",
+        "en": "Short-grain rice slow-baked in whole milk and cinnamon beneath a luscious amber caramelized milk crust"
+      }
+    }
+  }
+}

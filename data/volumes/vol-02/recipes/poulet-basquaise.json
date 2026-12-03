@@ -1,0 +1,214 @@
+{
+  "id": "poulet-basquaise",
+  "chapter_id": "03-southwest-terroir",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "regional",
+  "heritage_tags": [
+    "braise_cocotte",
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Bayonne & Espelette · Xứ Basque Pháp",
+    "fr": "Bayonne & Espelette · Pays Basque",
+    "en": "Bayonne & Espelette · Basque Country"
+  },
+  "region": {
+    "vi": "Tây Nam · Nouvelle-Aquitaine (Pays Basque)",
+    "fr": "Sud-Ouest · Pays Basque",
+    "en": "Southwest · Basque Country"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "vi": "Hè – Thu",
+    "fr": "Été – Automne",
+    "en": "Summer – Autumn"
+  },
+  "title": {
+    "vi": "Gà Hầm Ớt Chuông Xứ Basque",
+    "fr": "Poulet Basquaise au Piment d'Espelette",
+    "en": "Basque Chicken & Pepper Stew"
+  },
+  "phonetic": {
+    "ipa": "/pu.lɛ bas.kɛz/",
+    "vi_read": "Pu-lê Bát-xờ-ke",
+    "search_ascii": "poulet basquaise ga ham ot chuong xu basque espelette bayonne nouvelle aquitaine"
+  },
+  "time": "55'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.25,
+      "label": {
+        "vi": "Rực Rỡ Sắc Đỏ–Xanh & Cay Ấm Dịu",
+        "fr": "Coloré, Doux & Épicé d'Espelette",
+        "en": "Vibrant Peppers & Warm Espelette"
+      },
+      "note": {
+        "vi": "Lá cờ xứ Basque hiện lên trong nồi gang: màu đỏ ớt chuông–cà chua, xanh ớt ngọt, trắng hành tỏi và hơi ấm hương trái cây của ớt Piment d'Espelette.",
+        "fr": "Les couleurs du Pays Basque en cocotte : poivrons rouge et vert, tomates mûres, jambon de Bayonne et piment d'Espelette.",
+        "en": "The Basque flag in a cocotte: red and green bell peppers, ripe tomatoes, cured ham, and fruity warm Espelette chili."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đùi gà ta chặt miếng vừa (có da)",
+      "fr": "Morceaux de poulet fermier",
+      "en": "Bone-in skin-on chicken thighs/legs",
+      "amount": "900 g"
+    },
+    {
+      "vi": "Ớt chuông đỏ & Ớt chuông xanh thái sợi dài",
+      "fr": "Poivrons rouge et vert en lanières",
+      "en": "Red & green bell peppers, sliced",
+      "amount": "3 quả (450 g)"
+    },
+    {
+      "vi": "Cà chua chín đỏ bóc vỏ thái hạt lựu",
+      "fr": "Tomates mûres concassées",
+      "en": "Ripe peeled diced tomatoes",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Thịt heo muối Bayonne (hoặc ba chỉ xông khói)",
+      "fr": "Jambon de Bayonne en dés",
+      "en": "Bayonne ham or smoky bacon, diced",
+      "amount": "80 g"
+    },
+    {
+      "vi": "Hành tây thái múi, 3 tép tỏi & Bouquet Garni",
+      "fr": "Oignon, ail et bouquet garni",
+      "en": "Onion, 3 garlic cloves & bouquet garni",
+      "amount": "1 củ + 1 bó"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc nước hầm gà + giấm táo)",
+      "fr": "Vin blanc sec (ou bouillon citronné)",
+      "en": "Dry white wine (or 0% swap)",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Ớt bột Piment d'Espelette & Dầu olive",
+      "fr": "Piment d'Espelette et huile d'olive",
+      "en": "Espelette pepper & olive oil",
+      "amount": "1 tsp + 2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Ớt Espelette AOP → Trộn 3/4 tsp bột ớt ngọt Paprika + 1/4 tsp ớt bột Cayenne (hoặc ớt Hàn mịn) cho vị ấm dịu chuẩn Basque.",
+      "fr": "Piment d'Espelette → Mélangez 3/4 c.à.c de paprika doux et 1/4 c.à.c de piment de Cayenne.",
+      "en": "Espelette pepper → Blend 3/4 tsp sweet paprika + 1/4 tsp cayenne or Korean gochugaru for warm fruity heat."
+    },
+    {
+      "vi": "Jambon de Bayonne → Thay bằng thịt ba chỉ xông khói (Bacon) hoặc giăm bông Parma/Prosciutto cắt hạt lựu áp chảo thơm.",
+      "fr": "Jambon de Bayonne → Remplacez par du jambon cru de montagne ou de petits lardons fumés.",
+      "en": "Bayonne ham → Prosciutto, Serrano ham, or diced smoky bacon brings the same savory depth."
+    },
+    {
+      "vi": "Không dùng vang trắng → Thay 120 ml vang bằng 100 ml nước hầm gà + 1 tsp giấm táo/chanh vàng — hương vị ớt chuông cà chua vẫn rực rỡ.",
+      "fr": "Sans alcool → Utilisez 100 ml de bouillon de volaille + 1 c.à.c de vinaigre de cidre.",
+      "en": "Alcohol-free → Replace white wine with 100 ml chicken stock + 1 tsp cider vinegar."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Thái sợi dài đều ớt chuông đỏ và xanh (bỏ hạt), thái múi hành tây, băm tỏi, thái hạt lựu thịt muối và cà chua chín.",
+      "fr": "Taillez les poivrons en lanières, émincez oignon et ail, coupez jambon et tomates en dés.",
+      "en": "Slice red and green bell peppers into strips, slice onion, mince garlic, and dice ham and tomatoes."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Áp chảo đùi gà lau khô trong 2 tbsp dầu olive lửa vừa-lớn 7 phút cho vàng giòn hai mặt, gắp ra đĩa để riêng.",
+      "fr": "Faites dorer les morceaux de poulet salés dans l'huile d'olive 7 min sur toutes les faces ; réservez.",
+      "en": "Brown seasoned chicken in olive oil 7 min until golden all over, then transfer to a plate."
+    },
+    {
+      "num": 3,
+      "icon": "cocotte",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Hạ lửa vừa xào hành tây và thịt muối 3 phút, thả ớt chuông đỏ xanh vào xào chậm 7 phút đến khi ớt mềm dịu mà vẫn rực màu.",
+      "fr": "Faites revenir oignon et jambon 3 min, puis ajoutez les poivrons et faites fondre 7 min à feu moyen.",
+      "en": "Sauté onion and ham 3 min, then cook bell peppers 7 min until sweet and tender while staying bright."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Cho tỏi băm, cà chua, ớt bột Espelette và bó Bouquet Garni đảo thơm; rưới vang trắng khô cạo sạch đáy nồi đun sôi 2 phút.",
+      "fr": "Ajoutez ail, tomates, piment d'Espelette et bouquet garni ; déglacez au vin blanc sec 2 min.",
+      "en": "Stir in garlic, tomatoes, Espelette chili, and bouquet garni; deglaze with dry white wine 2 min."
+    },
+    {
+      "num": 5,
+      "icon": "cocotte",
+      "badge": "25'",
+      "image": "steps/step_5.png",
+      "vi": "Xếp gà trở lại trên mặt lớp rau củ Piperade (giữ phần da hướng lên trên), đậy nắp hầm nhỏ lửa 25 phút cho gà mềm thấm ngọt.",
+      "fr": "Posez le poulet peau dessus sur la piperade, couvrez et mijotez tout doucement 25 min.",
+      "en": "Nestle chicken skin-side up atop the pepper piperade, cover, and simmer gently 25 min until tender."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Vớt bó thảo mộc, mở vung đun sánh nhẹ 2 phút nếu nhiều nước; rắc thêm 1 nhúm nhỏ ớt Espelette và mùi tây tươi dọn nóng.",
+      "fr": "Retirez le bouquet garni, rectifiez l'assaisonnement et parsemez de persil frais avant de servir.",
+      "en": "Discard herbs, simmer uncovered 2 min if brothy, dust with a pinch of Espelette and parsley, and serve hot."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Phần xốt rau củ ớt chuông cà chua hầm mềm trong món này được người xứ Basque gọi là 'Piperade' — bạn có thể làm dư để sáng hôm sau đánh trứng bác cực kỳ ngon!",
+    "fr": "La garniture de poivrons et tomates s'appelle la Piperade : délicieuse aussi le lendemain avec des œufs brouillés !",
+    "en": "That sweet pepper-tomato base is Basque Piperade—make extra to fold into soft scrambled eggs the next morning!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng cùng cơm trắng dẻo (cực kỳ hợp khẩu vị gia đình Việt!) hoặc bánh mì nướng chấm xốt ớt chuông ngọt dịu.",
+      "fr": "Servez avec du riz blanc moelleux qui absorbe la piperade parfumée.",
+      "en": "Serve over fluffy steamed white rice—an instant hit on Vietnamese family tables!"
+    },
+    {
+      "vi": "Món có vị ngọt tự nhiên từ ớt chuông và độ cay ấm rất nhẹ nên cả trẻ em cũng mê tít.",
+      "fr": "Doux, coloré et à peine relevé, c'est un grand favori de toute la famille.",
+      "en": "Naturally sweet with only a gentle chili warmth, beloved by adults and kids alike."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

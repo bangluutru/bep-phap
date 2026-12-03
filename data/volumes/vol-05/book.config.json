@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 5 — Pâtisserie Kinh Điển & Tiệm Bánh Ngọt Paris",
+    "fr": "Bếp Pháp Vol. 5 — Les Grands Classiques de la Pâtisserie Parisienne",
+    "en": "Bếp Pháp Vol. 5 — Classic French Patisserie & Parisian Dessert Salon"
+  },
+  "subtitle": {
+    "vi": "16 tuyệt phẩm bánh ngọt: Crème Caramel, Éclair, Paris-Brest, Mille-Feuille, Macaron, Tarte Chanh & Gâteau Opéra",
+    "fr": "16 grands desserts : Crème Caramel, Éclair, Paris-Brest, Mille-Feuille, Macarons, Tarte au Citron & Opéra",
+    "en": "16 beloved desserts: Crème Caramel, Éclairs, Paris-Brest, Mille-Feuille, Macarons, Lemon Tart & Opéra Cake"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-lavender",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#64587A",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 5 · Pâtisserie Kinh Điển & Tiệm Bánh Ngọt Paris",
+    "badge": {
+      "vi": "TẬP 5 · PÂTISSERIE KINH ĐIỂN PARIS",
+      "fr": "TOME 5 · GRANDE PÂTISSERIE FRANÇAISE",
+      "en": "VOL. 5 · CLASSIC FRENCH PATISSERIE"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 5",
+      "fr": "Bếp Pháp · Volume 5",
+      "en": "Bếp Pháp · Volume 5"
+    },
+    "title_sub": {
+      "vi": "Pâtisserie Kinh Điển & Tiệm Bánh Ngọt Paris",
+      "fr": "Les Grands Classiques de la Pâtisserie Parisienne",
+      "en": "Classic French Patisserie & Parisian Dessert Salon"
+    },
+    "subtitle": {
+      "vi": "16 tuyệt phẩm bánh ngọt: Crème Caramel, Éclair, Paris-Brest, Mille-Feuille, Macaron, Tarte Chanh & Gâteau Opéra",
+      "fr": "16 grands desserts : Crème Caramel, Éclair, Paris-Brest, Mille-Feuille, Macarons, Tarte au Citron & Opéra",
+      "en": "16 beloved desserts: Crème Caramel, Éclairs, Paris-Brest, Mille-Feuille, Macarons, Lemon Tart & Opéra Cake"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 CÔNG THỨC TẬP 5",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES VOL. 5",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES VOL. 5"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Chào mừng bạn mở trang sách Bếp Pháp!",
+      "fr": "<b>Bon appétit !</b> Bienvenue dans ce carnet de cuisine française !",
+      "en": "<b>Bon appétit!</b> Welcome into this chapter of French home cooking!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 5 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 5",
+      "en": "bếp pháp culinary handbook · volume 5"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "chef_henri_paris",
+      "mamie_solange_provence",
+      "madame_claire_normandie"
+    ],
+    "mentor_colors": [
+      "#64587A",
+      "#233D5E",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#64587A",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 5 · PÂTISSERIE KINH ĐIỂN & TIỆM BÁNH NGỌT PARIS",
+      "q": "Kỷ Luật Ngọt Ngào Của Tiệm Pâtisserie Pháp",
+      "story": "Nếu nấu mặn cho phép ứng biến theo cảm hứng, thì Pâtisserie Pháp là bản giao hưởng của tỷ lệ chính xác: 4 lớp nền cốt lõi — bột Choux rỗng ruột, vỏ ngàn lớp Feuilletage, vỏ giòn Pâte Sucrée và kem trứng Crème Pâtissière/Anglaise — mở ra cả tủ kính tráng miệng lộng lẫy nhất Paris ngay trong gian bếp gia đình.",
+      "mentors_head": "3 CỐ VẤN ĐỒNG HÀNH TẬP 5",
+      "mentors": [
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Dẫn dắt kỹ thuật cốt lõi và chuẩn vị vùng miền của tập sách."
+        ],
+        [
+          "Bà Nội Solange · Marseille",
+          "Gợi ý chọn bơ, gia vị và mẹo thay thế nguyên liệu thực tế tại nhà."
+        ],
+        [
+          "Bà Claire · Normandie",
+          "Khóa nhịp lửa, thời gian nướng–hầm và cách bày biện bàn ăn Pháp."
+        ]
+      ],
+      "b_right": "NGUYÊN TẮC VÀNG KHI THỰC HÀNH",
+      "w_title": "1. Chuẩn Bị Sẵn Sàng (Mise en Place)",
+      "w_rules_title": "3 Bí quyết thành công ngay lần đầu",
+      "w_r1": [
+        "Cân đong chính xác nguyên liệu",
+        "Đọc trọn 6 bước và cân sẵn bơ, bột, gia vị trước khi bật bếp"
+      ],
+      "w_r2": [
+        "Tôn trọng nhiệt độ và thời gian nghỉ",
+        "Nhiệt độ phòng, ủ lạnh hay hầm lửa nhỏ quyết định 80% độ ngon"
+      ],
+      "w_r3": [
+        "Linh hoạt nguyên liệu Việt Nam",
+        "Tận dụng bảng gợi ý thay thế và phiên bản 0% cồn cuối mỗi trang"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Mỗi món đều có phiên âm IPA & cách đọc ngắn để bạn gọi tên chuẩn như người Paris!"
+    },
+    "fr": {
+      "b_left": "VOL. 5 · LES GRANDS CLASSIQUES DE LA PÂTISSERIE PARISIENNE",
+      "q": "La Précision Douce de la Pâtisserie Française",
+      "story": "La pâtisserie française repose sur quatre piliers d'une précision horlogère : la pâte à choux, le feuilletage, la pâte sucrée et les crèmes aux œufs. Maîtriser ces quatre gestes ouvre toute la vitrine parisienne à la maison.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 5",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Guide les gestes clés et l'équilibre des saveurs."
+        ],
+        [
+          "Mamie Solange · Marseille",
+          "Partage ses astuces d'ingrédients et d'équivalences maison."
+        ],
+        [
+          "Madame Claire · Normandie",
+          "Veille aux cuissons justes et à l'art de la table française."
+        ]
+      ],
+      "b_right": "RÈGLES D'OR EN CUISINE",
+      "w_title": "1. La Mise en Place avant tout",
+      "w_rules_title": "3 Clés pour réussir dès la première fois",
+      "w_r1": [
+        "Peser avec précision",
+        "Préparer chaque ingrédient avant d'allumer le feu"
+      ],
+      "w_r2": [
+        "Respecter températures et repos",
+        "Chaleur douce ou repos au frais font la texture"
+      ],
+      "w_r3": [
+        "Adapter avec justesse",
+        "Chaque fiche propose des alternatives pratiques sans alcool"
+      ],
+      "an_tip": "<b>Astuce :</b> Chaque recette inclut sa prononciation IPA et son équilibre des 5 notes."
+    },
+    "en": {
+      "b_left": "VOL. 5 · CLASSIC FRENCH PATISSERIE & PARISIAN DESSERT SALON",
+      "q": "The Sweet Precision of French Patisserie",
+      "story": "French patisserie rests on four architectural pillars: hollow choux pastry, flaky feuilletage, crisp pâte sucrée, and silky egg custards. Master these four foundations and the entire Parisian pastry window opens in your home kitchen.",
+      "mentors_head": "YOUR VOLUME 5 MENTORS",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Guides the core French techniques and flavor balance."
+        ],
+        [
+          "Mamie Solange · Marseille",
+          "Shares practical ingredient tips and home-cook swaps."
+        ],
+        [
+          "Madame Claire · Normandy",
+          "Masters heat timing, finishing touches, and French table craft."
+        ]
+      ],
+      "b_right": "GOLDEN HOME-KITCHEN RULES",
+      "w_title": "1. Start with Calm Mise en Place",
+      "w_rules_title": "Three keys to first-try success",
+      "w_r1": [
+        "Weigh ingredients upfront",
+        "Measure butter, flour, and aromatics before heating the pan"
+      ],
+      "w_r2": [
+        "Honor temperature & resting",
+        "Gentle heat and proper chilling create authentic French texture"
+      ],
+      "w_r3": [
+        "Use practical local swaps",
+        "Every spread includes real Vietnam swaps and 0% alcohol options"
+      ],
+      "an_tip": "<b>Kitchen Tip:</b> Every dish includes IPA phonetics and 5-note balance guidance!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Dẫn Nhập <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Chương Tập 5 <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Intro <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Intro <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "HƯƠNG VỊ XUÂN – HẠ",
+      "sl": "Nguyên liệu tươi sáng, chua thanh, thảo mộc vườn và trái cây chín mọng",
+      "hr": "HƯƠNG VỊ THU – ĐÔNG",
+      "sr": "Nồi hầm ấm áp, bơ cháy thơm nồng, phô mai tan chảy và bánh lò nóng"
+    },
+    "fr": {
+      "hl": "SAVEURS PRINTEMPS–ÉTÉ",
+      "sl": "Produits frais, herbes du jardin, agrumes et fruits de saison",
+      "hr": "SAVEURS AUTOMNE–HIVER",
+      "sr": "Mijotés réconfortants, beurre noisette, fromages et four chaud"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER TABLE",
+      "sl": "Bright herbs, fresh citrus, tender produce, and sunlit flavors",
+      "hr": "AUTUMN–WINTER TABLE",
+      "sr": "Cozy braises, brown butter, melted cheese, and warm oven bakes"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#64587A",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "BẢN ĐỒ 4 CHƯƠNG TẬP 5",
+      "fr": "CARTE DES 4 CHAPITRES · VOL. 5",
+      "en": "FOUR CHAPTERS OF VOLUME 5"
+    },
+    "right_banner": {
+      "vi": "ĐIỂM NHẤN TERROIR & KỸ PHÁP",
+      "fr": "TERROIR & SAVOIR-FAIRE",
+      "en": "TERROIR & TECHNIQUE HIGHLIGHTS"
+    },
+    "essay_title": {
+      "vi": "Kỷ Luật Ngọt Ngào Của Tiệm Pâtisserie Pháp",
+      "fr": "La Précision Douce de la Pâtisserie Française",
+      "en": "The Sweet Precision of French Patisserie"
+    },
+    "essay_body": {
+      "vi": "Nếu nấu mặn cho phép ứng biến theo cảm hứng, thì Pâtisserie Pháp là bản giao hưởng của tỷ lệ chính xác: 4 lớp nền cốt lõi — bột Choux rỗng ruột, vỏ ngàn lớp Feuilletage, vỏ giòn Pâte Sucrée và kem trứng Crème Pâtissière/Anglaise — mở ra cả tủ kính tráng miệng lộng lẫy nhất Paris ngay trong gian bếp gia đình.",
+      "fr": "La pâtisserie française repose sur quatre piliers d'une précision horlogère : la pâte à choux, le feuilletage, la pâte sucrée et les crèmes aux œufs. Maîtriser ces quatre gestes ouvre toute la vitrine parisienne à la maison.",
+      "en": "French patisserie rests on four architectural pillars: hollow choux pastry, flaky feuilletage, crisp pâte sucrée, and silky egg custards. Master these four foundations and the entire Parisian pastry window opens in your home kitchen."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Công Thức Tập 5",
+      "fr": "4 Chapitres · 16 Recettes Vol. 5",
+      "en": "4 Chapters · 16 Recipes Vol. 5"
+    },
+    "table_rows": [
+      {
+        "color": "#64587A",
+        "cols": {
+          "vi": [
+            "Ch.1 · Kem Trứng, Flan…",
+            "Kem Caramen Pháp, Đảo Bồng Bềnh Kem Anh, Bánh Flan…",
+            "Bốn tráng miệng mềm tan từ trứng sữa, vani Bourbon và đường…"
+          ],
+          "fr": [
+            "Ch.1 · Crèmes aux Œufs…",
+            "Crème Caramel, Île Flottante à la Crème Anglaise…",
+            "Quatre grands classiques d'œufs, de lait, de vanille Bourbon et…"
+          ],
+          "en": [
+            "Ch.1 · Classic Egg…",
+            "Classic French Crème Caramel, Floating Island with…",
+            "Four silky classics built from eggs, milk, Bourbon vanilla, and…"
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.2 · Bánh Bột Choux &…",
+            "Bánh Su Dài Sô-cô-la, Bánh Vòng Kem Hạt Phỉ, Bánh…",
+            "Từ Éclair sô-cô-la, bánh vòng Paris-Brest nhân hạt phỉ đến…"
+          ],
+          "fr": [
+            "Ch.2 · Pâte à Choux &…",
+            "Éclair au Chocolat Parisien, Paris-Brest à la…",
+            "De l'éclair au chocolat et du Paris-Brest praliné aux…"
+          ],
+          "en": [
+            "Ch.2 · Iconic Choux…",
+            "Parisian Chocolate Éclair, Paris-Brest Hazelnut…",
+            "From chocolate éclairs and hazelnut Paris-Brest to profiteroles…"
+          ]
+        }
+      },
+      {
+        "color": "#C99936",
+        "cols": {
+          "vi": [
+            "Ch.3 · Bánh Tart Vỏ…",
+            "Bánh Macaron Paris, Tart Chanh Vàng Meringue, Bánh…",
+            "Vỏ Pâte Sucrée bơ hạnh nhân giòn rụm nâng niu kem chanh vàng…"
+          ],
+          "fr": [
+            "Ch.3 · Tartes en Pâte…",
+            "Macarons Parisiens à la Ganache Chocolat, Tarte au…",
+            "Pâte sucrée aux amandes, citron meringué, fraises de saison…"
+          ],
+          "en": [
+            "Ch.3 · Crisp…",
+            "Parisian Macarons with Dark Ganache, French Lemon…",
+            "Almond sweet pastry cradling bright lemon curd, fresh…"
+          ]
+        }
+      },
+      {
+        "color": "#233D5E",
+        "cols": {
+          "vi": [
+            "Ch.4 · Bánh Nướng Bơ…",
+            "Bánh Con Sò Madeleine Commercy, Bánh Hạnh Nhân Bơ…",
+            "Madeleine gù cao, Financier bơ nâu hạt dẻ, Fondant nhân chảy ấm…"
+          ],
+          "fr": [
+            "Ch.4 · Gâteaux de…",
+            "Madeleines de Commercy au Beurre & Citron…",
+            "Madeleines bossues, financiers au beurre noisette, fondant…"
+          ],
+          "en": [
+            "Ch.4 · Brown-Butter…",
+            "Commercy Lemon-Butter Madeleines, Brown-Butter…",
+            "Domed madeleines, brown-butter financiers, molten chocolate…"
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hành trình Tập 5:</b> 16 công thức chọn lọc với định lượng gam/ml chuẩn xác, 6 bước minh họa màu nước và hướng dẫn mua nguyên liệu tại Việt Nam.",
+      "fr": "<b>Parcours Vol. 5 :</b> 16 recettes illustrées étape par étape à l'aquarelle avec grammages précis et astuces terroir.",
+      "en": "<b>Volume 5 Journey:</b> 16 curated recipes with gram-accurate ratios, 6 watercolor step panels, and practical swaps."
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ chương để đi thẳng đến nhóm món yêu thích trong Tập 5.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 5.",
+      "en": "Tap any card to jump directly into that Volume 5 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "ch01",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.1 · Kem Trứng, Flan…",
+          "fr": "Ch.1 · Crèmes aux Œufs…",
+          "en": "Ch.1 · Classic Egg…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Kem Caramen Pháp, Đảo Bồng Bềnh Kem Anh, Bánh…",
+          "fr": "Crème Caramel, Île Flottante à la Crème…",
+          "en": "Classic French Crème Caramel, Floating Island…"
+        }
+      },
+      {
+        "chapter_id": "ch02",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.2 · Bánh Bột Choux &…",
+          "fr": "Ch.2 · Pâte à Choux &…",
+          "en": "Ch.2 · Iconic Choux…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Bánh Su Dài Sô-cô-la, Bánh Vòng Kem Hạt Phỉ…",
+          "fr": "Éclair au Chocolat Parisien, Paris-Brest à la…",
+          "en": "Parisian Chocolate Éclair, Paris-Brest…"
+        }
+      },
+      {
+        "chapter_id": "ch03",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.3 · Bánh Tart Vỏ…",
+          "fr": "Ch.3 · Tartes en Pâte…",
+          "en": "Ch.3 · Crisp…"
+        },
+        "place": {
+          "vi": "Paris & Thung Lũng Loire",
+          "fr": "Paris & Val de Loire",
+          "en": "Paris & Loire Valley"
+        },
+        "signature": {
+          "vi": "Bánh Macaron Paris, Tart Chanh Vàng Meringue…",
+          "fr": "Macarons Parisiens à la Ganache Chocolat…",
+          "en": "Parisian Macarons with Dark Ganache, French…"
+        }
+      },
+      {
+        "chapter_id": "ch04",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.4 · Bánh Nướng Bơ…",
+          "fr": "Ch.4 · Gâteaux de…",
+          "en": "Ch.4 · Brown-Butter…"
+        },
+        "place": {
+          "vi": "Đông – Trung · Lyon & Alps",
+          "fr": "Est, Bourgogne & Alpes",
+          "en": "East, Burgundy, Lyon & Alps"
+        },
+        "signature": {
+          "vi": "Bánh Con Sò Madeleine Commercy, Bánh Hạnh Nhân…",
+          "fr": "Madeleines de Commercy au Beurre & Citron…",
+          "en": "Commercy Lemon-Butter Madeleines, Brown-Butter…"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "sole-meuniere-beurre-noisette",
+  "chapter_id": "ch02",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Cá Bơn Áp Chảo Bơ Nâu (Sole Meunière)",
+    "fr": "Sole Meunière au Beurre Noisette",
+    "en": "Classic Sole Meunière in Brown Butter"
+  },
+  "phonetic": {
+    "ipa": "/sɔl mø.njɛʁ/",
+    "vi_read": "Xôn Mơ-ni-e",
+    "search_ascii": "sole meuniere beurre noisette normandie fish lemon parsley julia child"
+  },
+  "time": "20'",
+  "servings": "2",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.2,
+      "label": {
+        "vi": "Nghệ Thuật Tối Giản 5 Nguyên Liệu",
+        "fr": "Génie de la Simplicité Normande",
+        "en": "Five-Ingredient Norman Perfection"
+      },
+      "note": {
+        "vi": "Chỉ có cá, bụi bột, bơ nâu, chanh và ngò tây — không gì che giấu được kỹ thuật canh lửa chính xác từng giây.",
+        "fr": "Poisson, voile de farine, beurre noisette, citron et persil : la pureté absolue du savoir-faire.",
+        "en": "Fish, whisper of flour, brown butter, lemon, and parsley—pure technique with nothing to hide behind."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá bơn (hoặc cá chẽm/cá tuyết/cá mú)",
+      "fr": "Filets de sole (ou bar/cabillaud)",
+      "en": "Dover sole or sea bass fillets",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Bơ lên men Normandie (chia 2 lần nấu)",
+      "fr": "Beurre de baratte (en 2 fois)",
+      "en": "Cultured butter (divided)",
+      "amount": "90 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (áo thật mỏng)",
+      "fr": "Farine T55",
+      "en": "All-purpose flour",
+      "amount": "40 g"
+    },
+    {
+      "vi": "Nước cốt chanh vàng tươi (1 quả)",
+      "fr": "Jus de citron jaune frais",
+      "en": "Fresh lemon juice",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Ngò tây lá dẹp (Persil plat) băm nhỏ",
+      "fr": "Persil plat ciselé",
+      "en": "Finely chopped flat parsley",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Dầu hướng dương (1 tbsp) & hoa muối biển",
+      "fr": "Huile neutre & fleur de sel",
+      "en": "Neutral oil & flaky salt",
+      "amount": "1 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá chợ Việt Nam thay cá bơn Pháp → Cá bơn (lưỡi trâu), phi-lê cá chẽm (cá vược), cá hồng hoặc cá tuyết dày 1.5 cm đều cực kỳ ngọt thịt…",
+      "fr": "Poissons similaires → Limande, plie, merlan ou filets fins de bar réussissent tout aussi bien.",
+      "en": "Vietnam fish swap → Use local tongue sole, thin sea bass (cá chẽm), red snapper, or cod fillets."
+    },
+    {
+      "vi": "Bí quyết bơ không cháy đen → Rán cá bằng 1 tbsp dầu + 30 g bơ rồi LAU SẠCH chảo, sau đó mới nấu 60 g bơ sạch thành bơ nâu vàng hổ phách!",
+      "fr": "Beurre noisette pur → Essuyer la poêle après cuisson du poisson avant de faire mousser le beurre propre.",
+      "en": "Clean brown butter → Always wipe the skillet after frying fish, then brown fresh butter cleanly for sauce."
+    },
+    {
+      "vi": "Chanh xanh VN thay chanh vàng → Dùng 1/2 lượng nước cốt chanh xanh (vì chanh xanh chua gắt hơn) + thêm 1/4 tsp vỏ chanh vàng nếu có.",
+      "fr": "Agrumes → Le citron jaune de Menton est idéal ; un demi-citron vert fonctionne en dosant plus léger.",
+      "en": "Lime adjustment → If using Vietnamese green lime, use slightly less juice so it doesn't overpower sweet butter."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm thật khô 450 g phi-lê cá bằng khăn giấy, rắc muối biển và tiêu trắng đều hai mặt.",
+      "fr": "Éponger parfaitement les filets de poisson, saler et poivrer au poivre blanc.",
+      "en": "Pat fish fillets bone-dry with paper towels; season both sides with sea salt and white pepper."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Áo nhẹ cá qua đĩa bột mì (ngay trước khi rán!) rồi vỗ sạch hết bột thừa để chỉ còn lớp bụi mỏng như phấn.",
+      "fr": "Passer brièvement dans la farine juste avant cuisson et tapoter l'excédent (voile très fin).",
+      "en": "Dredge fish lightly in flour right before cooking, shaking off every bit of excess for a whisper-thin coat."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Đun nóng chảo rộng với 1 tbsp dầu + 30 g bơ tới sủi bọt mịn; áp chảo cá lửa vừa 2–3 phút mỗi mặt tới vỏ vàng nhẹ giòn mép, vớt ra đĩa nóng.",
+      "fr": "Saisir les filets 2–3 min par face dans huile + 30 g beurre moussant ; réserver sur assiette chaude.",
+      "en": "Sauté fillets 2–3 min per side in oil + 30 g foaming butter until delicate gold; transfer to warm plates."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Dùng khăn giấy lau sạch vụn bột cháy trong chảo, đặt lại bếp lửa vừa thả 60 g bơ sạch vào đun sủi bọt.",
+      "fr": "Essuyer la poêle au papier absorbant et faire fondre 60 g de beurre frais à feu moyen.",
+      "en": "Wipe browned flour crumbs from the pan; return over medium heat and melt 60 g fresh butter."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Lắc tròn chảo khoảng 2 phút đến khi bơ chuyển màu vàng hạt dẻ thơm lừng (Beurre Noisette); tắt bếp ngay và vắt 2 tbsp nước cốt chanh vào (sẽ xèo thơm ngất…",
+      "fr": "Cuire le beurre jusqu'à couleur noisette parfumée ; hors du feu ajouter le jus de citron (il mousse !).",
+      "en": "Swirl pan ~2 min until butter turns fragrant hazelnut amber; pull off heat and squeeze in lemon (it foams!)."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Thả 2 tbsp ngò tây băm vào chảo bơ chanh lắc nhanh 2 giây rồi rưới trực tiếp lên cá nóng hổi, rắc thêm hoa muối biển và dọn ngay!",
+      "fr": "Jeter le persil ciselé dans le beurre citronné et arroser aussitôt les filets brûlants.",
+      "en": "Toss chopped parsley into foaming lemon brown butter, spoon immediately over fish, and serve at once!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Thấy bơ vừa chuyển màu vàng hổ phách nhạt là NHẤC NGAY khỏi bếp và vắt chanh liền — chanh lạnh giúp hạ nhiệt dừng quá trình cháy tức thì!",
+    "fr": "Le jus de citron froid stoppe net la cuisson du beurre noisette au point exact de perfection.",
+    "en": "Cold lemon juice instantly halts the butter from browning further right at peak hazelnut aroma!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn kèm khoai tây luộc hấp bơ ngò tây (Pommes vapeur) để thấm sạch từng giọt bơ nâu chanh quý giá trên đĩa.",
+      "fr": "Servir avec des pommes de terre vapeur pour recueillir chaque goutte de beurre noisette.",
+      "en": "Pair with steamed buttered baby potatoes to soak up every precious drop of lemon brown butter."
+    },
+    {
+      "vi": "Dọn ngay lập tức trong vòng 2 phút khi lớp áo bột vẫn giòn mỏng và hương bơ nâu còn bốc khói.",
+      "fr": "Déguster immédiatement tant que le voile fariné croustille sous la fourchette.",
+      "en": "Eat immediately while the delicate flour crust crackles beneath the fork."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món cá làm Julia Child phải lòng nước Pháp: phi-lê cá trắng áo bột mỏng chiên bơ vàng, rưới bơ nâu hạt dẻ chanh tươi",
+    "fr": "Filets de sole farinés dorés au beurre moussant, arrosés de beurre noisette, citron frais et persil",
+    "en": "Delicately flour-dusted white fish sautéed golden and bathed in foaming hazelnut brown butter, lemon & parsley"
+  },
+  "story": {
+    "vi": "Năm 1948 tại nhà hàng La Couronne ở Rouen (Normandie), đĩa Sole Meunière đầu tiên đã làm Julia Child bừng tỉnh tình yêu trọn đời với ẩm thực Pháp — biểu tượng tối thượng của sự tinh tế chỉ từ 5 nguyên liệu.",
+    "fr": "C'est devant une Sole Meunière à Rouen en 1948 que Julia Child connut sa révélation gastronomique française.",
+    "en": "One bite of Sole Meunière in Rouen (Normandy) in 1948 sparked Julia Child's lifelong passion for French cuisine."
+  }
+}

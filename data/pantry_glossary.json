@@ -1,0 +1,2299 @@
+{
+  "categories": [
+    {
+      "id": "butter_dairy",
+      "vi": "Bơ Lên Men, Kem & Phô Mai",
+      "fr": "Beurre, Crème & Fromages",
+      "en": "Cultured Butter, Cream & Cheese"
+    },
+    {
+      "id": "herbs_bouquet",
+      "vi": "Thảo Mộc & Bó Hương Pháp",
+      "fr": "Herbes & Bouquet Garni",
+      "en": "French Herbs & Bouquet Garni"
+    },
+    {
+      "id": "aromatics_spices",
+      "vi": "Củ Thơm, Tiêu & Gia Vị",
+      "fr": "Aromates, Poivres & Épices",
+      "en": "Aromatics, Peppers & Spices"
+    },
+    {
+      "id": "wines_vinegars",
+      "vi": "Vang Nấu Ăn, Cidre & Giấm",
+      "fr": "Vins de Cuisine, Cidre & Vinaigres",
+      "en": "Cooking Wines, Cider & Vinegars"
+    },
+    {
+      "id": "condiments_fats",
+      "vi": "Mù Tạt, Hoa Muối & Mỡ Vịt",
+      "fr": "Moutarde, Fleur de Sel & Graisses",
+      "en": "Mustard, Sea Salt & Regional Fats"
+    },
+    {
+      "id": "flours_patisserie",
+      "vi": "Bột Bánh, Sô-cô-la & Fond",
+      "fr": "Farines, Pâtisserie & Fonds",
+      "en": "Pastry Flours, Chocolate & Stocks"
+    }
+  ],
+  "entries": [
+    {
+      "id": "beurre-de-baratte",
+      "category": "butter_dairy",
+      "icon": "assets/shared/pantry_butter_dairy.png",
+      "name": {
+        "vi": "Bơ Lên Men Pháp (Beurre de Baratte / Demi-Sel)",
+        "fr": "Beurre de Baratte & Demi-Sel",
+        "en": "French Cultured Butter (Unsalted & Salted)"
+      },
+      "phonetic": {
+        "ipa": "/bœʁ də ba.ʁat/",
+        "vi_read": "Bơ đơ ba-rát",
+        "search_ascii": "beurre de baratte demi sel bo len men isigny president"
+      },
+      "cultural_origin": {
+        "vi": "Normandie & Bretagne · Xứ Bơ",
+        "fr": "Normandie & Bretagne",
+        "en": "Normandy & Brittany"
+      },
+      "flavor_role": {
+        "vi": "Béo thơm hạt dẻ · Độ béo 82–84% ít nước",
+        "fr": "Onctueux 82 % MG · Goût noisette",
+        "en": "82–84% butterfat · Tangy nutty aroma"
+      },
+      "heritage_note": {
+        "vi": "Bơ lên men từ kem sữa ủ vi sinh rồi đánh thùng gỗ tạo mùi thơm sâu và giúp lớp Croissant, xốt Beurre Blanc căng bóng không tách nước.",
+        "fr": "Baratté à partir de crème maturée, ce beurre à 82 % de matière grasse signe les croissants feuilletés et les sauces montées au beurre.",
+        "en": "Churned from cultured cream at 82–84% butterfat, French butter gives laminated croissants lift and finishes sauces with glossy silkiness."
+      },
+      "vn_find": {
+        "vi": "Mua dễ tại Annam Gourmet, Lotte, Tops, tiệm làm bánh (Président, Elle & Vire, Isigny). Thay tiết kiệm: bơ lạt Anchor + 1 nhúm muối biển mịn.",
+        "fr": "Président, Elle & Vire ou Isigny disponibles chez Annam Gourmet et magasins de pâtisserie au Vietnam ; sinon beurre doux + fleur de sel.",
+        "en": "Find Président, Elle & Vire, or Isigny at Annam Gourmet, Lotte, or baking shops in Vietnam; budget swap is Anchor butter plus fine sea salt."
+      },
+      "intl_swap": {
+        "vi": "Tìm 'European-Style Cultured Butter 82%+' (Kerrygold, Plugra, Président) ở siêu thị quốc tế.",
+        "fr": "Cherchez un beurre de culture européen à 82 % MG (Kerrygold, Président) dans les supermarchés internationaux.",
+        "en": "Look for 82%+ European cultured butter (Président, Kerrygold, Plugra) at grocers abroad."
+      },
+      "usage_tip": {
+        "vi": "Khi đánh xốt nóng (Beurre Blanc, Monter au Beurre), luôn dùng bơ cắt khối lạnh từ tủ mát để nhũ hóa mượt mà không tách dầu.",
+        "fr": "Incorporez toujours le beurre bien froid en dés hors du feu pour monter une sauce brillante sans qu'elle tranche.",
+        "en": "Always whisk in cold cubed butter off direct heat when finishing sauces so the emulsion stays glossy instead of splitting."
+      },
+      "keywords": [
+        "bo phap",
+        "bơ pháp",
+        "beurre",
+        "demi-sel",
+        "isigny",
+        "president",
+        "cultured butter"
+      ]
+    },
+    {
+      "id": "creme-fraiche",
+      "category": "butter_dairy",
+      "icon": "assets/shared/pantry_butter_dairy.png",
+      "name": {
+        "vi": "Kem Chua Lên Men Crème Fraîche",
+        "fr": "Crème Fraîche Épaisse",
+        "en": "Crème Fraîche"
+      },
+      "phonetic": {
+        "ipa": "/kʁɛm fʁɛʃ/",
+        "vi_read": "Khem phơ-rét",
+        "search_ascii": "creme fraiche kem chua len men normandie"
+      },
+      "cultural_origin": {
+        "vi": "Normandie · Đồng cỏ Isigny",
+        "fr": "Normandie · Isigny",
+        "en": "Normandy"
+      },
+      "flavor_role": {
+        "vi": "Béo ngậy chua dịu · Chịu nhiệt không vón cục",
+        "fr": "Riche et légèrement acidulée · Résiste à la cuisson",
+        "en": "Velvety & gently tangy · Simmer-stable"
+      },
+      "heritage_note": {
+        "vi": "Khác kem whipping ngọt hay sour cream dễ tách nước khi sôi, Crème Fraîche dày béo trên 30% và đun sôi vẫn sánh mịn hoàn hảo cho xốt Normandie.",
+        "fr": "Contrairement à la crème aigre légère, la crème fraîche épaisse (30 % MG+) supporte l'ébullition sans jamais trancher.",
+        "en": "Unlike light sour cream, thick 30%+ crème fraîche simmers cleanly without curdling, defining Normandy cider chicken and soups."
+      },
+      "vn_find": {
+        "vi": "Rất dễ tự ủ tại VN: trộn 200 ml whipping cream (Anchor/Elle & Vire) + 2 tbsp sữa chua không đường, đậy khăn ủ nhiệt độ phòng 14–18h rồi để lạnh! Cần gấp: whipping + 1/2 tsp cốt chanh.",
+        "fr": "Très simple maison au Vietnam : 200 ml de crème liquide entière + 2 c. à s. de yaourt nature, fermentée 14–18 h à température ambiante puis refroidie.",
+        "en": "Easy DIY in Vietnam: mix 200 ml whipping cream + 2 tbsp plain yogurt, cover 14–18h at room temp, then chill; quick sub is heavy cream + lemon drop."
+      },
+      "intl_swap": {
+        "vi": "Có bán sẵn tại siêu thị Âu Mỹ hoặc tự ủ từ heavy cream + buttermilk/sữa chua trong 1 đêm.",
+        "fr": "En rayon frais en Occident ou maison en une nuit avec crème entière et babeurre.",
+        "en": "Stocked in Western dairy aisles or easily cultured overnight from heavy cream plus buttermilk."
+      },
+      "usage_tip": {
+        "vi": "Cho Crème Fraîche ở 5 phút cuối khi hầm gà hoặc súp để giữ trọn vị chua thanh mà không làm nặng mùi béo.",
+        "fr": "Ajoutez la crème fraîche dans les 5 dernières minutes de cuisson pour préserver sa fraîcheur lactée.",
+        "en": "Swirl crème fraîche in during the final 5 minutes of simmering to preserve its bright cultured tang."
+      },
+      "keywords": [
+        "creme fraiche",
+        "kem chua",
+        "whipping cream",
+        "normandie",
+        "isigny"
+      ]
+    },
+    {
+      "id": "fromage-comte-gruyere",
+      "category": "butter_dairy",
+      "icon": "assets/shared/pantry_butter_dairy.png",
+      "name": {
+        "vi": "Phô Mai Ủ Lâu Comté & Gruyère",
+        "fr": "Comté & Gruyère Affinés",
+        "en": "Aged Comté & Gruyère Cheese"
+      },
+      "phonetic": {
+        "ipa": "/kɔ̃.te/ · /ɡʁɥi.jɛʁ/",
+        "vi_read": "Công-tê · Gờ-ruy-e",
+        "search_ascii": "comte gruyere emmental pho mai keo soi gratin"
+      },
+      "cultural_origin": {
+        "vi": "Franche-Comté & Dãy núi Jura – Alps",
+        "fr": "Jura & Alpes",
+        "en": "Jura & French Alps"
+      },
+      "flavor_role": {
+        "vi": "Béo bùi hạt phỉ · Tan chảy sánh mượt khi đút lò",
+        "fr": "Noisetté & fondant · Idéal pour gratins",
+        "en": "Nutty alpine depth · Silky melting pull"
+      },
+      "heritage_note": {
+        "vi": "Vua của các món đút lò Pháp: từ mặt bánh phô mai kéo sợi trên Soupe à l'Oignon, Croque-Monsieur, Quiche đến bánh phồng Gougères.",
+        "fr": "Roi des gratins français : incontournable sur la soupe à l'oignon, le croque-monsieur, la quiche et les gougères.",
+        "en": "The melting backbone of French cooking: tops onion soup, enriches Mornay sauce, melts into Croque-Monsieur and Gougères."
+      },
+      "vn_find": {
+        "vi": "Comté có bán tại Annam Gourmet, Mega Market, tiệm phô mai nhập. Thay thực tế tại VN: Emmental, Gouda ủ lâu, hoặc trộn 70% Mozzarella + 30% Parmesan.",
+        "fr": "Comté chez Annam Gourmet ; alternative courante au Vietnam : Emmental, Gouda affiné ou mélange 70 % Mozzarella + 30 % Parmesan.",
+        "en": "Sold at Annam Gourmet and import delis in Vietnam; practical swap is Emmental, aged Gouda, or 70% mozzarella + 30% Parmesan."
+      },
+      "intl_swap": {
+        "vi": "Dùng Gruyère Thụy Sĩ, Comté Pháp, Beaufort hoặc Emmental bào sợi từ khối nguyên.",
+        "fr": "Utilisez du Comté, Beaufort, Gruyère ou Emmental râpé minute à partir du bloc.",
+        "en": "Use French Comté, Beaufort, Swiss Gruyère, or Emmental freshly grated from the block."
+      },
+      "usage_tip": {
+        "vi": "Luôn tự bào phô mai từ khối thay vì mua loại bào sẵn có phủ tinh bột chống dính để mặt đút lò tan mượt và xém vàng đẹp.",
+        "fr": "Râpez toujours le fromage au dernier moment : les sachets pré-râpés contiennent de la fécule qui nuit au gratinage.",
+        "en": "Always grate from a solid wedge rather than buying starch-coated bagged shreds for seamless melting and blistering."
+      },
+      "keywords": [
+        "comte",
+        "gruyere",
+        "emmental",
+        "pho mai",
+        "phô mai",
+        "gratin",
+        "mornay"
+      ]
+    },
+    {
+      "id": "camembert-brie",
+      "category": "butter_dairy",
+      "icon": "assets/shared/pantry_butter_dairy.png",
+      "name": {
+        "vi": "Phô Mai Vỏ Mốc Trắng Camembert & Brie",
+        "fr": "Camembert & Brie de Meaux",
+        "en": "Camembert & Brie Soft Cheeses"
+      },
+      "phonetic": {
+        "ipa": "/ka.mɑ̃.bɛʁ/ · /bʁi/",
+        "vi_read": "Ca-măng-be · Bờ-ri",
+        "search_ascii": "camembert brie normandie meaux pho mai mem"
+      },
+      "cultural_origin": {
+        "vi": "Normandie (Camembert) & Île-de-France (Brie)",
+        "fr": "Normandie & Île-de-France",
+        "en": "Normandy & Île-de-France"
+      },
+      "flavor_role": {
+        "vi": "Vỏ trắng thơm nấm · Ruột chảy mềm béo ngậy",
+        "fr": "Croûte fleurie · Cœur coulant crémeux",
+        "en": "Bloomy rind · Lush buttery paste"
+      },
+      "heritage_note": {
+        "vi": "Cặp biểu tượng khay phô mai Pháp: Brie thanh tao vùng ngoại ô Paris, còn Camembert đậm vị cỏ non Normandie, ăn sống hay nướng mật ong đều mê hoặc.",
+        "fr": "Icônes du plateau français : Brie de Meaux délicat et Camembert de Normandie plus typé, exquis crus ou rôtis au four.",
+        "en": "Twin icons of the French cheese board: delicate Parisian Brie and earthy Normandy Camembert, glorious raw or baked."
+      },
+      "vn_find": {
+        "vi": "Có sẵn rất phổ biến ở hầu hết siêu thị lớn tại VN (Président Camembert/Brie, Paysan Breton) trong quầy mát nhập khẩu.",
+        "fr": "Largement disponibles au rayon frais des grands supermarchés au Vietnam (Président, Paysan Breton).",
+        "en": "Widely stocked across major Vietnamese supermarkets (Président, Paysan Breton) in the chilled import aisle."
+      },
+      "intl_swap": {
+        "vi": "Chọn loại ghi 'Lait Cru' hoặc 'Affiné' hộp gỗ mỏng nếu có, để hết lạnh trước khi ăn.",
+        "fr": "Privilégiez un camembert en boîte bois et sortez-le toujours 45 minutes avant dégustation.",
+        "en": "Choose wooden-box wheels when available and temper to room temperature before serving."
+      },
+      "usage_tip": {
+        "vi": "Lấy Camembert/Brie khỏi tủ lạnh ít nhất 45 phút trước khi dùng; không gọt bỏ lớp vỏ mốc trắng ăn được vì đó là nơi giữ hương nấm tinh tế.",
+        "fr": "Sortez le fromage 45 min avant de servir et gardez la croûte fleurie qui concentre les arômes de noisette.",
+        "en": "Take soft cheeses out 45 minutes before serving and eat the edible white bloomy rind—it holds half the aroma."
+      },
+      "keywords": [
+        "camembert",
+        "brie",
+        "pho mai mem",
+        "normandie",
+        "cheese board"
+      ]
+    },
+    {
+      "id": "fromage-chevre",
+      "category": "butter_dairy",
+      "icon": "assets/shared/pantry_butter_dairy.png",
+      "name": {
+        "vi": "Phô Mai Sữa Dê Chèvre & Crottin",
+        "fr": "Fromage de Chèvre (Crottin / Bûche)",
+        "en": "French Goat Cheese (Chèvre)"
+      },
+      "phonetic": {
+        "ipa": "/ʃɛvʁ/",
+        "vi_read": "Se-vơ",
+        "search_ascii": "chevre crottin pho mai de loire salad"
+      },
+      "cultural_origin": {
+        "vi": "Thung lũng Loire & Trung – Nam Pháp",
+        "fr": "Val de Loire & Centre",
+        "en": "Loire Valley & Central France"
+      },
+      "flavor_role": {
+        "vi": "Chua thanh mát · Mịn xốp thơm sữa dê đặc trưng",
+        "fr": "Acidulé, frais & crayeux",
+        "en": "Bright tangy paste · Clean lactic finish"
+      },
+      "heritage_note": {
+        "vi": "Điểm nhấn không thể thiếu của Salade de Chèvre Chaud (bánh mì nướng phô mai dê mật ong), bánh tart rau củ và khay phô mai mùa xuân.",
+        "fr": "Vedette de la salade de chèvre chaud au miel, des tartines printanières et des tartes aux légumes du Val de Loire.",
+        "en": "Star of warm honeyed chèvre chaud toast, spring vegetable tarts, and Loire Valley cheese pairings."
+      },
+      "vn_find": {
+        "vi": "Mua dạng thanh trụ 'Bûche de Chèvre' (Soignon/Président) ở Annam Gourmet, Lotte, shop đồ Âu. Thay thế mềm vị hơn: Cream Cheese + 1 chút Feta bóp vụn.",
+        "fr": "Bûche de chèvre (Soignon, Président) chez Annam Gourmet ; alternative plus douce : cream cheese + un peu de feta émiettée.",
+        "en": "Find chèvre logs (Soignon/Président) at Annam Gourmet or deli shops; milder swap combines cream cheese with crumbled feta."
+      },
+      "intl_swap": {
+        "vi": "Có sẵn khắp siêu thị quốc tế dưới tên 'Goat Cheese Log' hoặc 'Chèvre'.",
+        "fr": "Disponible partout sous l'appellation Goat Cheese ou Bûche de Chèvre.",
+        "en": "Stocked worldwide as Goat Cheese Log or Chèvre."
+      },
+      "usage_tip": {
+        "vi": "Dùng chỉ nha khoa không mùi hoặc dao nhúng nước nóng để cắt khoanh phô mai dê tròn đẹp không bị vỡ vụn trước khi áp chảo/nướng.",
+        "fr": "Tranchez la bûche de chèvre au fil fin ou avec un couteau trempé dans l'eau chaude pour des rondelles nettes.",
+        "en": "Slice soft goat cheese logs with unflavored thread or a hot-water-dipped knife for clean rounds."
+      },
+      "keywords": [
+        "chevre",
+        "chèvre",
+        "crottin",
+        "pho mai de",
+        "goat cheese",
+        "loire"
+      ]
+    },
+    {
+      "id": "roquefort-reblochon",
+      "category": "butter_dairy",
+      "icon": "assets/shared/pantry_butter_dairy.png",
+      "name": {
+        "vi": "Phô Mai Mốc Xanh Roquefort & Reblochon Alps",
+        "fr": "Roquefort & Reblochon de Savoie",
+        "en": "Roquefort Blue & Alpine Reblochon"
+      },
+      "phonetic": {
+        "ipa": "/ʁɔk.fɔʁ/ · /ʁə.blɔ.ʃɔ̃/",
+        "vi_read": "Rốc-pho · Rơ-blô-sông",
+        "search_ascii": "roquefort reblochon tartiflette blue cheese pho mai moc xanh"
+      },
+      "cultural_origin": {
+        "vi": "Occitanie (Roquefort) & Savoie Alps (Reblochon)",
+        "fr": "Aveyron (Occitanie) & Savoie",
+        "en": "Occitanie & French Alps"
+      },
+      "flavor_role": {
+        "vi": "Mặn đậm sâu sắc · Tan béo nồng nàn cho xốt & Tartiflette",
+        "fr": "Puissant & fondant pour sauces et tartiflette",
+        "en": "Bold savory blue / lush Alpine melt"
+      },
+      "heritage_note": {
+        "vi": "Roquefort ủ trong hang đá tự nhiên cho xốt bít-tết đậm vị; còn Reblochon vỏ rửa là linh hồn khoai đút lò Tartiflette vùng tuyết Alps.",
+        "fr": "Roquefort affiné en caves naturelles pour les sauces steak ; Reblochon de Savoie au cœur de la tartiflette montagnarde.",
+        "en": "Cave-aged Roquefort powers blue-cheese steak sauces, while washed-rind Reblochon melts into Alpine Tartiflette."
+      },
+      "vn_find": {
+        "vi": "Roquefort có ở Annam Gourmet / thay bằng Gorgonzola hoặc Danish Blue. Reblochon khó tìm ở VN → thay cực ngon bằng Brie/Camembert bỏ bớt 1/2 vỏ + chút Emmental!",
+        "fr": "Roquefort remplacé par Gorgonzola ou Bleu danois ; pour la tartiflette au Vietnam, un Camembert gratté + Emmental imite très bien le Reblochon.",
+        "en": "Swap Roquefort with Gorgonzola/Danish Blue; for Tartiflette in Vietnam, Camembert with half the rind scraped + Emmental works brilliantly."
+      },
+      "intl_swap": {
+        "vi": "Tìm Roquefort AOP, Bleu d'Auvergne, hoặc Taleggio/Brie khi thiếu Reblochon (Mỹ cấm Reblochon sữa sống).",
+        "fr": "Bleu d'Auvergne pour le Roquefort ; Taleggio ou Brie crémeux là où le Reblochon au lait cru est introuvable.",
+        "en": "Use Bleu d'Auvergne for Roquefort, and Taleggio or ripe Brie where raw-milk Reblochon is unavailable."
+      },
+      "usage_tip": {
+        "vi": "Với Tartiflette, xẻ đôi khoanh phô mai theo chiều ngang rồi úp mặt vỏ lên trên để vỏ nướng giòn thơm còn ruột chảy thấm xuống từng lát khoai.",
+        "fr": "Pour la tartiflette, coupez le fromage en deux dans l'épaisseur et posez la croûte vers le haut pour gratiner.",
+        "en": "Halve washed-rind cheese horizontally and place rind-side up on Tartiflette so the crust crisps while the paste pools below."
+      },
+      "keywords": [
+        "roquefort",
+        "reblochon",
+        "tartiflette",
+        "pho mai xanh",
+        "blue cheese",
+        "savoie"
+      ]
+    },
+    {
+      "id": "beurre-clarifie-noisette",
+      "category": "butter_dairy",
+      "icon": "assets/shared/pantry_butter_dairy.png",
+      "name": {
+        "vi": "Bơ Nâu Hạt Dẻ (Beurre Noisette) & Bơ Làm Trong",
+        "fr": "Beurre Noisette & Beurre Clarifié",
+        "en": "Brown Butter & Clarified Butter"
+      },
+      "phonetic": {
+        "ipa": "/bœʁ nwa.zɛt/",
+        "vi_read": "Bơ Noa-dét",
+        "search_ascii": "beurre noisette clarifie ghee bo nau hat de hollandaise"
+      },
+      "cultural_origin": {
+        "vi": "Kỹ pháp cổ điển toàn nước Pháp",
+        "fr": "Savoir-faire classique français",
+        "en": "Classic French Kitchen Craft"
+      },
+      "flavor_role": {
+        "vi": "Hương hạt phỉ rang ngào ngạt · Điểm khói cao",
+        "fr": "Arôme noisette grillée · Haute tenue à la chaleur",
+        "en": "Toasted hazelnut aroma · High smoke point"
+      },
+      "heritage_note": {
+        "vi": "Đun bơ cho phần sữa tách nước nâu vàng tạo nên Beurre Noisette cho Madeleine, Financier, cá áp chảo; còn lọc bỏ cặn sữa ra Bơ làm trong cho xốt Hollandaise.",
+        "fr": "Le beurre noisette parfume madeleines, financiers et soles meunières ; clarifié, il monte la sauce hollandaise sans brûler.",
+        "en": "Toasting milk solids makes nutty beurre noisette for Madeleines and sole; skimming them yields clarified butter for Hollandaise."
+      },
+      "vn_find": {
+        "vi": "Tự làm tại nhà trong 5 phút từ mọi loại bơ lạt (Anchor/Président). Bơ làm trong tương đương Ghee Ấn Độ có bán tại siêu thị VN.",
+        "fr": "Prêt en 5 min avec n'importe quel beurre doux ; le ghee indien en épicerie remplace parfaitement le beurre clarifié.",
+        "en": "Make in 5 minutes from any unsalted butter; Indian ghee sold in Vietnam also substitutes directly for clarified butter."
+      },
+      "intl_swap": {
+        "vi": "Tự thắng bằng chảo đáy sáng màu để quan sát chính xác giây phút bọt chuyển màu hổ phách.",
+        "fr": "Utilisez une casserole à fond clair pour voir exactement le brunissement couleur noisette.",
+        "en": "Use a light-colored pan so you can watch the milk solids turn amber and smell toasted hazelnuts."
+      },
+      "usage_tip": {
+        "vi": "Ngay khi bơ nổi hạt nâu mùi hạt dẻ rang, lập tức trút sang bát nguội — chảo nóng còn giữ nhiệt dễ làm bơ cháy đắng chỉ sau 10 giây!",
+        "fr": "Dès l'odeur de noisette et la couleur ambrée, transvasez immédiatement dans un bol froid pour stopper la cuisson.",
+        "en": "Pour brown butter into a cool bowl the second it smells nutty—residual pan heat can scorch it in 10 seconds."
+      },
+      "keywords": [
+        "beurre noisette",
+        "beurre clarifie",
+        "bo nau",
+        "bơ nâu",
+        "ghee",
+        "hollandaise",
+        "madeleine"
+      ]
+    },
+    {
+      "id": "bouquet-garni",
+      "category": "herbs_bouquet",
+      "icon": "assets/shared/pantry_herbs_bouquet.png",
+      "name": {
+        "vi": "Bó Thảo Mộc Bouquet Garni",
+        "fr": "Bouquet Garni",
+        "en": "Bouquet Garni Herb Bundle"
+      },
+      "phonetic": {
+        "ipa": "/bu.kɛ ɡaʁ.ni/",
+        "vi_read": "Bu-kê Gác-ni",
+        "search_ascii": "bouquet garni bo thao moc thym laurier persil"
+      },
+      "cultural_origin": {
+        "vi": "Toàn nước Pháp · Nền tảng mọi nồi hầm",
+        "fr": "Toute la France · Base des mijotés",
+        "en": "All of France · Braising Foundation"
+      },
+      "flavor_role": {
+        "vi": "Thơm thảo mộc trầm ấm · Nâng hương nước hầm",
+        "fr": "Parfum aromatique profond des fonds et ragoûts",
+        "en": "Deep savory backbone for stocks & stews"
+      },
+      "heritage_note": {
+        "vi": "Bộ ba bất diệt: 3 nhánh húng tây (thym), 2 lá nguyệt quế (laurier) và cọng mùi tây (persil), thường bọc trong phần lá xanh tỏi tây buộc dây gai.",
+        "fr": "Trio incontournable : thym, laurier et tiges de persil liés dans du vert de poireau, infusés puis retirés avant le service.",
+        "en": "The timeless French bundle—thyme, bay leaf, and parsley stems tied in leek green—infuses stocks and stews cleanly."
+      },
+      "vn_find": {
+        "vi": "Cực dễ mua tại VN: húng tây tươi/khô, lá nguyệt quế khô (siêu thị/Shopee/tiệm gia vị), cần tây & mùi tây ở chợ. Buộc bằng chỉ cotton trắng hoặc bọc túi lọc trà!",
+        "fr": "Thym, laurier sec et persil faciles à trouver au Vietnam ; utilisez du fil coton alimentaire ou une boule à thé.",
+        "en": "Fresh or dried thyme, bay leaf, and parsley are easy to find in Vietnam; tie with butcher's twine or steep inside a tea infuser."
+      },
+      "intl_swap": {
+        "vi": "Có bán sẵn bó tươi hoặc túi lọc khô ở siêu thị Âu Mỹ; tự buộc với cọng mùi tây tươi thơm hơn nhiều.",
+        "fr": "Disponible frais ou en sachets secs ; frais avec des tiges de persil reste incomparable.",
+        "en": "Sold fresh or in dried sachets abroad; tying fresh herbs with parsley stems yields far brighter flavor."
+      },
+      "usage_tip": {
+        "vi": "Tận dụng phần cọng mùi tây (đậm tinh dầu hơn lá) và vỏ lá xanh tỏi tây để gói Bouquet Garni, nhớ vớt bỏ trước khi dọn bàn.",
+        "fr": "Utilisez les tiges de persil (plus parfumées que les feuilles) et retirez toujours le bouquet avant de servir.",
+        "en": "Use parsley stems (richer in oils than leaves) wrapped in green leek leaf, and always fish the bundle out before serving."
+      },
+      "keywords": [
+        "bouquet garni",
+        "bo thao moc",
+        "bó thảo mộc",
+        "thym",
+        "laurier",
+        "nguyet que"
+      ]
+    },
+    {
+      "id": "herbes-de-provence",
+      "category": "herbs_bouquet",
+      "icon": "assets/shared/pantry_herbs_bouquet.png",
+      "name": {
+        "vi": "Hỗn Hợp Thảo Mộc Herbes de Provence",
+        "fr": "Herbes de Provence",
+        "en": "Herbes de Provence"
+      },
+      "phonetic": {
+        "ipa": "/ɛʁb də pʁɔ.vɑ̃s/",
+        "vi_read": "Éc-bơ đơ Pờ-rô-văng-xơ",
+        "search_ascii": "herbes de provence thao moc provence romarin thym sarriette"
+      },
+      "cultural_origin": {
+        "vi": "Provence & Nam Địa Trung Hải",
+        "fr": "Provence · Garrigue du Midi",
+        "en": "Provence & Southern France"
+      },
+      "flavor_role": {
+        "vi": "Thơm nắng gió Địa Trung Hải · Hợp nướng & hầm cà chua",
+        "fr": "Parfum ensoleillé · Grillades & ratatouille",
+        "en": "Sun-dried herbal warmth · Roasts & ratatouille"
+      },
+      "heritage_note": {
+        "vi": "Sự hòa quyện kinh điển của húng tây (thym), hương thảo (romarin), kinh giới cay (sarriette) và kinh giới ngọt (origan/marjolaine) phơi dưới nắng Provence.",
+        "fr": "Mélange solaire de thym, romarin, sarriette et origan séchés — l'âme de la ratatouille, du poulet rôti et des grillades.",
+        "en": "Classic sunlit blend of thyme, rosemary, savory, and oregano—the signature perfume of Ratatouille and Sunday roast chicken."
+      },
+      "vn_find": {
+        "vi": "Có bán lọ McCormick/Ducros/La Plantine tại Annam, Tops, Shopee. Tự trộn tại nhà: 2 phần húng tây khô + 2 phần oregano + 1 phần hương thảo + 1/2 phần húng quế khô.",
+        "fr": "En pot (Ducros, McCormick) au Vietnam ; maison : 2 parts thym + 2 origan + 1 romarin + 1/2 basilic séché.",
+        "en": "Sold bottled (Ducros/McCormick) in Vietnam; DIY blend mixes 2 parts dried thyme, 2 oregano, 1 rosemary, and 1/2 dried basil."
+      },
+      "intl_swap": {
+        "vi": "Chọn lọ có chứng nhận Label Rouge hoặc không độn quá nhiều hoa oải hương (dễ gây mùi xà phòng).",
+        "fr": "Choisissez un mélange Label Rouge sans excès de lavande (qui peut donner un goût savonneux).",
+        "en": "Choose blends with minimal or zero culinary lavender—too much lavender can turn savory stews soapy."
+      },
+      "usage_tip": {
+        "vi": "Vò nhẹ thảo mộc khô trong lòng bàn tay trước khi rắc lên thịt nướng hay nồi Ratatouille để vỡ túi tinh dầu thơm ngay lập tức.",
+        "fr": "Frottez les herbes sèches entre vos paumes juste avant de les saupoudrer pour réveiller leurs huiles essentielles.",
+        "en": "Crush dried herbs lightly between your palms before adding so trapped aromatic oils bloom instantly."
+      },
+      "keywords": [
+        "herbes de provence",
+        "thao moc provence",
+        "ratatouille",
+        "roast chicken",
+        "provence"
+      ]
+    },
+    {
+      "id": "thym-romarin",
+      "category": "herbs_bouquet",
+      "icon": "assets/shared/pantry_herbs_bouquet.png",
+      "name": {
+        "vi": "Cỏ Xạ Hương (Thym) & Hương Thảo (Romarin)",
+        "fr": "Thym & Romarin Frais",
+        "en": "Fresh Thyme & Rosemary"
+      },
+      "phonetic": {
+        "ipa": "/tɛ̃/ · /ʁɔ.ma.ʁɛ̃/",
+        "vi_read": "Tanh · Rô-ma-ranh",
+        "search_ascii": "thym romarin co xa huong huong thao thyme rosemary"
+      },
+      "cultural_origin": {
+        "vi": "Toàn Pháp · Đặc biệt Provence & Bếp Nướng",
+        "fr": "Toute la France & Provence",
+        "en": "Nationwide & Provence"
+      },
+      "flavor_role": {
+        "vi": "Tinh dầu gỗ ấm áp · Bền hương khi hầm lâu",
+        "fr": "Boisé & résineux · Résiste aux cuissons longues",
+        "en": "Woody pine warmth · Endures long braises"
+      },
+      "heritage_note": {
+        "vi": "Cặp thảo mộc chịu lửa bền bỉ nhất Bếp Pháp: thym dịu thanh dùng trong hầu hết mọi nồi hầm, còn romarin thơm nồng như nhựa thông hợp cừu, khoai nướng và vịt.",
+        "fr": "Duo robuste des cuissons longues : le thym fin accompagne presque tout, tandis que le romarin sublime agneau et pommes rôties.",
+        "en": "France's sturdiest cooking herbs: gentle thyme graces almost every pot, while piney rosemary anchors roasted meats and potatoes."
+      },
+      "vn_find": {
+        "vi": "Rất phổ biến tại VN: bán tươi ở siêu thị (WinMart, Mega, Annam, Đà Lạt rau củ) và dễ trồng chậu nhỏ trên ban công! Dùng khô: giảm còn 1/3 lượng tươi.",
+        "fr": "Disponibles frais dans les supermarchés vietnamiens (produits de Dalat) ; secs, divisez la quantité par trois.",
+        "en": "Grown in Đà Lạt and sold fresh across Vietnamese supermarkets; when using dried, use one-third the fresh measure."
+      },
+      "intl_swap": {
+        "vi": "Có sẵn quanh năm ở mọi siêu thị tươi lẫn khô toàn cầu.",
+        "fr": "Faciles à trouver frais ou secs toute l'année partout dans le monde.",
+        "en": "Available fresh and dried year-round everywhere."
+      },
+      "usage_tip": {
+        "vi": "Khi áp chảo bít-tết hay ức vịt, thả 2 nhánh thym tươi + tép tỏi đập dập vào bơ nóng rồi xối đều lên thịt (kỹ thuật Arroser).",
+        "fr": "En fin de poêlage, jetez du thym frais et de l'ail dans le beurre moussant et arrosez la viande sans cesse.",
+        "en": "Drop fresh thyme sprigs and crushed garlic into foaming butter to baste steaks and poultry (French arroser technique)."
+      },
+      "keywords": [
+        "thym",
+        "thyme",
+        "romarin",
+        "rosemary",
+        "xa huong",
+        "huong thao",
+        "hương thảo"
+      ]
+    },
+    {
+      "id": "estragon",
+      "category": "herbs_bouquet",
+      "icon": "assets/shared/pantry_herbs_bouquet.png",
+      "name": {
+        "vi": "Lá Ngải Giấm Pháp (Estragon / Tarragon)",
+        "fr": "Estragon Frais",
+        "en": "French Tarragon (Estragon)"
+      },
+      "phonetic": {
+        "ipa": "/ɛs.tʁa.ɡɔ̃/",
+        "vi_read": "Ét-xơ-tra-gông",
+        "search_ascii": "estragon tarragon ngai giam bearnaise poulet"
+      },
+      "cultural_origin": {
+        "vi": "Paris & Bếp Cổ Điển Pháp",
+        "fr": "Cuisine Classique Française",
+        "en": "Classic French Gastronomy"
+      },
+      "flavor_role": {
+        "vi": "Thơm hồi nhẹ thanh tao · Linh hồn xốt Béarnaise",
+        "fr": "Notes anisées fines · Âme de la Béarnaise",
+        "en": "Delicate anise sweetness · Heart of Béarnaise"
+      },
+      "heritage_note": {
+        "vi": "Một trong 4 vị 'Fines Herbes' cao quý của Pháp, tạo nên hương hồi thanh nhẹ không thể thay thế trong xốt Béarnaise ăn bít-tết và gà hầm kem.",
+        "fr": "L'une des quatre fines herbes françaises, indispensable à la sauce Béarnaise et au poulet à l'estragon.",
+        "en": "One of France's four noble Fines Herbes, lending unmistakable sweet-anise elegance to Béarnaise sauce and tarragon chicken."
+      },
+      "vn_find": {
+        "vi": "Estragon khô có bán ở Annam Gourmet, Shopee, tiệm gia vị Âu. Nếu thiếu tươi tại VN: dùng lá thì là non (hoặc lá húng quế ngọt + 1 chút lá tiểu hồi) thay hương hồi nhẹ!",
+        "fr": "Estragon sec en épicerie fine au Vietnam ; sans estragon frais, mélangez un peu d'aneth/fenouil tendre et de basilic.",
+        "en": "Find dried tarragon at Annam Gourmet or online in Vietnam; fresh emergency swap is tender fennel fronds plus sweet basil."
+      },
+      "intl_swap": {
+        "vi": "Chọn 'French Tarragon' (thơm đậm) thay vì 'Russian Tarragon' (nhạt mùi).",
+        "fr": "Privilégiez l'estragon français, nettement plus aromatique que l'estragon de Russie.",
+        "en": "Look for true French Tarragon (aromatic) rather than bland Russian tarragon."
+      },
+      "usage_tip": {
+        "vi": "Chỉ thả lá estragon tươi vào giai đoạn cuối hoặc sau khi tắt bếp vì tinh dầu ngải giấm rất dễ bay hơi khi đun sôi mạnh.",
+        "fr": "Ajoutez l'estragon frais en toute fin de cuisson pour préserver ses délicates notes anisées.",
+        "en": "Stir fresh tarragon in right off the heat—prolonged hard boiling destroys its delicate anise perfume."
+      },
+      "keywords": [
+        "estragon",
+        "tarragon",
+        "ngai giam",
+        "ngải giấm",
+        "bearnaise",
+        "fines herbes"
+      ]
+    },
+    {
+      "id": "laurier",
+      "category": "herbs_bouquet",
+      "icon": "assets/shared/pantry_herbs_bouquet.png",
+      "name": {
+        "vi": "Lá Nguyệt Quế (Laurier Sauce)",
+        "fr": "Feuille de Laurier",
+        "en": "Bay Leaf (Laurier)"
+      },
+      "phonetic": {
+        "ipa": "/lo.ʁje/",
+        "vi_read": "Lô-ri-ê",
+        "search_ascii": "laurier bay leaf la nguyet que bouquet garni"
+      },
+      "cultural_origin": {
+        "vi": "Địa Trung Hải & Toàn Nước Pháp",
+        "fr": "Méditerranée & France",
+        "en": "Mediterranean & All France"
+      },
+      "flavor_role": {
+        "vi": "Hương trà gỗ thanh sâu · Khử tanh thịt cá hầm",
+        "fr": "Boisé & camphré · Équilibre les ragoûts",
+        "en": "Earthy tea-like depth · Cleanses stews"
+      },
+      "heritage_note": {
+        "vi": "Không chỉ nằm trong Bouquet Garni, lá nguyệt quế còn được ninh trong sữa nóng làm xốt Béchamel và nồi Pot-au-Feu để sữa và nước hầm dậy hương tròn vị.",
+        "fr": "Présent dans le bouquet garni mais aussi infusé dans le lait chaud de la béchamel et dans le pot-au-feu.",
+        "en": "Beyond Bouquet Garni, bay leaf steeps in warm milk for Béchamel and flavors Pot-au-Feu with quiet herbal depth."
+      },
+      "vn_find": {
+        "vi": "Cực kỳ dễ tìm tại mọi siêu thị, tiệm thuốc bắc, tiệm gia vị khô VN (gói 20–30k dùng cả năm). Chọn lá còn màu xanh ô-liu, không bị nâu mục.",
+        "fr": "Très courant au Vietnam dans tous les supermarchés et magasins d'épices ; choisissez des feuilles vert olive intactes.",
+        "en": "Stocked in every Vietnamese supermarket and spice shop; pick whole olive-green leaves rather than faded brown shards."
+      },
+      "intl_swap": {
+        "vi": "Dùng lá nguyệt quế Địa Trung Hải (Turkish/Mediterranean Bay) vị dịu hơn lá California.",
+        "fr": "Le laurier-sauce méditerranéen est plus doux et équilibré que le laurier de Californie.",
+        "en": "Mediterranean bay leaves are gentler and rounder than pungent California bay."
+      },
+      "usage_tip": {
+        "vi": "Bẻ nhẹ mép lá (không vụn nát) trước khi thả vào nồi để hương tiết nhanh mà vẫn dễ gắp bỏ nguyên lá trước khi ăn.",
+        "fr": "Froissez ou fendez légèrement la feuille entière sans la briser pour libérer son arôme tout en la retirant aisément.",
+        "en": "Crack the whole leaf slightly so aroma infuses faster while keeping it easy to remove intact before serving."
+      },
+      "keywords": [
+        "laurier",
+        "bay leaf",
+        "nguyet que",
+        "nguyệt quế",
+        "bechamel",
+        "pot au feu"
+      ]
+    },
+    {
+      "id": "persil-ciboulette",
+      "category": "herbs_bouquet",
+      "icon": "assets/shared/pantry_herbs_bouquet.png",
+      "name": {
+        "vi": "Mùi Tây Lá Phẳng (Persil) & Hẹ Tây (Ciboulette)",
+        "fr": "Persil Plat & Ciboulette",
+        "en": "Flat-Leaf Parsley & Chives"
+      },
+      "phonetic": {
+        "ipa": "/pɛʁ.sil/ · /si.bu.lɛt/",
+        "vi_read": "Péc-xin · Xi-bu-lét",
+        "search_ascii": "persil ciboulette mui tay he tay persillade fines herbes"
+      },
+      "cultural_origin": {
+        "vi": "Toàn Pháp · Nhóm Fines Herbes",
+        "fr": "Toute la France · Fines Herbes",
+        "en": "Nationwide · Fines Herbes"
+      },
+      "flavor_role": {
+        "vi": "Tươi mát xanh sạch · Kết vị cho bơ tỏi & trứng",
+        "fr": "Frais & herbacé · Persillade & omelettes",
+        "en": "Crisp green brightness · Finishes butter & eggs"
+      },
+      "heritage_note": {
+        "vi": "Mùi tây lá phẳng băm chung tỏi tạo thành 'Persillade' phủ lên ốc Bourgogne, khoai Sarladaise và cá áp chảo; hẹ tây cắt nhỏ làm sáng bừng trứng tráng Pháp.",
+        "fr": "Le persil plat haché à l'ail forme la persillade des escargots et pommes sarladaises ; la ciboulette illumine les omelettes.",
+        "en": "Flat-leaf parsley minced with garlic forms classic Persillade for snails and potatoes; chives brighten French omelets."
+      },
+      "vn_find": {
+        "vi": "Mùi tây tươi bán ở siêu thị VN (hoặc Đà Lạt); khi thiếu hẹ tây Ciboulette, dùng phần đầu xanh thật nhỏ của hành lá Việt thái mịn rất chuẩn vị!",
+        "fr": "Persil plat en supermarché au Vietnam ; le vert fin de la ciboule vietnamienne remplace très bien la ciboulette.",
+        "en": "Flat parsley is sold at Vietnamese supermarkets; tender thin green scallion tips substitute effortlessly for chives."
+      },
+      "intl_swap": {
+        "vi": "Ưu tiên mùi tây lá phẳng (Flat-leaf / Italian parsley) hơn loại lá xoăn vì thơm và mềm hơn.",
+        "fr": "Préférez le persil plat au persil frisé, bien plus parfumé en cuisine.",
+        "en": "Choose flat-leaf parsley over curly parsley for cleaner flavor and tender texture."
+      },
+      "usage_tip": {
+        "vi": "Thái mùi tây và hẹ tây bằng dao thật bén (không băm dập nát) để lá xanh khô ráo, không ra nhựa đen thâm.",
+        "fr": "Ciselez persil et ciboulette avec un couteau bien aiguisé sans écraser les feuilles pour éviter qu'elles ne noircissent.",
+        "en": "Slice parsley and chives with a razor-sharp knife instead of bruising them so the greens stay bright and dry."
+      },
+      "keywords": [
+        "persil",
+        "parsley",
+        "ciboulette",
+        "chives",
+        "mui tay",
+        "mùi tây",
+        "persillade"
+      ]
+    },
+    {
+      "id": "safran-fenouil",
+      "category": "herbs_bouquet",
+      "icon": "assets/shared/pantry_herbs_bouquet.png",
+      "name": {
+        "vi": "Nhụy Hoa Nghệ Tây (Safran) & Hạt Tiểu Hồi (Fenouil)",
+        "fr": "Safran & Graines de Fenouil",
+        "en": "Saffron Threads & Fennel Seed"
+      },
+      "phonetic": {
+        "ipa": "/sa.fʁɑ̃/ · /fə.nuj/",
+        "vi_read": "Xa-phơ-răng · Phơ-nui",
+        "search_ascii": "safran fenouil nghe tay tieu hoi bouillabaisse rouille"
+      },
+      "cultural_origin": {
+        "vi": "Provence & Cảng Marseille",
+        "fr": "Provence & Marseille",
+        "en": "Provence & Marseille Coast"
+      },
+      "flavor_role": {
+        "vi": "Sắc vàng óng quý phái · Hương hoa cỏ & hồi biển",
+        "fr": "Or lumineux & notes anisées marines",
+        "en": "Golden floral luxe · Coastal fennel aroma"
+      },
+      "heritage_note": {
+        "vi": "Đôi cánh làm nên sắc vàng rực rỡ và hương thơm huyền thoại của súp hải sản Bouillabaisse cùng xốt tỏi Rouille vùng cảng Marseille.",
+        "fr": "Le duo précieux qui colore et parfume la bouillabaisse marseillaise et sa sauce rouille dorée.",
+        "en": "The precious pairing that turns Marseille Bouillabaisse and garlic Rouille luminous gold with coastal anise perfume."
+      },
+      "vn_find": {
+        "vi": "Saffron (Iran/Tây Ban Nha) và hạt tiểu hồi (tiểu hồi hương) đều bán rất sẵn tại Việt Nam (nhà thuốc, tiệm gia vị, Shopee). Mẹo tiết kiệm: 1 nhúm nhỏ saffron + chút vỏ cam bào + hạt tiểu hồi!",
+        "fr": "Safran et graines de fenouil faciles à trouver au Vietnam ; une petite pincée de safran + zeste d'orange suffit.",
+        "en": "Both saffron and fennel seed are readily stocked in Vietnam; a small pinch of saffron paired with orange zest goes a long way."
+      },
+      "intl_swap": {
+        "vi": "Mua sợi Saffron nguyên sợi thay vì bột dễ pha tạp; bảo quản lọ tối màu tránh ánh nắng.",
+        "fr": "Achetez toujours le safran en filaments entiers, jamais en poudre, à l'abri de la lumière.",
+        "en": "Buy whole saffron threads rather than powder and store away from light."
+      },
+      "usage_tip": {
+        "vi": "Ngâm sợi nghệ tây trong 2 muỗng canh nước hầm nóng hoặc vang trắng ấm 15 phút trước khi cho vào nồi để màu vàng và hương chiết xuất tối đa.",
+        "fr": "Faites infuser les filaments 15 min dans un peu de bouillon chaud ou de vin blanc avant de les verser dans le plat.",
+        "en": "Steep saffron threads in warm broth or white wine for 15 minutes before adding to unlock full color and fragrance."
+      },
+      "keywords": [
+        "safran",
+        "saffron",
+        "nghe tay",
+        "nghệ tây",
+        "fenouil",
+        "tieu hoi",
+        "bouillabaisse"
+      ]
+    },
+    {
+      "id": "echalote",
+      "category": "aromatics_spices",
+      "icon": "assets/shared/pantry_aromatics_spices.png",
+      "name": {
+        "vi": "Hành Tím Dài Pháp (Échalote)",
+        "fr": "Échalote Traditionnelle",
+        "en": "French Shallot (Échalote)"
+      },
+      "phonetic": {
+        "ipa": "/e.ʃa.lɔt/",
+        "vi_read": "Ê-sa-lốt",
+        "search_ascii": "echalote shallot hanh tim beurre blanc bordelaise vinaigrette"
+      },
+      "cultural_origin": {
+        "vi": "Bretagne, Loire & Toàn Pháp",
+        "fr": "Bretagne, Anjou & France",
+        "en": "Brittany, Loire & Nationwide"
+      },
+      "flavor_role": {
+        "vi": "Ngọt thanh dịu hơn hành tây · Tan mịn trong xốt",
+        "fr": "Douce, fine & fondante en sauce",
+        "en": "Delicate sweet-savory · Melts into sauces"
+      },
+      "heritage_note": {
+        "vi": "Linh hồn của xốt Beurre Blanc, xốt vang đỏ Bordelaise, xốt dầu giấm Vinaigrette và mignonette ăn hàu sống — ngọt thơm mà không hăng gắt.",
+        "fr": "Indispensable au beurre blanc, à la sauce bordelaise, à la vinaigrette et à la mignonette d'huîtres.",
+        "en": "Essential to Beurre Blanc, Bordelaise, classic Vinaigrette, and oyster mignonette—sweeter and finer than yellow onion."
+      },
+      "vn_find": {
+        "vi": "Tin vui cực lớn cho người nấu tại VN: Hành tím Lý Sơn / Vĩnh Châu chợ Việt chính là họ échalote đích thực! Chỉ cần giảm nhẹ ~20% lượng vì hành tím Việt thơm nồng hơn.",
+        "fr": "Excellente nouvelle au Vietnam : l'échalote locale (Lý Sơn, Vĩnh Châu) appartient à la même famille — réduisez juste de 20 % car elle est plus intense.",
+        "en": "Great news in Vietnam: Lý Sơn and Vĩnh Châu purple shallots are true shallots—simply use ~20% less since Vietnamese shallots are more pungent."
+      },
+      "intl_swap": {
+        "vi": "Chọn 'Banana Shallots' hoặc 'Échalotes grises' chắc củ, không mọc mầm xanh.",
+        "fr": "Choisissez des échalotes fermes, idéalement grises ou longues de Bretagne.",
+        "en": "Choose firm banana or gray shallots with no green sprouting centers."
+      },
+      "usage_tip": {
+        "vi": "Xào hành échalote ở lửa nhỏ với bơ (kỹ thuật Suer — đổ mồ hôi) cho trong mềm chứ không phi cháy nâu, tránh làm đắng xốt kem hay Beurre Blanc.",
+        "fr": "Faites suer les échalotes doucement au beurre sans coloration pour ne jamais rendre vos sauces blanches amères.",
+        "en": "Sweat minced shallots gently in butter without browning so delicate wine and butter sauces never turn bitter."
+      },
+      "keywords": [
+        "echalote",
+        "échalote",
+        "shallot",
+        "hanh tim",
+        "hành tím",
+        "beurre blanc",
+        "bordelaise"
+      ]
+    },
+    {
+      "id": "poireau-celeri",
+      "category": "aromatics_spices",
+      "icon": "assets/shared/pantry_aromatics_spices.png",
+      "name": {
+        "vi": "Tỏi Tây (Poireau) & Cần Tây Nhánh (Céleri)",
+        "fr": "Poireau & Céleri-Branche",
+        "en": "Leek & Celery (Mirepoix Trio)"
+      },
+      "phonetic": {
+        "ipa": "/pwa.ʁo/ · /sel.ʁi/",
+        "vi_read": "Poa-rô · Xen-ri",
+        "search_ascii": "poireau celeri mirepoix toi tay can tay pot au feu vichyssoise"
+      },
+      "cultural_origin": {
+        "vi": "Toàn nước Pháp · Nền tảng Mirepoix",
+        "fr": "Toute la France · Mirepoix",
+        "en": "Nationwide · French Mirepoix"
+      },
+      "flavor_role": {
+        "vi": "Ngọt rau củ sâu lắng · Khung xương mọi nồi súp",
+        "fr": "Douceur végétale · Socle des bouillons",
+        "en": "Sweet vegetal backbone for every soup"
+      },
+      "heritage_note": {
+        "vi": "Hành tây + cà rốt + cần tây (tỷ lệ 2:1:1) tạo nên 'Mirepoix' kinh điển, còn tỏi tây (bơ của người nghèo) làm nên súp Vichyssoise và Pot-au-Feu ngọt thanh.",
+        "fr": "Oignon, carotte et céleri (2:1:1) forment la mirepoix ; le poireau, « asperge du pauvre », sublime pot-au-feu et vichyssoise.",
+        "en": "Onions, carrots, and celery (2:1:1) build Mirepoix, while sweet leeks anchor Pot-au-Feu, Vichyssoise, and braised tarts."
+      },
+      "vn_find": {
+        "vi": "Cả tỏi tây (boa-rô) và cần tây bẹ Mỹ đều trồng nhiều tại Đà Lạt, bán quanh năm ở siêu thị và chợ Việt Nam.",
+        "fr": "Poireaux et céleri-branche cultivés à Dalat sont disponibles toute l'année sur les marchés vietnamiens.",
+        "en": "Both Đà Lạt leeks and crisp stalk celery are stocked year-round in Vietnamese supermarkets and markets."
+      },
+      "intl_swap": {
+        "vi": "Rửa kỹ kẽ lá tỏi tây sau khi bổ dọc vì cát thường giấu sâu giữa các lớp bẹ.",
+        "fr": "Fendez toujours le poireau en deux dans la longueur pour bien rincer la terre entre les couches.",
+        "en": "Always split leeks lengthwise and fan under cold running water to flush trapped grit between layers."
+      },
+      "usage_tip": {
+        "vi": "Giữ phần đầu trắng tỏi tây để nấu súp/xào bơ, còn phần lá xanh rửa sạch dùng bọc Bouquet Garni hoặc ninh nước dùng rau củ.",
+        "fr": "Réservez le blanc pour les fondues et soupes, et gardez le vert pour envelopper votre bouquet garni.",
+        "en": "Cook the tender white-and-pale-green stalks and save the dark green tops for tying Bouquet Garni or simmering stock."
+      },
+      "keywords": [
+        "poireau",
+        "leek",
+        "toi tay",
+        "tỏi tây",
+        "celeri",
+        "can tay",
+        "mirepoix"
+      ]
+    },
+    {
+      "id": "noix-de-muscade",
+      "category": "aromatics_spices",
+      "icon": "assets/shared/pantry_aromatics_spices.png",
+      "name": {
+        "vi": "Hạt Nhục Đậu Khấu (Noix de Muscade)",
+        "fr": "Noix de Muscade Entière",
+        "en": "Whole Nutmeg (Noix de Muscade)"
+      },
+      "phonetic": {
+        "ipa": "/nwa də mys.kad/",
+        "vi_read": "Noa đơ Muýt-cát",
+        "search_ascii": "noix de muscade nutmeg nhuc dau khau bechamel quiche gratin"
+      },
+      "cultural_origin": {
+        "vi": "Bếp Cổ Điển Pháp · Xốt Sữa & Kem",
+        "fr": "Cuisine Classique · Sauces & Gratins",
+        "en": "Classic French Dairy Seasoning"
+      },
+      "flavor_role": {
+        "vi": "Ấm ngọt tinh tế · Làm dậy độ béo sữa kem",
+        "fr": "Chaleureuse & subtile · Sublimes lait et crème",
+        "en": "Warm sweet spice · Awakens cream & dairy"
+      },
+      "heritage_note": {
+        "vi": "Chỉ 3–4 nhát bào nhục đậu khấu tươi biến nồi xốt Béchamel, nhân bánh Quiche Lorraine hay Gratin Dauphinois từ 'béo thường' thành 'chuẩn bistro Paris'.",
+        "fr": "Trois coups de râpe suffisent à réveiller une béchamel, une quiche lorraine, un gratin dauphinois ou une purée.",
+        "en": "Just three fresh grates transform Béchamel, Quiche Lorraine, Gratin Dauphinois, and mashed potatoes into Paris bistro magic."
+      },
+      "vn_find": {
+        "vi": "Hạt nhục đậu khấu nguyên hạt bán dễ ở tiệm gia vị khô, tiệm thuốc bắc và Shopee (~25k/hũ dùng 2 năm). Mua nguyên hạt về bào bằng dụng cụ bào vỏ chanh!",
+        "fr": "Noix de muscade entière facile à trouver en herboristerie et épicerie au Vietnam ; râpez-la minute.",
+        "en": "Whole nutmeg seeds are cheap and easy to buy at spice shops or online in Vietnam—grate fresh with a microplane."
+      },
+      "intl_swap": {
+        "vi": "Luôn chọn hạt nguyên thay vì bột xay sẵn vì bột mất 80% hương chỉ sau vài tuần.",
+        "fr": "Préférez toujours la noix entière : la poudre perd très vite ses arômes.",
+        "en": "Always buy whole nutmeg rather than pre-ground powder, which loses fragrance rapidly."
+      },
+      "usage_tip": {
+        "vi": "Bào thật tiết chế (chỉ ~1/8 tsp cho 500 ml sữa) — người ăn không nên nhận ra vị thuốc bắc mà chỉ thấy xốt sữa béo thơm khó tả.",
+        "fr": "Dosez avec parcimonie : on doit sentir une rondeur mystérieuse, jamais un goût dominant d'épice.",
+        "en": "Use sparingly—diners should sense velvety warmth without consciously tasting spice."
+      },
+      "keywords": [
+        "muscade",
+        "nutmeg",
+        "nhuc dau khau",
+        "nhục đậu khấu",
+        "bechamel",
+        "quiche",
+        "gratin"
+      ]
+    },
+    {
+      "id": "piment-d-espelette",
+      "category": "aromatics_spices",
+      "icon": "assets/shared/pantry_aromatics_spices.png",
+      "name": {
+        "vi": "Ớt Bột Xứ Basque (Piment d'Espelette AOP)",
+        "fr": "Piment d'Espelette AOP",
+        "en": "Espelette Pepper (Basque Chili)"
+      },
+      "phonetic": {
+        "ipa": "/pi.mɑ̃ dɛs.pə.lɛt/",
+        "vi_read": "Pi-măng đét-xơ-pơ-lét",
+        "search_ascii": "piment espelette ot basque poulet basquaise piperade"
+      },
+      "cultural_origin": {
+        "vi": "Xứ Basque · Nouvelle-Aquitaine",
+        "fr": "Pays Basque · Nouvelle-Aquitaine",
+        "en": "Basque Country · Southwest France"
+      },
+      "flavor_role": {
+        "vi": "Cay dịu ấm áp · Hương quả chín & khói nắng",
+        "fr": "Piquant doux & fruité · Notes solaires",
+        "en": "Gentle fruity warmth · Mild sun-dried heat"
+      },
+      "heritage_note": {
+        "vi": "Loại ớt duy nhất nước Pháp đạt chuẩn bảo hộ AOP, cay dịu nhẹ hơn nhiều so với ớt chỉ thiên nhưng cực thơm mùi quả chín cho gà Basquaise và sô-cô-la.",
+        "fr": "Seule épice française AOP, ce piment basque au feu doux et fruité signe le poulet basquaise, la piperade et l'axoa.",
+        "en": "France's sole AOP spice—gently warm, fruity, and sun-dried, defining Poulet Basquaise, Piperade, and even dark chocolate."
+      },
+      "vn_find": {
+        "vi": "Có bán ở Annam Gourmet / shop đồ Pháp. Thay thực tế chuẩn nhất tại VN: trộn 2 phần bột ớt Paprika ngọt + 1/2 phần ớt bột Hàn Quốc mịn (hoặc 1 nhúm ớt Cayenne nhỏ)!",
+        "fr": "Au Vietnam, remplacez par 2 parts de paprika doux + 1/2 part de piment coréen fin ou une pointe de cayenne.",
+        "en": "In Vietnam, blend 2 parts sweet paprika + 1/2 part mild Korean chili flakes (or a tiny pinch of cayenne) for matching fruity warmth."
+      },
+      "intl_swap": {
+        "vi": "Mua lọ ghi rõ 'Piment d'Espelette AOP' (màu đỏ cam trầm), bảo quản tủ mát cho bền màu.",
+        "fr": "Vérifiez le label AOP et conservez le pot à l'abri de la lumière.",
+        "en": "Look for AOP Espelette pepper; store cool and dark to preserve its vibrant brick-red tone."
+      },
+      "usage_tip": {
+        "vi": "Rắc Piment d'Espelette ở bước cuối thay vì phi cháy dầu nóng để giữ trọn mùi thơm quả ngọt và màu đỏ cam sang trọng.",
+        "fr": "Ajoutez le piment d'Espelette en fin de cuisson comme un poivre fin afin de ne pas le brûler.",
+        "en": "Add Espelette pepper near the end of cooking like finishing black pepper so its fruity oils never scorch."
+      },
+      "keywords": [
+        "espelette",
+        "piment",
+        "basque",
+        "ot bot",
+        "ớt bột",
+        "poulet basquaise",
+        "piperade"
+      ]
+    },
+    {
+      "id": "poivre-mignonnette-vert",
+      "category": "aromatics_spices",
+      "icon": "assets/shared/pantry_aromatics_spices.png",
+      "name": {
+        "vi": "Tiêu Đen Đập Dập (Mignonnette) & Tiêu Xanh",
+        "fr": "Poivre Mignonnette & Poivre Vert",
+        "en": "Cracked Black & Green Peppercorns"
+      },
+      "phonetic": {
+        "ipa": "/pwavʁ mi.ɲɔ.nɛt/",
+        "vi_read": "Poa-vơ Mi-nhô-nét",
+        "search_ascii": "poivre mignonnette vert tieu den tieu xanh steak au poivre"
+      },
+      "cultural_origin": {
+        "vi": "Bistro Paris & Giao thoa Tiêu Phú Quốc",
+        "fr": "Bistro Parisien & Poivres Fins",
+        "en": "Paris Bistro & Classic Sauces"
+      },
+      "flavor_role": {
+        "vi": "Cay nồng thơm ấm · Lớp vỏ giòn cho Steak au Poivre",
+        "fr": "Piquant vif & aromatique · Croûte steak",
+        "en": "Bold aromatic heat · Crust for Steak au Poivre"
+      },
+      "heritage_note": {
+        "vi": "Bếp Pháp dùng tiêu đen đập thô (Mignonnette) áo ngoài bít-tết Steak au Poivre và tiêu xanh ngâm nước muối cho xốt kem Cognac. Việt Nam chính là quê hương tiêu ngon nhất thế giới!",
+        "fr": "Le poivre concassé en mignonnette croûte le steak au poivre ; le poivre vert en saumure parfume les sauces crème-Cognac.",
+        "en": "Coarsely cracked mignonnette peppercorns crust Steak au Poivre, while brined green peppercorns star in creamy Cognac sauces."
+      },
+      "vn_find": {
+        "vi": "Lợi thế tuyệt đối tại Việt Nam: dùng tiêu đen Phú Quốc / Chư Sê rang nhẹ rồi đập dập (không xay mịn) và tiêu xanh tươi / ngâm muối bán đầy chợ Việt!",
+        "fr": "Immense atout au Vietnam : utilisez le poivre noir de Phú Quốc concassé grossièrement et le poivre vert frais des marchés locaux !",
+        "en": "Huge advantage in Vietnam: freshly toasted, coarsely cracked Phú Quốc black pepper and local fresh green peppercorns are world-class!"
+      },
+      "intl_swap": {
+        "vi": "Mua tiêu đen nguyên hạt (Kampot, Phú Quốc, Tellicherry) và tiêu xanh ngâm hũ ở siêu thị Á/Âu.",
+        "fr": "Utilisez des grains entiers de Kampot ou Phú Quốc et du poivre vert en saumure.",
+        "en": "Buy whole Phú Quốc, Kampot, or Tellicherry black peppercorns plus jarred brined green peppercorns."
+      },
+      "usage_tip": {
+        "vi": "Với Steak au Poivre, đập dập tiêu bằng đáy chảo nặng thay vì xay bụi mịn để khi áp chảo tiêu nở hương thơm lừng mà không cháy đắng.",
+        "fr": "Concassez les grains au fond d'une casserole plutôt qu'au moulin fin pour éviter l'amertume à la poêle.",
+        "en": "Crack peppercorns coarsely under a heavy pan rather than grinding to dust so they toast cleanly without charring."
+      },
+      "keywords": [
+        "poivre",
+        "pepper",
+        "tieu den",
+        "tiêu đen",
+        "tieu xanh",
+        "steak au poivre",
+        "mignonnette"
+      ]
+    },
+    {
+      "id": "clou-de-girofle",
+      "category": "aromatics_spices",
+      "icon": "assets/shared/pantry_aromatics_spices.png",
+      "name": {
+        "vi": "Đinh Hương (Clou de Girofle) & Hành Găm Đinh Hương",
+        "fr": "Clou de Girofle & Oignon Piqué",
+        "en": "Cloves & Studded Onion (Oignon Piqué)"
+      },
+      "phonetic": {
+        "ipa": "/klu də ʒi.ʁɔfl/",
+        "vi_read": "Cờ-lu đơ Gi-rốp-phờ",
+        "search_ascii": "clou de girofle oignon pique dinh huong pot au feu bechamel"
+      },
+      "cultural_origin": {
+        "vi": "Kỹ pháp cổ điển Pháp · Cầu nối Phở Việt",
+        "fr": "Classique Français · Écho du Phở",
+        "en": "Classic French · Bridge to Vietnamese Phở"
+      },
+      "flavor_role": {
+        "vi": "Thơm nồng ấm sâu · Làm ngọt nước hầm xương",
+        "fr": "Épicé & profond · Parfume bouillons et lait",
+        "en": "Warm clove perfume · Deepens stocks & milk"
+      },
+      "heritage_note": {
+        "vi": "Kỹ thuật 'Oignon Piqué' (găm 2–3 nụ đinh hương vào nửa củ hành tây thả vào nồi Pot-au-Feu hoặc sữa Béchamel) tạo nên sự đồng điệu kỳ diệu với nồi nước dùng Phở Việt!",
+        "fr": "L'oignon piqué de clous de girofle parfume le pot-au-feu et la béchamel — un écho fascinant aux épices du phở vietnamien.",
+        "en": "Studding an onion with cloves ('oignon piqué') perfumes Pot-au-Feu and Béchamel—a fascinating cousin to Vietnamese Phở aromatics!"
+      },
+      "vn_find": {
+        "vi": "Bán sẵn ở mọi chợ, tiệm gia vị nấu phở & siêu thị Việt Nam (rất rẻ, chọn nụ còn nguyên chóp tròn nhiều tinh dầu).",
+        "fr": "Disponible sur tous les marchés et épiceries d'épices à phở au Vietnam.",
+        "en": "Sold in every Vietnamese market and phở spice stall; pick plump whole buds with intact round caps."
+      },
+      "intl_swap": {
+        "vi": "Có sẵn khắp siêu thị toàn cầu; bảo quản kín hơi.",
+        "fr": "En rayon épices partout dans le monde, en bocal hermétique.",
+        "en": "Available worldwide in any grocery spice aisle; store airtight."
+      },
+      "usage_tip": {
+        "vi": "Chỉ cần 2–3 nụ găm thẳng vào hành tây — vừa kiểm soát mùi tinh tế không bị lấn át, vừa gắp bỏ gọn gàng sau khi hầm xong.",
+        "fr": "Piquez 2 à 3 clous dans un oignon pelé : ils parfument avec mesure et se retirent d'un seul geste.",
+        "en": "Pin just 2–3 cloves directly into a peeled onion half—effortless dosing and clean removal in one lift."
+      },
+      "keywords": [
+        "girofle",
+        "clove",
+        "dinh huong",
+        "đinh hương",
+        "oignon pique",
+        "pot au feu",
+        "pho"
+      ]
+    },
+    {
+      "id": "vanille-bourbon",
+      "category": "aromatics_spices",
+      "icon": "assets/shared/pantry_aromatics_spices.png",
+      "name": {
+        "vi": "Quả Vani Bourbon (Gousse de Vanille)",
+        "fr": "Gousse de Vanille Bourbon",
+        "en": "Bourbon Vanilla Bean"
+      },
+      "phonetic": {
+        "ipa": "/ɡus də va.nij/",
+        "vi_read": "Gút-xơ đơ Va-ni",
+        "search_ascii": "vanille bourbon vanilla bean qua vani creme brulee canele patisserie"
+      },
+      "cultural_origin": {
+        "vi": "Đảo Réunion (Pháp hải ngoại) & Pâtisserie Paris",
+        "fr": "La Réunion & Pâtisserie Française",
+        "en": "Réunion Island & French Patisserie"
+      },
+      "flavor_role": {
+        "vi": "Hương hoa mật ngọt sâu · Chấm đen quý phái trong kem",
+        "fr": "Parfum floral profond · Grains noirs iconiques",
+        "en": "Deep floral sweetness · Iconic speckled custard"
+      },
+      "heritage_note": {
+        "vi": "Những hạt đen li ti rải đều trong chén Crème Brûlée, bánh Canelé Bordeaux hay kem Crème Pâtissière chính là dấu ấn đẳng cấp của Pâtisserie Pháp.",
+        "fr": "Les minuscules grains noirs dans une crème brûlée, un canelé ou une crème pâtissière signent la vraie pâtisserie française.",
+        "en": "Those tiny black specks suspended in Crème Brûlée, Canelé, and pastry cream are the unmistakable mark of true French patisserie."
+      },
+      "vn_find": {
+        "vi": "Quả vani tươi (Madagascar/VN trồng ở Tây Nguyên) hoặc tinh chất vani nguyên chất (Pure Vanilla Extract / Paste) bán nhiều tại tiệm làm bánh VN (Beemart, Abby, Nhất Hương). Tránh ống vani hóa học bột trắng!",
+        "fr": "Gousses ou extrait pur chez les boutiques de pâtisserie au Vietnam (Beemart, Abby) ; évitez la vanilline synthétique.",
+        "en": "Buy whole vanilla pods or pure vanilla bean paste/extract at Vietnamese baking stores (Beemart, Abby); skip synthetic vanillin tubes."
+      },
+      "intl_swap": {
+        "vi": "1 quả vani tương đương 1.5–2 tsp Vanilla Bean Paste hoặc Pure Vanilla Extract.",
+        "fr": "1 gousse équivaut à 1,5 à 2 c. à c. d'extrait pur ou de pâte de vanille.",
+        "en": "Substitute 1 whole vanilla bean with 1.5 to 2 tsp pure vanilla bean paste or pure extract."
+      },
+      "usage_tip": {
+        "vi": "Đừng vứt vỏ quả sau khi nạo hạt! Rửa sạch lau khô rồi vùi vào hũ đường trắng 2 tuần sẽ có ngay 'Đường Vani' thơm ngát miễn phí.",
+        "fr": "Ne jetez jamais la gousse grattée : séchée puis glissée dans un pot de sucre, elle crée un sucre vanillé maison.",
+        "en": "Never toss spent pods—rinse, dry, and bury them in a jar of white sugar for homemade vanilla sugar."
+      },
+      "keywords": [
+        "vanille",
+        "vanilla",
+        "vani",
+        "creme brulee",
+        "canele",
+        "patisserie"
+      ]
+    },
+    {
+      "id": "vin-rouge-cuisine",
+      "category": "wines_vinegars",
+      "icon": "assets/shared/pantry_wines_vinegars.png",
+      "name": {
+        "vi": "Rượu Vang Đỏ Khô Nấu Ăn (Bourgogne / Bordeaux)",
+        "fr": "Vin Rouge Sec de Cuisine",
+        "en": "Dry Red Cooking Wine (Pinot Noir / Bordeaux)"
+      },
+      "phonetic": {
+        "ipa": "/vɛ̃ ʁuʒ/",
+        "vi_read": "Vanh Ru-giơ",
+        "search_ascii": "vin rouge ruou vang do nau an khong con bourguignon coq au vin"
+      },
+      "cultural_origin": {
+        "vi": "Bourgogne & Bordeaux",
+        "fr": "Bourgogne & Bordeaux",
+        "en": "Burgundy & Bordeaux"
+      },
+      "flavor_role": {
+        "vi": "Chát nhẹ tannin & chua thanh · Mềm thịt, dậy xốt nâu",
+        "fr": "Tanins souples & acidité · Attendrit les braisés",
+        "en": "Soft tannins & acidity · Tenderizes & deepens braises"
+      },
+      "heritage_note": {
+        "vi": "Nguyên tắc vàng Bếp Pháp: 'Chỉ nấu bằng chai vang đủ ngon để uống'. Vang đỏ khô khử cặn cháy đáy nồi (Déglacer) tạo màu đỏ nâu bóng sâu cho Bœuf Bourguignon và Coq au Vin.",
+        "fr": "Règle d'or : cuisinez avec un vin sec agréable à boire (Pinot Noir, Merlot, Côtes-du-Rhône) pour déglacer et mijoter.",
+        "en": "Golden rule: cook only with dry wine you'd happily drink (Pinot Noir, Merlot, Côtes du Rhône) to deglaze and enrich braises."
+      },
+      "vn_find": {
+        "vi": "Tại VN mua vang đỏ khô Chile/Pháp phổ thông (150–250k/chai, Cabernet/Merlot/Pinot Noir). Bản 100% KHÔNG CỒN: 250 ml nước ép nho đỏ nguyên chất (không đường) + 2 tbsp giấm vang đỏ/giấm táo + 100 ml nước hầm bò + 1 túi trà đen nhúng 2 phút tạo độ chát tannin!",
+        "fr": "Au Vietnam, utilisez un vin sec abordable ; version 100 % sans alcool : 250 ml jus de raisin rouge pur + 2 c. à s. vinaigre + 100 ml bouillon + thé noir infusé 2 min (tanins).",
+        "en": "In Vietnam, use an affordable dry Chilean/French red; 100% alcohol-free swap: 250 ml unsweetened red grape juice + 2 tbsp red wine vinegar + 100 ml beef broth + 2-min black tea steep for tannin!"
+      },
+      "intl_swap": {
+        "vi": "Tránh tuyệt đối 'Cooking Wine' có pha muối sẵn ở siêu thị vì sẽ phá hỏng độ mặn món hầm.",
+        "fr": "Évitez absolument les « vins de cuisine » salés industriels.",
+        "en": "Never buy salted supermarket 'cooking wine'—it ruins seasoning control."
+      },
+      "usage_tip": {
+        "vi": "Luôn đun sôi mở vung 3–5 phút đầu sau khi rót vang để cồn bay bớt hoàn toàn, chỉ giữ lại hương nho trầm ấm trước khi đậy nắp hầm liu riu.",
+        "fr": "Faites bouillir le vin 3 à 5 min à découvert avant de couvrir pour évaporer l'alcool et concentrer les arômes.",
+        "en": "Boil wine uncovered for 3–5 minutes first to burn off raw alcohol harshness before covering to braise."
+      },
+      "keywords": [
+        "vin rouge",
+        "vang do",
+        "vang đỏ",
+        "ruou vang",
+        "bourguignon",
+        "coq au vin",
+        "khong con"
+      ]
+    },
+    {
+      "id": "vin-blanc-sec",
+      "category": "wines_vinegars",
+      "icon": "assets/shared/pantry_wines_vinegars.png",
+      "name": {
+        "vi": "Rượu Vang Trắng Khô Nấu Ăn (Chablis / Muscadet)",
+        "fr": "Vin Blanc Sec de Cuisine",
+        "en": "Dry White Cooking Wine"
+      },
+      "phonetic": {
+        "ipa": "/vɛ̃ blɑ̃ sɛk/",
+        "vi_read": "Vanh Bờ-lăng Xéc",
+        "search_ascii": "vin blanc sec ruou vang trang khong con beurre blanc moules blanquette"
+      },
+      "cultural_origin": {
+        "vi": "Loire (Muscadet), Bourgogne (Chablis) & Alsace",
+        "fr": "Loire, Bourgogne & Alsace",
+        "en": "Loire, Burgundy & Alsace"
+      },
+      "flavor_role": {
+        "vi": "Chua giòn thanh khiết · Nâng vị hải sản, kem & bơ",
+        "fr": "Acidité vive · Équilibre beurre, crème & mer",
+        "en": "Crisp acidity · Cuts butter, cream & lifts seafood"
+      },
+      "heritage_note": {
+        "vi": "Tạo độ chua tinh tế để cân bằng bơ kem trong Beurre Blanc, vẹm hấp Moules Marinières, thịt hầm Blanquette de Veau và Fondue phô mai.",
+        "fr": "Indispensable pour équilibrer le beurre blanc, les moules marinières, la blanquette de veau et la fondue savoyarde.",
+        "en": "Provides essential bright acidity to balance Beurre Blanc, Moules Marinières, Blanquette, and Alpine cheese fondue."
+      },
+      "vn_find": {
+        "vi": "Chọn vang trắng khô Sauvignon Blanc / Chardonnay / Pinot Grigio (không ngọt). Bản 100% KHÔNG CỒN: Nước hầm gà/cá + 1–2 tbsp nước cốt chanh vàng hoặc giấm táo (hoặc nước ép táo xanh nhạt + 1 tsp giấm trắng).",
+        "fr": "Sauvignon ou Chardonnay sec ; sans alcool : bouillon clair + 1 à 2 c. à s. de jus de citron ou vinaigre de cidre.",
+        "en": "Pick dry Sauvignon Blanc or Chardonnay; 100% alcohol-free swap: light stock + 1–2 tbsp lemon juice or white wine/apple cider vinegar."
+      },
+      "intl_swap": {
+        "vi": "Đông lạnh phần vang trắng thừa thành từng viên đá để lần sau thả vào chảo xào cực tiện lợi.",
+        "fr": "Congelez vos restes de vin blanc en glaçons pour vos prochains déglaçages.",
+        "en": "Freeze leftover dry white wine in ice-cube trays for instant future pan deglazing."
+      },
+      "usage_tip": {
+        "vi": "Trong Beurre Blanc, phải cô đặc vang trắng + giấm + hành tím xuống còn đúng 2 muỗng canh sệt nhẹ trước khi hạ lửa đánh bơ lạnh.",
+        "fr": "Pour le beurre blanc, réduisez vin, vinaigre et échalotes presque à sec (2 c. à s.) avant de monter au beurre.",
+        "en": "For Beurre Blanc, reduce white wine, vinegar, and shallots down to 2 syrupy tablespoons before whisking in cold butter."
+      },
+      "keywords": [
+        "vin blanc",
+        "vang trang",
+        "vang trắng",
+        "beurre blanc",
+        "moules",
+        "khong con"
+      ]
+    },
+    {
+      "id": "cidre-brut",
+      "category": "wines_vinegars",
+      "icon": "assets/shared/pantry_wines_vinegars.png",
+      "name": {
+        "vi": "Rượu Táo Lên Men Normandie (Cidre Brut)",
+        "fr": "Cidre Brut de Normandie / Bretagne",
+        "en": "Dry French Apple Cider (Cidre Brut)"
+      },
+      "phonetic": {
+        "ipa": "/sidʁ bʁyt/",
+        "vi_read": "Xi-đơ Bờ-ruýt",
+        "search_ascii": "cidre brut ruou tao normandie bretagne poulet vallee d auge"
+      },
+      "cultural_origin": {
+        "vi": "Normandie & Bretagne",
+        "fr": "Normandie & Bretagne",
+        "en": "Normandy & Brittany"
+      },
+      "flavor_role": {
+        "vi": "Chua dịu hương táo vườn · Cắt béo kem & thịt heo/gà",
+        "fr": "Fruité sec · Équilibre la crème et la volaille",
+        "en": "Crisp orchard apple tang · Lifts cream & poultry"
+      },
+      "heritage_note": {
+        "vi": "Thức uống vàng óng lên men tự nhiên từ táo vườn Normandie–Bretagne, tạo linh hồn cho gà hầm Vallée d'Auge và luôn đi cặp với bánh Galette kiều mạch.",
+        "fr": "Fermenté à partir de pommes à cidre, il sublime le poulet Vallée d'Auge et accompagne traditionnellement les galettes.",
+        "en": "Naturally fermented Normandy-Brittany orchard cider stars in Vallée d'Auge chicken and pairs natively with buckwheat galettes."
+      },
+      "vn_find": {
+        "vi": "Tại VN dễ mua Strongbow vị Gold Apple (giảm đường) hoặc Cidre Pháp (Loïc Raison/Ecusson) tại Annam, Tops, Lotte. Bản KHÔNG CỒN: Nước ép táo nguyên chất không đường + 1 tbsp giấm táo!",
+        "fr": "Cidre français chez Annam Gourmet ou cidre sec ; sans alcool : jus de pomme pur non sucré + 1 c. à s. de vinaigre de cidre.",
+        "en": "Find French Cidre at Annam Gourmet or dry cider in Vietnam; alcohol-free swap: unsweetened pure apple juice + 1 tbsp apple cider vinegar!"
+      },
+      "intl_swap": {
+        "vi": "Ưu tiên chọn loại 'Cidre Brut' (khô, ít ngọt) khi nấu ăn mặn thay vì 'Cidre Doux' (ngọt).",
+        "fr": "Choisissez un cidre brut pour les plats salés et gardez le cidre doux pour les crêpes sucrées.",
+        "en": "Always choose dry 'Cidre Brut' for savory stews and save sweet 'Cidre Doux' for dessert crêpes."
+      },
+      "usage_tip": {
+        "vi": "Đun giảm nửa lượng Cidre trước khi thêm Crème Fraîche giúp hương táo cô đọng và xốt kem sánh quyện không bị loãng.",
+        "fr": "Réduisez le cidre de moitié avant d'ajouter la crème fraîche pour une sauce nappante et parfumée.",
+        "en": "Reduce cider by half before adding crème fraîche so apple perfume concentrates and the cream sauce coats cleanly."
+      },
+      "keywords": [
+        "cidre",
+        "cider",
+        "ruou tao",
+        "rượu táo",
+        "normandie",
+        "bretagne",
+        "khong con"
+      ]
+    },
+    {
+      "id": "cognac-calvados",
+      "category": "wines_vinegars",
+      "icon": "assets/shared/pantry_wines_vinegars.png",
+      "name": {
+        "vi": "Rượu Mạnh Nấu Ăn Cognac, Calvados & Rhum",
+        "fr": "Cognac, Calvados & Rhum Ambré",
+        "en": "Cognac, Calvados & Dark Rum"
+      },
+      "phonetic": {
+        "ipa": "/kɔ.ɲak/ · /kal.va.dɔs/",
+        "vi_read": "Cô-nhắc · Can-va-đốt",
+        "search_ascii": "cognac calvados rhum flambe steak au poivre canele patisserie"
+      },
+      "cultural_origin": {
+        "vi": "Charentes (Cognac) & Normandie (Calvados)",
+        "fr": "Charentes & Normandie",
+        "en": "Cognac & Normandy"
+      },
+      "flavor_role": {
+        "vi": "Hương gỗ sồi caramel · Flambé dậy mùi bít-tết & bánh",
+        "fr": "Boisé & caramélisé · Flambages & pâtisserie",
+        "en": "Oak-aged caramel depth · Flambé & patisserie"
+      },
+      "heritage_note": {
+        "vi": "Chỉ 1–2 muỗng canh Cognac tạo dấu ấn cho Steak au Poivre, súp hải sản và Pâté; Calvados cho món táo Normandie; còn Rhum nâu làm nên mùi thơm mê hoặc của bánh Canelé Bordeaux.",
+        "fr": "Une touche de Cognac signe le steak au poivre et les pâtés, le Calvados les plats normands, et le rhum ambré les canelés.",
+        "en": "A splash of Cognac elevates Steak au Poivre and pâté, Calvados deepens Normandy apples, and dark rum defines Bordeaux Canelés."
+      },
+      "vn_find": {
+        "vi": "Mua chai mini 50 ml hoặc chai nhỏ ở siêu thị/shop làm bánh VN để tiết kiệm. Bản KHÔNG CỒN: Thay bằng nước ép táo cô đặc + 1 chút tinh chất vani (cho bánh) hoặc nước hầm bò + 1 giọt giấm Balsamico (cho xốt mặn).",
+        "fr": "Mignonnettes 50 ml pratiques pour cuisiner ; sans alcool : jus de pomme réduit + vanille (sucré) ou bouillon + pointe de vinaigre (salé).",
+        "en": "Buy 50 ml mini bottles for cooking; alcohol-free swap: reduced apple juice + vanilla (baking) or stock + tiny drop vinegar (savory)."
+      },
+      "intl_swap": {
+        "vi": "Dùng hạng VS là quá đủ để nấu ăn — không cần dùng loại XO đắt đỏ.",
+        "fr": "Un Cognac VS suffit amplement en cuisine ; réservez le XO pour le verre.",
+        "en": "VS grade is ideal for cooking—save pricey XO bottles for sipping."
+      },
+      "usage_tip": {
+        "vi": "An toàn khi Flambé (đốt rượu): luôn TẮT bếp gas/máy hút mùi trước khi rót rượu vào chảo nóng, nghiêng nhẹ châm lửa rồi chờ tắt hẳn mới bật bếp lại.",
+        "fr": "Sécurité flambage : coupez toujours la hotte et le feu avant de verser l'alcool, puis flambez loin du visage.",
+        "en": "Flambé safety: switch off the range hood and burner before adding spirits, ignite carefully, and let flames die completely."
+      },
+      "keywords": [
+        "cognac",
+        "calvados",
+        "rhum",
+        "rum",
+        "flambe",
+        "canele",
+        "khong con"
+      ]
+    },
+    {
+      "id": "vinaigre-vin-cidre",
+      "category": "wines_vinegars",
+      "icon": "assets/shared/pantry_wines_vinegars.png",
+      "name": {
+        "vi": "Giấm Vang Đỏ / Trắng & Giấm Táo Pháp",
+        "fr": "Vinaigre de Vin & Vinaigre de Cidre",
+        "en": "French Wine & Apple Cider Vinegar"
+      },
+      "phonetic": {
+        "ipa": "/vi.nɛɡʁ də vɛ̃/",
+        "vi_read": "Vi-nê-gờ đơ Vanh",
+        "search_ascii": "vinaigre de vin cidre giam vang giam tao vinaigrette beurre blanc"
+      },
+      "cultural_origin": {
+        "vi": "Orléans (Loire) & Normandie",
+        "fr": "Orléans & Normandie",
+        "en": "Orléans & Normandy"
+      },
+      "flavor_role": {
+        "vi": "Chua sắc nét thơm men · Cân bằng chất béo",
+        "fr": "Acidité ciselée · Équilibre les graisses",
+        "en": "Clean bright acidity · Cuts rich fats"
+      },
+      "heritage_note": {
+        "vi": "Giấm vang đỏ Orléans tạo nên tỷ lệ vàng 3 dầu : 1 giấm của xốt Vinaigrette; giấm vang trắng làm xốt Béarnaise và Beurre Blanc; giấm táo hoàn hảo cho món Normandie.",
+        "fr": "Le vinaigre d'Orléans structure la vinaigrette (3 huiles : 1 vinaigre), la béarnaise et le beurre blanc.",
+        "en": "Orléans wine vinegar anchors the 3:1 French Vinaigrette, Béarnaise, and Beurre Blanc; cider vinegar shines in Normandy dishes."
+      },
+      "vn_find": {
+        "vi": "Có bán sẵn tại mọi siêu thị VN (Maille, Heinz, Bragg giấm táo hữu cơ). Nếu thiếu giấm vang đỏ, thay bằng giấm táo + vài giọt vang đỏ hoặc nước ép nho.",
+        "fr": "Maille et vinaigre de cidre disponibles en supermarché au Vietnam ; le vinaigre de cidre dépanne presque partout.",
+        "en": "Maille wine vinegars and apple cider vinegar are widely sold in Vietnam; cider vinegar is a versatile standby."
+      },
+      "intl_swap": {
+        "vi": "Tránh dùng giấm trắng công nghiệp quá gắt cho salad — chọn giấm lên men tự nhiên từ nho hoặc táo.",
+        "fr": "Évitez le vinaigre blanc d'alcool trop agressif pour les vinaigrettes.",
+        "en": "Skip harsh distilled white vinegar in dressings—choose naturally fermented grape or cider vinegars."
+      },
+      "usage_tip": {
+        "vi": "Hòa tan muối vào giấm TRƯỚC khi cho dầu olive (muối không tan trong dầu!) rồi mới đánh cùng mù tạt Dijon để xốt Vinaigrette sánh mịn không tách lớp.",
+        "fr": "Dissolvez toujours le sel dans le vinaigre AVANT d'ajouter l'huile (le sel ne fond pas dans l'huile).",
+        "en": "Dissolve salt in the vinegar BEFORE whisking in oil (salt won't dissolve in oil), then emulsify with Dijon mustard."
+      },
+      "keywords": [
+        "vinaigre",
+        "vinegar",
+        "giam vang",
+        "giấm vang",
+        "giam tao",
+        "vinaigrette"
+      ]
+    },
+    {
+      "id": "biere-brune-nord",
+      "category": "wines_vinegars",
+      "icon": "assets/shared/pantry_wines_vinegars.png",
+      "name": {
+        "vi": "Bia Nâu Thủ Công Miền Bắc (Bière de Garde)",
+        "fr": "Bière Brune du Nord",
+        "en": "Northern Dark Abbey Beer"
+      },
+      "phonetic": {
+        "ipa": "/bjɛʁ bʁyn/",
+        "vi_read": "Bi-e Bờ-ruyn",
+        "search_ascii": "biere brune bia nau carbonnade flamande hauts de france"
+      },
+      "cultural_origin": {
+        "vi": "Hauts-de-France (Flandre & Lille)",
+        "fr": "Hauts-de-France · Flandre",
+        "en": "Hauts-de-France · Flanders"
+      },
+      "flavor_role": {
+        "vi": "Đắng dịu mạch nha & caramel · Hầm bò mềm rục",
+        "fr": "Maltée & caramélisée · Attendrit le bœuf",
+        "en": "Malted caramel bitterness · Tenderizes beef"
+      },
+      "heritage_note": {
+        "vi": "Thay cho rượu vang ở cực Bắc nước Pháp: bia nâu đậm vị mạch nha biến nồi bò hầm Carbonnade Flamande cùng hành tây và bánh mì gừng thành tuyệt phẩm mùa đông.",
+        "fr": "Dans le Nord, la bière brune de garde remplace le vin pour mijoter la carbonnade flamande au pain d'épices.",
+        "en": "In France's northernmost kitchens, dark malty beer replaces wine to braise Flemish Carbonnade beef with caramelized onions."
+      },
+      "vn_find": {
+        "vi": "Dùng bia đen/nâu thủ công hoặc bia đen phổ biến tại VN (như bia đen Đức/Bỉ bán siêu thị, tránh loại quá đắng IPA). Bản KHÔNG CỒN: Bia không cồn 0.0% + 1 tsp mật mía/đường nâu!",
+        "fr": "Bière brune belge/allemande en supermarché au Vietnam (évitez l'IPA trop amère) ; sans alcool : bière 0,0 % + 1 c. à c. de mélasse.",
+        "en": "Use malty Belgian/German dark beer (avoid bitter IPAs); alcohol-free swap: 0.0% non-alcoholic malt beer + 1 tsp dark brown sugar!"
+      },
+      "intl_swap": {
+        "vi": "Chọn bia kiểu Abbey Dubbel, Brown Ale hoặc Bière de Garde có độ ngọt mạch nha cân bằng.",
+        "fr": "Privilégiez une bière d'abbaye ambrée ou brune douce, jamais une IPA très houblonnée.",
+        "en": "Choose Belgian Dubbel, Brown Ale, or Bière de Garde—never hoppy IPA, which turns harsh when reduced."
+      },
+      "usage_tip": {
+        "vi": "Cân bằng độ đắng nhẹ của bia bằng 1 lát bánh mì gừng phết mù tạt Dijon hoặc 1 thìa đường nâu Vergeoise thả vào nồi hầm.",
+        "fr": "Équilibrez l'amertume de la bière avec une tranche de pain d'épices moutardée ou une cuillère de cassonade.",
+        "en": "Balance beer's subtle bitterness with mustard-spread gingerbread or a spoonful of dark brown sugar."
+      },
+      "keywords": [
+        "biere",
+        "beer",
+        "bia nau",
+        "bia nâu",
+        "carbonnade",
+        "hauts de france",
+        "khong con"
+      ]
+    },
+    {
+      "id": "verjus-citron",
+      "category": "wines_vinegars",
+      "icon": "assets/shared/pantry_wines_vinegars.png",
+      "name": {
+        "vi": "Chanh Vàng Menton & Nước Nho Xanh Verjus",
+        "fr": "Citron de Menton & Verjus",
+        "en": "Menton Lemon & Verjus"
+      },
+      "phonetic": {
+        "ipa": "/si.tʁɔ̃/ · /vɛʁ.ʒy/",
+        "vi_read": "Xi-tơ-rông · Véc-giuy",
+        "search_ascii": "citron menton verjus chanh vang tarte au citron hollandaise fiadone"
+      },
+      "cultural_origin": {
+        "vi": "Côte d'Azur (Menton) & Périgord",
+        "fr": "Menton (Côte d'Azur) & Périgord",
+        "en": "French Riviera & Périgord"
+      },
+      "flavor_role": {
+        "vi": "Chua thanh thơm tinh dầu · Không gắt đắng",
+        "fr": "Acidité douce & zeste floral intense",
+        "en": "Floral citrus lift · Soft natural acidity"
+      },
+      "heritage_note": {
+        "vi": "Chanh vàng vỏ dày thơm ngát của vùng Menton làm nên Tarte au Citron, bánh Fiadone đảo Corse, xốt Hollandaise và cá áp chảo Sole Meunière.",
+        "fr": "Le citron parfumé de Menton illumine la tarte au citron meringuée, le fiadone corse, la hollandaise et la sole meunière.",
+        "en": "Fragrant yellow lemons brighten Lemon Meringue Tart, Corsican Fiadone, silky Hollandaise, and buttery Sole Meunière."
+      },
+      "vn_find": {
+        "vi": "Chanh vàng nhập khẩu (Úc/Mỹ) có bán ở mọi siêu thị VN (WinMart, Tops, Annam). Không nên thay bằng chanh xanh (lime) trong bánh ngọt Pháp vì chanh xanh quá chua gắt và khác mùi vỏ!",
+        "fr": "Citrons jaunes disponibles dans tous les supermarchés vietnamiens ; évitez le citron vert en pâtisserie française.",
+        "en": "Yellow lemons are widely available in Vietnamese supermarkets; avoid swapping in green lime for French desserts or Hollandaise."
+      },
+      "intl_swap": {
+        "vi": "Chọn chanh vỏ vàng tươi hữu cơ (không phủ sáp) khi cần bào lấy lớp vỏ thơm.",
+        "fr": "Choisissez des citrons non traités (bio) dès que la recette demande du zeste râpé.",
+        "en": "Pick unwaxed organic lemons whenever zest is called for."
+      },
+      "usage_tip": {
+        "vi": "Chỉ bào đúng lớp vỏ vàng mỏng bên ngoài (tránh phần cùi trắng gây đắng) và trộn vỏ chanh vào đường trước khi đánh trứng để đường hút trọn tinh dầu!",
+        "fr": "Zestez uniquement la peau jaune sans le blanc amer, puis frottez le zeste dans le sucre pour libérer l'essence.",
+        "en": "Grate only the yellow outer zest (skip bitter white pith) and rub it into sugar first so the crystals absorb citrus oil."
+      },
+      "keywords": [
+        "citron",
+        "lemon",
+        "chanh vang",
+        "chanh vàng",
+        "tarte au citron",
+        "fiadone",
+        "hollandaise"
+      ]
+    },
+    {
+      "id": "moutarde-de-dijon",
+      "category": "condiments_fats",
+      "icon": "assets/shared/pantry_condiments_fats.png",
+      "name": {
+        "vi": "Mù Tạt Dijon & Mù Tạt Hạt Cổ Điển",
+        "fr": "Moutarde de Dijon & à l'Ancienne",
+        "en": "Dijon & Whole-Grain French Mustard"
+      },
+      "phonetic": {
+        "ipa": "/mu.taʁd də di.ʒɔ̃/",
+        "vi_read": "Mu-tác đơ Đi-giông",
+        "search_ascii": "moutarde de dijon ancienne mu tat phap vinaigrette lapin"
+      },
+      "cultural_origin": {
+        "vi": "Dijon · Bourgogne",
+        "fr": "Dijon · Bourgogne",
+        "en": "Dijon · Burgundy"
+      },
+      "flavor_role": {
+        "vi": "Cay xộc mũi thanh sạch · Chất nhũ hóa tự nhiên",
+        "fr": "Piquante & fraîche · Émulsifiant naturel",
+        "en": "Sharp clean tang · Natural sauce emulsifier"
+      },
+      "heritage_note": {
+        "vi": "Khác hẳn mù tạt vàng Mỹ ngọt gắt nghệ, mù tạt Dijon làm từ hạt cải nâu xay cùng nước nho xanh/giấm vang, vừa tạo vị sâu cho thịt hầm vừa giữ xốt Vinaigrette không bao giờ tách dầu.",
+        "fr": "Préparée avec des graines brunes et du verjus ou vin blanc, la moutarde de Dijon lie naturellement la vinaigrette et les sauces.",
+        "en": "Unlike sweet yellow American mustard, tangy brown-seed Dijon emulsifies vinaigrettes effortlessly and deepens cream sauces."
+      },
+      "vn_find": {
+        "vi": "Có bán rất sẵn tại Việt Nam (Maille Dijon / Maille à l'Ancienne / Amora tại Annam, Lotte, Tops, Mega Market). Không nên thay bằng mù tạt vàng ăn xúc xích!",
+        "fr": "Maille Dijon et Maille à l'Ancienne très répandues dans les supermarchés vietnamiens.",
+        "en": "Maille Dijon and whole-grain mustards are stocked in nearly every major supermarket in Vietnam—avoid sweet yellow hot-dog mustard."
+      },
+      "intl_swap": {
+        "vi": "Luôn có sẵn 1 hũ mịn (Dijon) cho xốt và 1 hũ nguyên hạt (à l'Ancienne) cho thịt nướng, salad.",
+        "fr": "Gardez toujours un pot de Dijon lisse et un pot à l'ancienne au réfrigérateur.",
+        "en": "Keep both smooth Dijon and whole-grain à l'Ancienne in the fridge."
+      },
+      "usage_tip": {
+        "vi": "Không đun sôi mạnh sau khi thêm mù tạt Dijon vào xốt kem vì nhiệt quá cao sẽ làm bay mất độ cay thơm thanh đặc trưng.",
+        "fr": "Ne faites jamais bouillir vivement une sauce après l'ajout de moutarde pour garder tout son piquant aromatique.",
+        "en": "Never boil a cream sauce hard after stirring in Dijon—high heat dulls its signature sharp perfume."
+      },
+      "keywords": [
+        "moutarde",
+        "dijon",
+        "mustard",
+        "mu tat",
+        "mù tạt",
+        "vinaigrette",
+        "bourgogne"
+      ]
+    },
+    {
+      "id": "fleur-de-sel",
+      "category": "condiments_fats",
+      "icon": "assets/shared/pantry_condiments_fats.png",
+      "name": {
+        "vi": "Hoa Muối Biển Guérande (Fleur de Sel)",
+        "fr": "Fleur de Sel de Guérande",
+        "en": "Guérande Sea Salt Flakes"
+      },
+      "phonetic": {
+        "ipa": "/flœʁ də sɛl/",
+        "vi_read": "Phơ-lơ đơ Xen",
+        "search_ascii": "fleur de sel guerande hoa muoi bien bretagne caramel"
+      },
+      "cultural_origin": {
+        "vi": "Guérande (Pays de la Loire) & Camargue",
+        "fr": "Guérande & Camargue",
+        "en": "Guérande & Camargue"
+      },
+      "flavor_role": {
+        "vi": "Mặn dịu khoáng biển · Hạt mảnh tan giòn đầu lưỡi",
+        "fr": "Croquante & douce · Touche finale",
+        "en": "Delicate mineral crunch · Finishing salt"
+      },
+      "heritage_note": {
+        "vi": "Lớp tinh thể muối mỏng nổi trên mặt ruộng nắng gió vùng Guérande, thu hoạch thủ công vào cuối chiều để rắc hoàn thiện lên bít-tết, bánh sô-cô-la và caramel bơ muối.",
+        "fr": "Récoltée à la main à la surface des marais salants, elle achève steaks, légumes rôtis, caramels et mousses au chocolat.",
+        "en": "Hand-skimmed salt crystals from Atlantic salt pans that finish steaks, roasted vegetables, caramel, and dark chocolate mousse."
+      },
+      "vn_find": {
+        "vi": "Có bán ở Annam Gourmet/shop đồ Âu. Thay cực hợp bằng muối hột biển Bạc Liêu / Ninh Thuận rang khô giã dập mảnh hoặc muối vảy Maldon!",
+        "fr": "Fleur de sel chez Annam Gourmet ; superbe alternative locale : gros sel marin vietnamien (Ninh Thuận/Bạc Liêu) légèrement concassé.",
+        "en": "Find Guérande salt at specialty delis in Vietnam, or substitute Maldon flakes or lightly crushed Vietnamese sea salt crystals."
+      },
+      "intl_swap": {
+        "vi": "Dùng muối biển hạt thô (Gros Sel) để luộc/hầm, còn giữ Fleur de Sel riêng để rắc hoàn thiện trên bàn ăn.",
+        "fr": "Gardez le gros sel pour l'eau de cuisson et la fleur de sel uniquement au moment du dressage.",
+        "en": "Use coarse salt for cooking water and reserve delicate Fleur de Sel strictly for finishing right before serving."
+      },
+      "usage_tip": {
+        "vi": "Một nhúm cực nhỏ hoa muối rắc trên Mousse Sô-cô-la hay Bánh Caramel tạo độ tương phản kỳ diệu làm bật vị ngọt sâu.",
+        "fr": "Une pincée de fleur de sel sur une mousse au chocolat ou un caramel révèle instantanément la profondeur du cacao.",
+        "en": "A tiny pinch of sea salt flakes over chocolate mousse or salted caramel dramatically intensifies sweetness and depth."
+      },
+      "keywords": [
+        "fleur de sel",
+        "guerande",
+        "hoa muoi",
+        "muối biển",
+        "sea salt",
+        "caramel"
+      ]
+    },
+    {
+      "id": "huile-d-olive-provence",
+      "category": "condiments_fats",
+      "icon": "assets/shared/pantry_condiments_fats.png",
+      "name": {
+        "vi": "Dầu Olive Nguyên Chất Provence (Huile d'Olive)",
+        "fr": "Huile d'Olive Vierge Extra de Provence",
+        "en": "Provence Extra-Virgin Olive Oil"
+      },
+      "phonetic": {
+        "ipa": "/ɥil dɔ.liv/",
+        "vi_read": "Uy-in đơ Ô-li-vơ",
+        "search_ascii": "huile d olive dau olive provence ratatouille nicoise bouillabaisse"
+      },
+      "cultural_origin": {
+        "vi": "Provence, Occitanie & Đảo Corse",
+        "fr": "Provence, Midi & Corse",
+        "en": "Provence, Midi & Corsica"
+      },
+      "flavor_role": {
+        "vi": "Thơm cỏ xanh hạnh nhân · Nền chất béo Nam Pháp",
+        "fr": "Fruité vert ou mûr · Base du Midi",
+        "en": "Grassy fruity richness · Southern French fat"
+      },
+      "heritage_note": {
+        "vi": "Cột trụ thứ ba của 'Tam Giác Chất Béo Pháp': dầu olive Provence dịu mượt thơm quả chín làm nên Ratatouille, Salade Niçoise, bánh Socca và nồi súp Bouillabaisse.",
+        "fr": "Pilier méditerranéen de la cuisine française : elle lie la ratatouille, la salade niçoise, la socca et la bouillabaisse.",
+        "en": "Southern France's liquid gold: smooth, ripe-fruited olive oil defines Ratatouille, Salade Niçoise, Socca, and Bouillabaisse."
+      },
+      "vn_find": {
+        "vi": "Mua dầu Extra Virgin Olive Oil (EVOO) chai thủy tinh tối màu ở mọi siêu thị VN (Olivoilà, Borges, Latino Bella, Pietro Coricelli).",
+        "fr": "Huile d'olive vierge extra en bouteille foncée disponible partout au Vietnam.",
+        "en": "Buy dark-glass Extra-Virgin Olive Oil (EVOO) at any Vietnamese supermarket."
+      },
+      "intl_swap": {
+        "vi": "Tránh dùng dầu olive tinh luyện (Pomace/Light) cho salad — giữ EVOO thơm ngon cho trộn sống và xào lửa vừa.",
+        "fr": "Réservez l'huile vierge extra aux assaisonnements et cuissons douces.",
+        "en": "Reserve cold-pressed EVOO for dressings, drizzling, and gentle Mediterranean sautéing."
+      },
+      "usage_tip": {
+        "vi": "Với Ratatouille, xào riêng từng loại rau củ (cà tím, bí ngòi, ớt chuông) bằng dầu olive lửa vừa rồi mới ghép hầm cùng cà chua để từng miếng giữ trọn dáng và độ ngọt.",
+        "fr": "Pour la ratatouille, poêlez chaque légume séparément à l'huile d'olive avant de les réunir.",
+        "en": "Sauté each Ratatouille vegetable separately in olive oil before combining so every piece stays distinct and sweet."
+      },
+      "keywords": [
+        "huile d olive",
+        "olive oil",
+        "dau olive",
+        "dầu olive",
+        "provence",
+        "ratatouille",
+        "nicoise"
+      ]
+    },
+    {
+      "id": "graisse-de-canard",
+      "category": "condiments_fats",
+      "icon": "assets/shared/pantry_condiments_fats.png",
+      "name": {
+        "vi": "Mỡ Vịt Vàng Tây Nam (Graisse de Canard)",
+        "fr": "Graisse de Canard du Sud-Ouest",
+        "en": "Southwest French Duck Fat"
+      },
+      "phonetic": {
+        "ipa": "/ɡʁɛs də ka.naʁ/",
+        "vi_read": "Gờ-rét đơ Ca-na",
+        "search_ascii": "graisse de canard mo vit confit sarladaise cassoulet"
+      },
+      "cultural_origin": {
+        "vi": "Périgord, Bordeaux & Toulouse (Tây Nam)",
+        "fr": "Périgord, Gascogne & Toulouse",
+        "en": "Périgord, Bordeaux & Toulouse"
+      },
+      "flavor_role": {
+        "vi": "Thơm béo đậm đà · Vỏ khoai & da vịt giòn tan",
+        "fr": "Savoureuse & dorée · Confit et pommes sarladaises",
+        "en": "Savory golden richness · Confit & crispy potatoes"
+      },
+      "heritage_note": {
+        "vi": "Linh hồn ẩm thực Tây Nam: đùi vịt ướp muối thảo mộc rồi nấu ngập trong mỡ vịt ở nhiệt thấp 85–95°C tạo thịt mềm rục tách xương và lớp da áp chảo giòn rụm.",
+        "fr": "Or liquide du Sud-Ouest : indispensable au confit de canard, au cassoulet toulousain et aux pommes de terre sarladaises.",
+        "en": "Liquid gold of Southwest France: poaching salted duck legs slowly in duck fat produces fork-tender meat and shattering-crisp skin."
+      },
+      "vn_find": {
+        "vi": "Cực dễ & rẻ tại Việt Nam: mua da và mỡ vịt cỏ/vịt xiêm ở chợ Việt, cắt nhỏ cho vào chảo thêm 3 tbsp nước rồi thắng lửa nhỏ 30 phút, lọc trong qua rây — thơm chuẩn không kém hũ nhập khẩu (hoặc mua hũ sẵn tại Annam Gourmet)!",
+        "fr": "Très économique au Vietnam : faites fondre doucement peaux et gras de canard du marché avec un fond d'eau, puis filtrez !",
+        "en": "Super affordable in Vietnam: slowly render duck skin & fat trimmings from local markets with a splash of water and strain crystal clear!"
+      },
+      "intl_swap": {
+        "vi": "Lọc sạch cặn sau khi nấu Confit rồi trữ đông/tủ mát — mỡ vịt dùng lại 2–3 lần để chiên khoai Sarladaise càng thơm.",
+        "fr": "Filtrez et conservez la graisse après un confit : elle se réutilise pour rôtir les pommes de terre.",
+        "en": "Strain and refrigerate leftover confit duck fat—it keeps for months and makes legendary roasted potatoes."
+      },
+      "usage_tip": {
+        "vi": "Giữ nhiệt độ lò/bếp thật thấp (chỉ lăn tăn nhẹ bọt nhỏ dưới 95°C) khi làm Confit để thịt mềm tan như bơ chứ không bị khô cứng.",
+        "fr": "Maintenez la graisse sous 95 °C (petits frémissements à peine visibles) pour un confit fondant.",
+        "en": "Keep duck fat barely quivering below 95°C during confit cooking so meat turns buttery instead of frying dry."
+      },
+      "keywords": [
+        "graisse de canard",
+        "duck fat",
+        "mo vit",
+        "mỡ vịt",
+        "confit",
+        "sarladaise",
+        "cassoulet"
+      ]
+    },
+    {
+      "id": "lardons-fumes",
+      "category": "condiments_fats",
+      "icon": "assets/shared/pantry_condiments_fats.png",
+      "name": {
+        "vi": "Thịt Ba Chỉ Xông Khói Cắt Que (Lardons Fumés)",
+        "fr": "Lardons Fumés",
+        "en": "Smoked Pork Lardons"
+      },
+      "phonetic": {
+        "ipa": "/laʁ.dɔ̃ fy.me/",
+        "vi_read": "Lác-đông Phuy-mê",
+        "search_ascii": "lardons fumes thit xong khoi bacon quiche bourguignon tartiflette"
+      },
+      "cultural_origin": {
+        "vi": "Lorraine, Alsace, Bourgogne & Lyon",
+        "fr": "Lorraine, Alsace, Bourgogne & Lyon",
+        "en": "Lorraine, Alsace, Burgundy & Lyon"
+      },
+      "flavor_role": {
+        "vi": "Mặn đậm mùi khói sồi · Tạo nền umami cho nồi hầm",
+        "fr": "Fumé & salé · Fond aromatique des classiques",
+        "en": "Smoky savory umami · Foundation of classics"
+      },
+      "heritage_note": {
+        "vi": "Khác lát bacon mỏng chiên giòn kiểu Mỹ, Lardons Pháp là những thanh ba chỉ xông khói dày ~6–8 mm góp mặt trong Quiche Lorraine, Bœuf Bourguignon, Tartiflette và Salade Lyonnaise.",
+        "fr": "Taillés en bâtonnets épais, les lardons fumés signent la quiche lorraine, le bœuf bourguignon, la tartiflette et la salade lyonnaise.",
+        "en": "Cut into thick matchsticks rather than thin crispy strips, smoked lardons anchor Quiche Lorraine, Bourguignon, and Tartiflette."
+      },
+      "vn_find": {
+        "vi": "Dễ mua tại VN: chọn thịt ba chỉ xông khói nguyên khối (Slab Bacon / Pancetta) tại siêu thị (CP, Nipponham, Annam, Mega) rồi tự cắt thanh dày 7 mm — tránh loại cắt lát quá mỏng hay quá ngọt!",
+        "fr": "Au Vietnam, achetez du lard fumé en bloc (slab bacon) en supermarché et taillez-le en bâtonnets de 7 mm.",
+        "en": "In Vietnam, buy unsliced slab smoked bacon at supermarkets and dice into 7 mm batons; skip thin sweet breakfast slices."
+      },
+      "intl_swap": {
+        "vi": "Tìm 'Slab Smoked Bacon' hoặc 'Uncured Pancetta' không tẩm đường maple.",
+        "fr": "Choisissez du lard fumé non sucré (sans sirop d'érable) ou de la pancetta en bloc.",
+        "en": "Use unsweetened smoked slab bacon or pancetta—avoid maple-glazed bacon."
+      },
+      "usage_tip": {
+        "vi": "Mẹo bếp Pháp cổ điển: chần nhanh Lardons trong nước sôi 2 phút (Blanchir) nếu thịt quá mặn hoặc nặng mùi khói trước khi áp chảo vàng.",
+        "fr": "Blanchissez les lardons 2 min à l'eau frémissante s'ils sont très fumés ou salés avant de les rissoler.",
+        "en": "Blanch overly smoky or salty lardons in simmering water for 2 minutes before browning for a cleaner, refined broth."
+      },
+      "keywords": [
+        "lardons",
+        "bacon",
+        "thit xong khoi",
+        "thịt xông khói",
+        "quiche lorraine",
+        "bourguignon",
+        "tartiflette"
+      ]
+    },
+    {
+      "id": "cornichons-capres",
+      "category": "condiments_fats",
+      "icon": "assets/shared/pantry_condiments_fats.png",
+      "name": {
+        "vi": "Dưa Chuột Bao Tử (Cornichons) & Nụ Bạch Hoa (Câpres)",
+        "fr": "Cornichons & Câpres au Vinaigre",
+        "en": "French Cornichons & Capers"
+      },
+      "phonetic": {
+        "ipa": "/kɔʁ.ni.ʃɔ̃/ · /kapʁ/",
+        "vi_read": "Coóc-ni-sông · Cáp-pờ",
+        "search_ascii": "cornichons capres dua chuot bao tu nu bach hoa pate charcuterie"
+      },
+      "cultural_origin": {
+        "vi": "Bourgogne, Paris & Địa Trung Hải",
+        "fr": "Bourgogne, Paris & Midi",
+        "en": "Burgundy, Paris & Mediterranean"
+      },
+      "flavor_role": {
+        "vi": "Chua giòn sắc sảo · Giải ngấy Pâté, Rillettes & cá bơ",
+        "fr": "Croquants & vifs · Coupent le gras",
+        "en": "Snappy tart pop · Cuts rich pâté & butter sauces"
+      },
+      "heritage_note": {
+        "vi": "Không bao giờ thiếu hũ Cornichons giòn chua bên đĩa Pâté de Campagne, Rillettes hay Raclette; còn nụ bạch hoa Câpres làm bừng sáng cá Sole Meunière và Steak Tartare.",
+        "fr": "Les cornichons croquants escortent pâtés, rillettes et raclette ; les câpres réveillent sole meunière et tartare.",
+        "en": "Tart crunchy cornichons always accompany pâté, rillettes, and raclette, while briny capers brighten fish and steak tartare."
+      },
+      "vn_find": {
+        "vi": "Có sẵn hũ Maille Cornichons & Capers tại Annam Gourmet, Lotte, Mega, Tops. Khi thiếu Cornichons, dưa leo bao tử muối giấm chua giòn (không ngọt) thay thế rất tốt!",
+        "fr": "Cornichons Maille et câpres en bocal chez Annam Gourmet et grands supermarchés au Vietnam.",
+        "en": "Jarred Maille cornichons and capers are stocked in Vietnamese import aisles; unsweetened tart mini dill pickles work in a pinch."
+      },
+      "intl_swap": {
+        "vi": "Chọn Cornichons giấm Pháp (vị chua sắc có hành tăm & ngải giấm), không dùng dưa ngọt kiểu Mỹ.",
+        "fr": "Préférez les cornichons au vinaigre à l'estragon, jamais les pickles sucrés.",
+        "en": "Choose tart French vinegar cornichons with tarragon rather than sweet bread-and-butter pickles."
+      },
+      "usage_tip": {
+        "vi": "Rửa nhẹ và thấm khô nụ bạch hoa Câpres trước khi cho vào chảo bơ nâu để chúng không làm bắn dầu và giữ độ giòn thơm.",
+        "fr": "Égouttez et séchez bien les câpres sur papier absorbant avant de les jeter dans le beurre noisette.",
+        "en": "Drain and pat capers thoroughly dry before dropping into brown butter so they crisp lightly without splattering."
+      },
+      "keywords": [
+        "cornichons",
+        "capres",
+        "câpres",
+        "capers",
+        "dua chuot bao tu",
+        "nu bach hoa",
+        "pate"
+      ]
+    },
+    {
+      "id": "olives-nicoises-anchois",
+      "category": "condiments_fats",
+      "icon": "assets/shared/pantry_condiments_fats.png",
+      "name": {
+        "vi": "Ô-Liu Đen Nice (Olives Niçoises) & Cá Cơm Muối",
+        "fr": "Olives Niçoises & Anchois",
+        "en": "Niçoise Olives & Anchovies"
+      },
+      "phonetic": {
+        "ipa": "/ɔ.liv ni.swaz/ · /ɑ̃.ʃwa/",
+        "vi_read": "Ô-li-vơ Ni-xoa · Ăng-soa",
+        "search_ascii": "olives nicoises anchois o liu ca com muoi salade nicoise tapenade"
+      },
+      "cultural_origin": {
+        "vi": "Nice, Provence & Collioure (Nam Pháp)",
+        "fr": "Nice, Provence & Collioure",
+        "en": "Nice, Provence & Mediterranean"
+      },
+      "flavor_role": {
+        "vi": "Mặn đậm umami biển · Linh hồn Tapenade & Niçoise",
+        "fr": "Salées & umami marin · Tapenade & Niçoise",
+        "en": "Briny savory umami · Tapenade & Niçoise"
+      },
+      "heritage_note": {
+        "vi": "Trái ô-liu đen nhỏ bóng hạt bùi của Nice kết hợp cá cơm muối Địa Trung Hải tạo nên xốt Tapenade, Pissaladière và đĩa Salade Niçoise chuẩn vị Riviera.",
+        "fr": "Petites olives noires de Nice et anchois salés forment le cœur de la tapenade, de la pissaladière et de la salade niçoise.",
+        "en": "Small glossy Niçoise olives and cured Mediterranean anchovies form the savory pulse of Tapenade, Pissaladière, and Niçoise salad."
+      },
+      "vn_find": {
+        "vi": "Ô-liu đen/xanh hũ và cá cơm muối (Anchovies in Olive Oil) bán nhiều tại Annam, Tops, Lotte. Khi nấu hầm/làm xốt nếu thiếu cá cơm muối: 1/2 tsp nước mắm nhĩ Việt Nam tạo nền umami tương đồng đến kinh ngạc!",
+        "fr": "Olives et anchois en bocal disponibles au Vietnam ; dans un mijoté ou une sauce, 1/2 c. à c. de nuoc-mâm apporte un umami étonnamment proche !",
+        "en": "Jarred olives and anchovies are stocked at major Vietnamese supermarkets; in cooked sauces, 1/2 tsp Vietnamese fish sauce mimics anchovy umami remarkably well!"
+      },
+      "intl_swap": {
+        "vi": "Chọn ô-liu còn nguyên hạt (Kalamata hoặc Niçoise) giữ thịt chắc và thơm hơn loại đã tách hạt đóng hộp.",
+        "fr": "Privilégiez des olives entières non dénoyautées (Niçoises ou Kalamata), plus fermes et fruitées.",
+        "en": "Choose unpitted Niçoise or Kalamata olives—they stay far firmer and more flavorful than pre-pitted cans."
+      },
+      "usage_tip": {
+        "vi": "Với món thịt hầm ô-liu đảo Corse (Veau aux Olives), chần ô-liu xanh qua nước sôi 3 phút trước khi hầm để giảm mặn chát mà vẫn giữ mùi thơm bùi.",
+        "fr": "Blanchissez les olives vertes 3 min à l'eau bouillante avant le veau aux olives corse pour adoucir leur saumure.",
+        "en": "Blanch green olives in boiling water for 3 minutes before adding to Corsican veal stew to mellow harsh brine."
+      },
+      "keywords": [
+        "olives",
+        "nicoises",
+        "anchois",
+        "anchovy",
+        "o liu",
+        "ô-liu",
+        "tapenade",
+        "nicoise"
+      ]
+    },
+    {
+      "id": "farine-t45-t55-t65",
+      "category": "flours_patisserie",
+      "icon": "assets/shared/pantry_flours_patisserie.png",
+      "name": {
+        "vi": "Bột Mì Pháp T45 · T55 · T65 (Quy Đổi Bột Việt Nam)",
+        "fr": "Farines Françaises T45, T55 & T65",
+        "en": "French Flours T45, T55 & T65"
+      },
+      "phonetic": {
+        "ipa": "/fa.ʁin/",
+        "vi_read": "Pha-rin",
+        "search_ascii": "farine t45 t55 t65 bot mi so 8 11 13 baguette croissant brioche"
+      },
+      "cultural_origin": {
+        "vi": "Boulangerie & Pâtisserie Toàn Pháp",
+        "fr": "Boulangerie & Pâtisserie",
+        "en": "French Baking System"
+      },
+      "flavor_role": {
+        "vi": "Phân loại theo hàm lượng tro khoáng · Quyết định vỏ giòn & thớ mềm",
+        "fr": "Classées par taux de cendres · Mie & croûte",
+        "en": "Ash-rated flours · Defines crust & crumb"
+      },
+      "heritage_note": {
+        "vi": "Pháp xếp bột theo độ tro: T45 mịn trắng cho bánh ngọt & Brioche; T55 đa dụng cho Quiche, Crêpes & Croissant; T65 giàu khoáng chất tạo ruột lỗ khí và vỏ giòn cho Baguette de Tradition.",
+        "fr": "T45 pour brioches et pâtisserie fine, T55 polyvalente pour quiches et croissants, T65 pour la baguette de tradition alvéolée.",
+        "en": "T45 powers fine cakes & brioche, T55 handles tarts & croissants, and mineral-rich T65 builds open-crumb traditional Baguettes."
+      },
+      "vn_find": {
+        "vi": "Bảng quy đổi siêu thực tế tại Việt Nam: T45 ≈ Bột mì số 8 (Cake flour, 8–9% protein) · T55 ≈ Bột mì số 11 / Đa dụng (Meizan/Địa Cầu, 10–11%) · T65/Baguette ≈ trộn 70% bột số 13 + 30% số 11 (hoặc mua bột Pháp T55/T65 tại Beemart, Nhất Hương)!",
+        "fr": "Équivalences au Vietnam : T45 ≈ farine n°8 (gâteaux), T55 ≈ farine n°11 (tout usage), T65 ≈ mélange 70 % n°13 + 30 % n°11 (ou T65 en boutique pâtisserie).",
+        "en": "Practical Vietnam guide: T45 ≈ #8 cake flour; T55 ≈ #11 all-purpose; T65 ≈ 70% #13 bread flour + 30% #11 (or buy imported T55/T65 at Beemart)."
+      },
+      "intl_swap": {
+        "vi": "Tại Âu Mỹ: T45 ≈ Pastry/Cake flour, T55 ≈ All-Purpose, T65 ≈ Artisan Bread / High-extraction AP flour.",
+        "fr": "En Amérique du Nord : T45 ≈ Pastry flour, T55 ≈ All-Purpose, T65 ≈ Bread/Artisan flour.",
+        "en": "Abroad: T45 ≈ Pastry flour, T55 ≈ All-Purpose, T65 ≈ Artisan/Unbleached Bread flour."
+      },
+      "usage_tip": {
+        "vi": "Khí hậu Việt Nam nóng ẩm hơn Pháp: khi nhào Baguette hoặc Croissant, giảm nhẹ 5–8% lượng nước ban đầu và ủ bột trong ngăn mát tủ lạnh giúp khối bột dễ tạo hình và thơm men sâu.",
+        "fr": "Sous le climat chaud et humide du Vietnam, réduisez l'eau de 5 % au départ et privilégiez une pousse lente au frais.",
+        "en": "In Vietnam's humid warmth, hold back 5–8% water at first and favor cold fridge fermentation for crisp crust and deep aroma."
+      },
+      "keywords": [
+        "farine",
+        "t45",
+        "t55",
+        "t65",
+        "bot mi",
+        "bột mì",
+        "baguette",
+        "croissant",
+        "brioche"
+      ]
+    },
+    {
+      "id": "farine-sarrasin",
+      "category": "flours_patisserie",
+      "icon": "assets/shared/pantry_flours_patisserie.png",
+      "name": {
+        "vi": "Bột Kiều Mạch Bretagne (Farine de Sarrasin)",
+        "fr": "Farine de Sarrasin (Blé Noir)",
+        "en": "Breton Buckwheat Flour (Sarrasin)"
+      },
+      "phonetic": {
+        "ipa": "/sa.ʁa.zɛ̃/",
+        "vi_read": "Xa-ra-dăng",
+        "search_ascii": "sarrasin ble noir buckwheat bot kieu mach galette bretonne"
+      },
+      "cultural_origin": {
+        "vi": "Bretagne · Tây Bắc Pháp",
+        "fr": "Bretagne",
+        "en": "Brittany · Northwest France"
+      },
+      "flavor_role": {
+        "vi": "Thơm bùi hạt rang · Không gluten · Giòn mép bánh",
+        "fr": "Goût rustique de noisette · Sans gluten",
+        "en": "Toasty earthy nuttiness · Naturally gluten-free"
+      },
+      "heritage_note": {
+        "vi": "Còn gọi là 'Blé Noir' (lúa mì đen), bột kiều mạch là linh hồn của bánh kếp mặn Galette Bretonne giòn rụm viền ren ăn kèm trứng ốp la, giăm bông và phô mai.",
+        "fr": "Appelée blé noir en Bretagne, la farine de sarrasin donne aux galettes leur couleur ambrée, leur croquant et leur goût de noisette.",
+        "en": "Known as 'black wheat' in Brittany, naturally gluten-free buckwheat flour gives savory Galettes their lacy crisp edges and nutty depth."
+      },
+      "vn_find": {
+        "vi": "Bột kiều mạch hữu cơ (Buckwheat Flour) có bán sẵn trên Shopee, các shop thực dưỡng, Annam Gourmet và tiệm làm bánh tại VN. Nếu muốn bánh dễ tráng không rách: pha 80% bột kiều mạch + 20% bột mì số 11!",
+        "fr": "Farine de sarrasin bio en boutiques diététiques et en ligne au Vietnam ; mélangez 80 % sarrasin + 20 % blé si vous débutez.",
+        "en": "Organic buckwheat flour is sold at health-food stores and online in Vietnam; blend 80% buckwheat + 20% all-purpose flour for beginner-friendly flipping."
+      },
+      "intl_swap": {
+        "vi": "Có bán ở mọi siêu thị phương Tây hoặc chợ Nhật (bột Soba 100% chính là bột kiều mạch!).",
+        "fr": "Partout en rayon bio, ou utilisez la farine de soba japonaise (100 % sarrasin).",
+        "en": "Available at health grocers worldwide—100% Japanese soba flour is identical buckwheat flour!"
+      },
+      "usage_tip": {
+        "vi": "Luôn ủ bột Galette tối thiểu 2 giờ (tốt nhất qua đêm trong tủ lạnh) cùng chút muối biển để tinh bột kiều mạch ngậm nước tạo độ dẻo tự nhiên không cần nhiều trứng.",
+        "fr": "Laissez reposer la pâte à galette au moins 2 h (ou toute la nuit) au frais pour qu'elle devienne souple et ne déchire pas.",
+        "en": "Rest buckwheat batter at least 2 hours (ideally overnight) so natural starches hydrate and stretch without tearing."
+      },
+      "keywords": [
+        "sarrasin",
+        "buckwheat",
+        "ble noir",
+        "kieu mach",
+        "kiều mạch",
+        "galette",
+        "bretagne"
+      ]
+    },
+    {
+      "id": "chocolat-noir-patissier",
+      "category": "flours_patisserie",
+      "icon": "assets/shared/pantry_flours_patisserie.png",
+      "name": {
+        "vi": "Sô-cô-la Đen Làm Bánh 66–70% (Chocolat Noir)",
+        "fr": "Chocolat Noir Pâtissier 70 %",
+        "en": "70% Dark Couverture Chocolate"
+      },
+      "phonetic": {
+        "ipa": "/ʃɔ.kɔ.la nwaʁ/",
+        "vi_read": "Sô-cô-la Noa",
+        "search_ascii": "chocolat noir 70 valrhona marou socola mousse eclair"
+      },
+      "cultural_origin": {
+        "vi": "Paris, Lyon (Valrhona) & Giao thoa Ca cao Việt Nam",
+        "fr": "Paris, Lyon & Cacao du Vietnam",
+        "en": "Paris, Lyon & Vietnamese Fine Cacao"
+      },
+      "flavor_role": {
+        "vi": "Đắng thanh hoa quả · Bơ ca cao tan mịn mượt",
+        "fr": "Amer équilibré · Pur beurre de cacao",
+        "en": "Balanced bitter fruitiness · Pure cocoa butter"
+      },
+      "heritage_note": {
+        "vi": "Trong Mousse au Chocolat, Éclair, Fondant hay sô-cô-la nóng Paris, chất lượng sô-cô-la đen nguyên chất bơ ca cao quyết định 90% độ mượt và dư vị sang trọng.",
+        "fr": "Pour une mousse, un fondant ou des éclairs d'exception, un chocolat noir pur beurre de cacao (66–70 %) fait toute la différence.",
+        "en": "Pure cocoa-butter 66–70% dark chocolate determines 90% of the gloss and depth of French Mousse, Éclairs, and hot chocolate."
+      },
+      "vn_find": {
+        "vi": "Việt Nam có lợi thế cực lớn: dùng Marou 70%, Alluvia, Belcholat hoặc Puratos Grand-Place Couverture (mua ở tiệm làm bánh VN) — thơm đẳng cấp thế giới! Tuyệt đối tránh sô-cô-la Compound (pha dầu cọ).",
+        "fr": "Atout magnifique au Vietnam : les chocolats pur beurre de cacao locaux (Marou 70 %, Grand-Place Couverture) rivalisent avec les grands crus français !",
+        "en": "Vietnam shines here: local single-origin Marou 70% or Grand-Place real couverture chocolate rivals top French bars—skip palm-oil compound chips."
+      },
+      "intl_swap": {
+        "vi": "Chọn Valrhona, Callebaut hoặc thanh 70% ghi rõ 'Pure Cocoa Butter' (không dầu thực vật).",
+        "fr": "Choisissez Valrhona, Callebaut ou tout chocolat 70 % pur beurre de cacao.",
+        "en": "Choose Valrhona, Callebaut, or any 70% bar made with pure cocoa butter."
+      },
+      "usage_tip": {
+        "vi": "Đun chảy sô-cô-la cách thủy ở lửa cực nhỏ (bát không chạm nước sôi) rồi tắt bếp khi còn 20% miếng chưa tan để đảo tan bằng nhiệt dư, giữ độ bóng mượt không cháy vón.",
+        "fr": "Faites fondre au bain-marie doux sans contact avec l'eau et terminez hors du feu pour un chocolat lisse et brillant.",
+        "en": "Melt gently over barely simmering water without touching the bowl, then finish melting off the heat to keep it glossy."
+      },
+      "keywords": [
+        "chocolat",
+        "chocolate",
+        "socola",
+        "sô-cô-la",
+        "mousse",
+        "valrhona",
+        "marou"
+      ]
+    },
+    {
+      "id": "poudre-amande-cassonade",
+      "category": "flours_patisserie",
+      "icon": "assets/shared/pantry_flours_patisserie.png",
+      "name": {
+        "vi": "Bột Hạnh Nhân & Đường Vàng Cassonade",
+        "fr": "Poudre d'Amande & Cassonade",
+        "en": "Almond Flour & Golden Cassonade Sugar"
+      },
+      "phonetic": {
+        "ipa": "/pudʁ da.mɑ̃d/ · /ka.sɔ.nad/",
+        "vi_read": "Pu-đơ đa-măng · Ca-xô-nát",
+        "search_ascii": "poudre amande cassonade bot hanh nhan duong vang macaron creme brulee"
+      },
+      "cultural_origin": {
+        "vi": "Pâtisserie Paris & Miền Bắc Pháp",
+        "fr": "Pâtisserie Française",
+        "en": "French Patisserie Classics"
+      },
+      "flavor_role": {
+        "vi": "Bùi thơm ẩm bánh · Mặt caramel giòn tan Crème Brûlée",
+        "fr": "Moelleux amandé · Croûte caramélisée",
+        "en": "Moist nutty crumb · Crisp Crème Brûlée crust"
+      },
+      "heritage_note": {
+        "vi": "Bột hạnh nhân mịn làm nên vỏ Macaron, nhân kem Frangipane (Galette des Rois) và bánh Financier; còn đường mía vàng Cassonade tạo lớp kính caramel nổ giòn trên Crème Brûlée.",
+        "fr": "La poudre d'amande bâtit macarons, financiers et frangipane ; la cassonade forme la croûte craquante de la crème brûlée.",
+        "en": "Blanched almond flour forms Macarons, Financiers, and Frangipane; golden Cassonade torches into glassy Crème Brûlée crusts."
+      },
+      "vn_find": {
+        "vi": "Bột hạnh nhân (Blue Diamond/Mỹ) và đường vàng hạt mịn (đường vàng Biên Hòa/đường nâu hạt nhỏ) có bán khắp tiệm làm bánh & siêu thị VN!",
+        "fr": "Poudre d'amande et sucre roux fin disponibles dans toutes les boutiques de pâtisserie au Vietnam.",
+        "en": "Blanched almond flour and fine golden cane sugar are stocked at every baking shop and supermarket in Vietnam."
+      },
+      "intl_swap": {
+        "vi": "Dùng 'Superfine Blanched Almond Flour' (đã bóc vỏ lụa) và đường vàng hạt mịn (Raw/Demerara xay nhẹ hoặc Light Brown Sugar).",
+        "fr": "Prenez de la poudre d'amande blanche extra-fine et de la cassonade fine.",
+        "en": "Use superfine blanched almond flour and fine golden cane sugar (cassonade or fine demerara)."
+      },
+      "usage_tip": {
+        "vi": "Rây kỹ bột hạnh nhân cùng đường bột trước khi làm Macaron; với Crème Brûlée, rắc lớp đường thật mỏng đều và xoay đều đèn khò để lớp đường thủy tinh hổ phách không cháy đen.",
+        "fr": "Tamisez poudre d'amande et sucre glace pour les macarons ; saupoudrez une couche fine de cassonade avant de caraméliser.",
+        "en": "Sift almond flour with powdered sugar for smooth Macarons, and dust Crème Brûlée thinly for an even amber glass crack."
+      },
+      "keywords": [
+        "amande",
+        "almond",
+        "hanh nhan",
+        "hạnh nhân",
+        "cassonade",
+        "macaron",
+        "creme brulee"
+      ]
+    },
+    {
+      "id": "levure-pate-feuilletee",
+      "category": "flours_patisserie",
+      "icon": "assets/shared/pantry_flours_patisserie.png",
+      "name": {
+        "vi": "Men Bánh Mì Khô & Vỏ Bánh Ngàn Lớp (Pâte Feuilletée)",
+        "fr": "Levure Boulangère & Pâte Feuilletée",
+        "en": "Baker's Yeast & Puff Pastry"
+      },
+      "phonetic": {
+        "ipa": "/pat fœj.te/",
+        "vi_read": "Pát Phơi-tê",
+        "search_ascii": "pate feuilletee brisee levure vo banh ngan lop quiche tarte tatin"
+      },
+      "cultural_origin": {
+        "vi": "Boulangerie & Pâtisserie Toàn Pháp",
+        "fr": "Boulangerie & Pâtisserie",
+        "en": "French Bakery Foundations"
+      },
+      "flavor_role": {
+        "vi": "Nở ngàn lớp giòn tan · Rút ngắn giờ làm bánh tại nhà",
+        "fr": "Feuilletage aérien · Pratique au quotidien",
+        "en": "Flaky laminated lift · Everyday pastry base"
+      },
+      "heritage_note": {
+        "vi": "Hai loại vỏ nền quan trọng nhất Bếp Pháp: Pâte Brisée (vỏ giòn bơ không đường cho Quiche) và Pâte Feuilletée (vỏ ngàn lớp cho Tarte Tatin, Mille-Feuille, Vol-au-Vent).",
+        "fr": "Deux pâtes piliers : la pâte brisée pour la quiche lorraine, et la pâte feuilletée pur beurre pour la Tarte Tatin et le mille-feuille.",
+        "en": "Two pillar French crusts: crisp butter Pâte Brisée for Quiche, and laminated Pâte Feuilletée for Tarte Tatin and Mille-Feuille."
+      },
+      "vn_find": {
+        "vi": "Tại VN: men khô Instant (Saf-Instant vàng/đỏ) có mặt ở mọi tiệm làm bánh; vỏ ngàn lớp làm sẵn (Puff Pastry đông lạnh) bán rất sẵn tại Annam, Mega, Beemart giúp bạn làm Tarte Tatin & Vol-au-Vent trong 30 phút!",
+        "fr": "Levure Saf-Instant et pâte feuilletée surgelée disponibles chez Beemart, Mega Market et Annam Gourmet au Vietnam.",
+        "en": "Saf-Instant yeast and frozen puff pastry sheets are readily sold at Beemart, Mega Market, and Annam Gourmet in Vietnam."
+      },
+      "intl_swap": {
+        "vi": "Chọn vỏ ngàn lớp đông lạnh ghi 'All-Butter Puff Pastry' (bơ thật 100%, không dùng shortening/margarine).",
+        "fr": "Choisissez toujours une pâte feuilletée « pur beurre » pour un vrai goût de boulangerie.",
+        "en": "Always choose 'All-Butter' frozen puff pastry rather than margarine-based sheets."
+      },
+      "usage_tip": {
+        "vi": "Mọi bột có hàm lượng bơ cao (Pâte Brisée, Croissant, Feuilletée) phải giữ LẠNH ở 14–16°C khi cán; nếu bơ mềm dính trong bếp nóng Việt Nam, lập tức cho vào ngăn mát nghỉ 15 phút!",
+        "fr": "Gardez toujours la pâte bien froide au laminage : en cuisine chaude, 15 min au réfrigérateur sauvent le feuilletage.",
+        "en": "Keep butter-rich doughs cool while rolling—in warm Vietnamese kitchens, chill 15 minutes the moment butter feels soft."
+      },
+      "keywords": [
+        "pate feuilletee",
+        "pate brisee",
+        "puff pastry",
+        "ngan lop",
+        "ngàn lớp",
+        "levure",
+        "quiche",
+        "tarte tatin"
+      ]
+    },
+    {
+      "id": "fond-blanc-brun",
+      "category": "flours_patisserie",
+      "icon": "assets/shared/pantry_flours_patisserie.png",
+      "name": {
+        "vi": "Nước Hầm Xương Nền Pháp (Fond Blanc & Fond Brun)",
+        "fr": "Fond Blanc & Fond Brun de Cuisine",
+        "en": "French White & Brown Stocks (Fonds)"
+      },
+      "phonetic": {
+        "ipa": "/fɔ̃ blɑ̃/ · /fɔ̃ bʁœ̃/",
+        "vi_read": "Phông Bờ-lăng · Phông Bờ-ranh",
+        "search_ascii": "fond blanc brun nuoc ham xuong demiglace espagnole veloute"
+      },
+      "cultural_origin": {
+        "vi": "Nền tảng 5 Xốt Mẹ Escoffier",
+        "fr": "Socle des 5 Sauces Mères",
+        "en": "Foundation of the 5 Mother Sauces"
+      },
+      "flavor_role": {
+        "vi": "Giàu gelatin tự nhiên · Đậm vị không cần bột ngọt",
+        "fr": "Gélatineux & profond · Zéro exhausteur artificiel",
+        "en": "Natural gelatin body · Deep pure savory flavor"
+      },
+      "heritage_note": {
+        "vi": "Trong Bếp Pháp, 'Fond' nghĩa là 'Nền Móng': Fond Blanc (xương gà/cá hầm trắng nhẹ cho xốt Velouté) và Fond Brun (xương bò nướng nâu cùng cà chua & Mirepoix cho xốt Espagnole & Bœuf Bourguignon).",
+        "fr": "Le fond est la fondation de la sauce : fond blanc de volaille/poisson pour le velouté, fond brun rôti pour l'espagnole et les braisés.",
+        "en": "'Fond' literally means foundation: gentle white stock powers Velouté, while roasted brown beef stock anchors Espagnole and braises."
+      },
+      "vn_find": {
+        "vi": "Tự hầm từ xương ống bò/xương gà chợ Việt (chia khay đông dùng cả tháng) là chuẩn nhất! Khi cần gấp: dùng nước hầm xương đóng hộp không muối hoặc viên súp bò/gà ít mặn + 1 gói bột gelatin nhỏ (5 g/lít) để tạo độ sánh mượt tự nhiên!",
+        "fr": "Fait maison avec os de bœuf/poulet du marché vietnamien ; en dépannage, bouillon peu salé + 5 g de gélatine neutre/L retrouve la texture nappante !",
+        "en": "Simmer market beef or chicken bones and freeze portions; clever quick hack: low-sodium broth + 5 g unflavored gelatin per liter restores true glossy body!"
+      },
+      "intl_swap": {
+        "vi": "Luôn nấu Fond KHÔNG cho muối để khi cô đặc làm xốt không bao giờ bị mặn chát.",
+        "fr": "Ne salez jamais un fond pendant sa cuisson afin de pouvoir le réduire librement en sauce.",
+        "en": "Never salt stocks while simmering so you can reduce them dramatically into glazes without oversalting."
+      },
+      "usage_tip": {
+        "vi": "Giữ nồi hầm ở mức 'Frémissement' (lăn tăn nhẹ 88–92°C, không sôi sùng sục) và vớt bọt kỹ giúp nước Fond trong veo và ngọt thanh.",
+        "fr": "Laissez simplement frémir (88–92 °C) sans jamais bouillir fort pour un fond limpide et soyeux.",
+        "en": "Keep stocks at a quiet quiver (88–92°C)—a rolling boil emulsifies fat and clouds the broth."
+      },
+      "keywords": [
+        "fond",
+        "stock",
+        "nuoc ham",
+        "nước hầm",
+        "demi-glace",
+        "veloute",
+        "espagnole"
+      ]
+    },
+    {
+      "id": "roux-trois-couleurs",
+      "category": "flours_patisserie",
+      "icon": "assets/shared/pantry_flours_patisserie.png",
+      "name": {
+        "vi": "Hỗn Hợp Bơ – Bột Tạo Sánh (Roux Trắng · Vàng · Nâu)",
+        "fr": "Roux Blanc, Blond & Brun",
+        "en": "White, Blond & Brown Roux"
+      },
+      "phonetic": {
+        "ipa": "/ʁu/",
+        "vi_read": "Ru",
+        "search_ascii": "roux trang vang nau bo bot tao sanh bechamel veloute espagnole"
+      },
+      "cultural_origin": {
+        "vi": "Kỹ pháp cốt lõi 3/5 Xốt Mẹ Pháp",
+        "fr": "Base de 3 des 5 Sauces Mères",
+        "en": "Core of 3 of the 5 Mother Sauces"
+      },
+      "flavor_role": {
+        "vi": "Tạo độ sánh mịn bóng mượt · Hương bột rang hạt dẻ",
+        "fr": "Liaison veloutée · Arôme noisette selon cuisson",
+        "en": "Velvety sauce thickener · Toasted aroma by stage"
+      },
+      "heritage_note": {
+        "vi": "Tỷ lệ cân bằng 1 phần bơ : 1 phần bột mì đảo chín trên lửa nhỏ: Roux Trắng (2 phút → Béchamel), Roux Vàng (4–5 phút → Velouté), Roux Nâu (10–15 phút thơm hạt dẻ → Espagnole & thịt hầm).",
+        "fr": "Tant pour tant beurre et farine : Roux blanc (béchamel), roux blond (velouté), roux brun noisette (espagnole et ragoûts).",
+        "en": "Equal weights butter and flour cooked gently: White Roux (Béchamel), Blond Roux (Velouté), and nutty Brown Roux (Espagnole)."
+      },
+      "vn_find": {
+        "vi": "100% nguyên liệu sẵn trong mọi gian bếp Việt Nam (bơ lạt + bột mì đa dụng số 11, tỷ lệ 1:1 theo gram).",
+        "fr": "100 % accessible dans chaque cuisine : beurre doux + farine tout usage à poids égal (1:1).",
+        "en": "100% pantry staples everywhere: equal weights unsalted butter and all-purpose flour."
+      },
+      "intl_swap": {
+        "vi": "Ghi nhớ tỷ lệ vàng: 30 g bơ + 30 g bột mì làm sánh mượt hoàn hảo 500 ml sữa hoặc nước dùng.",
+        "fr": "Ratio d'or : 30 g beurre + 30 g farine lient parfaitement 500 ml de lait ou de fond.",
+        "en": "Golden ratio: 30 g butter + 30 g flour smoothly thickens 500 ml milk or stock."
+      },
+      "usage_tip": {
+        "vi": "Bí quyết chống vón cục tuyệt đối: 'Roux nóng gặp nước nguội, hoặc Roux nguội gặp nước nóng' — rót chất lỏng từ từ thành từng đợt nhỏ và khuấy liên tục bằng phới lồng!",
+        "fr": "Zéro grumeau : versez le liquide froid sur un roux chaud (ou inversement) petit à petit en fouettant vivement.",
+        "en": "Zero-lump rule: whisk cool liquid into hot roux (or hot liquid into cool roux) gradually in steady splashes."
+      },
+      "keywords": [
+        "roux",
+        "bechamel",
+        "veloute",
+        "espagnole",
+        "tao sanh",
+        "tạo sánh",
+        "xot me"
+      ]
+    }
+  ]
+}

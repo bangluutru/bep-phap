@@ -1,0 +1,231 @@
+{
+  "id": "creme-caramel-flan-paris",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Kem Caramen Pháp (Bánh Flan Cổ Điển)",
+    "fr": "Crème Caramel (Crème Renversée)",
+    "en": "Classic French Crème Caramel"
+  },
+  "phonetic": {
+    "ipa": "/kʁɛm ka.ʁa.mɛl/",
+    "vi_read": "Crem Ca-ra-men",
+    "search_ascii": "creme caramel renversee banh flan paris egg custard"
+  },
+  "time": "55'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.35,
+      "label": {
+        "vi": "Bain-Marie & Caramen Hổ Phách",
+        "fr": "Bain-Marie & Caramel Ambré",
+        "en": "Water-Bath & Amber Caramel"
+      },
+      "note": {
+        "vi": "Nhiệt độ 150°C cùng hơi nước bao quanh giúp protein trứng đông chậm đều, mềm mịn không một lỗ khí nào.",
+        "fr": "À 150 °C au bain-marie, les protéines coagulent lentement pour une texture sans aucune bulle.",
+        "en": "150°C water-bath heat sets egg proteins gently into a bubble-free, spoon-trembling velvet."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Sữa tươi nguyên kem không đường",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Trứng gà tươi (3 quả + 2 lòng đỏ)",
+      "fr": "Œufs entiers + jaunes",
+      "en": "3 eggs + 2 yolks",
+      "amount": "5 phần"
+    },
+    {
+      "vi": "Đường cát trắng (cho kem)",
+      "fr": "Sucre semoule (crème)",
+      "en": "Sugar (custard)",
+      "amount": "75 g"
+    },
+    {
+      "vi": "Đường cát + 30 ml nước (caramen)",
+      "fr": "Sucre + eau (caramel)",
+      "en": "Sugar + water (caramel)",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Quả vani Bourbon (hoặc 1.5 tsp chiết xuất)",
+      "fr": "Gousse de vanille",
+      "en": "Vanilla bean or extract",
+      "amount": "1 quả"
+    },
+    {
+      "vi": "Muối biển tinh",
+      "fr": "Sel fin",
+      "en": "Fine sea salt",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có lò nướng → Hấp cách thủy lửa thật nhỏ 25 phút, bọc giấy bạc mặt khuôn và hé vung xả hơi để bánh không bị rỗ!",
+      "fr": "Sans four → Cuire à la vapeur douce 25 min sous papier alu, couvercle entrouvert.",
+      "en": "No oven → Steam very gently 25 min covered with foil and a cracked lid for silky tops."
+    },
+    {
+      "vi": "Không dùng đường cháy quá đắng → Khi caramen lên màu hổ phách trà đậm, nhấc ngay khỏi bếp rót nhanh vào 6 hũ ramekin.",
+      "fr": "Caramel juste ambré → Retirer du feu dès la teinte thé foncé et napper aussitôt les ramequins.",
+      "en": "Stop at deep amber → Pull off heat at rich tea color and coat warm ramekins immediately."
+    },
+    {
+      "vi": "Biến tấu bánh flan Việt Nam → Thay 120 ml sữa tươi bằng 100 g sữa đặc và giảm đường còn 20 g cho hậu vị béo đậm tuổi thơ.",
+      "fr": "Version bánh flan → Remplacer 120 ml de lait par 100 g de lait concentré sucré.",
+      "en": "Bánh flan twist → Swap 120 ml milk for 100 g sweetened condensed milk and cut sugar to 20 g."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu 110 g đường và 30 ml nước lửa vừa (không khuấy, chỉ lắc chảo) đến màu hổ phách đậm; rót nhanh tráng đáy 6 khuôn ramekin.",
+      "fr": "Cuire 110 g de sucre et 30 ml d'eau sans remuer jusqu'à caramel ambré ; napper le fond de 6 ramequins.",
+      "en": "Boil 110 g sugar and 30 ml water without stirring until deep amber; swirl quickly into 6 ramekins."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Đun nóng 500 ml sữa tươi với hạt và vỏ quả vani gần sôi (85°C), tắt bếp đậy nắp ủ thơm 10 phút.",
+      "fr": "Chauffer le lait avec la gousse de vanille fendue à 85 °C puis infuser 10 min à couvert.",
+      "en": "Scald whole milk with split vanilla pod to 85°C, then cover and steep 10 minutes."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Khuấy tan nhẹ 3 trứng, 2 lòng đỏ, 75 g đường và muối (tránh đánh bông nhiều bọt khí gây rỗ mặt bánh).",
+      "fr": "Mélanger délicatement 3 œufs, 2 jaunes, 75 g de sucre et le sel sans faire mousser.",
+      "en": "Whisk 3 eggs, 2 yolks, 75 g sugar, and salt gently without whipping in air bubbles."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Rót từ từ sữa vani ấm vào hỗn hợp trứng vừa rót vừa khuấy đều, sau đó lọc kỹ qua rây mịn 2 lần bỏ lợn cợn.",
+      "fr": "Verser le lait tiède en filet sur les œufs, mélanger doucement puis filtrer deux fois au chinois fin.",
+      "en": "Stream warm vanilla milk slowly into eggs, stir gently, and strain twice through a fine sieve."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Rót vào 6 khuôn, đặt vào khay sâu lòng đổ nước nóng ngập 1/2 thân khuôn; nướng cách thủy 150°C trong 38–42 phút đến khi tâm còn rung nhẹ.",
+      "fr": "Remplir les ramequins, placer au bain-marie d'eau chaude à mi-hauteur et cuire 38–42 min à 150 °C (centre tremblotant).",
+      "en": "Fill ramekins, set in a hot water bath halfway up sides, and bake 38–42 min at 150°C until centers jiggle."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Để nguội rồi cất lạnh ít nhất 4 giờ (ngon nhất qua đêm); lách dao mỏng quanh mép rồi úp ngược ra đĩa cho caramen chảy phủ mượt.",
+      "fr": "Refroidir au moins 4 h au frais ; passer une lame fine au bord et renverser sur assiette.",
+      "en": "Chill at least 4 hours (overnight is best); run a thin knife around rims and invert onto plates."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Thấy tâm bánh còn hơi rung như thạch là lấy ra ngay — nhiệt dư sẽ tự làm chín mịn hoàn hảo!",
+    "fr": "Sortez les flans dès que le centre tremble légèrement : la chaleur résiduelle termine la cuisson.",
+    "en": "Pull them while the centers still wobble slightly—carryover heat finishes them to silk."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn thật lạnh kèm một nhúm vỏ cam bào nhỏ hoặc ít hạt cà phê rang giã vụn nếu thích hậu vị Sài Gòn.",
+      "fr": "Servir bien frais, tel quel ou avec une fine touche de zeste d'orange.",
+      "en": "Serve deeply chilled as-is, or add a hint of orange zest or espresso."
+    },
+    {
+      "vi": "Úp ra đĩa ngay trước bữa ăn để lớp caramen hổ phách óng ánh bao quanh khối kem vàng mượt.",
+      "fr": "Démouler à la dernière minute pour un joli miroir de caramel liquide.",
+      "en": "Unmold right before serving so the amber syrup cascades down the golden custard."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Mặt kem mịn mượt như lụa, úp ngược tắm trong làn caramen hổ phách đắng nhẹ — cội nguồn bánh flan Việt Nam",
+    "fr": "Une crème aux œufs soyeuse démoulée sous un voile de caramel ambré légèrement amer",
+    "en": "Silky baked vanilla custard inverted under a glistening amber caramel glaze"
+  },
+  "story": {
+    "vi": "Crème Renversée có mặt trên mọi thực đơn Bistro Paris từ thế kỷ 19. Khi du nhập vào Việt Nam, công thức dùng sữa đặc thay một phần sữa tươi và hấp cách thủy tạo nên món bánh flan tuổi thơ thân thuộc.",
+    "fr": "Présente sur toutes les ardoises de bistrot depuis le XIXe siècle, la crème renversée a conquis le Vietnam sous le nom de bánh flan.",
+    "en": "A staple of Paris bistros since the 19th century, this unmolded custard inspired Vietnam's beloved bánh flan."
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Đây chính là tiền thân trực tiếp của Bánh Flan (Caramen) Việt Nam! Bản Pháp dùng sữa tươi nguyên kem + kem tươi nướng cách thủy 150°C nên thanh nhẹ hơn bản sữa đặc.",
+    "fr": "Pont Vietnam–France : ancêtre direct du bánh flan vietnamien, allégé ici avec du lait entier et de la vanille en gousse.",
+    "en": "Franco-Vietnamese bridge: Direct ancestor of Vietnamese bánh flan, made lighter here with fresh whole milk and real vanilla."
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "id": "coq-au-vin",
+  "chapter_id": "02-classic-braises",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte",
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "braise_cocotte",
+    "bistro_classic",
+    "cheese_wine"
+  ],
+  "origin_place": {
+    "vi": "Bourgogne & Auvergne",
+    "fr": "Bourgogne & Auvergne",
+    "en": "Burgundy & Auvergne"
+  },
+  "region": {
+    "vi": "Đông – Trung · Bourgogne & Auvergne",
+    "fr": "Est & Centre · Bourgogne & Auvergne",
+    "en": "East-Central · Burgundy & Auvergne"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Gà Hầm Rượu Vang Đỏ Coq au Vin",
+    "fr": "Coq au Vin Traditionnel",
+    "en": "Classic Coq au Vin"
+  },
+  "phonetic": {
+    "ipa": "/kɔk o vɛ̃/",
+    "vi_read": "Cốc ô Vanh",
+    "search_ascii": "coq au vin ga ham ruou vang do bourgogne auvergne nam mo"
+  },
+  "time": "85'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.75,
+      "label": {
+        "vi": "Đậm Vang & Thịt Gà Mềm Rục",
+        "fr": "Corsé & Volaille Fondante",
+        "en": "Wine-Rich & Tender Poultry"
+      },
+      "note": {
+        "vi": "Món hầm đồng quê lâu đời dùng rượu vang đỏ làm mềm thịt gà già săn chắc — nay nấu với đùi gà ta Việt Nam lại càng ngọt thịt tuyệt hảo.",
+        "fr": "Recette paysanne née pour attendrir la volaille ferme grâce à la marinade au vin rouge et aux aromates.",
+        "en": "Born to tenderize sturdy country birds in red wine and herbs—phenomenal with firm free-range chicken legs."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đùi gà ta hoặc gà góc tư chặt miếng lớn",
+      "fr": "Cuisses de volaille fermière en morceaux",
+      "en": "Bone-in skin-on chicken thighs/legs",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Rượu vang đỏ khô (Bourgogne / Côtes du Rhône)",
+      "fr": "Vin rouge sec fruité",
+      "en": "Dry fruity red wine",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Nước hầm gà & 1 tbsp rượu Cognac (tùy chọn)",
+      "fr": "Fond de volaille et trait de Cognac",
+      "en": "Chicken stock & splash Cognac (opt.)",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Ba chỉ xông khói cắt thanh nhỏ",
+      "fr": "Lardons fumés",
+      "en": "Smoky bacon lardons",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Nấm mỡ nâu & Hành bi bóc vỏ",
+      "fr": "Champignons bruns et petits oignons",
+      "en": "Brown mushrooms & pearl onions",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Cà rốt, hành tây, tỏi & bó Bouquet Garni",
+      "fr": "Carotte, oignon, ail et bouquet garni",
+      "en": "Carrot, onion, garlic & bouquet garni",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Bơ mềm trộn bột mì (Beurre Manié)",
+      "fr": "Beurre manié (beurre + farine)",
+      "en": "Kneaded butter-flour paste",
+      "amount": "20 g + 20 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng rượu vang/Cognac → Dùng 350 ml nước ép nho đỏ không đường + 150 ml nước hầm gà + 1.5 tbsp giấm táo, bỏ qua bước đốt rượu.",
+      "fr": "Sans alcool → Remplacez le vin par 350 ml de jus de raisin rouge brut + 150 ml de bouillon + 1,5 c.à.s de vinaigre.",
+      "en": "Alcohol-free → Swap wine for 350 ml unsweetened red grape juice + 150 ml stock + 1.5 tbsp cider vinegar."
+    },
+    {
+      "vi": "Gà ta Việt Nam → Rất lý tưởng cho Coq au Vin vì da mỏng và thịt săn chắc, hầm 50 phút vừa chín mềm mà không bị bở nát như gà công nghiệp.",
+      "fr": "Volaille → Un poulet fermier à chair ferme tient admirablement 50 minutes de mijotage doux.",
+      "en": "Chicken → Firm bone-in free-range thighs hold their shape far better than soft broilers."
+    },
+    {
+      "vi": "Beurre Manié (Bơ nhào bột) → Kỹ thuật Pháp giúp làm sánh xốt cuối nồi siêu mịn, không lo vón cục như đổ trực tiếp bột mì.",
+      "fr": "Beurre manié → Pétrissez beurre mou et farine à la fourchette pour épaissir la sauce sans grumeaux.",
+      "en": "Beurre manié → Mash equal soft butter and flour with a fork to thicken sauces smoothly at the end."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "15'",
+      "image": "steps/step_1.png",
+      "vi": "Ướp thịt gà với rượu vang đỏ, cà rốt, hành tây, tỏi và Bouquet Garni ít nhất 2 giờ (hoặc qua đêm) cho thịt thấm màu vang thơm; vớt gà lau thật khô.",
+      "fr": "Marinez la volaille dans le vin et les légumes 2 h minimum ; égouttez et séchez bien les morceaux.",
+      "en": "Marinate chicken in wine, aromatics, and herbs at least 2 hrs; lift out and pat dry, reserving liquid."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Áp chảo ba chỉ xông khói ra mỡ thơm, vớt riêng; áp chảo đùi gà mặt da trước trên lửa vừa-lớn 6 phút cho vàng giòn cạnh rồi gắp ra đĩa.",
+      "fr": "Dorez les lardons, réservez ; saisissez les morceaux de poulet côté peau 6 min jusqu'à belle couleur dorée.",
+      "en": "Crisp bacon and set aside; brown chicken skin-side down 6 min until deep golden, then remove."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Xào cà rốt, hành tây vớt từ nước ướp khoảng 4 phút; lọc nước ướp rượu vang đổ vào nồi cùng nước hầm gà và bó Bouquet Garni.",
+      "fr": "Faites revenir les légumes égouttés 4 min ; filtrez la marinade, versez-la avec le bouillon et les herbes.",
+      "en": "Sauté strained marinade vegetables 4 min; strain wine marinade into pot with stock and bouquet garni."
+    },
+    {
+      "num": 4,
+      "icon": "cocotte",
+      "badge": "45'",
+      "image": "steps/step_4.png",
+      "vi": "Xếp gà và ba chỉ vào nồi, đậy nắp hầm lửa nhỏ liu riu 45 phút đến khi thịt gà mềm róc xương.",
+      "fr": "Replacez poulet et lardons, couvrez et laissez mijoter tout doucement 45 min jusqu'à tendreté.",
+      "en": "Return chicken and bacon, cover, and gently simmer 45 min until meat yields easily from the bone."
+    },
+    {
+      "num": 5,
+      "icon": "flame",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Áp chảo riêng nấm mỡ và hành bi với chút bơ cho xém cạnh thơm lừng; gắp gà ra đĩa ấm và lọc sơ nước xốt nếu muốn xốt thật mượt.",
+      "fr": "Faites sauter champignons et petits oignons au beurre ; réservez le poulet au chaud.",
+      "en": "Brown mushrooms and pearl onions separately in butter; transfer cooked chicken to a warm platter."
+    },
+    {
+      "num": 6,
+      "icon": "whisk",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Đánh từng miếng nhỏ Beurre Manié vào nồi xốt sôi nhẹ đến khi sánh bóng mượt; trút nấm, hành bi và thịt gà vào áo đều xốt 2 phút.",
+      "fr": "Incorporez le beurre manié en fouettant pour glacer la sauce, puis réunissez poulet, champignons et oignons.",
+      "en": "Whisk small bits of beurre manié into simmering sauce until glossy; fold chicken, mushrooms, and onions back in."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Muốn món có sắc vang trắng nhẹ nhàng cho ngày hè? Thay vang đỏ bằng vang trắng khô Riesling Alsace — bạn sẽ có ngay món Coq au Riesling trứ danh!",
+    "fr": "Version estivale ? Remplacez le vin rouge par un Riesling sec d'Alsace et ajoutez 2 cuillères de crème en fin de cuisson !",
+    "en": "Want a brighter summer twist? Swap red wine for dry Alsace Riesling and swirl in 2 tbsp cream at the end!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn cùng khoai tây luộc bơ rắc mùi tây hoặc lát bánh mì nướng chà tỏi (Croûtons) đặt quanh đĩa.",
+      "fr": "Servez avec pommes vapeur persillées ou croûtons de pain frottés à l'ail.",
+      "en": "Serve with parsley-buttered boiled potatoes or garlic-rubbed toasted bread croutons."
+    },
+    {
+      "vi": "Múc ngập xốt vang nâu tím rưới lên da gà và ăn kèm nấm mỡ giòn ngọt.",
+      "fr": "Nappez généreusement de sauce pourpre brillante avec les champignons dorés.",
+      "en": "Spoon generous ribbons of glossy purple-brown wine sauce over the chicken and mushrooms."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

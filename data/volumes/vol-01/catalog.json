@@ -1,0 +1,568 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý Terroir & Cố Vấn",
+      "fr": "Terroir, Savoir-Faire & Mentors",
+      "en": "Terroir, Savoir-Faire & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 1",
+      "fr": "Sommaire Illustré",
+      "en": "Illustrated Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Xốt Mẹ & 4 Chương Nền",
+      "fr": "5 Sauces Mères & 4 Piliers",
+      "en": "5 Mother Sauces & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "soupe-a-l-oignon-gratinee",
+      "chapter": "01-mother-sauces-bistro",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Súp Hành Tây Đút Lò Phô Mai",
+        "fr": "Soupe à l'Oignon Gratinée",
+        "en": "Classic French Onion Soup"
+      }
+    },
+    {
+      "id": "croque-monsieur-bechamel",
+      "chapter": "01-mother-sauces-bistro",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Nướng Croque-Monsieur Béchamel",
+        "fr": "Croque-Monsieur Sauce Béchamel",
+        "en": "Croque-Monsieur with Béchamel"
+      }
+    },
+    {
+      "id": "steak-frites-sauce-bearnaise",
+      "chapter": "01-mother-sauces-bistro",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bít-Tết Chảo Gang & Xốt Béarnaise",
+        "fr": "Steak-Frites & Sauce Béarnaise",
+        "en": "Paris Steak-Frites & Béarnaise"
+      }
+    },
+    {
+      "id": "saumon-poche-sauce-veloute",
+      "chapter": "01-mother-sauces-bistro",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "season": {
+        "vi": "Xuân – Hè",
+        "fr": "Printemps – Été",
+        "en": "Spring – Summer"
+      },
+      "title": {
+        "vi": "Cá Hồi Áp Chảo Xốt Velouté Thảo Mộc",
+        "fr": "Saumon Poêlé Sauce Velouté",
+        "en": "Seared Salmon with Herb Velouté"
+      }
+    },
+    {
+      "id": "boeuf-bourguignon",
+      "chapter": "02-classic-braises",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Bò Hầm Vang Đỏ Bœuf Bourguignon",
+        "fr": "Bœuf Bourguignon en Cocotte",
+        "en": "Burgundy Bœuf Bourguignon"
+      }
+    },
+    {
+      "id": "coq-au-vin",
+      "chapter": "02-classic-braises",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Gà Hầm Rượu Vang Đỏ Coq au Vin",
+        "fr": "Coq au Vin Traditionnel",
+        "en": "Classic Coq au Vin"
+      }
+    },
+    {
+      "id": "pot-au-feu",
+      "chapter": "02-classic-braises",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bò Hầm Rau Củ Pot-au-Feu",
+        "fr": "Pot-au-Feu de Famille",
+        "en": "Classic French Pot-au-Feu"
+      }
+    },
+    {
+      "id": "blanquette-de-veau",
+      "chapter": "02-classic-braises",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season": {
+        "vi": "Thu – Đông – Xuân",
+        "fr": "Automne – Printemps",
+        "en": "Autumn – Spring"
+      },
+      "title": {
+        "vi": "Thịt Bê/Gà Hầm Kem Trắng Blanquette",
+        "fr": "Blanquette de Veau à l'Ancienne",
+        "en": "Classic Blanquette de Veau"
+      }
+    },
+    {
+      "id": "ratatouille-provencale",
+      "chapter": "03-family-table",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season": {
+        "vi": "Hè – Đầu Thu",
+        "fr": "Été – Début Automne",
+        "en": "Summer – Early Autumn"
+      },
+      "title": {
+        "vi": "Rau Củ Hầm Thảo Mộc Ratatouille",
+        "fr": "Ratatouille Niçoise & Provençale",
+        "en": "Provençal Ratatouille"
+      }
+    },
+    {
+      "id": "quiche-lorraine",
+      "chapter": "03-family-table",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mặn Quiche Lorraine Cổ Điển",
+        "fr": "Quiche Lorraine Authentique",
+        "en": "Classic Quiche Lorraine"
+      }
+    },
+    {
+      "id": "poulet-roti-au-beurre-thym",
+      "chapter": "03-family-table",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "folk",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Gà Quay Chủ Nhật Bơ Húng Tây",
+        "fr": "Poulet Rôti du Dimanche au Thym",
+        "en": "Sunday Herb-Butter Roast Chicken"
+      }
+    },
+    {
+      "id": "gratin-dauphinois",
+      "chapter": "03-family-table",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Khoai Tây Đút Lò Kem Tỏi Dauphinois",
+        "fr": "Gratin Dauphinois Traditionnel",
+        "en": "Classic Gratin Dauphinois"
+      }
+    },
+    {
+      "id": "baguette-de-tradition",
+      "chapter": "04-classic-patisserie",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mì Baguette Truyền Thống",
+        "fr": "Baguette de Tradition Française",
+        "en": "Traditional French Baguette"
+      }
+    },
+    {
+      "id": "croissant-au-beurre",
+      "chapter": "04-classic-patisserie",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Sừng Bò Ngàn Lớp Croissant",
+        "fr": "Croissant au Beurre Feuilleté",
+        "en": "All-Butter French Croissant"
+      }
+    },
+    {
+      "id": "creme-brulee-vanille",
+      "chapter": "04-classic-patisserie",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Kem Trứng Khò Đường Crème Brûlée",
+        "fr": "Crème Brûlée à la Vanille",
+        "en": "Bourbon Vanilla Crème Brûlée"
+      }
+    },
+    {
+      "id": "mousse-au-chocolat",
+      "chapter": "04-classic-patisserie",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Kem Mousse Sô-cô-la Đen",
+        "fr": "Mousse au Chocolat Noir",
+        "en": "Classic Dark Chocolate Mousse"
+      }
+    }
+  ]
+}

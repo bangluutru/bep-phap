@@ -1,0 +1,215 @@
+{
+  "id": "sauce-au-poivre-vert",
+  "chapter_id": "03-emulsions-butter-sauces",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Brasserie Paris · Bếp Cổ Điển",
+    "fr": "Brasseries de Paris",
+    "en": "Parisian Brasseries"
+  },
+  "region": {
+    "vi": "Paris · Xốt Chảo Bít-Tết",
+    "fr": "Paris · Sauce de Brasserie",
+    "en": "Paris · Brasserie Sauce"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Xốt Tiêu Xanh & Tiêu Đen Bistro",
+    "fr": "Sauce au Poivre de Brasserie",
+    "en": "Brasserie Peppercorn Cream Sauce"
+  },
+  "phonetic": {
+    "ipa": "/sos o pwavʁ/",
+    "vi_read": "Xốt ô Poa-vờ-rơ",
+    "search_ascii": "sauce au poivre vert noir xot tieu xanh tieu den phu quoc bit tet bistro"
+  },
+  "time": "12'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.65,
+      "label": {
+        "vi": "Cay Ấm Tiêu Hạt & Kem Sánh Bóng",
+        "fr": "Poivré, Ardent & Velouté",
+        "en": "Peppery Warmth & Velvety Cream"
+      },
+      "note": {
+        "vi": "Chảo xốt 10 phút biểu tượng của mọi Brasserie Paris: hạt tiêu Phú Quốc giã vỡ, hành tím, Cognac và kem tươi hòa tan lớp đáy chảo thịt áp chảo.",
+        "fr": "Sauce culte des brasseries parisiennes : poivre concassé, échalote, trait de Cognac, fond brun et crème fluide.",
+        "en": "Signature 10-minute Parisian brasserie pan sauce: cracked peppercorns, shallot, Cognac, beef stock, and cream."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Tiêu đen nguyên hạt Phú Quốc hoặc tiêu xanh ngâm",
+      "fr": "Poivre noir concassé ou poivre vert",
+      "en": "Cracked black or brined green peppercorns",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Hành tím băm mịn & 15 g bơ lạt",
+      "fr": "Échalote ciselée et 15 g de beurre",
+      "en": "Minced shallot & 15 g butter",
+      "amount": "1 củ + 15 g"
+    },
+    {
+      "vi": "Rượu Cognac / Brandy (hoặc thay 0% cồn)",
+      "fr": "Cognac ou Armagnac (ou 0% alcool)",
+      "en": "Cognac or brandy (or 0% swap)",
+      "amount": "45 ml"
+    },
+    {
+      "vi": "Nước hầm bò nâu đậm (Fond brun / Demi-Glace)",
+      "fr": "Fond brun de bœuf chaud",
+      "en": "Rich brown beef stock",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Kem tươi Whipping cream 35%",
+      "fr": "Crème liquide entière 35%",
+      "en": "Heavy whipping cream",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Mù tạt Dijon mịn & Muối biển",
+      "fr": "Moutarde de Dijon et sel fin",
+      "en": "Smooth Dijon mustard & sea salt",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tiêu xanh / Tiêu Phú Quốc → Tiêu xanh tươi Phú Quốc hoặc tiêu đen chín đỏ đập dập sơ cho mùi thơm nồng ấm không thua nhà hàng Paris.",
+      "fr": "Poivre du Vietnam → Le poivre vert frais ou noir de Phú Quốc fraîchement concassé est absolument prodigieux !",
+      "en": "Vietnamese pepper → Fresh green or red-ripe Phú Quốc peppercorns crushed coarsely make a world-class sauce!"
+    },
+    {
+      "vi": "Không dùng Cognac → Bỏ bước đốt rượu, thay bằng 30 ml nước ép táo không đường + 1 tsp giấm vang đỏ cạo đáy chảo thịt vẫn thơm lừng!",
+      "fr": "Sans alcool → Remplacez le Cognac par 30 ml de jus de pomme brut + 1 c.à.c de vinaigre de vin.",
+      "en": "Alcohol-free → Skip flambé and deglaze with 30 ml unsweetened apple juice + 1 tsp wine vinegar."
+    },
+    {
+      "vi": "Dùng ngay chảo vừa áp chảo thịt → Đừng rửa chảo sau khi rán bít-tết/ức vịt! Làm xốt trực tiếp trên lớp cháy nâu đáy chảo mới ngon nhất.",
+      "fr": "Dans la poêle de cuisson → Ne lavez surtout pas la poêle du steak : ses sucs font toute la magie !",
+      "en": "Pan magic → Never wash the steak skillet—build this sauce directly over the golden meat fond!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "2'",
+      "image": "steps/step_1.png",
+      "vi": "Đập dập nhẹ hạt tiêu đen bằng đáy chảo nặng cho vỡ làm đôi hoặc ba (không xay thành bột mịn dễ làm xốt bị đục và quá cay gắt).",
+      "fr": "Concassez grossièrement les grains de poivre sous une casserole (jamais en poudre fine).",
+      "en": "Coarsely crack peppercorns under a heavy pan (avoid fine powder which makes sauce muddy and harsh)."
+    },
+    {
+      "num": 2,
+      "icon": "flame",
+      "badge": "2'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 15 g bơ trên chảo nóng vừa, cho hành tím băm và tiêu đập dập đảo thơm 90 giây cho tinh dầu tiêu bung tỏa.",
+      "fr": "Faites suer l'échalote et le poivre concassé dans 15 g de beurre pendant 90 secondes.",
+      "en": "Sweat minced shallot and cracked pepper in butter 90 seconds until intensely fragrant."
+    },
+    {
+      "num": 3,
+      "icon": "flame",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Nhấc chảo ra xa ngọn lửa, rưới 45 ml Cognac rồi đặt lại bếp đun sôi 1 phút cho bay hết hơi cồn gắt (hoặc dùng bản thay không cồn).",
+      "fr": "Hors du feu, versez le Cognac puis remettez sur feu vif 1 min pour évaporer l'alcool (flambage optionnel).",
+      "en": "Off heat, add Cognac, then return to high heat 1 min to cook off raw alcohol (or use 0% swap)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ 200 ml nước hầm bò nâu cạo sạch đáy chảo, đun sôi vừa cô cạn còn một nửa để vị thịt đậm đà.",
+      "fr": "Versez 200 ml de fond brun en grattant les sucs et réduisez de moitié à bon feu.",
+      "en": "Pour in 200 ml beef stock, scraping pan fond, and boil down by half."
+    },
+    {
+      "num": 5,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Rót 100 ml kem tươi Whipping cream và 1 tsp mù tạt Dijon, hạ lửa vừa đun sôi nhẹ 2–3 phút đến khi xốt sánh màu nâu cà phê sữa bóng mịn.",
+      "fr": "Ajoutez 100 ml de crème entière et la Dijon ; laissez épaissir 2–3 min en robe café au lait brillante.",
+      "en": "Stir in 100 ml heavy cream and Dijon; simmer 2–3 min until glossy café-au-lait thickness."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Nêm lại muối biển và rưới nóng hổi lên thăn bò áp chảo, ức gà hay cốt-lết heo; dùng ngay khi xốt còn sánh ấm.",
+      "fr": "Rectifiez le sel et nappez aussitôt steaks poêlés, magret ou suprêmes de volaille.",
+      "en": "Adjust sea salt and spoon warm over seared steak, duck breast, or pork chops right away."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Khi đổ rượu Cognac vào chảo nóng, LUÔN nhấc chảo khỏi bếp gas trước để tránh bùng lửa bất ngờ — an toàn trước rồi mới tận hưởng mùi thơm tuyệt phẩm!",
+    "fr": "Éloignez toujours la poêle de la flamme avant de verser le Cognac, puis remettez doucement sur le feu !",
+    "en": "Always pull the skillet off the gas flame before adding Cognac—safety first, gorgeous aroma second!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt đỉnh cùng Steak au Poivre áp chảo Medium-Rare và khoai tây chiên Frites giòn rụm.",
+      "fr": "Incontournable avec un Steak au Poivre saignant et des frites maison.",
+      "en": "Iconic with medium-rare Steak au Poivre and crisp golden frites."
+    },
+    {
+      "vi": "Chấm bánh mì Baguette hoặc rưới lên khoai tây nghiền bơ cũng ngon khó cưỡng.",
+      "fr": "Tout aussi irrésistible sur une purée au beurre ou avec de la baguette.",
+      "en": "Equally irresistible spooned over buttered mash or mopped up with baguette."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

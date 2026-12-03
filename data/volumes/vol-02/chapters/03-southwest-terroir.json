@@ -1,0 +1,111 @@
+{
+  "id": "03-southwest-terroir",
+  "number": 3,
+  "color": "#9C4A2D",
+  "title": {
+    "vi": "Chương 3 · Tây Nam: Vịt Confit, Xứ Basque & Bordeaux",
+    "fr": "Chap. 3 · Sud-Ouest : Canard, Pays Basque & Bordeaux",
+    "en": "Ch.3 · Southwest: Duck, Basque Country & Bordeaux"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Vịt Confit, Gà Xứ Basque, Cassoulet Toulouse & Canelé",
+    "fr": "CH.3 · Confit de Canard, Poulet Basquaise, Cassoulet & Canelé",
+    "en": "CH.3 · Duck Confit, Basque Chicken, Cassoulet & Canelé"
+  },
+  "pill_label": {
+    "vi": "Ch.3 Tây Nam",
+    "fr": "Ch.3 Sud-Ouest",
+    "en": "Ch.3 Southwest"
+  },
+  "region": {
+    "vi": "Nouvelle-Aquitaine · Occitanie (Toulouse)",
+    "fr": "Nouvelle-Aquitaine · Occitanie",
+    "en": "Nouvelle-Aquitaine · Occitanie"
+  },
+  "mentor_id": "tante_margaux_bordeaux",
+  "recipes": [
+    "confit-de-canard-sarladaise",
+    "poulet-basquaise",
+    "cassoulet-de-toulouse",
+    "canele-de-bordeaux"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bordeaux_perigord.png",
+    "mentor_id": "tante_margaux_bordeaux",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · XỨ SỞ MỠ VỊT, ỚT ESPELETTE & VANG BORDEAUX",
+      "fr": "CHAPITRE 3 · TERRES DE CANARD, ESPELETTE ET BORDEAUX",
+      "en": "CHAPTER 3 · DUCK FAT, ESPELETTE & BORDEAUX"
+    },
+    "title": {
+      "vi": "Tây Nam Trù Phú\nVịt Confit, Toulouse & Bordeaux",
+      "fr": "Généreux Sud-Ouest\nConfit, Toulouse & Bordeaux",
+      "en": "Generous Southwest\nConfit, Toulouse & Bordeaux"
+    },
+    "lead": {
+      "vi": "Đới ẩm thực hào sảng nhất nước Pháp: vịt nấu chậm da giòn tan Périgord, gà ớt chuông xứ Basque, thố đậu trắng Cassoulet Toulouse và bánh Canelé vỏ caramel Bordeaux.",
+      "fr": "La table la plus généreuse de France : confit de canard, poulet basquaise, cassoulet toulousain et canelés caramélisés.",
+      "en": "France's most bountiful table: crispy Périgord duck confit, Basque pepper chicken, Toulouse cassoulet, and rum-vanilla canelés."
+    },
+    "landmark_name": {
+      "vi": "Lâu Đài Vang Bordeaux & Thung Lũng Dordogne",
+      "fr": "Châteaux de Bordeaux & Vallée de la Dordogne",
+      "en": "Bordeaux Wine Châteaux & Dordogne Valley"
+    },
+    "landmark_place": {
+      "vi": "Nouvelle-Aquitaine & Occitanie",
+      "fr": "Nouvelle-Aquitaine & Occitanie",
+      "en": "Nouvelle-Aquitaine & Occitanie"
+    },
+    "story": {
+      "vi": "Kỹ thuật Confit ra đời hàng thế kỷ trước khi có tủ lạnh: nấu chậm đùi vịt trong chính mỡ vịt ở nhiệt thấp tạo lớp thịt tan mềm và da giòn như kính.",
+      "fr": "Le confit est né pour conserver le canard : une cuisson lente dans sa graisse offre une chair fondante et une peau dorée.",
+      "en": "Born centuries before refrigeration, slow-poaching duck in its own fat creates fork-tender meat under glass-crisp skin."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Đùi vịt & Mỡ vịt tự thắng",
+        "Ớt Piment d'Espelette / Ớt bột dịu",
+        "Đậu trắng & Vani–Rhum Bordeaux"
+      ],
+      "fr": [
+        "Cuisses et graisse de canard",
+        "Piment d'Espelette",
+        "Haricots blancs & Rhum-Vanille"
+      ],
+      "en": [
+        "Duck Legs & Rendered Fat",
+        "Espelette Pepper",
+        "White Beans & Rum-Vanilla"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Nướng bánh Canelé ở 240°C trong 12 phút đầu rồi hạ 180°C!</b><span>Cú sốc nhiệt đầu tạo vỏ caramel nâu bóng giòn rụm bao lấy lõi mềm mịn.</span>",
+      "fr": "<b>Démarrez les Canelés à 240°C pendant 12 min !</b><span>Ce choc thermique forme la croûte caramélisée signature.</span>",
+      "en": "<b>Blast Canelés at 240°C for the first 12 minutes!</b><span>That initial heat shock builds their signature dark crisp crust.</span>"
+    },
+    "card_descs": {
+      "confit-de-canard-sarladaise": {
+        "vi": "Đùi vịt ướp muối thảo mộc nấu chậm nhiệt thấp áp chảo da giòn ăn kèm khoai tây tỏi mỡ vịt (Périgord).",
+        "fr": "Cuisse de canard confite à peau croustillante et pommes sarladaises à l'ail.",
+        "en": "Slow-cooked crispy duck leg confit paired with garlic-parsley Sarladaise potatoes."
+      },
+      "poulet-basquaise": {
+        "vi": "Gà ta hầm ớt chuông đỏ xanh, cà chua chín và ớt ấm hương trái cây Espelette (Pays Basque).",
+        "fr": "Poulet mijoté en piperade de poivrons, tomates et piment d'Espelette.",
+        "en": "Chicken braised in sweet red-green pepper piperade with warm Basque Espelette chili."
+      },
+      "cassoulet-de-toulouse": {
+        "vi": "Thố đậu trắng hầm vịt, xúc xích tỏi nướng tạo lớp váng vàng giòn trứ danh (Occitanie · Toulouse).",
+        "fr": "Haricots blancs fondants mijotés au canard et saucisse de Toulouse gratinés au four.",
+        "en": "Iconic Toulouse clay-pot bake of creamy white beans, duck, and garlic sausage."
+      },
+      "canele-de-bordeaux": {
+        "vi": "Bánh trụ khía vỏ caramel nâu giòn thơm rhum và vani Bourbon, ruột mềm ẩm như kem trứng (Bordeaux).",
+        "fr": "Petit gâteau bordelais à croûte caramélisée croquante et cœur fondant vanille-rhum.",
+        "en": "Fluted Bordeaux pastries with dark crackling caramel shells and custardy rum-vanilla centers."
+      }
+    }
+  }
+}

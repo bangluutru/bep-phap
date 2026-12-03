@@ -1,0 +1,216 @@
+{
+  "id": "flammekueche-alsacienne",
+  "chapter_id": "02-loire-east-alps",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "hauts-de-france"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "folk",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Strasbourg & Làng Vang Alsace · Grand Est",
+    "fr": "Strasbourg & Alsace · Grand Est",
+    "en": "Strasbourg & Alsace · Grand Est"
+  },
+  "region": {
+    "vi": "Đông – Trung · Grand Est (Alsace)",
+    "fr": "Est & Centre · Grand Est",
+    "en": "East-Central · Grand Est (Alsace)"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Nướng Giòn Flammekueche Alsace",
+    "fr": "Tarte Flambée · Flammekueche",
+    "en": "Alsace Crisp Flammekueche"
+  },
+  "phonetic": {
+    "ipa": "/flam.kyʃ al.za.sjɛn/",
+    "vi_read": "Phờ-lam-kuy-sơ An-da-xiên",
+    "search_ascii": "flammekueche tarte flambee alsace banh nuong gion kem hanh grand est"
+  },
+  "time": "30'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Vỏ Mỏng Như Giấy & Khói Lò Thơm",
+        "fr": "Pâte Fine Craquante & Fumée",
+        "en": "Paper-Thin Crisp & Smoky Cream"
+      },
+      "note": {
+        "vi": "Món bánh nướng lửa rừng Alsace ('Tarte Flambée'): đế không men cán mỏng 1.5 mm phết kem chua trắng, hành tây mỏng và thịt xông khói nướng 8 phút giòn rụm.",
+        "fr": "Spécialité paysanne d'Alsace : pâte sans levure étalée très finement, fromage blanc-crème, oignons et lardons saisis au four brûlant.",
+        "en": "Alsace's hearth-fired flatbread: yeast-free paper-thin dough topped with tangy cream, onions, and smoky bacon baked crisp in 8 minutes."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng T55 (làm đế không men)",
+      "fr": "Farine de blé T55",
+      "en": "All-purpose flour",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Nước ấm, dầu ăn trung tính & 1/2 tsp muối",
+      "fr": "Eau tiède, huile neutre et sel",
+      "en": "Warm water, neutral oil & salt",
+      "amount": "125 ml + 2 tbsp"
+    },
+    {
+      "vi": "Kem Crème fraîche + Phô mai tươi Fromage Blanc",
+      "fr": "Crème fraîche et fromage blanc",
+      "en": "Crème fraîche & quark/Greek yogurt",
+      "amount": "100 g + 100 g"
+    },
+    {
+      "vi": "Hành tây trắng/vàng thái lát thật mỏng",
+      "fr": "Oignons blancs émincés très fins",
+      "en": "Paper-thin sliced onions",
+      "amount": "2 củ vừa"
+    },
+    {
+      "vi": "Ba chỉ xông khói cắt thanh mảnh (Lardons)",
+      "fr": "Lardons fumés fins",
+      "en": "Thinly cut smoky bacon lardons",
+      "amount": "160 g"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, tiêu đen & hành tăm",
+      "fr": "Noix de muscade, poivre et ciboulette",
+      "en": "Nutmeg, black pepper & chives",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Fromage Blanc → Trộn sữa chua Hy Lạp không đường (Greek Yogurt) 1:1 cùng Crème fraîche hoặc Cream Cheese tạo nền kem thanh.",
+      "fr": "Fromage blanc → Remplacez par du yaourt grec nature épais mélangé 50/50 avec de la crème fraîche.",
+      "en": "Fromage blanc → Blend thick plain Greek yogurt 50/50 with crème fraîche or sour cream."
+    },
+    {
+      "vi": "Nhiệt lò cao → Làm nóng lò 250°C kèm khay nướng bên trong rồi trượt bánh lên khay nóng cho đế phồng giòn kiểu lò củi!",
+      "fr": "Four brûlant → Préchauffez la plaque à 250°C avant d'y glisser la tarte pour un fond ultra-croustillant.",
+      "en": "Blazing oven → Preheat your baking sheet at 250°C before sliding the flatbread onto it for wood-oven crispness."
+    },
+    {
+      "vi": "Biến tấu Gratinée / Forestière → Rắc thêm 60 g Emmental bào (bản Gratinée) hoặc nấm mỡ thái mỏng (bản Forestière) nếu thích đậm đà hơn.",
+      "fr": "Variantes → Ajoutez 60 g d'Emmental (Gratinée) ou des champignons émincés (Forestière) selon l'envie.",
+      "en": "Variations → Add 60 g grated Emmental (Gratinée) or thin sliced mushrooms (Forestière) if desired."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Nhồi nhanh bột mì, nước ấm, 2 tbsp dầu ăn và 1/2 tsp muối trong 4 phút thành khối mịn đàn hồi; bọc kín để nghỉ 15 phút (không cần men nở).",
+      "fr": "Pétrissez farine, eau, huile et sel 4 min en boule lisse sans levure ; laissez détendre 15 min.",
+      "en": "Knead flour, warm water, oil, and salt 4 min into a smooth yeast-free dough; rest covered 15 min."
+    },
+    {
+      "num": 2,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Thái hành tây thật mỏng bằng dao sắc (có thể chần nước sôi 20 giây vắt ráo để hành ngọt dịu); cắt ba chỉ xông khói thành sợi mảnh.",
+      "fr": "Émincez les oignons très finement (blanchissez 20 s si souhaité) et coupez les lardons en fines allumettes.",
+      "en": "Slice onions paper-thin (blanch 20 sec if desired for sweetness) and cut bacon into thin strips."
+    },
+    {
+      "num": 3,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn đều Crème fraîche, Fromage Blanc (hoặc sữa chua Hy Lạp), 1 nhúm nhục đậu khấu, muối và tiêu đen mới xay.",
+      "fr": "Mélangez crème fraîche, fromage blanc, muscade, sel et poivre noir en crème lisse.",
+      "en": "Stir crème fraîche, fromage blanc (or Greek yogurt), nutmeg, salt, and pepper until smooth."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Chia bột làm 2 phần, cán thật mỏng (1.5–2 mm) hình chữ nhật hoặc bầu dục trên giấy nến, chừa viền mỏng 1 cm.",
+      "fr": "Divisez en 2 pâtons et étalez très finement (1,5 mm) sur papier cuisson en rectangles ou ovales.",
+      "en": "Divide dough in two and roll paper-thin (1.5–2 mm) directly onto parchment paper."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Phết đều lớp kem trắng kín mặt đế, rải hành tây mỏng và ba chỉ xông khói sống (hoặc áp chảo sơ nếu lát dày) đều khắp bánh.",
+      "fr": "Étalez la crème en couche régulière puis parsemez d'oignons fins et de lardons répartis partout.",
+      "en": "Spread cream mixture evenly to the edges, then scatter sliced onions and smoky bacon across."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Trượt cả giấy nến lên khay đã làm nóng sẵn 250°C nướng 8–10 phút đến khi rìa bánh xém nâu giòn tan và thịt săn thơm; cắt miếng chữ nhật ăn nóng.",
+      "fr": "Glissez sur la plaque brûlante à 250°C pour 8–10 min jusqu'à bords dorés croustillants ; servez aussitôt.",
+      "en": "Slide onto preheated 250°C sheet and bake 8–10 min until blistered and crackling crisp; slice and eat hot."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Khác Pizza Ý dày mềm, Flammekueche Alsace càng cán mỏng càng ngon — khi nhấc miếng bánh lên thấy thẳng tắp giòn rụm như bánh tráng nướng Pháp là chuẩn nhất!",
+    "fr": "Plus la pâte est fine, meilleure elle est : elle doit croustiller comme une fine tuile à la sortie du four !",
+    "en": "Unlike puffy pizza, Alsace Flammekueche shines paper-thin—every wedge should snap crisply in your fingers!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đặt cả tấm gỗ Flammekueche giữa bàn để mọi người cùng cuốn nhẹ ăn tay khi bánh vừa ra lò nóng hổi.",
+      "fr": "Partagez sur une planche en bois au centre de la table en roulant légèrement chaque part chaude.",
+      "en": "Serve on a wooden board in the center of the table, folding warm crisp slices by hand."
+    },
+    {
+      "vi": "Phối hợp hoàn hảo với rượu vang trắng Alsace khô mát hoặc nước táo có ga lạnh.",
+      "fr": "Accord idéal avec un vin blanc sec d'Alsace ou un jus de pomme pétillant bien frais.",
+      "en": "Pairs brilliantly with crisp Alsace white wine or cold sparkling apple juice."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

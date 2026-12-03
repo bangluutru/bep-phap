@@ -1,0 +1,93 @@
+{
+  "minh": {
+    "id": "minh",
+    "name": {
+      "vi": "Minh — Bạn Bếp Việt–Pháp",
+      "fr": "Minh — Compagnon de Cuisine",
+      "en": "Minh — Home Cook Guide"
+    },
+    "role": {
+      "vi": "Người dẫn chuyện",
+      "fr": "Narrateur",
+      "en": "Narrator"
+    },
+    "avatar": "assets/shared/minh_smile.png",
+    "avatar_smile": "assets/shared/minh_smile.png",
+    "avatar_wow": "assets/shared/minh_wow.png"
+  },
+  "chef_henri_paris": {
+    "id": "chef_henri_paris",
+    "name": {
+      "vi": "Bếp Trưởng Henri (Paris)",
+      "fr": "Chef Henri de Paris",
+      "en": "Chef Henri of Paris"
+    },
+    "region": "paris-loire",
+    "specialty": {
+      "vi": "5 Xốt Mẹ Escoffier, Bistro Paris & kỹ pháp Fond – Roux",
+      "fr": "5 Sauces Mères d'Escoffier, Bistro parisien & fonds",
+      "en": "Escoffier's 5 Mother Sauces, Paris Bistro & Stocks"
+    },
+    "avatar": "assets/shared/chef_henri_paris.png"
+  },
+  "madame_claire_normandie": {
+    "id": "madame_claire_normandie",
+    "name": {
+      "vi": "Bà Claire (Normandie)",
+      "fr": "Madame Claire de Normandie",
+      "en": "Madame Claire of Normandy"
+    },
+    "region": "nord-ouest",
+    "specialty": {
+      "vi": "Bơ lên men, Crème fraîche, rượu táo Cidre & Galette Bretagne",
+      "fr": "Beurre de baratte, crème fraîche, cidre & galettes",
+      "en": "Cultured Butter, Crème Fraîche, Cider & Breton Galettes"
+    },
+    "avatar": "assets/shared/madame_claire_normandie.png"
+  },
+  "monsieur_paul_lyon": {
+    "id": "monsieur_paul_lyon",
+    "name": {
+      "vi": "Ông Paul (Lyon & Bourgogne)",
+      "fr": "Monsieur Paul de Lyon",
+      "en": "Monsieur Paul of Lyon"
+    },
+    "region": "est-centre",
+    "specialty": {
+      "vi": "Nồi gang Cocotte, hầm rượu vang, Bouchon Lyon & phô mai Alps",
+      "fr": "Cocotte mijotée, vins de Bourgogne, bouchons & Alpes",
+      "en": "Cast-Iron Braises, Burgundy Wines, Lyonnais & Alpine Cheese"
+    },
+    "avatar": "assets/shared/monsieur_paul_lyon.png"
+  },
+  "tante_margaux_bordeaux": {
+    "id": "tante_margaux_bordeaux",
+    "name": {
+      "vi": "Cô Margaux (Bordeaux)",
+      "fr": "Tante Margaux de Bordeaux",
+      "en": "Aunt Margaux of Bordeaux"
+    },
+    "region": "sud-ouest",
+    "specialty": {
+      "vi": "Vịt Confit Périgord, ớt Espelette xứ Basque & bánh Canelé",
+      "fr": "Confit de canard, piment d'Espelette & canelés bordelais",
+      "en": "Périgord Duck Confit, Basque Peppers & Bordeaux Canelés"
+    },
+    "avatar": "assets/shared/tante_margaux_bordeaux.png"
+  },
+  "mamie_solange_provence": {
+    "id": "mamie_solange_provence",
+    "name": {
+      "vi": "Bà Nội Solange (Marseille)",
+      "fr": "Mamie Solange de Provence",
+      "en": "Grandma Solange of Provence"
+    },
+    "region": "mediterranee",
+    "specialty": {
+      "vi": "Dầu olive, Herbes de Provence, súp cá Bouillabaisse & bếp đảo Corse",
+      "fr": "Huile d'olive, herbes de Provence, bouillabaisse & Corse",
+      "en": "Olive Oil, Herbes de Provence, Bouillabaisse & Corsica"
+    },
+    "avatar": "assets/shared/mamie_solange_provence.png"
+  }
+}

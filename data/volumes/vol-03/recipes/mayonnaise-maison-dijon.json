@@ -1,0 +1,209 @@
+{
+  "id": "mayonnaise-maison-dijon",
+  "chapter_id": "04-vinaigrettes-pan-sauces",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "normandie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Kinh Điển Bàn Ăn Pháp · Paris",
+    "fr": "Cuisine Bourgeoise · France",
+    "en": "Classic French Kitchen"
+  },
+  "region": {
+    "vi": "Paris · Xốt Trứng Đánh Tay",
+    "fr": "Paris · Émulsion Froide",
+    "en": "Paris · Cold Emulsion"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Xốt Trứng Đánh Tay Mayonnaise Pháp",
+    "fr": "Mayonnaise Maison à la Dijon",
+    "en": "French Hand-Whisked Mayonnaise"
+  },
+  "phonetic": {
+    "ipa": "/ma.jɔ.nɛz mɛ.zɔ̃/",
+    "vi_read": "Ma-yô-ne Mê-dông",
+    "search_ascii": "mayonnaise maison dijon xot trung danh tay phap oeufs mayo"
+  },
+  "time": "8'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 0
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Bông Mịn Không Ngọt & Đậm Dijon",
+        "fr": "Ferme, Satinée & Sans Sucre",
+        "en": "Firm, Glossy & Unsweetened Dijon"
+      },
+      "note": {
+        "vi": "Khác Mayonnaise công nghiệp ngọt lợ, bản đánh tay Pháp chỉ có lòng đỏ tươi, mù tạt Dijon, dầu hướng dương và vài giọt giấm — thơm béo thanh tao bất ngờ.",
+        "fr": "Loin des pots sucrés industriels : jaune frais, moutarde de Dijon, huile neutre et vinaigre montés en 3 minutes.",
+        "en": "Worlds apart from sweet jarred mayo: fresh yolk, Dijon, neutral oil, and vinegar whisked in 3 minutes."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Lòng đỏ trứng gà sạch cực tươi (nhiệt độ phòng)",
+      "fr": "1 gros jaune d'œuf extra-frais tempéré",
+      "en": "1 large room-temp fresh egg yolk",
+      "amount": "1 cái"
+    },
+    {
+      "vi": "Mù tạt Dijon mịn (Moutarde de Dijon)",
+      "fr": "Moutarde de Dijon",
+      "en": "Smooth Dijon mustard",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Dầu thực vật trung tính (hướng dương/hạt cải)",
+      "fr": "Huile neutre (tournesol ou pépins)",
+      "en": "Neutral sunflower or grapeseed oil",
+      "amount": "180 ml"
+    },
+    {
+      "vi": "Giấm vang trắng hoặc nước cốt chanh vàng",
+      "fr": "Vinaigre de vin blanc ou citron",
+      "en": "White wine vinegar or lemon juice",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Muối biển hạt mịn & Tiêu trắng mới xay",
+      "fr": "Sel fin et poivre blanc",
+      "en": "Fine sea salt & white pepper",
+      "amount": "1/3 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Trứng ăn sống an toàn tại VN → Dùng trứng gà thanh trùng (Pasteurized) bán tại AEON, Annam, WinMart và để ngoài 20 phút cho hết lạnh.",
+      "fr": "Œufs frais → Choisissez des œufs extra-frais ou pasteurisés sortis 20 min avant pour réussir l'émulsion.",
+      "en": "Egg safety → Use ultra-fresh or pasteurized eggs warmed 20 min at room temp for guaranteed emulsification."
+    },
+    {
+      "vi": "Tránh dùng 100% dầu Olive EVOO → Dầu Olive đánh mạnh dễ đắng chát; hãy dùng dầu hướng dương hoặc pha tối đa 30% dầu Olive dịu.",
+      "fr": "Choix de l'huile → L'huile d'olive pure peut devenir amère au fouet ; préférez tournesol ou 70/30.",
+      "en": "Oil pick → Pure EVOO can turn bitter when whipped vigorously; use neutral oil or a gentle 70/30 blend."
+    },
+    {
+      "vi": "Cứu Mayonnaise tách dầu → Cho 1 tsp mù tạt (hoặc 1 thìa nước ấm) vào tô sạch, nhỏ từng giọt xốt hỏng vào đánh mạnh tay sẽ đặc lại ngay!",
+      "fr": "Sauvetage → Mettez 1 c.à.c de moutarde dans un bol propre et incorporez la mayonnaise ratée goutte à goutte !",
+      "en": "Rescue split mayo → Place 1 tsp mustard or warm water in a clean bowl and whisk the broken mayo in drop by drop!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_1.png",
+      "vi": "Đặt 1 chiếc khăn ẩm gấp tròn dưới đáy tô trộn để cố định tô không bị xoay trượt khi một tay rót dầu, một tay đánh phới lồng.",
+      "fr": "Calez votre bol sur un torchon humide roulé en couronne pour garder les deux mains libres.",
+      "en": "Anchor your mixing bowl on a damp rolled towel so it stays steady while you pour and whisk."
+    },
+    {
+      "num": 2,
+      "icon": "whisk",
+      "badge": "1'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh quyện 1 lòng đỏ trứng nhiệt độ phòng với 1 tbsp mù tạt Dijon, muối và tiêu trắng đến khi hỗn hợp sệt vàng đều.",
+      "fr": "Mélangez vivement le jaune tempéré, la moutarde de Dijon, sel et poivre jusqu'à pâte lisse.",
+      "en": "Whisk room-temp egg yolk, Dijon mustard, salt, and white pepper until smooth and thick."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Nhỏ từng giọt dầu đầu tiên (khoảng 2 tbsp đầu) thật CHẬM vừa nhỏ vừa đánh liên tục đến khi thấy hỗn hợp bắt đầu đặc sánh sáng màu.",
+      "fr": "Ajoutez les 2 premières cuillères d'huile goutte à goutte en fouettant sans arrêt pour lancer l'émulsion.",
+      "en": "Drip the first 2 tbsp oil very slowly drop by drop while whisking continuously to set the emulsion."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Khi xốt đã kết nhũ đặc, rót tiếp phần dầu còn lại thành dòng mảnh đều tay — xốt sẽ dày bóng đến mức phới lồng dựng đứng được!",
+      "fr": "Une fois prise, versez le reste de l'huile en filet régulier jusqu'à obtenir une mayonnaise ferme et brillante.",
+      "en": "Once thickened, stream remaining oil steadily while whisking until stiff, glossy, and satin-smooth."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "1'",
+      "image": "steps/step_5.png",
+      "vi": "Khuấy 1 tbsp giấm vang trắng (hoặc nước cốt chanh) vào để làm dịu độ béo và sáng màu kem trắng ngà.",
+      "fr": "Incorporez le vinaigre blanc ou jus de citron qui blanchit et rafraîchit instantanément la sauce.",
+      "en": "Whisk in white wine vinegar or lemon juice—watch the mayo brighten and lighten immediately."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Bọc kín bảo quản ngăn mát tủ lạnh và dùng hết trong 2 ngày; thưởng thức cùng trứng luộc Œufs Mayo, hải sản hay khoai chiên.",
+      "fr": "Filmez au frais et consommez sous 48 h avec œufs durs, fruits de mer ou crudités.",
+      "en": "Cover chilled and enjoy within 48 hours alongside hard-boiled eggs, cold seafood, or frites."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Từ 1 tô Mayonnaise chuẩn này, thêm thìa mù tạt hạt + thảo mộc ra Rémoulade; thêm cà chua + Cognac ra Sauce Cocktail; thêm tỏi nghệ tây ra Rouille!",
+    "fr": "Une Mayonnaise réussie ouvre dix portes : Rémoulade au céleri, Sauce Tartare aux câpres, Rouille safranée !",
+    "en": "One perfect batch of homemade mayo unlocks Rémoulade, Tartare, Cocktail, and Saffron Rouille!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Trứ danh nhất là món khai vị Bistro Œufs Mayonnaise (trứng luộc chín lòng dẻo phủ ngập Mayo rắc hành tăm).",
+      "fr": "Star des bistrots parisiens sur des œufs durs (Œufs Mayo) parsemés de ciboulette.",
+      "en": "Star of Paris bistros spooned generously over jammy boiled eggs (Œufs Mayo) with chives."
+    },
+    {
+      "vi": "Chấm tôm luộc Court-Bouillon, măng tây lạnh, khoai tây chiên Frites hay rau củ tươi.",
+      "fr": "Idéale avec crevettes pochées, frites maison, artichauts ou bâtonnets de légumes.",
+      "en": "Divine with poached shrimp, crisp frites, steamed artichokes, or garden crudités."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

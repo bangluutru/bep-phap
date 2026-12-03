@@ -1,0 +1,203 @@
+{
+  "id": "pain-aux-noix-auvergne",
+  "chapter_id": "01-rustic-sourdough-breads",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "regional",
+  "heritage_tags": [
+    "boulangerie",
+    "cheese_wine"
+  ],
+  "origin_place": {
+    "vi": "Périgord & Grenoble (Auvergne-Rhône-Alpes)",
+    "fr": "Grenoble & Auvergne-Rhône-Alpes",
+    "en": "Grenoble & Auvergne-Rhône-Alpes"
+  },
+  "region": {
+    "vi": "Đông – Trung · Bánh Mì Óc Chó",
+    "fr": "Est & Centre · Pain aux Noix",
+    "en": "East-Central · Walnut Loaf"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Bánh Mì Hạt Óc Chó Pain aux Noix",
+    "fr": "Pain aux Noix de Grenoble",
+    "en": "French Toasted Walnut Bread"
+  },
+  "phonetic": {
+    "ipa": "/pɛ̃ o nwa/",
+    "vi_read": "Panh ô Noa",
+    "search_ascii": "pain aux noix grenoble auvergne banh mi hat oc cho pho mai"
+  },
+  "time": "45' (+ủ)",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 2,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Bùi Béo Hạt Rang & Ruột Tím Nhẹ",
+        "fr": "Boisé, Croquant & Mie Parfumé",
+        "en": "Nutty Crunch & Toasty Hearth Crumb"
+      },
+      "note": {
+        "vi": "Ngôi sao của mọi bàn phô mai mùa thu nước Pháp: nhân óc chó rang thơm tỏa lớp màu nâu tím dịu tự nhiên vào từng thớ ruột bánh mì đồng quê.",
+        "fr": "Star automnale des plateaux de fromages : les noix grillées teintent doucement la mie d'un subtil gris-violacé.",
+        "en": "Star of autumn French cheese boards: toasted walnuts tint the tender rustic crumb a faint violet-tan."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì số 13 / T65 + 60 g bột nguyên cám",
+      "fr": "Farine T65 + 60 g farine complète",
+      "en": "Bread flour + 60 g whole-wheat",
+      "amount": "340 g + 60 g"
+    },
+    {
+      "vi": "Hạt óc chó nguyên nhân rang thơm bẻ đôi",
+      "fr": "Cerneaux de noix grillés concassés",
+      "en": "Toasted walnut halves, broken",
+      "amount": "130 g"
+    },
+    {
+      "vi": "Nước lọc mát & Men khô nở nhanh",
+      "fr": "Eau fraîche et levure sèche",
+      "en": "Cool water & instant yeast",
+      "amount": "290 ml + 3 g"
+    },
+    {
+      "vi": "Mật ong rừng (nhấn vị bùi ngọt của hạt)",
+      "fr": "Miel doux (facultatif)",
+      "en": "Mild honey (optional)",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Muối biển hạt mịn",
+      "fr": "Sel fin de mer",
+      "en": "Fine sea salt",
+      "amount": "8 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Rang hạt óc chó trước khi trộn → Nướng hạt ở 170°C trong 8 phút rồi xoa bớt lớp vỏ lụa đắng giúp bánh thơm ngào ngạt và không chát!",
+      "fr": "Torréfier les noix → Passez les noix 8 min à 170°C puis frottez dans un torchon pour retirer la peau amère.",
+      "en": "Toast walnuts first → Roast 8 min at 170°C and rub in a towel to shed bitter skins for pure sweetness!"
+    },
+    {
+      "vi": "Trộn hạt ở lần gấp cuối → Chỉ rải hạt óc chó sau khi bột đã hình thành gluten để cạnh sắc của hạt không cắt đứt màng bột!",
+      "fr": "Incorporation tardive → Pliez les noix après la première poussée pour préserver le réseau de gluten.",
+      "en": "Fold nuts late → Fold walnuts in after initial gluten forms so sharp nut edges never tear the dough."
+    },
+    {
+      "vi": "Biến tấu hạt Việt Nam → Phối thêm 40 g nho khô hoặc sung khô cắt nhỏ tạo ổ Pain Noix-Figues siêu hợp phô mai dê và gan ngỗng.",
+      "fr": "Variante Noix-Figues → Ajoutez 40 g de figues sèches en dés : sublime avec Roquefort et chèvre !",
+      "en": "Walnut-Fig upgrade → Fold in 40 g diced dried figs for an unforgettable blue-cheese pairing!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Rang 130 g hạt óc chó trong lò 170°C khoảng 8 phút cho dậy mùi bùi, để nguội rồi bóp nhẹ tách bớt vỏ lụa đắng và bẻ miếng vừa.",
+      "fr": "Torréfiez les noix 8 min à 170°C, laissez tiédir, frottez l'excès de peau et concassez grossièrement.",
+      "en": "Toast walnuts 8 min at 170°C, cool, rub off loose bitter skins, and break into chunky pieces."
+    },
+    {
+      "num": 2,
+      "icon": "bowl",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn hai loại bột, nước mát, mật ong, muối và men khô; nhồi 6 phút thành khối bột dẻo mịn không dính tay.",
+      "fr": "Pétrissez les farines, eau, miel, sel et levure 6 min jusqu'à pâte souple et bien lisse.",
+      "en": "Knead flours, cool water, honey, salt, and yeast 6 min into a smooth, elastic dough."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Ấn dẹt khối bột, rải đều hạt óc chó rang lên mặt rồi gấp gập nhiều vòng nhẹ tay cho hạt phân bổ khắp bên trong.",
+      "fr": "Étalez la pâte, répartissez les noix grillées et repliez plusieurs fois pour les répartir partout.",
+      "en": "Pat dough flat, scatter toasted walnuts over top, and fold repeatedly until evenly studded."
+    },
+    {
+      "num": 4,
+      "icon": "clock",
+      "badge": "90'",
+      "image": "steps/step_4.png",
+      "vi": "Đậy kín tô bột ủ 90 phút (hoặc ủ lạnh 12 giờ cho hương đậm hơn) đến khi khối bột nở phồng gấp đôi.",
+      "fr": "Laissez lever 1h30 à couvert (ou une nuit au frais) jusqu'à volume doublé.",
+      "en": "Cover and proof 90 min (or overnight chilled) until doubled in size."
+    },
+    {
+      "num": 5,
+      "icon": "shape",
+      "badge": "45'",
+      "image": "steps/step_5.png",
+      "vi": "Tạo hình 1 ổ bầu dục (Bâtard) căng mịn mặt, đặt trên giấy nến ủ thêm 45 phút trong khi làm nóng lò 235°C kèm khay tạo hơi.",
+      "fr": "Façonnez en bâtard bien tendu, laissez apprêter 45 min pendant le préchauffage à 235°C.",
+      "en": "Shape into a taut oval bâtard, proof 45 min on parchment while preheating oven to 235°C with steam tray."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "32'",
+      "image": "steps/step_6.png",
+      "vi": "Rắc chút bột mì lên mặt, rạch 3 đường chéo sắc gọn và nướng 30–32 phút có hơi nước lúc đầu đến khi vỏ nâu giòn thơm lừng.",
+      "fr": "Farinez légèrement, grignez 3 entailles et cuisez 30–32 min avec buée jusqu'à croûte bien dorée.",
+      "en": "Dust lightly with flour, slash 3 diagonal cuts, and bake 30–32 min with initial steam until crisp."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Màu hơi ánh xám tím trong ruột Pain aux Noix hoàn toàn tự nhiên do chất tannin từ hạt óc chó gặp độ ẩm bột — đó chính là dấu hiệu nhận biết bánh thủ công thật!",
+    "fr": "La légère teinte violacée de la mie vient des tanins naturels des noix : signe d'un pain authentique !",
+    "en": "That subtle lavender-gray hue inside the crumb comes from natural walnut tannins—mark of an authentic loaf!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cặp đôi hoàn hảo số 1 với phô mai mốc xanh Roquefort, phô mai Brie chảy, Comté ủ hoặc phô mai dê mật ong.",
+      "fr": "Accord légendaire avec Roquefort, Brie coulant, Comté affiné ou chèvre frais au miel.",
+      "en": "Legendary match for blue Roquefort, creamy Brie, aged Comté, or honeyed goat cheese."
+    },
+    {
+      "vi": "Nướng lát bánh giòn phết bơ muối cho bữa sáng mùa thu giàu năng lượng lành mạnh.",
+      "fr": "Délicieux grillé au petit-déjeuner avec du beurre salé et un filet de miel.",
+      "en": "Wonderful toasted with salted butter and honey for a nourishing autumn breakfast."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

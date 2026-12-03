@@ -1,0 +1,217 @@
+{
+  "id": "bouillabaisse-de-marseille",
+  "chapter_id": "04-mediterranean-corsica",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "coastal",
+  "heritage_tags": [
+    "seafood_soup",
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Cảng Cổ Vieux-Port · Marseille (Provence)",
+    "fr": "Vieux-Port · Marseille (Provence)",
+    "en": "Old Port · Marseille (Provence)"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Provence-PACA",
+    "fr": "Midi Méditerranéen · Provence",
+    "en": "Mediterranean South · Provence"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "vi": "Xuân – Hè – Thu",
+    "fr": "Printemps – Automne",
+    "en": "Spring – Autumn"
+  },
+  "title": {
+    "vi": "Súp Hải Sản Nghệ Tây Bouillabaisse",
+    "fr": "Bouillabaisse de Marseille & Rouille",
+    "en": "Marseille Saffron Bouillabaisse"
+  },
+  "phonetic": {
+    "ipa": "/bu.ja.bɛs də maʁ.sɛj/",
+    "vi_read": "Bui-ya-bét đơ Mác-xây",
+    "search_ascii": "bouillabaisse de marseille sup hai san nghe tay rouille provence"
+  },
+  "time": "65'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.45,
+      "label": {
+        "vi": "Biển Cả, Nghệ Tây & Vỏ Cam Thơm",
+        "fr": "Marin, Safrané & Parfumé au Fenouil",
+        "en": "Saffron Sea, Fennel & Orange"
+      },
+      "note": {
+        "vi": "Viên ngọc cảng Marseille: nước súp cá đá nấu cùng củ thì là tây Fennel, vỏ cam, nhụy nghệ tây sóng sánh ăn kèm lát bánh mì phết xốt tỏi ớt Rouille.",
+        "fr": "Joyau marseillais : bouillon de poissons de roche au fenouil, zeste d'orange et safran, servi avec croûtons et rouille.",
+        "en": "Jewel of Marseille: rockfish broth perfumed with fennel, orange peel, and saffron, served over garlic-chili Rouille croutons."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Hỗn hợp cá biển (cá mú, cá hồng, cá chẽm) + xương cá",
+      "fr": "Assortiment de poissons fermes + arêtes",
+      "en": "Mixed firm sea fish + fish bones",
+      "amount": "800 g + 300 g"
+    },
+    {
+      "vi": "Tôm sú & Vẹm xanh/Nghêu làm sạch",
+      "fr": "Crevettes et moules nettoyées",
+      "en": "Prawns & scrubbed mussels/clams",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Củ thì là tây (Fennel), hành tây, hành boa-rô",
+      "fr": "Bulbe de fenouil, oignon et poireau",
+      "en": "Fennel bulb, onion & leek",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Cà chua chín băm, 4 tép tỏi & 1 dải vỏ cam vàng",
+      "fr": "Tomates concassées, ail et zeste d'orange",
+      "en": "Chopped tomatoes, garlic & orange strip",
+      "amount": "300 g + 1 dải"
+    },
+    {
+      "vi": "Nhụy nghệ tây Saffron, dầu olive & vang trắng",
+      "fr": "Safran, huile d'olive et vin blanc sec",
+      "en": "Saffron threads, EVOO & dry white wine",
+      "amount": "1 nhúm + 100 ml"
+    },
+    {
+      "vi": "Khoai tây ruột dẻo cắt khoanh dày 1.5 cm",
+      "fr": "Pommes de terre fermes en rondelles",
+      "en": "Firm potatoes sliced 1.5 cm",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Xốt Rouille (trứng, tỏi, ớt bột, EVOO) & Baguette",
+      "fr": "Sauce Rouille (jaune, ail, piment, huile) & pain",
+      "en": "Rouille (yolk, garlic, paprika, EVOO) & toast",
+      "amount": "1 chén nhỏ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá đá Marseille → Dùng cá mú, cá hồng đỏ, cá chẽm biển VN + đầu xương cá hầm nước dùng ngọt sâu cực kỳ chuẩn vị!",
+      "fr": "Poissons de roche → Utilisez mérou, vivaneau rouge et bar avec leurs têtes et arêtes pour un bouillon intense.",
+      "en": "Rockfish → Combine firm reef fish like grouper, red snapper, and sea bass plus bones for deep Mediterranean broth."
+    },
+    {
+      "vi": "Củ thì là tây Fennel → Mua tại Annam/siêu thị; không có thì dùng 2 nhánh cần tây + 1/2 tsp hạt tiểu hồi giã nhẹ lấy hương!",
+      "fr": "Fenouil → À défaut de bulbe frais, remplacez par 2 branches de céleri + 1/2 c.à.c de graines de fenouil.",
+      "en": "Fennel bulb → Swap with 2 celery stalks + ½ tsp lightly crushed fennel seeds for authentic anise-sea aroma."
+    },
+    {
+      "vi": "Không dùng vang trắng → Bỏ vang và thêm 1 tsp nước cốt chanh; giữ nguyên vỏ cam và nhụy nghệ tây cho đúng hồn Marseille.",
+      "fr": "Sans alcool → Omettez le vin blanc et ajoutez un filet de citron ; le safran et l'orange signent le bouquet.",
+      "en": "Alcohol-free → Skip white wine and add a splash of lemon; saffron, fennel, and orange carry the signature perfume."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Xào hành tây, hành boa-rô, củ thì là tây thái lát và 4 tép tỏi trong 3 tbsp dầu olive 6 phút cho thơm; cho cà chua, vỏ cam, nhụy nghệ tây và xương cá đảo đều.",
+      "fr": "Suez oignon, poireau, fenouil et ail dans l'huile d'olive 6 min ; ajoutez tomates, zeste d'orange, safran et arêtes.",
+      "en": "Sweat onion, leek, fennel, and garlic in olive oil 6 min; stir in tomatoes, orange zest, saffron, and fish bones."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "25'",
+      "image": "steps/step_2.png",
+      "vi": "Rưới vang trắng đun 2 phút, đổ 1.4 L nước sôi cùng xạ hương; đun sôi bùng rồi hạ vừa hầm 22 phút để dầu olive và nước cá nhũ hóa sóng sánh.",
+      "fr": "Déglacez au vin blanc, mouillez de 1,4 L d'eau bouillante avec thym ; cuisez 22 min à bon frémissement.",
+      "en": "Deglaze with wine, pour in 1.4 L boiling water and thyme, and simmer briskly 22 min so broth emulsifies."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Lọc nồi nước dùng qua rây thưa, dùng muôi ép mạnh xương và rau củ để lấy hết tinh chất đỏ cam đậm đặc; bỏ xác.",
+      "fr": "Passez le bouillon au chinois en pressant fortement légumes et parures pour extraire tout le suc.",
+      "en": "Strain broth through a coarse sieve, pressing vegetables and fish bones firmly to extract every drop of essence."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Làm Xốt Rouille: đánh 1 lòng đỏ trứng (hoặc 4 tbsp mayonnaise) với 1 tép tỏi băm, 1/2 tsp ớt bột Paprika, chút nhụy nghệ tây ngâm và dầu olive thành kem đỏ cam.",
+      "fr": "Sauce Rouille : montez jaune d'œuf (ou mayonnaise), ail écrasé, paprika, safran et huile d'olive en crème.",
+      "en": "Make Rouille: whisk yolk (or mayo), crushed garlic, paprika, steeped saffron, and olive oil into coral cream."
+    },
+    {
+      "num": 5,
+      "icon": "pot",
+      "badge": "18'",
+      "image": "steps/step_5.png",
+      "vi": "Đun sôi nước dùng đã lọc, nấu khoai tây 10 phút; thả khúc cá thịt chắc nấu 5 phút, sau cùng thả tôm và vẹm 3 phút vừa mở miệng.",
+      "fr": "Cuisez les pommes de terre 10 min dans le bouillon, ajoutez les poissons fermes 5 min puis crevettes et moules 3 min.",
+      "en": "Simmer potatoes 10 min in strained broth, add firm fish chunks 5 min, then prawns and mussels 3 min until open."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Chuẩn Marseille dọn riêng 2 phần: bát súp nóng rực màu nghệ tây đặt lát Baguette nướng phết Xốt Rouille, cùng đĩa cá hải sản và khoai tây bên cạnh!",
+      "fr": "Servez à la marseillaise : la soupe brûlante sur croûtons à la rouille, et les poissons sur un plat chaud à part !",
+      "en": "Serve Marseille-style: bowls of glowing saffron broth over Rouille-slathered toast alongside the warm seafood platter!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Tên 'Bouillabaisse' ghép từ 'bouillir' (đun sôi mạnh) và 'abaisser' (hạ lửa nhỏ) — chỉ đúng nhịp lửa ấy mới tạo được bát nước súp sánh óng sắc vàng cam không cần bột mì!",
+    "fr": "Bouillir fort puis abaisser le feu : c'est ce rythme qui lie l'huile d'olive et le poisson sans aucun épaississant !",
+    "en": "The name literally means 'boil hard, then lower the flame'—that rhythm naturally binds olive oil and fish broth!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết dày xốt tỏi ớt Rouille lên lát bánh mì nướng giòn thả vào đáy bát rồi chan ngập nước súp nghệ tây nóng hổi.",
+      "fr": "Tartinez les croûtons de rouille, posez au fond de l'assiette creuse et versez le bouillon safrané.",
+      "en": "Spread garlicky Rouille thick onto crisp toast in the bottom of your bowl and ladle glowing broth over."
+    },
+    {
+      "vi": "Gắp từng khúc cá biển chắc ngọt, tôm, vẹm và lát khoai tây thấm đẫm hương thì là tây – vỏ cam.",
+      "fr": "Dégustez ensuite poissons fermes, moules et pommes de terre imprégnées de safran et fenouil.",
+      "en": "Enjoy firm poached sea fish, sweet shellfish, and saffron-infused potatoes alongside."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

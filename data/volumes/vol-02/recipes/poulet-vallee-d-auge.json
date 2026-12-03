@@ -1,0 +1,215 @@
+{
+  "id": "poulet-vallee-d-auge",
+  "chapter_id": "01-north-northwest-butter",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "regional",
+  "heritage_tags": [
+    "braise_cocotte",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Thung Lũng Táo Pays d'Auge · Normandie",
+    "fr": "Pays d'Auge · Normandie",
+    "en": "Pays d'Auge · Normandy"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Normandie",
+    "fr": "Nord & Ouest · Normandie",
+    "en": "North-West · Normandy"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Gà Hầm Rượu Táo Kem Normandie",
+    "fr": "Poulet Vallée d'Auge au Cidre",
+    "en": "Normandy Cider & Cream Chicken"
+  },
+  "phonetic": {
+    "ipa": "/pu.lɛ va.le doʒ/",
+    "vi_read": "Pu-lê Va-lê Đô-giơ",
+    "search_ascii": "poulet vallee d auge ga ham ruou tao cidre kem creme fraiche normandie"
+  },
+  "time": "55'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Béo Mượt Kem & Thanh Hương Táo",
+        "fr": "Crémeux & Fruité au Cidre",
+        "en": "Creamy & Crisp Orchard Apple"
+      },
+      "note": {
+        "vi": "Bốn đặc sản vương miện của Normandie hội tụ trong 1 chiếc nồi gang: bơ Isigny, rượu táo Cidre khô, táo giòn áp chảo và kem Crème fraîche.",
+        "fr": "Les quatre joyaux de Normandie réunis en cocotte : beurre d'Isigny, cidre brut, pommes fondantes et crème fraîche.",
+        "en": "Normandy's four crown jewels in one pot: cultured butter, dry apple cider, sautéed orchard apples, and crème fraîche."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đùi gà ta góc tư chặt vừa miếng",
+      "fr": "Morceaux de poulet fermier",
+      "en": "Bone-in skin-on chicken thighs/legs",
+      "amount": "900 g"
+    },
+    {
+      "vi": "Rượu táo Cidre khô Normandie (hoặc 0% cồn)",
+      "fr": "Cidre brut de Normandie",
+      "en": "Dry Normandy apple cider",
+      "amount": "350 ml"
+    },
+    {
+      "vi": "Táo giòn chua dịu (Granny Smith / Envy) bổ cau",
+      "fr": "Pommes fermes en quartiers",
+      "en": "Firm tart-sweet apples, wedged",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Nấm mỡ trắng thái lát & Hành tím băm",
+      "fr": "Champignons de Paris et échalotes",
+      "en": "Sliced mushrooms & minced shallots",
+      "amount": "200 g + 2 củ"
+    },
+    {
+      "vi": "Kem tươi Crème fraîche dày béo",
+      "fr": "Crème fraîche épaisse normande",
+      "en": "Thick crème fraîche",
+      "amount": "180 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men Normandie & Cỏ xạ hương",
+      "fr": "Beurre de baratte et thym frais",
+      "en": "Cultured butter & fresh thyme",
+      "amount": "45 g + 3 nhánh"
+    },
+    {
+      "vi": "Rượu táo mạnh Calvados (tùy chọn)",
+      "fr": "Calvados (facultatif)",
+      "en": "Calvados apple brandy (optional)",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng Cidre/Calvados → Thay bằng 300 ml nước ép táo không đường + 50 ml nước hầm gà + 1.5 tsp giấm táo rất thơm ngon!",
+      "fr": "Sans alcool → Remplacez le cidre par 300 ml de jus de pomme pur + 50 ml de bouillon + 1,5 c.à.c de vinaigre de cidre.",
+      "en": "Alcohol-free → Replace cider with 300 ml pure unsweetened apple juice + 50 ml stock + 1.5 tsp cider vinegar."
+    },
+    {
+      "vi": "Rượu táo Cidre tại VN → Dễ tìm Strongbow Dry (vị táo nguyên bản ít ngọt) hoặc Cidre Pháp nhập khẩu tại Annam Gourmet / Tops Market.",
+      "fr": "Cidre au Vietnam → Choisissez un cidre brut peu sucré en supermarché ou l'alternative au jus de pomme.",
+      "en": "Cider pick → Look for dry French cider or dry apple cider; avoid overly sweet flavored ciders."
+    },
+    {
+      "vi": "Crème fraîche → Tự ủ 200 ml whipping cream + 2 tbsp sữa chua không đường 14 tiếng, hoặc dùng whipping cream + 1 tsp nước cốt chanh.",
+      "fr": "Crème fraîche → À défaut, utilisez de la crème entière avec une pointe de citron pour l'acidité.",
+      "en": "Crème fraîche → Heavy cream plus 1 tsp fresh lemon juice mimics Normandy cultured tang cleanly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "cocotte",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Áp chảo đùi gà lau khô trong 25 g bơ nóng lửa vừa-lớn 7 phút (mặt da trước) cho vàng rộm đều hai mặt rồi gắp ra đĩa.",
+      "fr": "Faites dorer le poulet salé dans 25 g de beurre 7 min sur toutes les faces ; réservez.",
+      "en": "Brown seasoned chicken in 25 g butter 7 min skin-side first until golden all over; set aside."
+    },
+    {
+      "num": 2,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Hạ lửa vừa xào hành tím băm và nấm mỡ 3 phút; rưới Calvados (nếu dùng) đảo 30 giây cho bay hết cồn, rồi đổ 350 ml rượu táo Cidre.",
+      "fr": "Suez échalotes et champignons 3 min, flambez au Calvados si souhaité puis versez le cidre brut.",
+      "en": "Sauté shallots and mushrooms 3 min; add optional Calvados briefly, then pour in dry apple cider."
+    },
+    {
+      "num": 3,
+      "icon": "cocotte",
+      "badge": "30'",
+      "image": "steps/step_3.png",
+      "vi": "Xếp gà cùng cỏ xạ hương và 1 lá nguyệt quế vào nồi, đậy nắp hầm lửa nhỏ liu riu 30 phút cho thịt gà chín mềm thơm hương táo.",
+      "fr": "Replacez le poulet avec thym et laurier ; couvrez et laissez mijoter doucement 30 min.",
+      "en": "Return chicken with thyme and bay leaf; cover and gently braise 30 min until tender."
+    },
+    {
+      "num": 4,
+      "icon": "flame",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Trong lúc chờ, áp chảo riêng các múi táo với 20 g bơ nóng 4 phút cho cạnh vàng caramel nhẹ mà miếng táo vẫn giữ độ giòn.",
+      "fr": "À part, faites dorer les quartiers de pommes dans 20 g de beurre 4 min sans les réduire en compote.",
+      "en": "Separately sear apple wedges in 20 g butter 4 min until golden-edged yet intact."
+    },
+    {
+      "num": 5,
+      "icon": "whisk",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Gắp thịt gà ra đĩa ấm; khuấy 180 ml Crème fraîche vào nồi nước hầm táo, đun sôi nhẹ 4 phút cho xốt sánh mượt màu kem ngà.",
+      "fr": "Retirez le poulet ; ajoutez la crème fraîche dans la cocotte et laissez réduire 4 min en sauce onctueuse.",
+      "en": "Lift chicken to a warm platter; whisk crème fraîche into cider broth and simmer 4 min until velvety."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt gà trở lại nồi áo đều xốt kem táo, xếp múi táo vàng óng lên trên và rắc ít mùi tây tươi băm nhỏ.",
+      "fr": "Remettez le poulet dans la sauce, disposez les pommes dorées autour et parsemez de persil.",
+      "en": "Nestle chicken back into the ivory cream sauce, crown with golden apples, and garnish with parsley."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Chọn táo xanh Granny Smith hoặc táo giòn hơi chua — vị chua thanh của táo cân bằng hoàn hảo độ béo ngậy của kem Crème fraîche Normandie!",
+    "fr": "Choisissez des pommes fermes légèrement acidulées : leur fraîcheur équilibre à merveille la richesse de la crème !",
+    "en": "Pick firm, slightly tart apples—their crisp acidity cuts right through the lush Normandy cream!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn nóng với cơm trắng bơ hành, mì trứng hoặc bánh mì nướng thấm đẫm xốt kem táo thơm lừng.",
+      "fr": "Servez avec du riz pilaf, des tagliatelles fraîches ou du pain chaud pour la sauce.",
+      "en": "Serve hot with buttered rice pilaf, egg pasta, or warm bread to soak up the cider cream."
+    },
+    {
+      "vi": "Mỗi miếng gắp kèm 1 lát táo áp chảo caramel và nấm mỡ tạo hương vị Thu–Đông Pháp vô cùng tinh tế.",
+      "fr": "Associez chaque bouchée de volaille à un quartier de pomme dorée et aux champignons.",
+      "en": "Pair every forkful of tender chicken with a wedge of caramelized apple and mushroom."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

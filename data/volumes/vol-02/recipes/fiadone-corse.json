@@ -1,0 +1,208 @@
+{
+  "id": "fiadone-corse",
+  "chapter_id": "04-mediterranean-corsica",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "corse"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "cheese_wine"
+  ],
+  "origin_place": {
+    "vi": "Đảo Ngọc Corse (Bastia · Ajaccio)",
+    "fr": "Corse (Bastia · Ajaccio)",
+    "en": "Corsica (Bastia · Ajaccio)"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Đảo Corse",
+    "fr": "Midi & Corse · Corse",
+    "en": "Mediterranean South · Corsica"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "vi": "Xuân – Hè",
+    "fr": "Printemps – Été",
+    "en": "Spring – Summer"
+  },
+  "title": {
+    "vi": "Bánh Phô Mai Chanh Vàng Fiadone Corse",
+    "fr": "Fiadone Corse au Citron",
+    "en": "Corsican Lemon Fiadone Cheesecake"
+  },
+  "phonetic": {
+    "ipa": "/fja.dɔn kɔʁs/",
+    "vi_read": "Phi-a-đôn Coóc-xơ",
+    "search_ascii": "fiadone corse banh pho mai tuoi chanh vang dao corse brocciu ricotta"
+  },
+  "time": "50' (+lạnh)",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 1,
+      "herbal": 2,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.5,
+      "label": {
+        "vi": "Thanh Nhẹ Không Bột Mì & Chanh Vàng",
+        "fr": "Léger Sans Farine & Zeste Citronné",
+        "en": "Flourless, Airy & Bright Citrus"
+      },
+      "note": {
+        "vi": "Bánh tráng miệng quốc hồn của đảo Corse: hoàn toàn KHÔNG bột mì, không đế bánh — chỉ phô mai tươi Brocciu, trứng gà, đường và thật nhiều vỏ chanh vàng!",
+        "fr": "Dessert emblématique de Corse : sans farine ni pâte, seulement brocciu frais, œufs, sucre et zeste de citron.",
+        "en": "Corsica's beloved signature dessert: zero flour and zero crust—just fresh whey cheese, eggs, sugar, and fragrant lemon zest!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phô mai tươi Ricotta (thay Brocciu Corse)",
+      "fr": "Brocciu frais corse (ou Ricotta fraîche)",
+      "en": "Fresh Brocciu or drained Ricotta",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Trứng gà tươi nhiệt độ phòng",
+      "fr": "Œufs frais à température ambiante",
+      "en": "Room-temperature fresh eggs",
+      "amount": "5 quả"
+    },
+    {
+      "vi": "Đường cát mịn",
+      "fr": "Sucre semoule",
+      "en": "Fine granulated sugar",
+      "amount": "130 g"
+    },
+    {
+      "vi": "Vỏ chanh vàng bào thật mịn (chỉ lớp vàng)",
+      "fr": "Zeste fin de 2 citrons bio non traités",
+      "en": "Finely grated zest of 2 lemons",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Nước cốt chanh vàng tươi",
+      "fr": "Jus de citron frais",
+      "en": "Fresh lemon juice",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Bơ lạt phết khuôn & 1 nhúm muối biển",
+      "fr": "Beurre pour le moule et pincée de sel",
+      "en": "Butter for pan & pinch sea salt",
+      "amount": "15 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phô mai Brocciu → Thay hoàn hảo bằng 500 g phô mai Ricotta (Annam/AEON/Lotte) lọc ráo qua khăn xô 30 phút cho bánh mịn nhẹ!",
+      "fr": "Brocciu corse → Remplacez par 500 g de Ricotta fraîche bien égouttée 30 min, le résultat est bluffant !",
+      "en": "Corsican Brocciu → 500 g fresh Ricotta drained 30 min in cheesecloth replicates Brocciu's airy delicacy!"
+    },
+    {
+      "vi": "Tự làm Ricotta → Đun 2 L sữa tươi chớm sôi, rót 4 tbsp chanh khuấy nhẹ tắt bếp 10 phút rồi lọc khăn thu ~450 g phô mai tươi!",
+      "fr": "Ricotta maison → Faites cailler 2 L de lait chaud avec 4 c.à.s de jus de citron et filtrez en étamine.",
+      "en": "DIY Ricotta → Curdle 2 L hot whole milk with 4 tbsp lemon juice, rest 10 min, and drain in cloth for fresh cheese!"
+    },
+    {
+      "vi": "Không dùng rượu mùi → Bỏ rượu Eau-de-vie, giữ vỏ 2 quả chanh vàng tươi và 1/2 tsp vani là bánh đã thơm ngất ngây.",
+      "fr": "Sans alcool → Omettez l'eau-de-vie corse : double zeste de citron frais et pointe de vanille parfument idéalement.",
+      "en": "Alcohol-free → Skip Corsican eau-de-vie—double fresh lemon zest and ½ tsp vanilla keep it radiant."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Đổ 500 g phô mai Ricotta ra rây lót giấy bếp để ráo bớt nước thừa 20 phút rồi dùng nĩa tán thật mịn mượt trong tô lớn.",
+      "fr": "Égouttez la Ricotta 20 min puis écrasez-la finement à la fourchette dans un grand saladier.",
+      "en": "Drain Ricotta 20 min, then mash smoothly with a fork in a large mixing bowl."
+    },
+    {
+      "num": 2,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Bào thật mịn phần vỏ vàng (tránh cùi trắng đắng) của 2 quả chanh vàng; vắt lấy 1.5 tbsp nước cốt chanh tươi.",
+      "fr": "Prélevez finement le zeste jaune de 2 citrons et pressez 1,5 c.à.s de jus frais.",
+      "en": "Finely grate yellow zest from 2 lemons (no bitter pith) and squeeze 1.5 tbsp fresh juice."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh 5 quả trứng với 130 g đường và 1 nhúm muối khoảng 3 phút cho tan mịn sáng màu (vừa bông nhẹ là được).",
+      "fr": "Fouettez les 5 œufs, le sucre et une pincée de sel 3 min jusqu'à mélange pâle et mousseux.",
+      "en": "Whisk 5 eggs, sugar, and a pinch of salt 3 min until pale, frothy, and dissolved."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Trộn đều phô mai Ricotta tán mịn, vỏ chanh bào và nước cốt chanh vào tô trứng thành hỗn hợp kem vàng sáng thơm lừng.",
+      "fr": "Incorporez délicatement la Ricotta écrasée, les zestes et le jus de citron jusqu'à appareil lisse.",
+      "en": "Fold smooth Ricotta, lemon zest, and juice gently into eggs until evenly blended."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "38'",
+      "image": "steps/step_5.png",
+      "vi": "Phết bơ và lót giấy nến khuôn tròn 22 cm, rót hỗn hợp vào; nướng lò 180°C trong 35–38 phút đến khi mặt bánh phồng nhẹ vàng nâu hổ phách.",
+      "fr": "Versez en moule rond de 22 cm beurré et chemisé ; cuisez 35–38 min à 180°C jusqu'à surface bien dorée.",
+      "en": "Pour into a buttered parchment-lined 22 cm round pan; bake 35–38 min at 180°C until deeply golden."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "120'",
+      "image": "steps/step_6.png",
+      "vi": "Tắt lò để bánh nguội tự nhiên (bánh sẽ hơi xẹp nhẹ xuống rất tự nhiên), sau đó ủ mát tủ lạnh ít nhất 2 giờ rồi cắt miếng thưởng thức mát lạnh.",
+      "fr": "Laissez refroidir tranquillement (le gâteau retombe un peu) puis réfrigérez 2 h minimum avant de trancher.",
+      "en": "Cool gradually (the cake gently settles), then chill at least 2 hours before slicing cool wedges."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Bánh Fiadone không chứa gluten và ít béo hơn hẳn Cheesecake Mỹ nhờ dùng phô mai tươi Ricotta/Brocciu — ăn lạnh giữa trưa hè cực kỳ nhẹ bụng mát thanh!",
+    "fr": "Sans gluten et tout léger grâce au fromage frais : servi bien frais, le Fiadone est le parfait dessert d'été !",
+    "en": "Naturally gluten-free and far lighter than cream-cheese cake—served chilled, Fiadone is pure summer refreshment!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức lạnh nguyên bản hoặc kèm vài quả dâu tây, mâm xôi tươi và 1 nhánh bạc hà xanh.",
+      "fr": "Dégustez bien frais nature ou accompagné de fraises, framboises et feuilles de menthe.",
+      "en": "Serve chilled on its own or beside fresh berries and a sprig of garden mint."
+    },
+    {
+      "vi": "Rất hợp dùng kèm trà xanh nhài thanh hoặc một ly trà chanh mật ong mát lạnh.",
+      "fr": "Délicieux avec un thé léger ou une infusion glacée au citron.",
+      "en": "Pairs wonderfully with fragrant jasmine tea or chilled honey-lemon iced tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

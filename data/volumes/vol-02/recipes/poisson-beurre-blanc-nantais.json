@@ -1,0 +1,217 @@
+{
+  "id": "poisson-beurre-blanc-nantais",
+  "chapter_id": "01-north-northwest-butter",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "pays-de-la-loire"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "coastal",
+  "heritage_tags": [
+    "mother_sauce",
+    "seafood_soup",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Thành phố Nantes · Pays de la Loire",
+    "fr": "Nantes · Pays de la Loire",
+    "en": "Nantes · Pays de la Loire"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Pays de la Loire",
+    "fr": "Nord & Ouest · Pays de la Loire",
+    "en": "North-West · Pays de la Loire"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "vi": "Xuân – Hè",
+    "fr": "Printemps – Été",
+    "en": "Spring – Summer"
+  },
+  "title": {
+    "vi": "Cá Biển Áp Chảo Xốt Beurre Blanc",
+    "fr": "Poisson au Beurre Blanc Nantais",
+    "en": "Sea Bass with Nantais Beurre Blanc"
+  },
+  "phonetic": {
+    "ipa": "/bœʁ blɑ̃ nɑ̃.tɛ/",
+    "vi_read": "Bơ Bờ-lăng Năng-te",
+    "search_ascii": "beurre blanc nantais ca bien ap chao xot bo trang pays de la loire"
+  },
+  "time": "22'",
+  "servings": "2",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.65,
+      "label": {
+        "vi": "Satin Bơ Trắng & Thanh Mát Biển",
+        "fr": "Satiné, Acidulé & Marin",
+        "en": "Pearly Butter & Crisp Sea"
+      },
+      "note": {
+        "vi": "Kiệt tác vùng Nantes ra đời nhờ đầu bếp Clémence Lefeuvre: không trứng, không bột mì — chỉ bơ lạnh đánh tan vào cốt vang Muscadet và hành tím!",
+        "fr": "Chef-d'œuvre de Clémence Lefeuvre à Nantes : sans œuf ni farine, juste du beurre froid monté dans une réduction au Muscadet.",
+        "en": "Born in Nantes by chef Clémence Lefeuvre: zero eggs, zero flour—pure cold butter emulsified into Muscadet and shallot reduction."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá chẽm / cá vược / cá tuyết còn da",
+      "fr": "Filets de bar, sandre ou cabillaud",
+      "en": "Skin-on sea bass or white fish fillets",
+      "amount": "2 miếng (340 g)"
+    },
+    {
+      "vi": "Bơ lạt thật lạnh cắt khối 1 cm",
+      "fr": "Beurre demi-sel très froid en dés",
+      "en": "Ice-cold butter cut in 1 cm cubes",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Hành tím Échalote băm siêu mịn",
+      "fr": "Échalotes finement ciselées",
+      "en": "Finely minced shallots",
+      "amount": "2 củ lớn"
+    },
+    {
+      "vi": "Rượu vang trắng khô Muscadet (hoặc 0% cồn)",
+      "fr": "Vin blanc sec Muscadet",
+      "en": "Dry white wine (Muscadet)",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Giấm vang trắng (hoặc giấm táo)",
+      "fr": "Vinaigre de vin blanc",
+      "en": "White wine vinegar",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Kem tươi Whipping cream (ổn định nhiệt tùy chọn)",
+      "fr": "Crème liquide (stabilisant optionnel)",
+      "en": "Heavy cream (optional stabilizer)",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Hành tăm băm, dầu olive, muối & tiêu trắng",
+      "fr": "Ciboulette, huile d'olive, sel, poivre",
+      "en": "Chives, olive oil, salt & white pepper",
+      "amount": "vừa đủ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng vang trắng → Thay bằng 80 ml nước lọc + 2 tbsp giấm táo + 1 tsp nước cốt chanh cô cạn cùng hành tím băm.",
+      "fr": "Sans alcool → Remplacez le Muscadet par 80 ml d'eau + 2 c.à.s de vinaigre de cidre + trait de citron.",
+      "en": "Alcohol-free → Replace Muscadet with 80 ml water + 2 tbsp cider vinegar + 1 tsp lemon juice."
+    },
+    {
+      "vi": "Cá sông Sandre → Tại VN thay bằng phi-lê cá chẽm (cá vược), cá hồng, cá tuyết hoặc cá bớp áp chảo da giòn rất hợp.",
+      "fr": "Poisson → Le bar, le vivaneau ou le cabillaud frais à chair nacrée conviennent à merveille.",
+      "en": "Fish choice → Fresh sea bass, red snapper, cod, or halibut fillets match Beurre Blanc seamlessly."
+    },
+    {
+      "vi": "Chống tách dầu → Cho 1 tbsp kem tươi vào cốt hành trước khi đánh bơ lạnh giúp xốt Beurre Blanc bền mịn dù bếp hơi nóng!",
+      "fr": "Astuce anti-séparation → 1 c.à.s de crème dans la réduction stabilise l'émulsion du beurre sans trancher.",
+      "en": "Foolproof stability → Whisking 1 tbsp heavy cream into the reduction keeps Beurre Blanc silky and split-proof."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm thật khô 2 miếng phi-lê cá, khía nhẹ mặt da 2 đường, ướp muối biển và tiêu trắng; cắt 120 g bơ thành khối nhỏ cất lại ngăn mát.",
+      "fr": "Séchez les filets, incisez la peau, assaisonnez ; taillez le beurre en dés et gardez-le au frigo.",
+      "en": "Pat fish dry, lightly score skin, season; cube 120 g butter and keep chilled until needed."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Đun nhỏ lửa hành tím băm, 100 ml vang trắng và 2 tbsp giấm vang đến khi nước cô cạn gần hết, chỉ còn khoảng 2 tbsp cốt sệt thơm ngát.",
+      "fr": "Réduisez échalotes, vin blanc et vinaigre à feu doux jusqu'à ce qu'il ne reste que 2 c.à.s de sirop.",
+      "en": "Simmer minced shallots, white wine, and vinegar gently until reduced to just 2 tbsp aromatic liquid."
+    },
+    {
+      "num": 3,
+      "icon": "flame",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Áp chảo cá mặt da trước với 1 tbsp dầu olive lửa vừa 4 phút cho da vàng giòn, lật mặt nấu thêm 1.5–2 phút cho thịt cá trắng mọng; giữ ấm.",
+      "fr": "Poêlez le poisson côté peau 4 min jusqu'au croustillant, puis 1,5–2 min côté chair ; réservez au chaud.",
+      "en": "Sear fish skin-side down 4 min until crisp, flip for 1.5–2 min until flaky and moist; keep warm."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Hạ chảo cốt hành về lửa nhỏ nhất (hoặc nhấc khỏi bếp), khuấy 1 tbsp kem tươi rồi thả từng 2–3 viên bơ LẠNH đánh liên tục cho tan quyện trước khi thêm đợt mới.",
+      "fr": "À feu très doux, ajoutez la crème puis incorporez le beurre glacé par 2–3 dés en fouettant sans cesse.",
+      "en": "Over lowest heat, stir in cream, then whisk in cold butter 2–3 cubes at a time until emulsified."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "1'",
+      "image": "steps/step_5.png",
+      "vi": "Khi toàn bộ bơ đã tan thành lớp xốt trắng ngà bóng như satin, nêm chút muối biển, tiêu trắng (có thể lọc rây hoặc giữ nguyên xác hành tím ngọt).",
+      "fr": "Quand la sauce devient blanche et satinée, salez, poivrez blanc (filtrez ou gardez les échalotes fondantes).",
+      "en": "Once every cube melts into pearly satin, season with sea salt and white pepper (strain or keep shallots)."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Múc vũng xốt Beurre Blanc ấm ra giữa đĩa, đặt phi-lê cá da giòn lên trên, rắc hành tăm tươi băm nhỏ và dùng ngay.",
+      "fr": "Versez un miroir de Beurre Blanc dans l'assiette chaude, posez le poisson peau dessus et ciselez la ciboulette.",
+      "en": "Pool warm Beurre Blanc on warmed plates, crown with crispy-skin fish, scatter chives, and serve at once."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nhiệt độ lý tưởng của Beurre Blanc là khoảng 55–60°C: nhấc nồi lên xuống khỏi mặt bếp trong khi đánh bơ lạnh để xốt luôn sánh trắng mà không bao giờ tan thành dầu trong!",
+    "fr": "Jouez avec le bord du feu entre 55 et 60°C : le beurre froid doit émulsionner, jamais fondre en huile !",
+    "en": "Move the pan on and off low heat around 55–60°C so cold butter emulsifies into ivory velvet rather than melting clear!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt phẩm khi ăn cùng măng tây hấp, hành boa-rô om bơ hoặc khoai tây bi luộc chấm ngập xốt.",
+      "fr": "Servez avec poireaux fondants, asperges vapeur ou pommes grenaille.",
+      "en": "Superb alongside steamed asparagus, braised leeks, or boiled baby potatoes."
+    },
+    {
+      "vi": "Dùng nóng ngay lập tức vì xốt bơ tươi ngon nhất trong 5 phút đầu sau khi đánh xong.",
+      "fr": "Dégustez immédiatement dès le dressage pendant que l'émulsion est aérienne.",
+      "en": "Serve right away while the warm butter emulsion is at its pearly peak."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

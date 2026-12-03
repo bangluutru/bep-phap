@@ -1,0 +1,216 @@
+{
+  "id": "cotriade-bretonne-poisson",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Nồi Súp Cá Biển Bretagne (Cotriade)",
+    "fr": "Cotriade Bretonne de Poissons au Beurre",
+    "en": "Breton Coastal Fish & Potato Stew"
+  },
+  "phonetic": {
+    "ipa": "/kɔ.tʁi.jad bʁə.tɔn/",
+    "vi_read": "Cô-tờ-ri-át Bơ-rơ-ton",
+    "search_ascii": "cotriade bretonne fish stew bouillabaisse atlantic butter bretagne"
+  },
+  "time": "55'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.3,
+      "label": {
+        "vi": "Hai Miền Biển: Bơ Muối vs Dầu Olive",
+        "fr": "Atlantique (Beurre) vs Midi (Olive)",
+        "en": "Atlantic Butter vs Mediterranean Olive"
+      },
+      "note": {
+        "vi": "So sánh Cotriade (bơ muối, khoai tây, vang trắng) với Bouillabaisse (dầu olive, nghệ tây, cà chua) thấy rõ bản đồ thổ nhưỡng Pháp.",
+        "fr": "Comparer Cotriade et Bouillabaisse illustre à merveille la frontière beurre/huile d'olive de la France.",
+        "en": "Comparing Cotriade with Bouillabaisse vividly maps France's butter-north versus olive-oil-south divide."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "3 loại cá biển thịt chắc cắt khúc (thu, vược…",
+      "fr": "Poissons variés (lieu, maquereau, lotte)",
+      "en": "3 firm ocean fish, chunked",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Khoai tây ruột vàng (gọt vỏ cắt lát dày 1 cm)",
+      "fr": "Pommes de terre à chair ferme",
+      "en": "Waxy potatoes, sliced",
+      "amount": "550 g"
+    },
+    {
+      "vi": "Hành boa-rô & Hành tây thái lát mỏng",
+      "fr": "Poireaux & oignons émincés",
+      "en": "Sliced leeks & onion",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Bơ mặn nhẹ Bretagne (hoặc bơ lạt + muối)",
+      "fr": "Beurre demi-sel",
+      "en": "Salted Breton butter",
+      "amount": "50 g"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc Cidre) + nước dùng cá",
+      "fr": "Vin blanc sec + fumet de poisson",
+      "en": "Dry white wine + fish stock",
+      "amount": "1 L"
+    },
+    {
+      "vi": "Bouquet Garni, tỏi, ngò tây & xốt giấm Vinaigrette",
+      "fr": "Bouquet garni, ail & vinaigrette",
+      "en": "Bouquet garni, garlic & vinaigrette",
+      "amount": "1 bó"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá chợ Việt Nam chuẩn vị → Phối cá thu (hoặc cá nục), cá mú/cá chẽm và cá hồi (hoặc cá đối) cắt khúc dày 4 cm để nấu không bị nát thịt!",
+      "fr": "Poissons du marché → Combiner au moins un poisson gras (maquereau) et deux blancs fermes (cabillaud, congre).",
+      "en": "Vietnam market mix → Combine one oily fish (mackerel/salmon) with two firm white fish (grouper/sea bass)."
+    },
+    {
+      "vi": "Không dùng rượu vang trắng → Thay 200 ml vang bằng 200 ml nước dùng cá (hoặc nước lọc) pha 1.5 tbsp nước cốt chanh vàng tươi.",
+      "fr": "Sans alcool → Remplacer le vin blanc par du fumet additionné d'un trait de citron.",
+      "en": "0% alcohol swap → Use fish stock plus 1.5 tbsp fresh lemon juice instead of dry white wine."
+    },
+    {
+      "vi": "Bí mật nước chấm Vinaigrette nóng kiểu Bretagne → Pha 2 tbsp giấm vang đỏ + 3 tbsp bơ chảy + tiêu + hành tăm rưới lên đĩa cá khoai…",
+      "fr": "Vinaigrette bretonne → Servir les poissons arrosés d'une sauce chaude vinaigre-beurre fondu-ciboulette.",
+      "en": "Breton table sauce → Whisk 2 tbsp red-wine vinegar with 3 tbsp melted butter and chives to drizzle over fish."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt cá thành khúc lớn 4–5 cm (giữ xương giữa giúp nước cực ngọt); cắt lát khoai tây dày 1 cm, thái nhỏ hành boa-rô, hành tây và 3 tép tỏi.",
+      "fr": "Tailler les poissons en gros tronçons, les pommes de terre en rondelles et émincer poireaux, oignons et ail.",
+      "en": "Cut fish into hearty 4–5 cm chunks; slice waxy potatoes, leeks, onion, and 3 garlic cloves."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Xào mềm boa-rô, hành tây và tỏi trong 40 g bơ mặn lửa nhỏ 6 phút (không cháy nâu) trong nồi gang rộng.",
+      "fr": "Faire suer poireaux, oignons et ail 6 min dans 40 g de beurre demi-sel sans colorer.",
+      "en": "Sweat leeks, onion, and garlic in 40 g salted butter over low heat 6 min without browning."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Xếp khoai tây và bó Bouquet Garni vào nồi; rót 200 ml vang trắng khô + 800 ml nước dùng cá (hoặc nước lọc), đun sôi lăn tăn 15 phút tới khoai gần chín.",
+      "fr": "Ajouter pommes de terre, bouquet garni, vin blanc et fumet ; frémir 15 min jusqu'à pommes de terre presque tendres.",
+      "en": "Add potatoes, bouquet garni, white wine, and fish stock; simmer 15 min until potatoes are nearly tender."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Thả những khúc cá thịt dày chắc trước (nấu 5 phút), rồi mới thả cá thịt mềm vào trên mặt đậy nắp chần liu riu thêm 5–6 phút (KHÔNG khuấy nát cá!).",
+      "fr": "Déposer d'abord les poissons fermes 5 min puis les plus délicats 5–6 min à feu doux sans remuer.",
+      "en": "Lay firmest fish pieces on top for 5 min, then delicate fillets for 5–6 min covered (never stir!)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Vớt nhẹ cá và khoai tây ra đĩa nóng; khuấy 10 g bơ lạnh và ngò tây băm vào nồi nước súp nêm lại muối tiêu vừa miệng.",
+      "fr": "Dresser poissons et pommes de terre sur plat chaud ; monter le bouillon de 10 g de beurre et persil.",
+      "en": "Lift fish and potatoes gently onto a warm platter; swirl 10 g butter and parsley into the fragrant broth."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Rót nước súp nóng ra tô đặt trên lát bánh mì đồng quê nướng giòn chà tỏi; ăn cá và khoai riêng rưới chút xốt giấm bơ ấm.",
+      "fr": "Servir le bouillon sur tranches de pain grillé à l'ail, puis le poisson arrosé de vinaigrette tiède.",
+      "en": "Serve broth over garlic-rubbed toast first, followed by platter of fish and potatoes drizzled with warm vinaigrette."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Chỉ lắc tròn nhẹ quai nồi thay vì khuấy đũa/muỗng để mọi khúc cá chín tới nguyên vẹn bóng đẹp!",
+    "fr": "Secouez délicatement la cocotte par les poignées au lieu de remuer pour garder des morceaux intacts.",
+    "en": "Swirl the pot gently by its handles instead of stirring so every fish fillet stays whole."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn theo hai lượt truyền thống ngư dân: húp bát nước súp cá thơm bơ bánh mì nướng trước, sau đó thưởng thức đĩa cá…",
+      "fr": "En deux temps : d'abord le bouillon sur pain grillé, puis les poissons et pommes de terre à la vinaigrette.",
+      "en": "Enjoy the fishermen's two-course way: golden broth over toast first, then fish and potatoes with tangy vinaigrette."
+    },
+    {
+      "vi": "Rất hợp với rượu vang trắng Muscadet (vùng Loire–Bretagne) ướp lạnh hoặc trà xanh chanh ấm.",
+      "fr": "Accord marin idéal avec un Muscadet sur lie bien frais.",
+      "en": "Sublime alongside chilled Muscadet white wine or crisp lemon green tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Phiên bản Đại Tây Dương của Bouillabaisse: cá biển tươi hầm khoai tây, boa-rô, vang trắng và bơ mặn thanh ngọt tự nhiên",
+    "fr": "La bouillabaisse de l'Atlantique : poissons variés, pommes de terre, poireaux, cidre ou vin blanc et beurre demi-sel",
+    "en": "Brittany's answer to Bouillabaisse: varied firm ocean fish simmered with leeks, potatoes, white wine, and salted butter"
+  },
+  "story": {
+    "vi": "Nếu Địa Trung Hải tự hào với Bouillabaisse dầu olive nghệ tây, thì ngư dân Bretagne kiêu hãnh với nồi Cotriade ('kaoter' = chiếc vạc) đậm vị bơ muối, tỏi tây và vang trắng Muscadet mát lạnh.",
+    "fr": "Sœur atlantique de la bouillabaisse, la cotriade des pêcheurs bretons remplace huile d'olive et safran par beurre demi-sel et vin blanc.",
+    "en": "Atlantic cousin to Bouillabaisse, Breton fishermen's Cotriade swaps saffron and olive oil for salted butter and crisp white wine."
+  }
+}

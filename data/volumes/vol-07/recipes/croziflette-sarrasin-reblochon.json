@@ -1,0 +1,216 @@
+{
+  "id": "croziflette-sarrasin-reblochon",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Mì Kiều Mạch Nướng Phô Mai (Croziflette)",
+    "fr": "Croziflette Savoyarde au Reblochon",
+    "en": "Savoy Buckwheat Pasta Gratin (Croziflette)"
+  },
+  "phonetic": {
+    "ipa": "/kʁɔ.zi.flɛt/",
+    "vi_read": "Cờ-rô-di-phờ-lét",
+    "search_ascii": "croziflette crozets sarrasin reblochon savoie pasta cheese gratin"
+  },
+  "time": "50'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.8,
+      "label": {
+        "vi": "Hương Bùi Kiều Mạch Nâng Phô Mai",
+        "fr": "Note de Sarrasin & Reblochon Fondant",
+        "en": "Nutty Buckwheat Elevates Alpine Cheese"
+      },
+      "note": {
+        "vi": "Hương thơm mộc mạc của bột kiều mạch và vị chua nhẹ của vang trắng giúp món mì nướng phô mai đậm sâu không đơn điệu.",
+        "fr": "Le goût rustique du sarrasin donne du relief à la douceur fondante du fromage savoyard.",
+        "en": "Earthy toasted buckwheat gives Savoyard pasta gratin far more depth than ordinary mac and cheese."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Mì vuông kiều mạch Crozets (hoặc mì ống nhỏ)",
+      "fr": "Crozets au sarrasin (ou nature)",
+      "en": "Buckwheat crozets (or small pasta)",
+      "amount": "320 g"
+    },
+    {
+      "vi": "Phô mai Reblochon (hoặc Brie/Camembert + Comté)",
+      "fr": "Reblochon fermier (1/2 à 1 pièce)",
+      "en": "Reblochon (or Brie + Comté)",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Hành tây vàng thái mỏng & tỏi băm",
+      "fr": "Oignons jaunes émincés & ail",
+      "en": "Sliced yellow onions & garlic",
+      "amount": "2 củ"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói (hoặc giăm bông núi muối)",
+      "fr": "Lardons fumés (ou jambon de Savoie)",
+      "en": "Smoked bacon or cured ham",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc nước dùng) & kem tươi",
+      "fr": "Vin blanc sec & crème fraîche",
+      "en": "Dry white wine & crème fraîche",
+      "amount": "100 ml + 150 ml"
+    },
+    {
+      "vi": "Bơ lạt, nhục đậu khấu & tiêu đen",
+      "fr": "Beurre, muscade & poivre noir",
+      "en": "Butter, nutmeg & black pepper",
+      "amount": "20 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có mì vuông Crozets tại VN → Thay bằng mì ống nhỏ (Orzo / Ditalini / Macaroni nhỏ) hoặc mì Soba kiều mạch cắt ngắn 1.5 cm luộc…",
+      "fr": "Sans crozets → Remplacer par des petites pâtes carrées, coquillettes ou pâtes complètes au sarrasin.",
+      "en": "Pasta swap → Use small ditalini, macaroni, or short-cut buckwheat soba/pasta cooked al dente!"
+    },
+    {
+      "vi": "Thay phô mai Reblochon tại VN → Phối 220 g bánh Brie/Camembert chín mềm bổ ngang + 130 g phô mai Comté/Emmental bào chảy vàng thơm nức!",
+      "fr": "Sans Reblochon → Un Brie bien fait associé à du Comté râpé reproduit magnifiquement le fondant.",
+      "en": "Reblochon swap → Combine a split ripe Brie or Camembert with grated Comté for bubbly Alpine creaminess."
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Thay 100 ml vang trắng khô bằng 100 ml nước hầm gà/rau củ + 1 tsp giấm táo dịu.",
+      "fr": "Sans alcool → Remplacer le vin blanc par 100 ml de bouillon léger et 1 c. à c. de vinaigre de cidre.",
+      "en": "0% alcohol swap → Use 100 ml chicken or vegetable stock plus 1 tsp apple cider vinegar."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Luộc 320 g mì Crozets (hoặc mì nhỏ) trong nồi nước sôi pha muối 12–14 phút (hơi dai nhẹ al dente để nướng lò không nát), vớt ra để ráo trộn chút bơ.",
+      "fr": "Cuire les crozets 12–14 min dans l'eau bouillante salée (fermes) ; égoutter et beurrer légèrement.",
+      "en": "Boil 320 g crozets (or small pasta) in salted water until just al dente; drain and toss with a knob of butter."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Phi mềm 2 củ hành tây thái lát và 2 tép tỏi với 15 g bơ trong 8 phút tới vàng ngọt dịu, sau đó cho 180 g ba chỉ xông khói đảo thơm 4 phút.",
+      "fr": "Faire fondre oignons et ail 8 min au beurre, puis ajouter les lardons fumés et dorer 4 min.",
+      "en": "Caramelize sliced onions and garlic 8 min in butter, then brown smoked bacon lardons 4 minutes."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Rót 100 ml vang trắng khô (hoặc nước hầm + giấm táo) cạo đáy chảo đun cô 2 phút, rồi cho 150 ml kem Crème fraîche, nhục đậu khấu và tiêu đen khuấy quyện.",
+      "fr": "Déglacer au vin blanc 2 min, ajouter crème fraîche, muscade et poivre noir ; mélanger.",
+      "en": "Deglaze with white wine 2 min, then stir in crème fraîche, grated nutmeg, and cracked black pepper."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Trộn đều mì đã luộc vào chảo hành thịt kem ấm (nếm vừa vị), đổ vào khay gốm nướng phết bơ có chà nhẹ tỏi.",
+      "fr": "Mélanger les crozets à la garniture crémeuse et verser dans un plat à gratin beurré et aillé.",
+      "en": "Fold drained pasta evenly into the creamy bacon-onion mixture and spread in a garlic-rubbed buttered dish."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Bổ ngang bánh phô mai Reblochon (hoặc Brie + Comté) đặt ÚP mặt ruột xuống mì để mặt vỏ hướng lên trên khi nướng sẽ giòn vàng đẹp!",
+      "fr": "Couper le Reblochon en deux dans l'épaisseur et le poser croûte vers le haut sur les crozets.",
+      "en": "Split the cheese horizontally and lay it rind-side UP across the pasta so the rind turns crisp and golden."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 200°C trong 20–22 phút đến khi phô mai tan chảy tràn xuống từng hạt mì và mặt trên xém vàng sủi bọt; nghỉ 5 phút trước khi múc nóng!",
+      "fr": "Gratiner 20–22 min à 200 °C jusqu'à croûte dorée et bouillonnante ; reposer 5 min avant service.",
+      "en": "Bake 20–22 min at 200°C until molten cheese floods the pasta under a bubbly golden top; rest 5 min!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Luôn luộc mì hơi săn (giảm 2 phút so với bao bì) để trong lò mì hút trọn xốt kem vang trắng và phô mai mà vẫn dẻo ngon!",
+    "fr": "Égouttez les crozets 2 min avant la fin : ils finiront de cuire en absorbant la crème et le fromage au four.",
+    "en": "Undercook the pasta by 2 minutes so it absorbs savory wine-cream and melted cheese in the oven!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng nóng hổi ngay tại bàn cùng đĩa salad xanh giòn trộn dầu óc chó + giấm vang đỏ chua thanh.",
+      "fr": "Servir brûlante avec une salade verte croquante à l'huile de noix et vinaigre de vin.",
+      "en": "Serve bubbling hot alongside crisp green salad tossed in walnut oil and red-wine vinegar."
+    },
+    {
+      "vi": "Tuyệt vời cho cả gia đình ngày mưa lạnh — dễ ăn, béo ngậy và thơm mùi hạt kiều mạch bùi bùi!",
+      "fr": "Plat d'hiver ultra-réconfortant adoré des enfants comme des skieurs affamés !",
+      "en": "Ultimate cold-weather comfort bake loved equally by kids and hungry mountain skiers."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Phiên bản mì vuông kiều mạch của Tartiflette: hạt mì nhỏ thơm bùi nướng ngập hành tây vang trắng, ba chỉ và phô mai chảy vàng",
+    "fr": "Petits carrés de pâtes au sarrasin de Savoie gratinés aux oignons, vin blanc, lardons et Reblochon coulant",
+    "en": "Savoy's nutty buckwheat pasta squares baked bubbling with caramelized onions, white wine, bacon & melted cheese"
+  },
+  "story": {
+    "vi": "Crozets là loại mì hình vuông tí hon (5 mm) làm từ bột kiều mạch từ thế kỷ 17 ở thung lũng Tarentaise (Savoie) — khi nướng đẫm phô mai Reblochon tạo ra món Croziflette thơm bùi gây nghiện!",
+    "fr": "Les crozets, minuscules carrés de pâte au sarrasin nés en Tarentaise au XVIIe siècle, rivalisent avec la tartiflette !",
+    "en": "Crozets—tiny 5 mm buckwheat pasta squares crafted in Savoy since the 1600s—rival Tartiflette when baked under melted cheese!"
+  }
+}

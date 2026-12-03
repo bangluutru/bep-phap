@@ -1,0 +1,222 @@
+{
+  "id": "soupe-a-l-oignon-gratinee",
+  "chapter_id": "01-mother-sauces-bistro",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "braise_cocotte",
+    "cheese_wine"
+  ],
+  "origin_place": {
+    "vi": "Khu chợ Les Halles · Paris",
+    "fr": "Les Halles · Paris",
+    "en": "Les Halles · Paris"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Île-de-France",
+    "fr": "Paris & Val de Loire · Île-de-France",
+    "en": "Paris & Loire · Île-de-France"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Súp Hành Tây Đút Lò Phô Mai",
+    "fr": "Soupe à l'Oignon Gratinée",
+    "en": "Classic French Onion Soup"
+  },
+  "phonetic": {
+    "ipa": "/sup a lɔ.ɲɔ̃ ɡʁa.ti.ne/",
+    "vi_read": "Xúp a lô-nhông gờ-ra-ti-nê",
+    "search_ascii": "soupe a l oignon gratinee sup hanh tay paris bistro comte"
+  },
+  "time": "55'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.65,
+      "label": {
+        "vi": "Ấm Nồng & Caramel Sâu",
+        "fr": "Chaleureux & Caramélisé",
+        "en": "Warm & Deeply Caramelized"
+      },
+      "note": {
+        "vi": "Bí quyết của súp hành tây Les Halles không nằm ở đường mà ở 35 phút xào chậm lửa nhỏ cho hành tự chuyển màu hổ phách ngọt lịm.",
+        "fr": "La douceur vient uniquement de 35 minutes de caramélisation lente des oignons, jamais de sucre ajouté.",
+        "en": "True Parisian sweetness comes solely from 35 minutes of slow onion caramelization, never added sugar."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Hành tây vàng thái lát mỏng đều",
+      "fr": "Oignons jaunes émincés finement",
+      "en": "Thinly sliced yellow onions",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Bơ lạt lên men & dầu olive",
+      "fr": "Beurre doux et huile d'olive",
+      "en": "Cultured butter & olive oil",
+      "amount": "40 g + 1 tbsp"
+    },
+    {
+      "vi": "Nước hầm xương bò nâu (Fond brun)",
+      "fr": "Fond brun de bœuf chaud",
+      "en": "Hot rich beef stock",
+      "amount": "1.2 L"
+    },
+    {
+      "vi": "Rượu vang trắng khô (hoặc thay 0% cồn)",
+      "fr": "Vin blanc sec (ou jus de pomme)",
+      "en": "Dry white wine (or 0% swap)",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55)",
+      "fr": "Farine de blé T55",
+      "en": "All-purpose flour",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Bánh mì Baguette thái lát nướng giòn",
+      "fr": "Tranches de baguette grillées",
+      "en": "Toasted baguette slices",
+      "amount": "8 lát"
+    },
+    {
+      "vi": "Phô mai Comté / Gruyère bào sợi",
+      "fr": "Comté ou Gruyère râpé",
+      "en": "Grated Comté or Gruyère",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Cỏ xạ hương, lá nguyệt quế & tiêu đen",
+      "fr": "Thym, laurier et poivre noir",
+      "en": "Thyme, bay leaf & black pepper",
+      "amount": "1 bó nhỏ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng rượu vang → Thay bằng 100 ml nước ép táo không đường + 1 tsp giấm táo để tẩy đáy chảo (déglacer) chuẩn vị chua thanh.",
+      "fr": "Sans alcool → Remplacez le vin blanc par 100 ml de jus de pomme brut + 1 c.à.c de vinaigre de cidre.",
+      "en": "Alcohol-free → Replace dry white wine with 100 ml unsweetened apple juice + 1 tsp cider vinegar to deglaze."
+    },
+    {
+      "vi": "Phô mai Comté/Gruyère → Mua tại Annam Gourmet/AEON hoặc trộn 70% Emmental/Mozzarella + 30% Parmesan để vừa kéo sợi vừa thơm béo.",
+      "fr": "Comté/Gruyère → Utilisez de l'Emmental ou mélangez 70% Mozzarella + 30% Parmesan pour un gratin filant.",
+      "en": "Comté/Gruyère → Swap with Emmental or 70% Mozzarella + 30% Parmesan for both stretch and nutty depth."
+    },
+    {
+      "vi": "Nước hầm bò → Nếu bận, ninh 500 g xương ống bò + 1 củ hành nướng 90 phút hoặc dùng cốt hầm bò ít muối hầm thêm 15 phút với xạ hương.",
+      "fr": "Fond de bœuf → Faites frémir un bouillon de bœuf pauvre en sel avec thym et laurier 15 min avant usage.",
+      "en": "Beef stock → Simmer low-sodium beef broth with fresh thyme and a roasted onion half for 15 minutes."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Bóc vỏ, bổ đôi và thái lát mỏng đều 1 kg hành tây dọc theo thớ để hành mềm ngọt mà không bị nát vụn khi hầm.",
+      "fr": "Pelez et émincez finement les oignons dans le sens des fibres pour qu'ils gardent leur tenue.",
+      "en": "Peel, halve, and thinly slice onions pole-to-pole so strands soften without turning mushy."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "35'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy bơ cùng dầu olive trong nồi gang đáy dày; cho hành và 1/2 tsp muối đảo lửa nhỏ 35 phút tới màu nâu cánh gián.",
+      "fr": "Faites fondre beurre et huile en cocotte ; suez les oignons avec une pincée de sel 35 min jusqu'à teinte ambrée.",
+      "en": "Melt butter and oil in a heavy cocotte; cook onions with salt over low heat 35 min until deep amber."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Rắc 1 tbsp bột mì đảo 2 phút cho chín thơm, rồi rưới vang trắng (hoặc nước táo giấm) cạo sạch lớp cháy thơm đáy nồi.",
+      "fr": "Saupoudrez de farine 2 min, puis déglacez au vin blanc sec en grattant bien les sucs dorés du fond.",
+      "en": "Sprinkle flour and stir 2 min, then deglaze with dry white wine, scraping up every browned bit."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "18'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ nước hầm bò nóng, thả cỏ xạ hương và lá nguyệt quế; hầm lửa liu riu 18 phút, vớt bó thảo mộc và nêm tiêu muối.",
+      "fr": "Versez le fond de bœuf chaud avec thym et laurier ; laissez frémir 18 min, retirez les herbes et rectifiez.",
+      "en": "Pour in hot beef stock with thyme and bay leaf; simmer gently 18 min, discard herbs, and season."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Nướng giòn lát Baguette; múc súp nóng vào bát sứ chịu nhiệt (Bol Lion), đặt bánh mì nổi trên mặt và phủ ngập phô mai bào.",
+      "fr": "Grillez la baguette ; versez la soupe en bols réfractaires, posez le pain et couvrez généreusement de Comté.",
+      "en": "Toast baguette slices; ladle soup into ovenproof bowls, float toast on top, and mound with grated cheese."
+    },
+    {
+      "num": 6,
+      "icon": "flame",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Đút lò chế độ lửa trên (Broil 230°C) khoảng 3–4 phút cho lớp phô mai sôi phồng, xém vàng rộm rồi bưng ra dùng ngay.",
+      "fr": "Passez sous le gril à 230°C pendant 3–4 min jusqu'à obtenir une croûte dorée et bouillonnante.",
+      "en": "Broil at 230°C for 3–4 min until cheese bubbles and blisters deep golden brown; serve immediately."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nếu thấy đáy nồi hơi khô bám nâu khi xào hành ở phút 20, chỉ cần rưới 2 thìa nước nóng cạo đều — đó chính là tinh chất màu hổ phách làm súp đậm đà!",
+    "fr": "Si le fond attache à mi-cuisson, versez 2 cuillères d'eau chaude pour décoller les sucs : c'est l'âme dorée de la soupe !",
+    "en": "If the pot fond darkens halfway through, splash 2 tbsp hot water to lift and redistribute that golden sweetness!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng thìa gõ nhẹ phá lớp vỏ phô mai kéo sợi nóng hổi, múc trọn nước súp hành ngọt sâu cùng miếng bánh mì thấm đẫm.",
+      "fr": "Cassez la croûte de fromage filant à la cuillère pour savourer pain imbibé et bouillon ambré.",
+      "en": "Crack through the bubbling cheese lid with a spoon to scoop broth-soaked toast and sweet onions."
+    },
+    {
+      "vi": "Rất hợp ăn kèm salad rau xà lách trộn giấm mù tạt Dijon để cân bằng độ béo ấm của phô mai.",
+      "fr": "Accompagnez d'une salade verte à la vinaigrette de Dijon pour une touche vive.",
+      "en": "Pair with crisp green salad in sharp Dijon vinaigrette to balance the rich melted cheese."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

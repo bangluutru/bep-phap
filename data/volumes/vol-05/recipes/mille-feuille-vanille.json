@@ -1,0 +1,225 @@
+{
+  "id": "mille-feuille-vanille",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Ngàn Lớp Kem Vani (Mille-Feuille)",
+    "fr": "Mille-Feuille Classique à la Vanille",
+    "en": "Classic Vanilla Mille-Feuille (Napoleon)"
+  },
+  "phonetic": {
+    "ipa": "/mil fœj/",
+    "vi_read": "Min Phơi-ơ",
+    "search_ascii": "mille feuille vanille napoleon puff pastry diplomate cream"
+  },
+  "time": "63'",
+  "servings": "6",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Áo Caramen Khóa Độ Giòn Ngàn Lớp",
+        "fr": "Caramélisation Anti-Humidité",
+        "en": "Caramel Moisture Barrier"
+      },
+      "note": {
+        "vi": "Lớp đường bột nướng chảy 220°C tạo màng kính siêu mỏng ngăn độ ẩm từ kem thấm vào vỏ ngàn lớp.",
+        "fr": "Le voile de sucre caramélisé isole le feuilletage de l'humidité de la crème.",
+        "en": "Caramelized powdered sugar seals puff pastry against moisture so every bite shatters crisply."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ ngàn lớp bơ nguyên chất (Pâte Feuilletée)",
+      "fr": "Pâte feuilletée pur beurre",
+      "en": "All-butter puff pastry",
+      "amount": "1 tấm (400 g)"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem + quả vani Bourbon",
+      "fr": "Lait entier + vanille Bourbon",
+      "en": "Whole milk + vanilla bean",
+      "amount": "400 ml"
+    },
+    {
+      "vi": "Lòng đỏ trứng + 80 g đường + 40 g bột bắp",
+      "fr": "Jaunes, sucre & Maïzena",
+      "en": "4 yolks, sugar & cornstarch",
+      "amount": "4 lòng đỏ"
+    },
+    {
+      "vi": "Kem tươi béo đánh bông (làm kem Diplomate)",
+      "fr": "Crème fraîche entière montée",
+      "en": "Whipped heavy cream",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Đường bột (caramen vỏ + men trắng)",
+      "fr": "Sucre glace",
+      "en": "Powdered sugar",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Sô-cô-la đen đun chảy (kẻ vân lông vũ)",
+      "fr": "Chocolat noir fondu",
+      "en": "Melted dark chocolate",
+      "amount": "25 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết ép khay chống phồng → Đặt thêm 1 khay nướng nặng đè lên trên tấm giấy nến phủ vỏ bánh để 3 tầng vỏ phẳng tắp và giòn rụm!",
+      "fr": "Feuilletage bien plat → Cuire la pâte entre deux plaques lestées pour une finesse de pâtissier.",
+      "en": "Flat bakery layers → Bake puff pastry sandwiched between two heavy baking sheets so it stays sleek and crisp."
+    },
+    {
+      "vi": "Cắt Mille-Feuille không bị phọt kem → Đặt miếng bánh nằm NGHIÊNG sang bên hông rồi dùng dao răng cưa kéo nhẹ — lát cắt đẹp không xô kem!",
+      "fr": "Découpe nette → Coucher le mille-feuille sur le côté avant de trancher au couteau-scie.",
+      "en": "Clean slicing hack → Lay the mille-feuille on its side and saw gently so cream never squishes out."
+    },
+    {
+      "vi": "Mille-Feuille trái cây tươi → Xếp thêm 1 lớp dâu tây hoặc phúc bồn tử cắt lát giữa kem Diplomate giúp bánh nhẹ thanh không ngán.",
+      "fr": "Version fruits rouges → Glisser des framboises fraîches dans la crème vanille.",
+      "en": "Berry twist → Tuck fresh raspberries or sliced strawberries into the vanilla cream layers."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu kem trứng vani (400 ml sữa, 4 lòng đỏ, 80 g đường, 40 g bột bắp), đánh tan 20 g bơ, bọc sát mặt làm lạnh hoàn toàn.",
+      "fr": "Cuire la crème pâtissière à la vanille, filmer au contact et refroidir totalement.",
+      "en": "Cook vanilla pastry cream, cover surface directly with wrap, and chill completely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Cán tấm vỏ ngàn lớp mỏng 2.5 mm (36×24 cm), châm đều bằng nĩa, đặt giữa 2 tờ giấy nến và đè khay nướng nặng lên trên; nướng 190°C trong 22 phút.",
+      "fr": "Piquer la pâte abaissée à 2,5 mm, cuire 22 min à 190 °C entre deux plaques lestées.",
+      "en": "Dock 2.5 mm puff pastry, sandwich between parchment and two baking trays, and bake 22 min at 190°C."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Bỏ khay trên, rắc kín 30 g đường bột lên mặt vỏ rồi nướng tiếp 220°C đúng 4–5 phút cho đường chảy tạo lớp men caramen bóng chống ẩm; để nguội.",
+      "fr": "Retirer la plaque supérieure, poudrer de sucre glace et caraméliser 4–5 min à 220 °C.",
+      "en": "Remove top tray, dust with 30 g icing sugar, and caramelize 4–5 min at 220°C into a moisture-proof glaze."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_4.png",
+      "vi": "Cắt gọn tấm vỏ thành 3 dải chữ nhật bằng nhau (30×9 cm). Trộn nhẹ 150 ml kem tươi đánh bông vào kem trứng lạnh thành kem Diplomate mịn mây.",
+      "fr": "Tailler 3 rectangles égaux ; détendre la crème et incorporer délicatement la chantilly (crème diplomate).",
+      "en": "Trim baked sheet into 3 equal 30×9 cm strips; fold whipped cream into chilled pastry cream (Diplomate)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Xếp tầng 1 vỏ bánh, bắt đều kem Diplomate lên kín mặt, đặt tầng 2, bắt lớp kem thứ hai rồi úp tầng 3 (mặt phẳng láng hướng lên trên).",
+      "fr": "Monter 1er feuillet, crème, 2e feuillet, crème, puis le 3e feuillet face la plus lisse au-dessus.",
+      "en": "Layer first pastry strip, pipe vanilla cream, add second strip, more cream, then third strip smooth-side up."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Pha 90 g đường bột với 1.5 tbsp sữa thành men trắng trét mặt trên, kẻ sọc ngang sô-cô-la chảy rồi dùng tăm kéo ngược chiều tạo vân lông vũ kinh điển.",
+      "fr": "Glacer au sucre glace, tracer des lignes de chocolat fondu et marbrer au cure-dent.",
+      "en": "Spread white icing on top, pipe parallel dark chocolate lines, and drag a toothpick oppositely to feather."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Luôn dùng dao răng cưa sắc cắt tấm vỏ ngàn lớp theo nhịp cưa nhẹ — đừng đè mạnh kẻo vỡ vụn lớp bánh!",
+    "fr": "Sciez toujours le feuilletage sans appuyer avec un long couteau à pain bien affûté.",
+    "en": "Always saw puff pastry gently with a sharp serrated knife—pressing down shatters the flakes."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn trong ngày sau khi ướp lạnh 1 giờ; dùng nĩa đặt nghiêng lát bánh để cắt gọn cả ba tầng giòn rụm.",
+      "fr": "Déguster dans la journée après 1 h au frais, en couchant la part sur le flanc.",
+      "en": "Enjoy same-day after 1 hour chilling; tip the slice on its side to fork through cleanly."
+    },
+    {
+      "vi": "Nếu dùng vỏ nướng sẵn, chỉ lắp ráp trước khi ăn tối đa 2 giờ để giữ trọn âm thanh giòn rụm.",
+      "fr": "Monter au maximum 2 h avant dégustation pour un feuilletage ultra-croquant.",
+      "en": "Assemble no more than 2 hours before serving for maximum shattering crunch."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Ba tầng vỏ ngàn lớp ép nướng caramen giòn tan, xen kẽ hai lớp kem trứng vani nhẹ mây và mặt vân lông vũ kinh điển",
+    "fr": "Trois feuillets caramélisés ultra-croustillants alternant avec deux étages de crème diplomate vanille",
+    "en": "Three caramelized flaky puff-pastry sheets layered with airy vanilla crème diplomate and feathered icing"
+  },
+  "story": {
+    "vi": "Được mô tả từ năm 1651 trong sách của François Pierre de La Varenne và hoàn thiện tại Paris thế kỷ 19. Tên gọi 'Một nghìn chiếc lá' ca ngợi hàng trăm lớp bơ–bột mỏng như cánh giấy.",
+    "fr": "Décrit dès 1651 par La Varenne puis sublimé à Paris, son nom célèbre les centaines de feuillets de beurre croustillants.",
+    "en": "First recorded in 1651 by La Varenne and perfected in Paris—literally 'a thousand leaves' of crisp butter layers."
+  }
+}

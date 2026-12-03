@@ -1,0 +1,111 @@
+{
+  "id": "03-family-table",
+  "number": 3,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 3 · Bàn Ăn Gia Đình & Rau Củ Thảo Mộc",
+    "fr": "Chap. 3 · Table Familiale & Herbes du Jardin",
+    "en": "Ch.3 · Family Table & Garden Herbs"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Ratatouille, Quiche Lorraine, Gà Quay Chủ Nhật & Dauphinois",
+    "fr": "CH.3 · Ratatouille, Quiche Lorraine, Poulet Rôti & Dauphinois",
+    "en": "CH.3 · Ratatouille, Quiche Lorraine, Roast Chicken & Dauphinois"
+  },
+  "pill_label": {
+    "vi": "Ch.3 Cơm Nhà",
+    "fr": "Ch.3 Famille",
+    "en": "Ch.3 Family"
+  },
+  "region": {
+    "vi": "Provence · Lorraine · Alps · Gia Đình Pháp",
+    "fr": "Provence · Lorraine · Alpes",
+    "en": "Provence · Lorraine · Alps"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "ratatouille-provencale",
+    "quiche-lorraine",
+    "poulet-roti-au-beurre-thym",
+    "gratin-dauphinois"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · CƠM NHÀ PHÁP ẤM ÁP BỐN MÙA",
+      "fr": "CHAPITRE 3 · LA CHALEUR DE LA TABLE FAMILIALE",
+      "en": "CHAPTER 3 · WARM FRENCH FAMILY CLASSICS"
+    },
+    "title": {
+      "vi": "Bữa Cơm Chủ Nhật Pháp\nRau Củ, Bánh Mặn & Lò Nướng",
+      "fr": "Le Repas du Dimanche\nLégumes, Quiche & Gratin",
+      "en": "French Sunday Table\nVegetables, Tarts & Gratins"
+    },
+    "lead": {
+      "vi": "Không cần cầu kỳ nhà hàng: một khay Ratatouille thảo mộc, chiếc bánh Quiche Lorraine giòn rụm hay gà quay bơ húng tây đủ làm bừng sáng bữa cơm nhà.",
+      "fr": "Ratatouille parfumée, Quiche Lorraine dorée, poulet rôti du dimanche et gratin dauphinois : le cœur chaleureux des foyers français.",
+      "en": "No fine-dining fuss needed: sunlit Ratatouille, flaky Quiche Lorraine, herb-butter roast chicken, and garlic-cream Dauphinois."
+    },
+    "landmark_name": {
+      "vi": "Vườn Thảo Mộc Provence & Nắng Hè Miền Nam",
+      "fr": "Jardins d'Herbes de Provence",
+      "en": "Provence Herb Gardens & Summer Sun"
+    },
+    "landmark_place": {
+      "vi": "Provence · Lorraine · Dauphiné",
+      "fr": "Provence · Lorraine · Dauphiné",
+      "en": "Provence · Lorraine · Dauphiné"
+    },
+    "story": {
+      "vi": "Mỗi chiều Chủ nhật khắp nước Pháp, mùi gà quay phết bơ cỏ xạ hương hòa cùng khoai tây đút lò kem tỏi luôn là ký ức gia đình êm đềm nhất.",
+      "fr": "Partout en France, l'odeur du poulet rôti au beurre de thym et du gratin doré rassemble toute la famille autour de la table.",
+      "en": "Every Sunday across France, thyme-butter roast chicken and bubbling garlic potato gratin gather the entire family."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Herbes de Provence & Dầu Olive",
+        "Vỏ bánh Pâte Brisée bơ lạnh",
+        "Khoai tây bở & Kem tươi"
+      ],
+      "fr": [
+        "Herbes de Provence & Huile d'Olive",
+        "Pâte brisée au beurre froid",
+        "Pommes de terre & Crème"
+      ],
+      "en": [
+        "Herbes de Provence & Olive Oil",
+        "Cold-Butter Pâte Brisée",
+        "Starchy Potatoes & Cream"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Đừng rửa khoai tây sau khi thái lát làm Gratin!</b><span>Tinh bột tự nhiên trên lát khoai giúp lớp kem sánh mịn không tách nước.</span>",
+      "fr": "<b>Ne rincez jamais les rondelles du gratin !</b><span>L'amidon naturel lie la crème en une texture soyeuse.</span>",
+      "en": "<b>Never rinse sliced potatoes for Gratin Dauphinois!</b><span>Natural surface starch thickens the cream into velvet.</span>"
+    },
+    "card_descs": {
+      "ratatouille-provencale": {
+        "vi": "Cà tím, bí ngòi, ớt chuông xào riêng từng mẻ rồi om cùng Xốt Mẹ #5 Cà chua thảo mộc.",
+        "fr": "Aubergines, courgettes et poivrons confits séparément dans une sauce tomate provençale.",
+        "en": "Eggplant, zucchini, and peppers cooked separately then melded in Mother Sauce #5 tomato."
+      },
+      "quiche-lorraine": {
+        "vi": "Vỏ bánh ngàn bơ giòn rụm nhân kem trứng béo mịn, nhục đậu khấu và thịt ba chỉ xông khói.",
+        "fr": "Pâte brisée croustillante garnie d'un appareil crème-œufs, muscade et lardons.",
+        "en": "Crisp butter pastry filled with silky nutmeg egg-cream custard and smoky bacon."
+      },
+      "poulet-roti-au-beurre-thym": {
+        "vi": "Gà nguyên con nhét chanh vàng, tỏi nguyên củ, phết bơ xạ hương nướng da vàng giòn rụm.",
+        "fr": "Poulet fermier rôti au beurre de thym, ail en chemise et citron confit.",
+        "en": "Golden crisp roast chicken basted with thyme butter, whole garlic, and lemon."
+      },
+      "gratin-dauphinois": {
+        "vi": "Khoai tây thái lát mỏng đút lò chậm trong kem sữa thơm tỏi và nhục đậu khấu — không cần phô mai!",
+        "fr": "Fines lamelles de pommes de terre cuites lentement dans la crème aillée à la muscade.",
+        "en": "Paper-thin potatoes baked slowly in garlic-nutmeg cream—authentically cheese-free!"
+      }
+    }
+  }
+}

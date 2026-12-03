@@ -1,0 +1,209 @@
+{
+  "id": "tartiflette-savoyarde",
+  "chapter_id": "02-loire-east-alps",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "grand-est"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "regional",
+  "heritage_tags": [
+    "cheese_wine",
+    "patisserie",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Vùng Núi Savoie · Dãy Alps",
+    "fr": "Savoie · Auvergne-Rhône-Alpes",
+    "en": "Savoie · French Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Auvergne-Rhône-Alpes",
+    "fr": "Est & Centre · Auvergne-Rhône-Alpes",
+    "en": "East-Central · Auvergne-Rhône-Alpes"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Khoai Tây Phô Mai Alps Tartiflette",
+    "fr": "Tartiflette Savoyarde au Reblochon",
+    "en": "Alpine Savoyard Tartiflette"
+  },
+  "phonetic": {
+    "ipa": "/taʁ.ti.flɛt sa.vwa.jaʁd/",
+    "vi_read": "Tác-ti-phờ-lét Xa-voa-yác",
+    "search_ascii": "tartiflette savoyarde khoai tay pho mai reblochon alps auvergne rhone alpes"
+  },
+  "time": "55'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.95,
+      "label": {
+        "vi": "Tan Chảy Ấm Áp Đỉnh Tuyết Alps",
+        "fr": "Fondant & Montagnard",
+        "en": "Molten Alpine Ski-Lodge Comfort"
+      },
+      "note": {
+        "vi": "Món 'sưởi ấm tâm hồn' biểu tượng của vùng núi tuyết Savoie: khoai tây xào bơ hành vang trắng phủ trọn ổ phô mai Reblochon bổ đôi nướng chảy vàng óng.",
+        "fr": "Plat roi des Alpes : pommes de terre sautées aux lardons, oignons et vin blanc couronnées d'un Reblochon fondu.",
+        "en": "King of French ski-lodge dishes: skillet potatoes, onions, smoky bacon, and white wine crowned with a whole melted wheel of Reblochon."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Khoai tây ruột dẻo (gọt vỏ cắt lát dày 5 mm)",
+      "fr": "Pommes de terre fermes en rondelles",
+      "en": "Waxy potatoes sliced 5 mm thick",
+      "amount": "900 g"
+    },
+    {
+      "vi": "Phô mai Reblochon (hoặc Brie/Camembert) 1 ổ",
+      "fr": "1 Reblochon fermier (ou Brie/Camembert)",
+      "en": "1 wheel Reblochon (or Brie/Camembert)",
+      "amount": "350–450 g"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói cắt thanh nhỏ",
+      "fr": "Lardons fumés",
+      "en": "Smoky bacon lardons",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Hành tây vàng thái lát mỏng",
+      "fr": "Oignons jaunes émincés",
+      "en": "Thinly sliced yellow onions",
+      "amount": "2 củ vừa"
+    },
+    {
+      "vi": "Vang trắng khô Savoie (hoặc thay 0% cồn)",
+      "fr": "Vin blanc sec de Savoie",
+      "en": "Dry white wine (or 0% swap)",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Kem tươi Crème fraîche, tỏi chà khuôn & tiêu",
+      "fr": "Crème fraîche, ail et poivre noir",
+      "en": "Crème fraîche, garlic & pepper",
+      "amount": "3 tbsp + 1 tép"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phô mai Reblochon → Thay cực sát vị bằng 1 ổ Brie hoặc Camembert Président (Annam/AEON) bổ đôi úp vỏ lên trên + Emmental!",
+      "fr": "Reblochon → Remplacez par un beau Camembert ou Brie de caractère fendu en deux, croûte vers le haut.",
+      "en": "Reblochon → Split a wheel of rich Brie, Camembert, or Taleggio horizontally, rind facing up—melts gloriously!"
+    },
+    {
+      "vi": "Không dùng vang trắng → Thay 100 ml vang bằng 80 ml nước hầm gà + 1.5 tsp giấm táo để cắt độ béo của phô mai.",
+      "fr": "Sans alcool → Remplacez le vin blanc par 80 ml de bouillon clair + 1,5 c.à.c de vinaigre de cidre.",
+      "en": "Alcohol-free → Swap white wine for 80 ml light stock + 1.5 tsp cider vinegar to brighten the rich cheese."
+    },
+    {
+      "vi": "Giữ nguyên vỏ phô mai → Lớp vỏ nấm trắng tự nhiên ăn được khi đặt hướng lên trên sẽ nướng xém vàng thơm bùi tuyệt vời!",
+      "fr": "Croûte du fromage → Grattez très légèrement sans l'enlever : tournée vers le haut, elle dore superbement !",
+      "en": "Keep the rind → Lightly scrape but never peel the bloomy rind—placed rind-up, it blisters nutty and golden!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "15'",
+      "image": "steps/step_1.png",
+      "vi": "Luộc khoai tây nguyên củ còn vỏ trong nước muối 15 phút vừa chín tới (còn hơi chắc để không nát), bóc vỏ thái lát dày 5 mm.",
+      "fr": "Cuisez les pommes de terre en robe des champs 15 min encore fermes, pelez et coupez en rondelles épaisses.",
+      "en": "Boil potatoes whole in salted water 15 min until just tender, peel, and slice 5 mm thick."
+    },
+    {
+      "num": 2,
+      "icon": "flame",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Áp chảo hành tây thái lát và ba chỉ xông khói 8 phút trên lửa vừa đến khi hành trong ngọt và thịt xém cạnh thơm.",
+      "fr": "Faites revenir oignons et lardons 8 min jusqu'à ce que les oignons soient fondants et dorés.",
+      "en": "Sauté sliced onions and bacon lardons 8 min until onions turn sweet and golden."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Rưới 100 ml vang trắng khô (hoặc nước hầm giấm) vào chảo hành thịt đun sôi bùng 2 phút cho bay cồn và cô hương; trộn cùng 3 tbsp Crème fraîche.",
+      "fr": "Déglacez au vin blanc sec 2 min à feu vif puis incorporez la crème fraîche et le poivre noir.",
+      "en": "Deglaze onions and bacon with dry white wine 2 min, then fold in crème fraîche and cracked pepper."
+    },
+    {
+      "num": 4,
+      "icon": "bowl",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Chà 1 tép tỏi bổ đôi quanh khuôn sứ chịu nhiệt; trộn nhẹ lát khoai tây với hỗn hợp hành thịt kem rồi dàn đều vào khuôn.",
+      "fr": "Frottez un plat à gratin d'ail, mélangez délicatement les pommes de terre à la garniture et étalez dans le plat.",
+      "en": "Rub baking dish with raw garlic; gently toss potatoes with onion-bacon cream and spread evenly."
+    },
+    {
+      "num": 5,
+      "icon": "knife",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Bổ đôi ổ phô mai Reblochon (hoặc Brie/Camembert) theo chiều ngang thành 2 đĩa tròn, đặt úp mặt ruột xuống khoai, phần vỏ hướng lên trời.",
+      "fr": "Tranchez le Reblochon en deux dans l'épaisseur et posez-le côté pâte sur les pommes, croûte vers le haut.",
+      "en": "Halve the cheese wheel horizontally and lay both halves cut-side down over potatoes, rind facing upward."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "22'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò 200°C khoảng 20–22 phút đến khi cả ổ phô mai chảy ngập kẽ khoai tây và mặt vỏ xém vàng sủi bọt; dọn ngay tại bàn.",
+      "fr": "Enfournez 20–22 min à 200°C jusqu'à croûte dorée et fromage entièrement fondu dans les pommes de terre.",
+      "en": "Bake at 200°C for 20–22 min until cheese melts deep into potatoes and rind blisters golden; serve hot."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Mẹo nhỏ từ vùng núi Savoie: đừng cho thêm muối vào khoai khi trộn vì cả ba chỉ xông khói lẫn ổ phô mai tan chảy đều đã đậm đà vị mặn dịu rồi!",
+    "fr": "Salez avec retenue : lardons fumés et fromage fondu apportent déjà toute la sapidité nécessaire !",
+    "en": "Hold back on extra salt when assembling—smoky bacon and melted alpine cheese season every potato slice!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Bắt buộc ăn kèm một tô lớn xà lách xanh trộn dầu giấm chua thanh và dưa chuột bao tử Cornichons để cân bằng độ béo ngậy.",
+      "fr": "Indispensable avec une grande salade verte bien vinaigrée et des cornichons croquants.",
+      "en": "Always serve beside a big bowl of crisp vinaigrette greens and tart cornichons."
+    },
+    {
+      "vi": "Món tiệc mùa đông cực kỳ dễ ghi điểm khi bạn chỉ việc bưng cả khay phô mai đang sôi ra giữa bàn.",
+      "fr": "Parfaite pour un dîner convivial entre amis : posez simplement le plat fumant au centre !",
+      "en": "An effortless crowd-pleaser—set the bubbling baking dish right in the center of the table."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": "fougasse-provencale-olives",
+  "chapter_id": "01-rustic-sourdough-breads",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "folk",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie"
+  ],
+  "origin_place": {
+    "vi": "Chợ Sáng Aix-en-Provence · Provence",
+    "fr": "Aix-en-Provence · Midi",
+    "en": "Aix-en-Provence · Provence"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Bánh Mì Lá Provence",
+    "fr": "Midi · Fougasse Provençale",
+    "en": "Mediterranean South · Fougasse"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "vi": "Xuân – Hè – Thu",
+    "fr": "Printemps – Automne",
+    "en": "Spring – Autumn"
+  },
+  "title": {
+    "vi": "Bánh Mì Lá Ô-Liu Fougasse Provence",
+    "fr": "Fougasse Provençale aux Olives",
+    "en": "Provençal Olive Leaf Fougasse"
+  },
+  "phonetic": {
+    "ipa": "/fu.ɡas pʁɔ.vɑ̃.sal/",
+    "vi_read": "Phu-gát Pờ-rô-văng-xan",
+    "search_ascii": "fougasse provencale olives banh mi la o liu huong thao provence"
+  },
+  "time": "35' (+ủ)",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.35,
+      "label": {
+        "vi": "Giòn Cạnh Dầu Olive & Hương Thảo",
+        "fr": "Croustillant à l'Huile d'Olive",
+        "en": "Crisp Olive-Oil Edges & Rosemary"
+      },
+      "note": {
+        "vi": "Chiếc bánh mì hình chiếc lá rạch lỗ kinh điển của miền Nam Pháp: nhiều cạnh giòn thấm dầu olive EVOO, ô-liu đen mặn dịu và lá hương thảo thơm nức.",
+        "fr": "Pain emblématique de Provence taillé en épi : croûte fine à l'huile d'olive, olives noires et romarin parfumé.",
+        "en": "Iconic leaf-slashed bread of Southern France: crisp olive-oil edges studded with briny black olives and rosemary."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng T55 hoặc số 11/13",
+      "fr": "Farine de blé T55 ou T65",
+      "en": "All-purpose or bread flour",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Nước ấm vừa (25°C) & Men khô nở nhanh",
+      "fr": "Eau tiède et levure boulangère sèche",
+      "en": "Lukewarm water & instant yeast",
+      "amount": "220 ml + 4 g"
+    },
+    {
+      "vi": "Dầu olive nguyên chất EVOO (trong bột + quét mặt)",
+      "fr": "Huile d'olive vierge extra",
+      "en": "Extra-virgin olive oil",
+      "amount": "4 tbsp"
+    },
+    {
+      "vi": "Ô-liu đen bỏ hạt cắt đôi (lau ráo)",
+      "fr": "Olives noires dénoyautées coupées",
+      "en": "Halved pitted black olives",
+      "amount": "90 g"
+    },
+    {
+      "vi": "Lá hương thảo tươi & Herbes de Provence",
+      "fr": "Romarin frais et herbes de Provence",
+      "en": "Fresh rosemary & Herbes de Provence",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Hoa muối biển Guérande rắc mặt",
+      "fr": "Fleur de sel de mer",
+      "en": "Flaky sea salt for topping",
+      "amount": "1.5 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Biến tấu nhân cực vui → Thay ô-liu bằng cà chua sấy ngâm dầu, thịt ba chỉ xông khói rán vàng hoặc phô mai dê nướng thơm phức!",
+      "fr": "Garnitures → Variez avec tomates séchées, lardons dorés ou fromage de chèvre émietté !",
+      "en": "Topping riffs → Swap or add sun-dried tomatoes, crisp bacon bits, or crumbled goat cheese!"
+    },
+    {
+      "vi": "Không có hương thảo tươi → Dùng 1.5 tsp Herbes de Provence khô ngâm 2 phút trong 2 tbsp dầu olive để lá không cháy đen khi nướng nóng.",
+      "fr": "Romarin sec → Réhydratez les herbes séchées dans l'huile d'olive 2 min avant de badigeonner la pâte.",
+      "en": "Dried herbs → Soak dried Herbes de Provence 2 min in olive oil so they toast fragrant instead of scorching."
+    },
+    {
+      "vi": "Tạo hình chiếc lá → Dùng dao cắt Pizza hoặc dao nhọn rạch 1 đường giữa và 6 đường xiên hai bên, rồi kéo rộng các khe thành hình lá mở.",
+      "fr": "Découpe en feuille → Incisez un axe central et 6 entailles obliques puis écartez généreusement les trous !",
+      "en": "Leaf shaping → Cut one central slit and 6 angled ribs, then stretch openings wide so they stay open while baking!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn bột mì, 1 tsp muối, men khô, nước ấm và 2 tbsp dầu olive; nhồi 6 phút cho khối bột mềm mịn hơi ẩm tay.",
+      "fr": "Pétrissez farine, sel, levure, eau tiède et 2 c.à.s d'huile d'olive 6 min en pâte souple et élastique.",
+      "en": "Knead flour, salt, yeast, warm water, and 2 tbsp olive oil 6 min into a soft, supple dough."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "2'",
+      "image": "steps/step_2.png",
+      "vi": "Nhồi nhẹ nhàng 90 g ô-liu đen cắt đôi đã thấm khô và nửa chỗ lá hương thảo vào khối bột; đậy kín ủ 60 phút cho nở gấp đôi.",
+      "fr": "Incorporez les olives séchées et la moitié du romarin ; couvrez et laissez lever 60 min.",
+      "en": "Gently fold blotted black olives and half the rosemary into dough; cover and rise 60 min."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Chia bột làm 2 phần, ấn dẹt trên giấy nến thành 2 hình chiếc lá/tam giác bầu dày khoảng 1.2 cm (nhẹ tay giữ bọt khí).",
+      "fr": "Divisez en 2 pâtons et étalez doucement sur papier cuisson en deux grandes feuilles de 1,2 cm d'épaisseur.",
+      "en": "Divide in two and press gently on parchment into two leaf-shaped ovals about 1.2 cm thick."
+    },
+    {
+      "num": 4,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Dùng dao sắc rạch xuyên thấu tạo gân lá chính giữa và 3 đường xiên mỗi bên; dùng hai tay kéo mở rộng các khe rạch cho lộ giấy nến.",
+      "fr": "Incisez nettement une nervure centrale et 3 fentes obliques de chaque côté ; écartez largement les ouvertures.",
+      "en": "Slash a central vein and 3 angled vents per side right through to the parchment; pull gaps wide open."
+    },
+    {
+      "num": 5,
+      "icon": "clock",
+      "badge": "25'",
+      "image": "steps/step_5.png",
+      "vi": "Quét đều 2 tbsp dầu olive EVOO lên mặt bánh, rắc nốt hương thảo và hoa muối biển; ủ thêm 25 phút trong lúc làm nóng lò 230°C.",
+      "fr": "Badigeonnez d'huile d'olive, parsemez de romarin et fleur de sel ; laissez reposer 25 min four à 230°C.",
+      "en": "Brush generously with remaining olive oil, top with rosemary and flaky salt; rest 25 min while preheating to 230°C."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "18'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở 230°C trong 16–18 phút (xịt chút nước vào thành lò lúc mới cho vào) cho bánh vàng rộm giòn rìa; rưới thêm vài giọt EVOO ăn ấm!",
+      "fr": "Enfournez 16–18 min à 230°C jusqu'à belle couleur dorée et bords craquants ; servez tiède.",
+      "en": "Bake at 230°C for 16–18 min until deeply golden and crackling crisp; drizzle fresh EVOO and serve warm!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Nhớ kéo rộng các khe rạch gân lá to gấp đôi mong muốn — khi gặp nhiệt lò nóng, bột nở phồng ra sẽ vừa khít tạo dáng chiếc lá Provence đẹp mắt!",
+    "fr": "Écartez les fentes deux fois plus large que souhaité : la pâte gonfle au four et garde ainsi le dessin de feuille !",
+    "en": "Stretch the leaf cutouts twice as wide as you think—oven spring puffs them back into perfect Provençal lace!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Bẻ tay từng nhánh lá ấm giòn chấm trực tiếp dầu olive mới ép, Aïoli hoặc ăn kèm đĩa Ratatouille.",
+      "fr": "Rompez les branches tièdes à la main pour tremper dans l'Aïoli, l'huile d'olive ou la Ratatouille.",
+      "en": "Tear warm crisp branches by hand to dip into Aïoli, fresh olive oil, or Provençal Ratatouille."
+    },
+    {
+      "vi": "Món bánh khai vị dã ngoại hoàn hảo cho cuối tuần cùng phô mai dê và cà chua bi.",
+      "fr": "Idéale pour l'apéritif ou les pique-niques avec fromage de chèvre et tomates cerises.",
+      "en": "Ideal apéritif or picnic bread alongside goat cheese and sweet cherry tomatoes."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

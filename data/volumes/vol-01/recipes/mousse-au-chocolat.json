@@ -1,0 +1,209 @@
+{
+  "id": "mousse-au-chocolat",
+  "chapter_id": "04-classic-patisserie",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "normandie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Bistro & Tiệm Pâtisserie Paris",
+    "fr": "Bistros & Pâtisseries de Paris",
+    "en": "Paris Bistros & Patisseries"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Tráng Miệng Pháp",
+    "fr": "Paris & Val de Loire · Desserts",
+    "en": "Paris & Loire · French Desserts"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Kem Mousse Sô-cô-la Đen",
+    "fr": "Mousse au Chocolat Noir",
+    "en": "Classic Dark Chocolate Mousse"
+  },
+  "phonetic": {
+    "ipa": "/mus o ʃɔ.kɔ.la/",
+    "vi_read": "Mút-xơ ô Sô-cô-la",
+    "search_ascii": "mousse au chocolat banh kem so co la den 70 paris trang mieng"
+  },
+  "time": "20' (+lạnh)",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 2,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Nhẹ Tênh Như Mây & Đậm Ca Cao",
+        "fr": "Aérien & Intense en Cacao",
+        "en": "Cloud-Light & Intense Cacao"
+      },
+      "note": {
+        "vi": "Bản Mousse Paris cổ điển hoàn toàn không cần kem tươi hay gelatin: chỉ sô-cô-la đen 70%, trứng tách lòng, bơ và muối biển tạo bọt mịn tan ngay đầu lưỡi.",
+        "fr": "La mousse parisienne authentique se passe de crème et de gélatine : seuls chocolat noir 70%, œufs et beurre suffisent.",
+        "en": "Authentic Parisian mousse uses zero heavy cream or gelatin—just 70% dark chocolate, separated eggs, butter, and sea salt."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Sô-cô-la đen nguyên chất 70% ca cao",
+      "fr": "Chocolat noir de couverture 70%",
+      "en": "70% dark couverture chocolate",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Trứng gà sạch cực tươi (tách riêng lòng)",
+      "fr": "Œufs extra-frais (jaunes et blancs)",
+      "en": "Ultra-fresh eggs (separated)",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Bơ lạt lên men cắt miếng nhỏ",
+      "fr": "Beurre doux en parcelles",
+      "en": "Unsalted cultured butter",
+      "amount": "40 g"
+    },
+    {
+      "vi": "Đường cát mịn (đánh cùng lòng trắng)",
+      "fr": "Sucre semoule",
+      "en": "Fine granulated sugar",
+      "amount": "30 g"
+    },
+    {
+      "vi": "Hoa muối biển Guérande (Fleur de sel)",
+      "fr": "Fleur de sel",
+      "en": "Flaky sea salt",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Sô-cô-la đen 70% → Sô-cô-la Việt Marou / Alluvia / Grand-Place 65–72% bơ ca cao nguyên chất làm Mousse cực kỳ đẳng cấp!",
+      "fr": "Chocolat 70% → Les chocolats artisanaux vietnamiens (Marou, Alluvia 70%) donnent une mousse d'exception !",
+      "en": "70% Chocolate → Single-origin Vietnamese dark chocolate (Marou, Alluvia 70%) makes extraordinary mousse!"
+    },
+    {
+      "vi": "Trứng ăn sống an toàn → Chọn trứng gà sạch thanh trùng (Pasteurized) bán tại siêu thị lớn (AEON, Annam, WinMart) để yên tâm tuyệt đối.",
+      "fr": "Œufs crus → Choisissez des œufs extra-frais certifiés ou pasteurisés pour une sécurité totale.",
+      "en": "Egg safety → Use certified pasteurized or ultra-fresh farm eggs for safe, glossy raw-egg mousse."
+    },
+    {
+      "vi": "Không ăn trứng sống → Đánh 220 ml whipping cream bông mềm thay lòng trắng, trộn vào sô-cô-la ấm 40°C cho bản Mousse an toàn.",
+      "fr": "Sans œufs crus → Remplacez les blancs montés par 220 ml de crème fouettée souple incorporée au chocolat tiède.",
+      "en": "Egg-free swap → Fold 220 ml softly whipped heavy cream into 40°C melted chocolate for a safe cooked-free version."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Băm nhỏ 200 g sô-cô-la đen 70% để tan đều nhanh; tách riêng 4 lòng đỏ và 4 lòng trắng vào 2 tô khô ráo sạch dầu mỡ.",
+      "fr": "Hachez finement le chocolat noir ; séparez les 4 jaunes et les 4 blancs dans deux bols bien secs.",
+      "en": "Finely chop 70% dark chocolate; separate 4 yolks and 4 whites into two spotless dry bowls."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy sô-cô-la cùng 40 g bơ trên tô cách thủy lửa nhỏ nhất, khuấy mượt bóng rồi nhấc ra để nguội xuống khoảng 42°C.",
+      "fr": "Faites fondre chocolat et beurre au bain-marie très doux, lissez puis laissez tiédir vers 42°C.",
+      "en": "Melt chocolate and butter over barely simmering water, stir glossy, and cool slightly to ~42°C."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh 4 lòng trắng trứng với 1 nhúm muối tới khi nổi bọt xà phòng, rắc từ từ 30 g đường đánh đến chóp mềm uốn cong (đừng đánh quá khô).",
+      "fr": "Montez les blancs avec une pincée de sel, serrez au sucre jusqu'à bec d'oiseau souple.",
+      "en": "Whip egg whites with a pinch of salt, gradually adding sugar to glossy soft-medium peaks."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Khuấy nhanh 4 lòng đỏ trứng vào tô sô-cô-la ấm cho bóng mịn (hỗn hợp sẽ hơi đặc lại, hoàn toàn bình thường).",
+      "fr": "Incorporez rapidement les 4 jaunes dans le chocolat tiède hors du feu pour obtenir une ganache brillante.",
+      "en": "Stir the 4 egg yolks briskly into the warm melted chocolate until smooth and thick."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Múc 1/3 lòng trắng khuấy nhẹ làm lỏng sô-cô-la, sau đó cho nốt 2/3 lòng trắng còn lại đảo hất từ dưới lên (Fold) thật nhẹ tay tránh vỡ bọt khí.",
+      "fr": "Détendez avec un tiers des blancs, puis incorporez le reste à la maryse en soulevant délicatement la masse.",
+      "en": "Stir in one-third of whites to lighten, then gently fold in the rest from bottom to top to keep air."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Chia Mousse vào 4 ly thủy tinh hoặc 1 thố sứ lớn kiểu Bistro, bọc kín ủ lạnh tối thiểu 4 giờ đến khi sánh mịn đứng dáng.",
+      "fr": "Répartissez en verrines ou dans un grand saladier de bistro ; réfrigérez au moins 4 heures.",
+      "en": "Spoon into 4 glasses or one bistro sharing bowl; chill at least 4 hours until airy yet set."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Hai lưu ý quyết định độ mịn: sô-cô-la phải hạ ấm khoảng 42°C trước khi đánh lòng đỏ (quá nóng trứng sẽ chín vón), và chỉ đánh lòng trắng tới chóp mềm bóng!",
+    "fr": "Chocolat tiède à 42°C pour les jaunes et blancs montés souples : zéro grain, 100% nuage de cacao !",
+    "en": "Cool chocolate to ~42°C before yolks and stop whites at soft glossy peaks for zero graininess and pure cloud texture!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Rắc vài hạt hoa muối biển Guérande và bào vụn sô-cô-la đen trên mặt ngay trước khi ăn để vị ca cao bùng nổ.",
+      "fr": "Ajoutez quelques cristaux de fleur de sel et copeaux de chocolat juste avant de servir.",
+      "en": "Finish with tiny flakes of sea salt and dark chocolate shavings right before serving."
+    },
+    {
+      "vi": "Thưởng thức lạnh cùng bánh quy lưỡi mèo Langue de Chat hoặc quả mâm xôi tươi chua nhẹ.",
+      "fr": "Servez bien frais avec des langues de chat ou quelques framboises acidulées.",
+      "en": "Serve chilled beside crisp butter biscuits or tart fresh raspberries."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

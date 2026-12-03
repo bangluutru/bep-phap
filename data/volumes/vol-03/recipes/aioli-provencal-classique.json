@@ -1,0 +1,204 @@
+{
+  "id": "aioli-provencal-classique",
+  "chapter_id": "04-vinaigrettes-pan-sauces",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "folk",
+  "heritage_tags": [
+    "mother_sauce",
+    "seafood_soup"
+  ],
+  "origin_place": {
+    "vi": "Marseille & Aix-en-Provence · Provence",
+    "fr": "Provence-Alpes-Côte d'Azur",
+    "en": "Provence-Côte d'Azur"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Xốt Tỏi Vàng Provence",
+    "fr": "Midi · Aïoli Provençal",
+    "en": "Mediterranean South · Aïoli"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "vi": "Xuân – Hè – Thu",
+    "fr": "Printemps – Automne",
+    "en": "Spring – Autumn"
+  },
+  "title": {
+    "vi": "Xốt Tỏi Dầu Olive Aïoli Provençal",
+    "fr": "Aïoli Provençal au Mortier",
+    "en": "Provençal Golden Garlic Aïoli"
+  },
+  "phonetic": {
+    "ipa": "/a.jɔ.li pʁɔ.vɑ̃.sal/",
+    "vi_read": "A-yô-li Pờ-rô-văng-xan",
+    "search_ascii": "aioli provencal classique xot toi dau olive provence marseille"
+  },
+  "time": "12'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 3,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Nồng Nàn Tỏi Tươi & Vàng Nắng Olive",
+        "fr": "Aillé, Doré & Solaire",
+        "en": "Bold Garlic & Golden Olive Sun"
+      },
+      "note": {
+        "vi": "Được gọi là 'bơ của miền Provence': tỏi tươi giã nhuyễn mịn trong cối đá quyện lòng đỏ trứng và dầu olive thành thứ kem vàng rực rỡ nắng Địa Trung Hải.",
+        "fr": "Surnommé le « beurre de Provence » : ail pilé au mortier, jaune d'œuf et huile d'olive en crème dorée.",
+        "en": "Called the 'butter of Provence': mortar-crushed garlic, egg yolk, and olive oil beaten into sunlit gold."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Tỏi tươi to bóc vỏ bỏ sạch mầm xanh giữa",
+      "fr": "Gousses d'ail frais dégermées",
+      "en": "Fresh garlic cloves, germs removed",
+      "amount": "4 tép"
+    },
+    {
+      "vi": "Lòng đỏ trứng gà sạch (nhiệt độ phòng)",
+      "fr": "Jaune d'œuf extra-frais tempéré",
+      "en": "Room-temp fresh egg yolk",
+      "amount": "1 cái"
+    },
+    {
+      "vi": "Dầu olive EVOO dịu pha dầu hướng dương (1:1)",
+      "fr": "Huile d'olive douce + tournesol (1:1)",
+      "en": "Mild EVOO + sunflower oil (1:1)",
+      "amount": "180 ml"
+    },
+    {
+      "vi": "Nước cốt chanh vàng tươi",
+      "fr": "Jus de citron frais",
+      "en": "Fresh lemon juice",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Muối biển hạt thô (giúp giã tỏi thật mịn)",
+      "fr": "Gros sel de mer (pour piler l'ail)",
+      "en": "Coarse sea salt (for pounding garlic)",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Giảm độ hăng tỏi → Luộc sơ 2 trong 4 tép tỏi trong nước sôi 3 phút rồi giã cùng 2 tép sống: tỏi ngọt dịu mà vẫn thơm nức!",
+      "fr": "Aïoli plus doux → Blanchissez la moitié des gousses 3 min avant de piler pour une douceur irrésistible.",
+      "en": "Milder garlic → Blanch half the cloves 3 min before pounding for sweet, mellow depth without sharp bite."
+    },
+    {
+      "vi": "Tỷ lệ dầu không đắng → Pha 90 ml dầu olive EVOO dịu + 90 ml dầu hướng dương để xốt giữ màu vàng đẹp mà không gắt vị olive.",
+      "fr": "Huile équilibrée → Un duo 50/50 huile d'olive fruitée douce et tournesol évite toute amertume.",
+      "en": "Balanced oil → Mixing 50/50 mild fruity EVOO and neutral sunflower oil keeps golden flavor smooth."
+    },
+    {
+      "vi": "Không có cối chày đá → Nghiền nhuyễn tỏi với muối biển bằng mặt phẳng lưỡi dao trên thớt thành bột nhão rồi chuyển sang tô đánh phới lồng.",
+      "fr": "Sans mortier → Écrasez l'ail au sel avec le plat d'un grand couteau jusqu'en pommade lisse.",
+      "en": "No mortar → Crush garlic with coarse salt using the flat side of a chef's knife into a smooth paste."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "2'",
+      "image": "steps/step_1.png",
+      "vi": "Bổ đôi 4 tép tỏi, dùng mũi dao khêu sạch mầm xanh ở giữa (phần gây hăng và khó tiêu) rồi thái nhỏ sơ.",
+      "fr": "Fendez les 4 gousses d'ail, ôtez soigneusement le germe vert central et hachez grossièrement.",
+      "en": "Halve 4 garlic cloves, pick out the green inner germs, and roughly chop."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Cho tỏi và 1/2 tsp muối biển thô vào cối giã/nghiền mạnh tay đến khi thành khối bột tỏi nhão mịn như kem không còn lợn cợn.",
+      "fr": "Pilez longuement l'ail avec le gros sel au mortier jusqu'à obtenir une pommade parfaitement lisse.",
+      "en": "Pound garlic with coarse sea salt in a mortar until completely smooth like creamy paste."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "1'",
+      "image": "steps/step_3.png",
+      "vi": "Cho 1 lòng đỏ trứng gà nhiệt độ phòng (và 1/2 tsp nước cốt chanh) vào nghiền/đánh quyện đều cùng bột tỏi.",
+      "fr": "Incorporez le jaune d'œuf tempéré et quelques gouttes de citron à la pommade d'ail.",
+      "en": "Work room-temp egg yolk and a few drops of lemon juice smoothly into the garlic paste."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Nhỏ từng giọt dầu đầu tiên thật chậm vừa nhỏ vừa khuấy xoay một chiều đều tay đến khi thấy hỗn hợp sánh đặc vàng óng.",
+      "fr": "Ajoutez l'huile goutte à goutte au début en tournant régulièrement jusqu'à prise de l'émulsion.",
+      "en": "Add oil drop by drop at first while stirring steadily in one direction until emulsion catches."
+    },
+    {
+      "num": 5,
+      "icon": "whisk",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Rót nốt lượng dầu còn lại thành dòng mảnh, xen kẽ phần nước cốt chanh vàng còn lại để giữ độ bóng dẻo không tách dầu.",
+      "fr": "Versez le reste d'huile en mince filet, en alternant avec le jus de citron pour garder une crème souple.",
+      "en": "Stream remaining oil thinly, alternating with lemon juice until thick, glossy, and golden."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Múc ra chén gốm vàng Provence, cất mát 15 phút trước khi dọn kèm mâm cá hấp, tôm luộc, trứng và rau củ luộc Grand Aïoli.",
+      "fr": "Servez frais en bol provençal au centre d'un plateau de poissons pochés, œufs et légumes vapeur.",
+      "en": "Scoop into a small bowl and serve cool at the center of a Grand Aïoli seafood and vegetable platter."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Muối biển hạt thô chính là 'giấy nhám tự nhiên' giúp bạn nghiền tỏi nhuyễn thành kem chỉ trong 2 phút — tỏi càng mịn, Aïoli kết nhũ càng bền!",
+    "fr": "Le gros sel agit comme abrasif naturel pour réduire l'ail en pommade fine et assurer la tenue de l'Aïoli !",
+    "en": "Coarse sea salt acts as natural grit to turn garlic into silky paste—the smoother the paste, the stronger the Aïoli!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn kiểu 'Grand Aïoli' trứ danh: 1 chén Aïoli giữa mâm cá trắng hấp, đậu que, cà rốt, khoai tây bi và trứng luộc.",
+      "fr": "Au cœur du Grand Aïoli : cabillaud vapeur, haricots verts, carottes, pommes de terre et œufs durs.",
+      "en": "Centerpiece of Grand Aïoli: poached cod, crisp green beans, carrots, baby potatoes, and boiled eggs."
+    },
+    {
+      "vi": "Phết lên lát bánh mì nướng thả vào bát súp cá hoặc chấm mực/tôm nướng than cực kỳ bắt vị!",
+      "fr": "Délicieux sur croûtons de soupe de poisson ou avec calamars et crevettes grillés.",
+      "en": "Spread onto fish-soup croutons or use as a dipping sauce for grilled squid and prawns!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

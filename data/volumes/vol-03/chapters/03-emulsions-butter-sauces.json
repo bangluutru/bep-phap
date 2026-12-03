@@ -1,0 +1,111 @@
+{
+  "id": "03-emulsions-butter-sauces",
+  "number": 3,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 3 · Hollandaise, Sauce Tomate, Xốt Tiêu & Bơ Chanh",
+    "fr": "Chap. 3 · Hollandaise, Sauce Tomate, Poivre & Beurre",
+    "en": "Ch.3 · Hollandaise, Sauce Tomate, Peppercorn & Butter"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Hollandaise, Sauce Tomate, Xốt Tiêu & Beurre Maître d'Hôtel",
+    "fr": "CH.3 · Hollandaise, Sauce Tomate, Poivre & Maître d'Hôtel",
+    "en": "CH.3 · Hollandaise, Sauce Tomate, Peppercorn & Herb Butter"
+  },
+  "pill_label": {
+    "vi": "Ch.3 Nhũ Hóa",
+    "fr": "Ch.3 Émulsions",
+    "en": "Ch.3 Emulsions"
+  },
+  "region": {
+    "vi": "Normandie · Paris · Provence",
+    "fr": "Normandie · Paris · Provence",
+    "en": "Normandy · Paris · Provence"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "sauce-hollandaise-classique",
+    "sauce-tomate-provencale",
+    "sauce-au-poivre-vert",
+    "beurre-maitre-d-hotel"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · HAI XỐT MẸ CÒN LẠI & XỐT CHẢO BISTRO",
+      "fr": "CHAPITRE 3 · ÉMULSIONS CHAUDES & SAUCES BISTRO",
+      "en": "CHAPTER 3 · WARM EMULSIONS & BISTRO SAUCES"
+    },
+    "title": {
+      "vi": "Hoàn Thiện 5 Xốt Mẹ\n& Nghệ Thuật Bơ Thảo Mộc",
+      "fr": "Compléter les 5 Mères\n& Beurres Composés",
+      "en": "Completing the 5 Mothers\n& Compound Butters"
+    },
+    "lead": {
+      "vi": "Hoàn tất trọn bộ 5 Xốt Mẹ với Hollandaise vàng mượt và Sauce Tomate Pháp, cộng thêm xốt tiêu bít-tết và thanh bơ chanh mùi tây vạn năng.",
+      "fr": "Hollandaise soyeuse, Sauce Tomate française, sauce au poivre de brasserie et beurre Maître d'Hôtel.",
+      "en": "Complete all five Mother Sauces with glossy Hollandaise and French Sauce Tomate, plus bistro peppercorn sauce and herb butter."
+    },
+    "landmark_name": {
+      "vi": "Đồng Cỏ Sữa Normandie & Bơ Lên Men",
+      "fr": "Pâturages de Normandie",
+      "en": "Normandy Dairy Pastures"
+    },
+    "landmark_place": {
+      "vi": "Normandie · Paris · Provence",
+      "fr": "Normandie · Paris · Provence",
+      "en": "Normandy · Paris · Provence"
+    },
+    "story": {
+      "vi": "Chỉ mất 5 phút trên chảo nóng hoặc tô cách thủy để biến bơ ngon, trứng, tiêu Phú Quốc và cà chua thành xốt phủ sáng bừng mọi món thịt cá.",
+      "fr": "Cinq minutes suffisent pour transformer beurre, œufs, poivre et tomates en sauces de brasserie irrésistibles.",
+      "en": "Five focused minutes turn butter, eggs, peppercorns, and tomatoes into dazzling bistro sauces."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bơ làm trong (Beurre clarifié)",
+        "Cà chua chín & Mirepoix",
+        "Tiêu xanh/đen & Chanh vàng"
+      ],
+      "fr": [
+        "Beurre clarifié",
+        "Tomates & Herbes",
+        "Poivre vert & Citron"
+      ],
+      "en": [
+        "Clarified Butter",
+        "Tomatoes & Herbs",
+        "Green/Black Pepper & Lemon"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Làm sẵn 1 cuộn bơ Maître d'Hôtel trong tủ lạnh!</b><span>Cắt 1 khoanh đặt lên cá nướng, bít-tết hay rau hấp nóng là bùng hương Paris tức thì.</span>",
+      "fr": "<b>Gardez un rouleau de beurre Maître d'Hôtel au frais !</b><span>Une rondelle fondante sublime aussitôt viande ou poisson.</span>",
+      "en": "<b>Keep a log of Maître d'Hôtel butter chilled!</b><span>One melting coin transforms grilled fish, steak, or veggies instantly.</span>"
+    },
+    "card_descs": {
+      "sauce-hollandaise-classique": {
+        "vi": "Xốt Mẹ #4 Hollandaise đánh cách thủy từ lòng đỏ trứng, bơ làm trong và nước cốt chanh.",
+        "fr": "Sauce Mère #4 Hollandaise au bain-marie, beurre clarifié et citron.",
+        "en": "Mother Sauce #4 Hollandaise whisked from egg yolks, warm clarified butter, and lemon."
+      },
+      "sauce-tomate-provencale": {
+        "vi": "Xốt Mẹ #5 Cà chua Pháp nấu chậm cùng Mirepoix, tỏi, ba chỉ xông khói nhẹ và Bouquet Garni.",
+        "fr": "Sauce Mère #5 Tomate mijotée à la française avec mirepoix et herbes.",
+        "en": "Mother Sauce #5 French Tomato simmered slowly with mirepoix, garlic, and herbs."
+      },
+      "sauce-au-poivre-vert": {
+        "vi": "Xốt tiêu xanh/đen đập dập khử chảo bằng Cognac (hoặc 0% cồn), nước hầm bò và kem tươi.",
+        "fr": "Sauce brasserie au poivre concassé, fond brun et crème fluide.",
+        "en": "Classic brasserie cracked-peppercorn cream pan sauce for steaks and chicken."
+      },
+      "beurre-maitre-d-hotel": {
+        "vi": "Bơ lên men đánh mềm cùng mùi tây lá dẹt, nước cốt chanh và hoa muối cuộn tròn cấp mát.",
+        "fr": "Beurre composé classique au persil plat, jus de citron et fleur de sel.",
+        "en": "Classic compound butter whipped with flat-leaf parsley, lemon juice, and sea salt."
+      }
+    }
+  }
+}

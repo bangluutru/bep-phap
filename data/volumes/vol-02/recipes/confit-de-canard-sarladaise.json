@@ -1,0 +1,210 @@
+{
+  "id": "confit-de-canard-sarladaise",
+  "chapter_id": "03-southwest-terroir",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "confit_roast",
+    "braise_cocotte",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Sarlat · Périgord (Nouvelle-Aquitaine)",
+    "fr": "Sarlat · Périgord (Nouvelle-Aquitaine)",
+    "en": "Sarlat · Périgord (Nouvelle-Aquitaine)"
+  },
+  "region": {
+    "vi": "Tây Nam · Nouvelle-Aquitaine (Périgord)",
+    "fr": "Sud-Ouest · Nouvelle-Aquitaine",
+    "en": "Southwest · Nouvelle-Aquitaine"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Đùi Vịt Confit & Khoai Sarladaise",
+    "fr": "Confit de Canard & Pommes Sarladaises",
+    "en": "Crispy Duck Confit & Sarladaise"
+  },
+  "phonetic": {
+    "ipa": "/kɔ̃.fi də ka.naʁ saʁ.la.dɛz/",
+    "vi_read": "Công-phi đơ Ca-na Xác-la-đe",
+    "search_ascii": "confit de canard pommes sarladaises dui vit nau cham perigord bordeaux"
+  },
+  "time": "165' (+ướp)",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.9,
+      "label": {
+        "vi": "Da Vịt Giòn Kính & Thịt Mềm Tan",
+        "fr": "Peau Craquante & Chair Confite",
+        "en": "Glass-Crisp Skin & Silky Meat"
+      },
+      "note": {
+        "vi": "Báu vật của vùng Tây Nam Pháp: ướp muối thảo mộc qua đêm, nấu chậm đùi vịt trong mỡ ở 115°C rồi áp chảo giòn rụm kèm khoai tây tỏi mùi tây.",
+        "fr": "Trésor du Périgord : cuisses salées aux herbes, confites doucement à basse température puis dorées avec pommes sarladaises.",
+        "en": "Périgord's treasure: herb-cured duck legs slow-poached gently in fat, then pan-crisped alongside garlic-parsley potatoes."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đùi vịt góc tư (vịt xiêm/vịt thịt to)",
+      "fr": "Cuisses de canard charnues",
+      "en": "Meaty duck legs (quarters)",
+      "amount": "4 cái (~1 kg)"
+    },
+    {
+      "vi": "Muối hạt thô, tiêu đen, cỏ xạ hương & nguyệt quế",
+      "fr": "Gros sel, poivre, thym et laurier",
+      "en": "Coarse salt, pepper, thyme & bay",
+      "amount": "2 tbsp + 4 nhánh"
+    },
+    {
+      "vi": "Tỏi đập dập (4 tép ướp vịt + 3 tép xào khoai)",
+      "fr": "Ail (4 gousses confit + 3 sarladaises)",
+      "en": "Garlic (4 for duck + 3 for potatoes)",
+      "amount": "7 tép"
+    },
+    {
+      "vi": "Mỡ vịt (hoặc dầu thực vật + mỡ da vịt tự thắng)",
+      "fr": "Graisse de canard (ou huile + gras)",
+      "en": "Duck fat (or rendered fat + oil)",
+      "amount": "350 ml"
+    },
+    {
+      "vi": "Khoai tây vàng cắt lát tròn dày 4 mm",
+      "fr": "Pommes de terre en rondelles (4 mm)",
+      "en": "Yellow potatoes sliced 4 mm",
+      "amount": "650 g"
+    },
+    {
+      "vi": "Mùi tây lá dẹt băm tươi",
+      "fr": "Persil plat frais haché",
+      "en": "Fresh chopped flat-leaf parsley",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mỡ vịt Confit → Mua da & mỡ vịt chợ Việt rán lửa nhỏ 25 phút thu mỡ trong; pha thêm dầu gạo/hướng dương nếu thiếu.",
+      "fr": "Graisse de canard → Faites fondre peau et gras de canard à feu doux ; complétez avec une huile neutre au besoin.",
+      "en": "Duck fat → Render trimmed duck skin slowly on low heat and top up with neutral sunflower oil if needed."
+    },
+    {
+      "vi": "Tiết kiệm mỡ tại nhà → Xếp 4 đùi vịt thật khít vào khuôn sứ nhỏ, rưới 150 ml mỡ, bọc kín giấy bạc nướng 135°C trong 2h15!",
+      "fr": "Version économe en graisse → Serrez les cuisses en plat profond avec 150 ml de graisse, couvrez bien et cuisez 2h15 à 135°C.",
+      "en": "Low-fat-volume method → Pack cured legs snugly in a tight baking dish with just 150 ml fat, cover tightly, and bake 2h15 at 135°C."
+    },
+    {
+      "vi": "Đùi vịt hộp sẵn → Siêu thị Âu có bán hộp Confit de Canard làm sẵn: chỉ cần áp chảo da giòn và xào khoai Sarladaise 15 phút.",
+      "fr": "Confit prêt → Si vous utilisez des cuisses déjà confites, passez directement aux étapes 5 et 6 en 15 min !",
+      "en": "Pre-cooked confit → Store-bought duck confit legs let you jump straight to crisping and Sarladaise potatoes in 15 min!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Chà muối hạt, tiêu đen, lá xạ hương, nguyệt quế và 4 tép tỏi đập dập đều khắp 4 đùi vịt; bọc kín ướp ngăn mát 12–24 giờ cho thịt săn đậm vị.",
+      "fr": "Frottez les cuisses de gros sel, poivre, thym, laurier et 4 gousses d'ail ; laissez saler 12–24 h au frais.",
+      "en": "Rub duck legs with coarse salt, pepper, thyme, bay, and 4 crushed garlic cloves; cure chilled 12–24 hrs."
+    },
+    {
+      "num": 2,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Rửa sạch hết lớp muối hạt bên ngoài (rất quan trọng để vịt không bị mặn!) rồi thấm thật khô từng đùi vịt bằng giấy bếp.",
+      "fr": "Rincez soigneusement tout le gros sel puis séchez parfaitement chaque cuisse au papier absorbant.",
+      "en": "Rinse off every trace of curing salt thoroughly, then pat legs completely dry with paper towels."
+    },
+    {
+      "num": 3,
+      "icon": "oven",
+      "badge": "135'",
+      "image": "steps/step_3.png",
+      "vi": "Xếp khít đùi vịt vào nồi gang/khay sâu ngập mỡ (cùng tỏi, xạ hương), đậy kín nướng lò 130°C khoảng 2 giờ 15 phút tới khi thịt mềm như bơ.",
+      "fr": "Couvrez les cuisses de graisse en cocotte fermée et confisez 2h15 au four à 130°C jusqu'à chair fondante.",
+      "en": "Submerge legs snugly in fat in a covered cocotte; slow-cook in a 130°C oven 2h15 until fork-tender."
+    },
+    {
+      "num": 4,
+      "icon": "flame",
+      "badge": "15'",
+      "image": "steps/step_4.png",
+      "vi": "Múc 3 tbsp mỡ vịt vàng ra chảo lớn; xào khoai tây lát (đã rửa sạch lau khô) lửa vừa 15 phút cho vàng giòn rìa, phút cuối thêm 3 tép tỏi băm và mùi tây đảo thơm.",
+      "fr": "Faites dorer les rondelles de pommes de terre dans 3 c.à.s de graisse de canard 15 min ; terminez avec ail et persil.",
+      "en": "Pan-fry dried potato slices in 3 tbsp duck fat 15 min until crisp-golden; toss with garlic and parsley at the end."
+    },
+    {
+      "num": 5,
+      "icon": "flame",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Vớt đùi vịt gạt bớt mỡ thừa, đặt mặt da xuống chảo khô lửa vừa-lớn áp 6–7 phút (hoặc nướng lửa trên 220°C) cho da nổ vàng giòn như kính.",
+      "fr": "Égouttez les cuisses et saisissez-les côté peau 6–7 min à feu vif (ou sous le gril) pour une peau ultra-croquante.",
+      "en": "Lift legs from fat and crisp skin-side down in a hot dry pan 6–7 min (or broil) until shatteringly golden."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt đùi vịt da giòn lên đĩa khoai tây Sarladaise nóng thơm nức mùi tỏi và mùi tây; thưởng thức ngay khi da còn rộp giòn.",
+      "fr": "Servez la cuisse dorée sur son lit de pommes sarladaises parfumées à l'ail et au persil frais.",
+      "en": "Crown the garlicky Sarladaise potatoes with the glass-crisp duck leg and serve immediately."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Lọc phần mỡ vịt còn dư qua rây mịn cất hũ thủy tinh trong tủ lạnh — dùng được tới 6 tháng để xào khoai tây, nướng rau củ thơm ngon gấp vạn lần dầu thường!",
+    "fr": "Filtrez la graisse de canard refroidie et conservez-la en bocal au frais : elle sublime toutes vos pommes sautées !",
+    "en": "Strain leftover duck fat into a glass jar in the fridge—it keeps for months and turns any roasted potato magical!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng dao nĩa xẻ nhẹ thịt vịt tự tách rời khỏi xương, ăn kèm khoai tây Sarladaise giòn bùi.",
+      "fr": "La chair se détache toute seule de l'os, à savourer avec les pommes sarladaises dorées.",
+      "en": "Meat flakes right off the bone—pair every tender bite with crisp garlic-parsley potatoes."
+    },
+    {
+      "vi": "Kèm đĩa salad rau mầm/xà lách trộn dầu hạt óc chó và giấm vang đỏ kiểu Périgord để cân vị béo.",
+      "fr": "Indispensable avec une salade frisée à la vinaigrette au vinaigre de vin et noix.",
+      "en": "Serve alongside crisp curly salad in red wine vinaigrette and toasted walnuts."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

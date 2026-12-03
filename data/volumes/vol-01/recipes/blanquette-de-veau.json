@@ -1,0 +1,218 @@
+{
+  "id": "blanquette-de-veau",
+  "chapter_id": "02-classic-braises",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france",
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "braise_cocotte",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Bếp Cổ Điển Paris & Miền Trung Pháp",
+    "fr": "Paris & Centre de la France",
+    "en": "Paris & Central France"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Kinh Điển Gia Đình",
+    "fr": "Paris & Val de Loire · Classique",
+    "en": "Paris & Loire · Family Classic"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "vi": "Thu – Đông – Xuân",
+    "fr": "Automne – Printemps",
+    "en": "Autumn – Spring"
+  },
+  "title": {
+    "vi": "Thịt Bê/Gà Hầm Kem Trắng Blanquette",
+    "fr": "Blanquette de Veau à l'Ancienne",
+    "en": "Classic Blanquette de Veau"
+  },
+  "phonetic": {
+    "ipa": "/blɑ̃.kɛt də vo/",
+    "vi_read": "Bờ-lăng-két đơ Vô",
+    "search_ascii": "blanquette de veau thit be ga ham kem trang veloute chanh"
+  },
+  "time": "95'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Trắng Mịn & Chua Thanh Chanh Vàng",
+        "fr": "Blanc Velouté & Touche Citronnée",
+        "en": "Ivory Velvet & Bright Lemon"
+      },
+      "note": {
+        "vi": "Đối lập hoàn toàn với Bourguignon: Blanquette hầm trắng tinh không áp chảo xém, lấy Xốt Mẹ #2 Velouté hòa kem trứng và chanh vàng làm tâm điểm.",
+        "fr": "À l'opposé du Bourguignon, rien ne colore : la viande poche en blanc puis s'enrobe d'un velouté crémeux citronné.",
+        "en": "The white mirror image of Bourguignon: nothing browns—meat poaches gently into a luminous lemon-cream Velouté."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bê nạc vai (hoặc đùi gà/thịt heo vai)",
+      "fr": "Épaule de veau (ou volaille) en cubes",
+      "en": "Veal shoulder or chicken thigh cubes",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Cà rốt, hành tây găm 2 đinh hương & cần tây",
+      "fr": "Carottes, oignon clouté et céleri",
+      "en": "Carrots, clove-studded onion & celery",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Nấm mỡ trắng & Hành bi nhỏ",
+      "fr": "Champignons de Paris et petits oignons",
+      "en": "White mushrooms & pearl onions",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc thay 0% cồn)",
+      "fr": "Vin blanc sec (ou sans alcool)",
+      "en": "Dry white wine (or 0% swap)",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Bơ lạt & Bột mì đa dụng (Roux trắng)",
+      "fr": "Beurre doux et farine (Roux blanc)",
+      "en": "Butter & flour (White Roux)",
+      "amount": "35 g + 35 g"
+    },
+    {
+      "vi": "Kem Crème fraîche & 2 lòng đỏ trứng gà",
+      "fr": "Crème fraîche et 2 jaunes d'œufs",
+      "en": "Crème fraîche & 2 egg yolks",
+      "amount": "120 ml + 2 cái"
+    },
+    {
+      "vi": "Nước cốt nửa quả chanh vàng & Bouquet Garni",
+      "fr": "Jus d'un demi-citron et bouquet garni",
+      "en": "Juice of ½ lemon & bouquet garni",
+      "amount": "1 tbsp + 1 bó"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thịt bê (Veau) → Dễ mua bê non ở chợ Việt hoặc thay bằng má đùi gà ta/nạc vai heo (hầm 40 phút) rất hợp vị.",
+      "fr": "Veau → Se remplace aisément par des hauts de cuisses de poulet fermier ou de la dinde (40 min de cuisson).",
+      "en": "Veal → Boneless chicken thighs or turkey breast work wonderfully at home (simmer 40 min instead of 70)."
+    },
+    {
+      "vi": "Không dùng vang trắng → Thay bằng 150 ml nước hầm gà trong + 1 tsp giấm táo để giữ sắc trắng ngà tinh khiết cho xốt.",
+      "fr": "Sans alcool → Remplacez le vin blanc par 150 ml de bouillon clair + 1 c.à.c de vinaigre de cidre.",
+      "en": "Alcohol-free → Replace dry white wine with 150 ml light chicken stock + 1 tsp cider vinegar."
+    },
+    {
+      "vi": "Crème fraîche → Tự ủ 200 ml whipping cream + 2 tbsp sữa chua không đường qua đêm, hoặc dùng whipping cream + 1 tsp nước cốt chanh.",
+      "fr": "Crème fraîche → Mélangez crème liquide entière et quelques gouttes de citron à défaut de crème épaisse.",
+      "en": "Crème fraîche → Use heavy cream brightened with an extra ½ tsp fresh lemon juice."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Chần sơ thịt bê/thịt gà từ nước lạnh đun vừa sôi 2 phút rồi đổ bỏ nước đầu, rửa sạch bọt máu — bí quyết giúp món Blanquette trắng đẹp.",
+      "fr": "Blanchissez la viande départ eau froide 2 min, égouttez et rincez pour garder un bouillon parfaitement blanc.",
+      "en": "Blanch meat from cold water 2 min, drain, and rinse clean—the key to a snow-white Blanquette."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "65'",
+      "image": "steps/step_2.png",
+      "vi": "Cho thịt, cà rốt, hành găm đinh hương, cần tây, Bouquet Garni, vang trắng và nước ngập mặt; hầm nhỏ lửa 65 phút (gà 40 phút).",
+      "fr": "Couvrez viande, légumes, bouquet garni et vin d'eau à hauteur ; mijotez doucement 65 min (40 min pour volaille).",
+      "en": "Cover meat, vegetables, herbs, and wine with water; simmer gently 65 min (40 min if using chicken)."
+    },
+    {
+      "num": 3,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Luộc nhanh hành bi và nấm mỡ trong 150 ml nước, 10 g bơ và vài giọt chanh vàng 8 phút cho nấm giữ màu trắng đẹp.",
+      "fr": "Cuisez à blanc petits oignons et champignons 8 min avec un peu d'eau, beurre et jus de citron.",
+      "en": "Simmer pearl onions and mushrooms 8 min in a splash of water, butter, and lemon juice so they stay bright."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Vớt thịt và rau ra giữ ấm, lọc lấy 500 ml nước hầm; nấu Roux trắng (35 g bơ + 35 g bột) rồi đánh dần nước hầm thành Xốt Velouté mịn.",
+      "fr": "Filtrez 500 ml de bouillon ; préparez un roux blanc puis fouettez le bouillon chaud en un Velouté lisse.",
+      "en": "Strain 500 ml broth; whisk into a white roux (butter + flour) until you have a smooth ivory Velouté."
+    },
+    {
+      "num": 5,
+      "icon": "bowl",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Đánh tan 2 lòng đỏ trứng với Crème fraîche, múc 2 thìa xốt nóng đánh điều nhiệt rồi rót ngược lại nồi xốt (KHÔNG ĐUN SÔI NỮA).",
+      "fr": "Mélangez jaunes et crème, détendez avec 2 louches de sauce puis reversez dans la casserole sans jamais bouillir.",
+      "en": "Whisk yolks with crème fraîche, temper with 2 spoonfuls of hot Velouté, and stir back off the boil."
+    },
+    {
+      "num": 6,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Nêm nước cốt chanh vàng, chút nhục đậu khấu, trộn thịt, cà rốt, nấm và hành bi nhẹ tay cho phủ kín lớp xốt kem trắng mượt.",
+      "fr": "Parfumez de jus de citron et muscade, puis enrobez délicatement viande, carottes, champignons et oignons.",
+      "en": "Brighten with lemon juice and nutmeg, then gently fold meat, carrots, mushrooms, and onions into the velvet sauce."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Sau khi đã đổ hỗn hợp lòng đỏ trứng và kem vào xốt, tuyệt đối chỉ giữ ấm dưới 80°C — nếu đun sôi bùng trứng sẽ kết tủa lợn cợn ngay!",
+    "fr": "Une fois la liaison œufs-crème ajoutée, ne faites plus jamais bouillir la sauce pour qu'elle reste soyeuse !",
+    "en": "Once the yolk-cream liaison goes in, never let the pot boil again or the silky sauce will curdle!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn cùng cơm trắng dẻo (Riz Pilaf bơ hành) — một trong những món Pháp cực kỳ hợp ăn cơm với người Việt!",
+      "fr": "Traditionnellement servie avec un riz pilaf nature qui absorbe la sauce veloutée.",
+      "en": "Traditionally served with fluffy buttered rice pilaf—a natural favorite for Vietnamese home tables!"
+    },
+    {
+      "vi": "Rắc chút mùi tây băm tươi và tiêu trắng mới xay cho hương vị dịu thanh.",
+      "fr": "Parsemez de persil frais et de poivre blanc au moment de servir.",
+      "en": "Finish with fresh flat-leaf parsley and freshly ground white pepper."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "01-rustic-sourdough-breads",
+  "number": 1,
+  "color": "#9B4A2D",
+  "title": {
+    "vi": "Chương 1 · Bánh Mì Đồng Quê, Pain de Mie & Fougasse",
+    "fr": "Chap. 1 · Pains Rustiques, Pain de Mie & Fougasse",
+    "en": "Ch.1 · Rustic Hearth Breads & Fougasse"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Pain de Campagne, Pain de Mie, Fougasse & Bánh Óc Chó",
+    "fr": "CH.1 · Pain de Campagne, Pain de Mie, Fougasse & Pain aux Noix",
+    "en": "CH.1 · Country Loaf, Pain de Mie, Fougasse & Walnut Bread"
+  },
+  "pill_label": {
+    "vi": "Ch.1 Bánh Mì",
+    "fr": "Ch.1 Pains",
+    "en": "Ch.1 Breads"
+  },
+  "region": {
+    "vi": "Paris · Provence · Auvergne",
+    "fr": "Paris · Provence · Auvergne",
+    "en": "Paris · Provence · Auvergne"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "pain-de-campagne-levain",
+    "pain-de-mie-beurre",
+    "fougasse-provencale-olives",
+    "pain-aux-noix-auvergne"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · BÁNH MÌ VỎ GIÒN & HƯƠNG LÚA MÌ Ủ CHẬM",
+      "fr": "CHAPITRE 1 · PAINS AU LEVAIN & CROÛTES DORÉES",
+      "en": "CHAPTER 1 · HEARTH LOAVES & SLOW FERMENTATION"
+    },
+    "title": {
+      "vi": "Bốn Ổ Bánh Mì Kinh Điển\nTừ Lò Củi Quê Đến Provence",
+      "fr": "Quatre Pains de Caractère\ndu Village à la Provence",
+      "en": "Four Iconic Loaves\nFrom Country Hearth to Provence"
+    },
+    "lead": {
+      "vi": "Nướng ổ Pain de Campagne giòn rụm trong nồi gang Cocotte, ổ Pain de Mie mềm bơ, Fougasse hình lá ô-liu và bánh mì óc chó thơm bùi.",
+      "fr": "Pain de Campagne en cocotte, Pain de Mie moelleux, Fougasse aux olives et Pain aux noix pour le fromage.",
+      "en": "Cast-iron Country Sourdough, tender butter Pain de Mie, leaf-slashed Olive Fougasse, and nutty Walnut Bread."
+    },
+    "landmark_name": {
+      "vi": "Làng Đá Provence & Lò Bánh Sáng",
+      "fr": "Fournils de Provence",
+      "en": "Provence Village Bakeries"
+    },
+    "landmark_place": {
+      "vi": "Paris · Provence · Auvergne",
+      "fr": "Paris · Provence · Auvergne",
+      "en": "Paris · Provence · Auvergne"
+    },
+    "story": {
+      "vi": "Mỗi vùng của nước Pháp có một ổ bánh mì riêng đi cặp với món bản địa: bánh óc chó ăn phô mai xanh, Fougasse chấm dầu olive, Pain de Mie làm Croque-Monsieur.",
+      "fr": "À chaque terroir son pain : pain aux noix pour le Roquefort, fougasse à l'huile d'olive, pain de mie au petit-déjeuner.",
+      "en": "Every French region pairs a signature bread to its pantry: walnut loaves for blue cheese, olive fougasse for wine."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bột T65 + Bột nguyên cám",
+        "Ô-liu đen & Hương thảo",
+        "Hạt óc chó rang thơm"
+      ],
+      "fr": [
+        "Farine T65 & Seigle",
+        "Olives & Romarin",
+        "Noix torréfiées"
+      ],
+      "en": [
+        "T65 & Whole-Grain Flour",
+        "Black Olives & Rosemary",
+        "Toasted Walnuts"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Nướng Pain de Campagne trong nồi gang Cocotte có nắp!</b><span>Hơi nước tự thân từ ổ bột bị giữ kín trong 20 phút đầu giúp bánh nở vồng và vỏ nổ giòn tan.</span>",
+      "fr": "<b>Cuisez le Pain de Campagne en cocotte fermée !</b><span>La vapeur piégée offre une croûte digne d'un four de boulanger.</span>",
+      "en": "<b>Bake country bread in a covered cast-iron cocotte!</b><span>Trapped dough steam creates a shattering bakery crust!</span>"
+    },
+    "card_descs": {
+      "pain-de-campagne-levain": {
+        "vi": "Ổ bánh mì tròn đồng quê pha chút bột nguyên cám, ủ lạnh chậm nướng nồi gang Cocotte.",
+        "fr": "Miche rustique au goût de levain doux, cuite en cocotte pour une croûte chantante.",
+        "en": "Rustic round country loaf with whole-wheat depth, baked crusty in a Dutch oven."
+      },
+      "pain-de-mie-beurre": {
+        "vi": "Bánh mì gối ruột bông mềm mịn thơm bơ sữa, chuẩn nhất cho Croque-Monsieur và ăn sáng.",
+        "fr": "Pain de mie pur beurre à mie fine et moelleuse, idéal pour Croque-Monsieur.",
+        "en": "Feathery all-butter French sandwich loaf, ideal for Croque-Monsieur and toast."
+      },
+      "fougasse-provencale-olives": {
+        "vi": "Bánh mì dầu olive rạch hình chiếc lá đặc trưng Provence, rắc ô-liu đen và hương thảo.",
+        "fr": "Pain plat provençal incisé en feuille, parfumé aux olives noires et romarin.",
+        "en": "Leaf-shaped Provençal olive oil bread studded with black olives and rosemary."
+      },
+      "pain-aux-noix-auvergne": {
+        "vi": "Bánh mì đồng quê giàu hạt óc chó rang giòn bùi — bạn đồng hành số 1 của bàn phô mai Pháp.",
+        "fr": "Pain rustique généreux en cerneaux de noix grillés, compagnon roi des fromages.",
+        "en": "Hearty country loaf packed with toasted walnuts—ultimate partner for cheese boards."
+      }
+    }
+  }
+}

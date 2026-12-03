@@ -1,0 +1,209 @@
+{
+  "id": "tarte-tatin-sologne",
+  "chapter_id": "02-loire-east-alps",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "normandie"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie"
+  ],
+  "origin_place": {
+    "vi": "Khách sạn Tatin · Lamotte-Beuvron (Val de Loire)",
+    "fr": "Lamotte-Beuvron · Sologne (Val de Loire)",
+    "en": "Lamotte-Beuvron · Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Centre-Val de Loire",
+    "fr": "Paris & Val de Loire · Centre-Val de Loire",
+    "en": "Paris & Loire · Centre-Val de Loire"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Bánh Táo Lật Ngược Tarte Tatin",
+    "fr": "Tarte Tatin de Sologne",
+    "en": "Caramelized Tarte Tatin"
+  },
+  "phonetic": {
+    "ipa": "/taʁt ta.tɛ̃/",
+    "vi_read": "Tác-tơ Ta-tanh",
+    "search_ascii": "tarte tatin sologne banh tao lat nguoc caramel centre val de loire"
+  },
+  "time": "65'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 1,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.3,
+      "label": {
+        "vi": "Caramel Hổ Phách & Táo Mềm Bơ",
+        "fr": "Caramel Ambré & Pommes Fondantes",
+        "en": "Amber Caramel & Tender Apples"
+      },
+      "note": {
+        "vi": "Ra đời năm 1880 tại thung lũng Loire từ tai nạn đẹp của hai chị em nhà Tatin: nướng táo ngập caramel bơ mặn dưới lớp vỏ ngàn lớp rồi lật ngược!",
+        "fr": "Née en Sologne vers 1880 chez les sœurs Tatin : pommes confites au caramel beurre salé cuites sous pâte puis renversées.",
+        "en": "Born in 1880s Loire Valley from the Tatin sisters' happy accident: butter-caramelized apples baked under puff pastry and flipped!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Táo giòn chua ngọt (Fuji / Pink Lady / Envy)",
+      "fr": "Pommes fermes (Reine des Reinettes / Pink Lady)",
+      "en": "Firm sweet-tart apples (Pink Lady/Fuji)",
+      "amount": "6–7 quả (1.1 kg)"
+    },
+    {
+      "vi": "Đường cát trắng (làm caramel hổ phách)",
+      "fr": "Sucre semoule (pour caramel)",
+      "en": "Granulated sugar",
+      "amount": "130 g"
+    },
+    {
+      "vi": "Bơ lạt lên men (thêm 1 nhúm muối biển)",
+      "fr": "Beurre demi-sel ou doux + fleur de sel",
+      "en": "Cultured butter + pinch sea salt",
+      "amount": "70 g"
+    },
+    {
+      "vi": "Tấm vỏ bánh ngàn lớp (Pâte Feuilletée) lạnh",
+      "fr": "1 rouleau de pâte feuilletée pur beurre",
+      "en": "1 chilled all-butter puff pastry sheet",
+      "amount": "230 g"
+    },
+    {
+      "vi": "Nước cốt 1/2 quả chanh vàng & 1/2 tsp vani",
+      "fr": "Jus d'un demi-citron et vanille",
+      "en": "Juice of ½ lemon & ½ tsp vanilla",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Kem tươi Crème fraîche hoặc kem vani ăn kèm",
+      "fr": "Crème fraîche épaisse pour servir",
+      "en": "Thick crème fraîche to serve",
+      "amount": "4 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Táo Pháp → Dùng táo Pink Lady, Envy, Gala hoặc trộn 4 táo đỏ + 2 táo xanh Granny Smith để táo mềm ngọt không bị nát.",
+      "fr": "Pommes → Choisissez Pink Lady, Golden ou Braeburn qui restent fondantes sans tourner en compote.",
+      "en": "Apples → Pink Lady, Honeycrisp, Braeburn, or a mix of Fuji + Granny Smith hold shape cleanly."
+    },
+    {
+      "vi": "Vỏ Pâte Feuilletée → Mua Puff Pastry bơ đông lạnh (Pampas/Pháp) tại Annam, AEON hoặc Baker's Mart, rã đông mát 1 giờ.",
+      "fr": "Pâte feuilletée → Une pâte feuilletée pur beurre du commerce ou une pâte brisée maison fonctionne très bien.",
+      "en": "Puff pastry → Ready-rolled all-butter frozen puff pastry thawed in the fridge makes this weeknight-easy."
+    },
+    {
+      "vi": "Khuôn nướng Tatin → Dùng chảo gang hoặc chảo inox tay cầm kim loại đường kính 22–24 cm dùng được từ bếp vào thẳng lò nướng!",
+      "fr": "Moule → Une poêle en fonte ou inox tout métal (22–24 cm) passe directement du feu au four.",
+      "en": "Pan choice → Any oven-safe 22–24 cm cast-iron or stainless skillet goes seamlessly from stovetop to oven."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ, bổ đôi và moi sạch lõi 6–7 quả táo; xóc nhẹ với nước cốt chanh và vani để táo không thâm (xếp thật khít vì khi nướng táo sẽ co lại 30%).",
+      "fr": "Pelez, coupez en deux et évidez les pommes ; arrosez de citron et vanille (prévoyez serré, elles réduisent).",
+      "en": "Peel, halve, and core 6–7 apples; toss with lemon juice and vanilla—pack tightly since apples shrink."
+    },
+    {
+      "num": 2,
+      "icon": "flame",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 130 g đường khô trong chảo gang 22–24 cm ở lửa vừa (lắc chảo, không khuấy) tới màu hổ phách đậm, thả 70 g bơ và nhúm muối biển khuấy quyện.",
+      "fr": "Faites un caramel ambré à sec dans la poêle en fonte, hors du feu ajoutez 70 g de beurre et la fleur de sel.",
+      "en": "Melt 130 g sugar dry in a 22–24 cm ovenproof skillet to deep amber; swirl in 70 g butter and sea salt."
+    },
+    {
+      "num": 3,
+      "icon": "cocotte",
+      "badge": "15'",
+      "image": "steps/step_3.png",
+      "vi": "Xếp dựng đứng các nửa quả táo thật khít kín mặt chảo caramel, nấu lửa vừa-nhỏ trên bếp 15 phút để nước táo rút bớt và caramel áo bóng từng miếng.",
+      "fr": "Rangez les demi-pommes debout très serrées dans le caramel ; cuisez 15 min à feu moyen pour les confire.",
+      "en": "Pack apple halves upright tightly in the caramel; cook 15 min over medium heat so juices reduce and glaze."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Cắt tấm vỏ bánh ngàn lớp tròn to hơn miệng chảo 2 cm, đậy phủ lên mặt táo và dùng lưng thìa nhét gọn mép vỏ xuống sát thành chảo; xăm 4 lỗ thoát hơi.",
+      "fr": "Couvrez les pommes de pâte feuilletée en rentrant les bords contre la paroi ; piquez 4 trous cheminées.",
+      "en": "Drape chilled puff pastry over apples, tuck edges down inside rim with a spoon, and poke 4 steam vents."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "28'",
+      "image": "steps/step_5.png",
+      "vi": "Nướng lò 190°C khoảng 25–28 phút đến khi vỏ bánh phồng vàng ruộm và thấy nước caramel nâu sủi tăm dọc mép khuôn.",
+      "fr": "Enfournez à 190°C pendant 25–28 min jusqu'à feuilletage bien doré et caramel frémissant sur les bords.",
+      "en": "Bake at 190°C for 25–28 min until pastry puffs deep golden and dark amber caramel bubbles at edges."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy chảo ra để nghỉ đúng 8 phút cho caramel dịu sánh lại; úp đĩa sứ lớn lên miệng chảo, đeo găng chống nóng lật dứt khoát một nhịp rồi nhấc chảo ra!",
+      "fr": "Laissez reposer 8 min, posez un grand plat dessus et retournez d'un geste franc avec des gants épais !",
+      "en": "Rest exactly 8 min so caramel thickens slightly; cover with a wide platter and flip swiftly with oven mitts!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Đừng sợ nấu caramel hơi đậm màu hổ phách cánh gián! Caramel quá nhạt sẽ ngọt gắt, còn caramel hổ phách đậm cho hậu vị đắng thanh chuẩn tiệm bánh Loire.",
+    "fr": "Osez un caramel bien ambré : sa légère pointe d'amertume sublime le sucre naturel des pommes rôties !",
+    "en": "Push the caramel to deep chestnut amber—that subtle bitter edge balances sweet roasted apples like a Loire pastry chef!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt miếng khi bánh còn ấm nóng, đặt 1 thìa lớn kem Crème fraîche lạnh không đường hoặc 1 viên kem vani ngay bên cạnh.",
+      "fr": "Servez tiède accompagné d'une belle cuillerée de crème fraîche froide ou de glace vanille.",
+      "en": "Serve warm with a generous spoonful of cold unsweetened crème fraîche or vanilla ice cream."
+    },
+    {
+      "vi": "Rất hợp dùng kèm trà đen chiều hoặc 1 ly rượu táo Cidre mát lạnh.",
+      "fr": "Délicieuse au goûter avec un thé noir parfumé ou un verre de cidre frais.",
+      "en": "Magical at afternoon tea alongside fragrant black tea or chilled Normandy cider."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

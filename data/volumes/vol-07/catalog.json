@@ -1,0 +1,499 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 7",
+      "fr": "Sommaire Tome 7",
+      "en": "Volume 7 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "choucroute-garnie-alsacienne",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bắp Cải Muối Hầm Thịt (Choucroute Garnie)",
+        "fr": "Choucroute Garnie Alsacienne au Riesling",
+        "en": "Alsace Choucroute Garnie with Riesling"
+      }
+    },
+    {
+      "id": "baeckeoffe-trois-viandes",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Nồi Gốm Ba Thịt Hầm Vang (Baeckeoffe)",
+        "fr": "Baeckeoffe Alsacien aux Trois Viandes",
+        "en": "Alsace Three-Meat Wine Claypot (Baeckeoffe)"
+      }
+    },
+    {
+      "id": "spaetzle-au-beurre-alsace",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Mì Tươi Giọt Nước Xào Bơ (Spätzle)",
+        "fr": "Spätzle d'Alsace Poêlés au Beurre",
+        "en": "Alsace Butter-Seared Egg Noodles (Spätzle)"
+      }
+    },
+    {
+      "id": "tarte-a-l-oignon-alsacienne",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Tart Hành Tây Kem Xông Khói (Tarte Oignon)",
+        "fr": "Tarte à l'Oignon Alsacienne (Zewelwai)",
+        "en": "Alsace Caramelized Onion & Bacon Tart"
+      }
+    },
+    {
+      "id": "oeufs-en-meurette-bourgogne",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Trứng Chần Xốt Vang Đỏ (Œufs en Meurette)",
+        "fr": "Œufs en Meurette à la Bourguignonne",
+        "en": "Burgundy Red-Wine Poached Eggs (Meurette)"
+      }
+    },
+    {
+      "id": "poulet-au-vin-jaune-morilles",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Gà Hầm Vang Vàng Jura & Nấm (Vin Jaune)",
+        "fr": "Poulet au Vin Jaune & aux Morilles du Jura",
+        "en": "Jura Chicken in Yellow Wine & Morel Cream"
+      }
+    },
+    {
+      "id": "jambon-persille-bourgogne",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Giăm Bông Thạch Ngò Tây (Jambon Persillé)",
+        "fr": "Jambon Persillé de Bourgogne en Gelée",
+        "en": "Burgundy Parsleyed Ham Terrine in Aspic"
+      }
+    },
+    {
+      "id": "pains-d-epices-de-dijon",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Mật Ong Ngũ Vị Dijon (Pain d'Épices)",
+        "fr": "Pain d'Épices Moelleux au Miel de Dijon",
+        "en": "Dijon Spiced Honey Loaf (Pain d'Épices)"
+      }
+    },
+    {
+      "id": "salade-lyonnaise-lardon",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Salad Lyon Ba Chỉ & Trứng Chần (Lyonnaise)",
+        "fr": "Salade Lyonnaise aux Lardons & Œuf Poché",
+        "en": "Classic Salade Lyonnaise with Poached Egg"
+      }
+    },
+    {
+      "id": "quenelles-de-brochet-nantua",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Chả Cá Nướng Phồng Xốt Tôm (Quenelles)",
+        "fr": "Quenelles de Brochet Sauce Nantua",
+        "en": "Lyon Fish Quenelles in Crayfish Nantua Sauce"
+      }
+    },
+    {
+      "id": "poulet-au-vinaigre-lyon",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Gà Om Giấm Vang & Tỏi Mềm (Vinaigre)",
+        "fr": "Poulet au Vinaigre de Vin à la Lyonnaise",
+        "en": "Lyon Vinegar-Braised Chicken with Soft Garlic"
+      }
+    },
+    {
+      "id": "tarte-aux-pralines-roses",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Tart Hạnh Nhân Hồng Lyon (Pralines Roses)",
+        "fr": "Tarte Lyonnaise aux Pralines Roses",
+        "en": "Lyon Pink Almond Praline Cream Tart"
+      }
+    },
+    {
+      "id": "fondue-savoyarde-trois-fromages",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Lẩu Phô Mai Ba Loại (Fondue Savoyarde)",
+        "fr": "Fondue Savoyarde aux Trois Fromages",
+        "en": "Savoyard Three-Cheese Alpine Fondue"
+      }
+    },
+    {
+      "id": "raclette-savoyarde-montagne",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Tiệc Phô Mai Nướng Khoai Tây (Raclette)",
+        "fr": "Raclette de Savoie & Pommes en Robe",
+        "en": "Alpine Melted Raclette & Jacket Potatoes"
+      }
+    },
+    {
+      "id": "truffade-auvergnate-tomme",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Khoai Áp Chảo Phô Mai Kéo Sợi (Truffade)",
+        "fr": "Truffade Auvergnate à la Tomme Fraîche",
+        "en": "Auvergne Garlic-Potato & Melted Cheese Cake"
+      }
+    },
+    {
+      "id": "croziflette-sarrasin-reblochon",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Mì Kiều Mạch Nướng Phô Mai (Croziflette)",
+        "fr": "Croziflette Savoyarde au Reblochon",
+        "en": "Savoy Buckwheat Pasta Gratin (Croziflette)"
+      }
+    }
+  ]
+}

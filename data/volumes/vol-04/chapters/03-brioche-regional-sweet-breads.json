@@ -1,0 +1,111 @@
+{
+  "id": "03-brioche-regional-sweet-breads",
+  "number": 3,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 3 · Brioche Xé Sợi, Chouquettes & Bánh Vùng Miền",
+    "fr": "Chap. 3 · Brioches Filantes, Chouquettes & Régions",
+    "en": "Ch.3 · Feathery Brioche & Regional Sweet Breads"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Brioche Nanterre, Chouquettes, Kougelhopf & Tarte au Sucre",
+    "fr": "CH.3 · Brioche Nanterre, Chouquettes, Kougelhopf & Tarte au Sucre",
+    "en": "CH.3 · Brioche Nanterre, Chouquettes, Kougelhopf & Sugar Tart"
+  },
+  "pill_label": {
+    "vi": "Ch.3 Brioche",
+    "fr": "Ch.3 Brioches",
+    "en": "Ch.3 Brioche"
+  },
+  "region": {
+    "vi": "Paris · Alsace · Hauts-de-France",
+    "fr": "Paris · Alsace · Nord",
+    "en": "Paris · Alsace · Northern France"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "brioche-nanterre-beurre",
+    "chouquettes-sucre-perle",
+    "kougelhopf-alsacien",
+    "tarte-au-sucre-du-nord"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · BÁNH MÌ BƠ TRỨNG XÉ SỢI & QUÀ CHIỀU TIỆM BÁNH",
+      "fr": "CHAPITRE 3 · BRIOCHES FILANTES & GOÛTERS",
+      "en": "CHAPTER 3 · EGG-RICH BRIOCHE & BAKERY TREATS"
+    },
+    "title": {
+      "vi": "Brioche Mềm Như Bông\n& Quà Sáng Các Vùng Pháp",
+      "fr": "Brioches Dorées\n& Douceurs des Régions",
+      "en": "Feathery Butter Brioche\n& Regional Morning Breads"
+    },
+    "lead": {
+      "vi": "Từ ổ Brioche Nanterre xé từng thớ lụa, túi Chouquettes đường hạt rỗng ruột giòn tan đến vương miện Kougelhopf Alsace và Tarte au Sucre miền Bắc.",
+      "fr": "Brioche Nanterre filante, Chouquettes au sucre perlé, Kougelhopf alsacien et Tarte au sucre du Nord.",
+      "en": "From tear-apart Brioche Nanterre and pearl-sugar Chouquettes to Alsace's fluted Kougelhopf and Northern Sugar Tart."
+    },
+    "landmark_name": {
+      "vi": "Làng Nhà Gỗ Alsace & Tiệm Bánh Quê",
+      "fr": "Maisons d'Alsace & Fournils",
+      "en": "Alsace Timber Houses & Bakeries"
+    },
+    "landmark_place": {
+      "vi": "Paris · Grand Est · Hauts-de-France",
+      "fr": "Paris · Grand Est · Hauts-de-France",
+      "en": "Paris · Alsace · Flanders"
+    },
+    "story": {
+      "vi": "Chiều tan học ở Pháp, mùi túi bánh Chouquettes nóng hổi và lát Brioche vàng ươm phết mứt là ký ức tuổi thơ ngọt ngào không bao giờ phai.",
+      "fr": "À la sortie de l'école, un sachet de chouquettes tièdes ou une tranche de brioche dorée incarne le goûter français.",
+      "en": "After school in France, a warm paper bag of pearl-sugar Chouquettes or golden Brioche is pure childhood joy."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Trứng gà tươi & Bơ lạt lạnh",
+        "Đường hạt ngọc (Sucre perlé)",
+        "Hạnh nhân & Đường nâu Vergeoise"
+      ],
+      "fr": [
+        "Œufs frais & Beurre froid",
+        "Sucre perlé croquant",
+        "Amandes & Vergeoise brune"
+      ],
+      "en": [
+        "Fresh Eggs & Cold Butter",
+        "Pearl Sugar Crystals",
+        "Almonds & Soft Brown Sugar"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Đừng mở cửa lò trong 15 phút đầu nướng Chouquettes!</b><span>Hơi nước trong vỏ Pâte à Choux cần đủ lực đẩy bánh phồng tròn rỗng ruột hoàn hảo.</span>",
+      "fr": "<b>N'ouvrez jamais le four pendant 15 min pour les Chouquettes !</b><span>Elles risqueraient de retomber d'un coup.</span>",
+      "en": "<b>Never open the oven during the first 15 min of baking Chouquettes!</b><span>Trapped steam puffs choux pastry hollow and crisp.</span>"
+    },
+    "card_descs": {
+      "brioche-nanterre-beurre": {
+        "vi": "Bánh mì hoa cúc Brioche 8 viên bột xếp khuôn, ruột vàng ươm xé từng thớ tơi mềm như bông.",
+        "fr": "Brioche classique à 8 boules en moule, mie filante dorée et riche en beurre.",
+        "en": "Classic 8-ball loaf of golden tear-apart Brioche with feathery butter-rich strands."
+      },
+      "chouquettes-sucre-perle": {
+        "vi": "Bánh su nhỏ rỗng ruột không nhân, phủ đường hạt ngọc trắng giòn tan — món ăn vặt số 1 Paris.",
+        "fr": "Petits choux dorés creux et légers parsemés de sucre perlé croquant.",
+        "en": "Airy hollow choux puffs crowned with crunchy pearl sugar—Paris's favorite bakery snack."
+      },
+      "kougelhopf-alsacien": {
+        "vi": "Bánh Brioche nướng khuôn xoắn vương miện xứ Alsace điểm hạnh nhân nguyên hạt và nho khô.",
+        "fr": "Brioche couronne d'Alsace aux raisins secs et amandes entières croquantes.",
+        "en": "Alsace's tall fluted crown brioche studded with whole toasted almonds and plump raisins."
+      },
+      "tarte-au-sucre-du-nord": {
+        "vi": "Đế Brioche mềm mịn ấn hõm ngón tay phủ bơ, kem tươi và đường nâu Vergeoise nướng tan caramel.",
+        "fr": "Brioche moelleuse du Nord garnie de vergeoise brune, beurre et crème fondante.",
+        "en": "Northern France's tender brioche tart dimpled with brown sugar, butter, and warm cream."
+      }
+    }
+  }
+}

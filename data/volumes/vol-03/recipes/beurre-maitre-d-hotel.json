@@ -1,0 +1,210 @@
+{
+  "id": "beurre-maitre-d-hotel",
+  "chapter_id": "03-emulsions-butter-sauces",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie",
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Bistro Paris & Xứ Bơ Normandie",
+    "fr": "Bistros de Paris & Normandie",
+    "en": "Paris Bistros & Normandy"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Bơ Thảo Mộc Pháp",
+    "fr": "Nord & Ouest · Beurre Composé",
+    "en": "North-West · Compound Butter"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bơ Chanh Mùi Tây Maître d'Hôtel",
+    "fr": "Beurre Maître d'Hôtel",
+    "en": "Classic Maître d'Hôtel Herb Butter"
+  },
+  "phonetic": {
+    "ipa": "/bœʁ mɛtʁ do.tɛl/",
+    "vi_read": "Bơ Mét-tờ-rơ Đô-ten",
+    "search_ascii": "beurre maitre d hotel bo chanh mui tay thao moc bistro"
+  },
+  "time": "10' (+lạnh)",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 2,
+      "herbal": 5,
+      "roasted": 0
+    },
+    "philosophy": {
+      "position": -0.15,
+      "label": {
+        "vi": "Tan Mượt Bơ Lên Men & Chanh Tươi",
+        "fr": "Fondant, Citronné & Herbacé",
+        "en": "Melting Butter, Lemon & Fresh Herbs"
+      },
+      "note": {
+        "vi": "Loại bơ phối trộn (Beurre Composé) nổi tiếng nhất nước Pháp: chỉ 1 khoanh bơ lạnh đặt lên miếng thịt hay cá nóng sẽ tan chảy thành xốt tức thì!",
+        "fr": "Le plus célèbre des beurres composés : une rondelle posée sur viande ou poisson brûlant fond instantanément en sauce.",
+        "en": "France's most famous compound butter—one chilled coin melts instantly into a bright herb sauce over hot steaks or fish."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bơ lạt lên men mềm (nhiệt độ phòng)",
+      "fr": "Beurre de baratte doux pommade",
+      "en": "Softened cultured butter",
+      "amount": "125 g"
+    },
+    {
+      "vi": "Mùi tây lá dẹt tươi rửa ráo băm thật mịn",
+      "fr": "Persil plat frais finement ciselé",
+      "en": "Finely minced flat-leaf parsley",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Nước cốt chanh vàng tươi & 1/2 tsp vỏ chanh bào",
+      "fr": "Jus et zeste fin de citron jaune",
+      "en": "Fresh lemon juice & ½ tsp zest",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Hoa muối biển Guérande (Fleur de sel)",
+      "fr": "Fleur de sel de Guérande",
+      "en": "Flaky sea salt",
+      "amount": "1/2 tsp"
+    },
+    {
+      "vi": "Tiêu trắng (hoặc tiêu đen) mới xay",
+      "fr": "Poivre blanc fraîchement moulu",
+      "en": "Freshly ground white pepper",
+      "amount": "1/4 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Biến tấu 3 vị → Thêm tỏi + hành tím thành Bơ Ốc Bourgogne; thêm 4 lát cá cơm thành Bơ Biển; thêm hành tím vang đỏ thành Bơ Bít-tết.",
+      "fr": "3 variantes → Ajoutez ail (Escargots), anchois (Poissons) ou échalote-vin rouge (Marchand de Vin) !",
+      "en": "3 instant riffs → Add garlic (Burgundy snail butter), anchovy (fish), or red-wine shallot (steak)!"
+    },
+    {
+      "vi": "Chọn bơ ngon nhất → Vì bơ chiếm 90%, chọn bơ lên men Pháp (Président, Elle & Vire, Isigny) tại siêu thị để hương sữa thơm đậm nhất.",
+      "fr": "Qualité du beurre → Choisissez un vrai beurre de baratte ou de culture, star absolue de la recette.",
+      "en": "Butter quality → Because butter is 90% of this recipe, splurge on cultured French or European butter."
+    },
+    {
+      "vi": "Bảo quản ngăn đá 3 tháng → Cuộn thành thanh dài đường kính 3 cm, cắt sẵn từng khoanh 1 cm bảo quản hộp kín ngăn đá dùng dần cực kỳ tiện!",
+      "fr": "Congélation → Congelez le rouleau tranché en médaillons de 1 cm pour en avoir toujours sous la main !",
+      "en": "Freezer hack → Freeze sliced 1 cm coins in a sealed container for 3 months of instant finishes!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "clock",
+      "badge": "2'",
+      "image": "steps/step_1.png",
+      "vi": "Để 125 g bơ ra nhiệt độ phòng khoảng 20 phút cho mềm dẻo như kem dưỡng (Beurre pommade) — không đun chảy lỏng bằng lò vi sóng.",
+      "fr": "Laissez le beurre ramollir 20 min à température ambiante en pommade souple sans jamais le fondre.",
+      "en": "Soften 125 g butter at room temp until creamy-pliable (pommade)—never melt in a microwave."
+    },
+    {
+      "num": 2,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Rửa sạch mùi tây lá dẹt, thấm thật khô nước bằng giấy bếp rồi băm thật nhuyễn để khi trộn bơ không bị tách nước xanh.",
+      "fr": "Lavez, séchez parfaitement le persil plat et ciselez-le très finement sans l'écraser.",
+      "en": "Wash, blot flat-leaf parsley bone-dry, and mince very finely so it blends cleanly."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Dùng nĩa hoặc phới dẹt tán mịn bơ mềm cùng hoa muối biển, tiêu trắng và vỏ chanh vàng bào cho thật đều.",
+      "fr": "Travaillez le beurre pommade à la fourchette avec fleur de sel, poivre blanc et zeste de citron.",
+      "en": "Mash soft butter smoothly with flaky sea salt, white pepper, and fine lemon zest."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Nhỏ từ từ từng nửa thìa nước cốt chanh vào đánh quyện hết vào bơ rồi trộn đều mùi tây băm nhuyễn thành khối bơ chấm xanh ngọc.",
+      "fr": "Incorporez le jus de citron goutte à goutte puis pliez le persil ciselé uniformément.",
+      "en": "Work in lemon juice a splash at a time until absorbed, then fold in minced parsley evenly."
+    },
+    {
+      "num": 5,
+      "icon": "shape",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Đặt khối bơ lên tờ giấy nến (hoặc màng bọc), cuộn tròn chắc tay và xoắn hai đầu như viên kẹo dài đường kính ~3 cm.",
+      "fr": "Déposez sur papier cuisson, roulez en boudin régulier de 3 cm et torsadez les extrémités en bonbon.",
+      "en": "Place onto parchment paper, roll into a neat 3 cm cylinder, and twist ends tight like a candy."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "45'",
+      "image": "steps/step_6.png",
+      "vi": "Làm lạnh ngăn mát ít nhất 45 phút cho cứng lại; khi ăn dùng dao ấm cắt khoanh 1 cm đặt thẳng lên bít-tết, cá áp chảo hay rau hấp nóng.",
+      "fr": "Réfrigérez 45 min minimum ; tranchez des rondelles de 1 cm à poser directement sur plats brûlants.",
+      "en": "Chill at least 45 min until firm; slice 1 cm coins to melt directly atop hot steaks, fish, or vegetables."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nhớ thấm thật khô lá mùi tây trước khi băm và nhỏ nước cốt chanh thật chậm — bơ sẽ giữ nguyên độ dẻo mịn không bị rỉ nước khi cắt khoanh!",
+    "fr": "Séchez parfaitement le persil et versez le citron petit à petit pour un beurre lisse qui ne rend pas d'eau !",
+    "en": "Dry parsley completely and work lemon juice in slowly so the chilled log slices smooth without weeping!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đặt 1 khoanh lạnh lên miếng bít-tết nóng, phi-lê cá hồi áp chảo hoặc đĩa đậu que – cà rốt luộc.",
+      "fr": "Posez une rondelle sur steak grillé, poisson poêlé, pommes vapeur ou haricots verts chauds.",
+      "en": "Crown sizzling steak, seared fish, boiled baby potatoes, or hot green beans with a melting coin."
+    },
+    {
+      "vi": "Phết trực tiếp lên lát Baguette nướng giòn nóng tạo món khai vị thơm lừng trong 1 phút.",
+      "fr": "Irrésistible simplement fondu sur des tranches de baguette chaude grillée.",
+      "en": "Slather onto hot toasted baguette for an effortless 1-minute starter."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

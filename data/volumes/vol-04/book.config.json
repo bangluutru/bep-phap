@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 4 — Boulangerie & Viennoiserie",
+    "fr": "Bếp Pháp Vol. 4 — Boulangerie & Viennoiserie",
+    "en": "Bếp Pháp Vol. 4 — Boulangerie & Viennoiserie"
+  },
+  "subtitle": {
+    "vi": "16 thức bánh lò nướng Pháp: Pain de Campagne, Brioche, Pain au Chocolat, Kouign-Amann, Fougasse & Gougères",
+    "fr": "16 pains et viennoiseries : Pain de Campagne, Brioche, Pain au Chocolat, Kouign-Amann, Fougasse & Gougères",
+    "en": "16 French bakery classics: Country Sourdough, Brioche, Pain au Chocolat, Kouign-Amann, Fougasse & Gougères"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "01-rustic-sourdough-breads",
+    "02-viennoiserie-lamination",
+    "03-brioche-regional-sweet-breads",
+    "04-savory-boulangerie"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-terracotta",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#9B4A2D",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 4 · Boulangerie & Viennoiserie",
+    "badge": {
+      "vi": "TẬP 4 · BOULANGERIE PHÁP",
+      "fr": "VOLUME 4 · BOULANGERIE",
+      "en": "VOLUME 4 · FRENCH BAKERY"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 4",
+      "fr": "Bếp Pháp · Volume 4",
+      "en": "Bếp Pháp · Volume 4"
+    },
+    "title_sub": {
+      "vi": "Bánh Mì & Ngàn Lớp Lò Nướng",
+      "fr": "Pains & Viennoiseries au Beurre",
+      "en": "Artisan Breads & Viennoiserie"
+    },
+    "subtitle": {
+      "vi": "Hương bơ lò bánh sớm Paris đến tận góc bếp nhà: lên men chậm, cán lớp bơ lạnh và bánh mặn khai vị Pháp",
+      "fr": "Du fournil parisien à votre cuisine : fermentations lentes, feuilletages au beurre et pains salés régionaux",
+      "en": "Parisian morning bakery at home: slow fermentation, laminated butter folds, brioche, and regional savory bakes"
+    },
+    "footer": {
+      "vi": "BOULANGERIE × VIENNOISERIE · 16 THỨC BÁNH",
+      "fr": "BOULANGERIE × VIENNOISERIE · 16 RECETTES",
+      "en": "BOULANGERIE × VIENNOISERIE · 16 BAKES"
+    },
+    "hello": {
+      "vi": "<b>Au fournil!</b> Căn bếp sáng nay thơm lừng mùi bánh mì bơ nướng!",
+      "fr": "<b>Au fournil !</b> Rien ne vaut le parfum du pain chaud et du beurre doré !",
+      "en": "<b>Into the bakery!</b> Nothing beats the aroma of fresh French bread and butter!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 4 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 4",
+      "en": "bếp pháp culinary handbook · volume 4"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "chef_henri_paris",
+      "madame_claire_normandie",
+      "monsieur_paul_lyon"
+    ],
+    "mentor_colors": [
+      "#9B4A2D",
+      "#3B6282",
+      "#7F2232"
+    ],
+    "banner_left_color": "#9B4A2D",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 4 · NGHỆ THUẬT LÒ BÁNH BOULANGERIE PHÁP",
+      "q": "Thời gian ủ lạnh là nguyên liệu bí mật đắt giá nhất của thợ bánh Pháp",
+      "story": "Tập 4 mở ra <b>Boulangerie & Viennoiserie</b>: từ ổ Pain de Campagne vỏ nổ giòn, bánh mì gối Pain de Mie, bánh Brioche xé sợi đến Kouign-Amann Bretagne, Gougères phô mai và Galette des Rois.",
+      "mentors_head": "3 CỐ VẤN LÒ BÁNH TẬP 4",
+      "mentors": [
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Hướng dẫn quy đổi bột T45/T55/T65 tại Việt Nam, kỹ thuật ủ lạnh chậm và nướng tạo hơi nước."
+        ],
+        [
+          "Bà Claire · Normandie & Bretagne",
+          "Chỉ cách chọn bơ lạnh cho Kouign-Amann caramel bơ muối, Brioche Nanterre và Chausson táo."
+        ],
+        [
+          "Ông Paul · Lyon & Alsace",
+          "Truyền nghề làm bánh su phô mai Gougères Bourgogne, Kougelhopf Alsace và bánh hạt óc chó."
+        ]
+      ],
+      "b_right": "QUY ĐỔI BỘT MÌ PHÁP ↔ VIỆT NAM",
+      "w_title": "1. Chọn Đúng Bột, Giữ Đúng Nhiệt Độ Ủ",
+      "w_rules_title": "3 Nguyên tắc vàng của thợ làm bánh tại nhà",
+      "w_r1": [
+        "Quy đổi bột T45 / T55 / T65 chuẩn xác",
+        "T45 ≈ Bột số 8/bánh ngọt · T55 ≈ Bột số 11 (đa dụng) · T65 ≈ 70% số 13 + 30% số 11"
+      ],
+      "w_r2": [
+        "Cân điện tử từng gram (không đong chén)",
+        "Chênh 15 g bột làm bánh mì cứng hoặc Brioche bị khô — cân gram bảo đảm thành công 100%"
+      ],
+      "w_r3": [
+        "Khí hậu nóng VN: dùng nước & sữa LẠNH",
+        "Nước mát 15–18°C giúp khối bột không quá nóng khi nhồi và lên men chậm thơm lúa mì"
+      ],
+      "an_tip": "<b>Mẹo nướng vỏ giòn:</b> Nướng bánh mì đồng quê trong nồi gang Cocotte có nắp tạo hơi nước chuẩn lò củi!"
+    },
+    "fr": {
+      "b_left": "VOL. 4 · BOULANGERIE & VIENNOISERIE ARTISANALE",
+      "q": "La fermentation lente est l'ingrédient secret du boulanger",
+      "story": "Le Volume 4 célèbre le fournil français : Pain de Campagne, Brioche filante, Pain au Chocolat, Kouign-Amann breton, Fougasse provençale et Galette des Rois.",
+      "mentors_head": "LES 3 MENTORS BOULANGERS DU VOLUME 4",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Guide les farines T45/T55/T65, l'autolyse, la buée au four et les viennoiseries feuilletées."
+        ],
+        [
+          "Madame Claire · Ouest",
+          "Partage ses secrets pour le Kouign-Amann caramélisé, la Brioche Nanterre et le Chausson aux pommes."
+        ],
+        [
+          "Monsieur Paul · Est",
+          "Transmet les Gougères bourguignonnes au Comté, le Kougelhopf alsacien et le Pain aux noix."
+        ]
+      ],
+      "b_right": "REPÈRES FARINES & TEMPÉRATURES",
+      "w_title": "1. Précision au Gramme & Maîtrise du Froid",
+      "w_rules_title": "3 Règles d'Or au Fournil Maison",
+      "w_r1": [
+        "Choisir la bonne farine",
+        "T45 pour brioches, T55 pour pâtes polyvalentes, T65 pour pains de tradition et campagne"
+      ],
+      "w_r2": [
+        "Peser chaque ingrédient au gramme",
+        "La balance garantit hydratation exacte et mie filante à chaque fournée"
+      ],
+      "w_r3": [
+        "Cuisson en cocotte pour le pain",
+        "Une cocotte fonte préchauffée recrée la buée parfaite d'un four à sole"
+      ],
+      "an_tip": "<b>Astuce fournil :</b> Utilisez eau et lait bien frais par temps chaud !"
+    },
+    "en": {
+      "b_left": "VOL. 4 · ARTISAN BOULANGERIE & VIENNOISERIE",
+      "q": "Slow cold fermentation is the French baker's finest ingredient",
+      "story": "Volume 4 celebrates the morning bakery: crusty Country Sourdough, feathery Brioche, Pain au Chocolat, caramelized Brittany Kouign-Amann, Provence Fougasse, and Galette des Rois.",
+      "mentors_head": "MEET YOUR VOLUME 4 BAKERY MENTORS",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Decodes French T45/T55/T65 flours, cold proofing, steam baking, and crisp laminated layers."
+        ],
+        [
+          "Madame Claire · West",
+          "Shares Brittany Kouign-Amann caramel folding, tender Brioche Nanterre, and apple turnovers."
+        ],
+        [
+          "Monsieur Paul · East",
+          "Teaches airy Burgundy Comté Gougères, Alsace Kougelhopf, and walnut country loaves."
+        ]
+      ],
+      "b_right": "FRENCH FLOUR & TEMPERATURE GUIDE",
+      "w_title": "1. Gram Accuracy & Cool-Kitchen Control",
+      "w_rules_title": "Three Golden Home-Bakery Rules",
+      "w_r1": [
+        "Match Flour to Bake",
+        "T45 pastry/brioche, T55 all-purpose, T65 rustic hearth bread (or 70% bread + 30% AP)"
+      ],
+      "w_r2": [
+        "Weigh Everything in Grams",
+        "Digital scales ensure exact hydration and feathery crumb every single bake"
+      ],
+      "w_r3": [
+        "Use a Dutch Oven for Crust",
+        "Preheating a covered cast-iron cocotte traps natural steam for shattering bakery crusts"
+      ],
+      "an_tip": "<b>Warm Weather Tip:</b> Use chilled milk and cool water when kneading in Vietnam's tropical heat!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Thợ Bánh <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Nhánh Lò Bánh <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Fournil <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Familles <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Bakery <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Pillars <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "BÁNH XUÂN – HẠ",
+      "sl": "Fougasse ô-liu, Pissaladière Nice, Cake Salé dã ngoại, Chouquettes",
+      "hr": "BÁNH THU – ĐÔNG – LỄ HỘI",
+      "sr": "Pain de Campagne, Bánh óc chó, Kougelhopf Giáng sinh, Galette des Rois Tháng 1"
+    },
+    "fr": {
+      "hl": "FOURNÉES PRINTEMPS–ÉTÉ",
+      "sl": "Fougasse aux olives, Pissaladière, Cake salé et Chouquettes",
+      "hr": "FOURNÉES AUTOMNE–HIVER",
+      "sr": "Pain de Campagne, Pain aux noix, Kougelhopf et Galette des Rois"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER BAKES",
+      "sl": "Olive Fougasse, Nice Pissaladière, Picnic Cake Salé & Chouquettes",
+      "hr": "AUTUMN–WINTER & FESTIVE BAKES",
+      "sr": "Country Sourdough, Walnut Bread, Christmas Kougelhopf & Epiphany Galette"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#9B4A2D",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "VĂN HÓA TIỆM BÁNH BOULANGERIE PHÁP",
+      "fr": "L'ART DU FOURNIL FRANÇAIS",
+      "en": "THE ART OF THE FRENCH BOULANGERIE"
+    },
+    "right_banner": {
+      "vi": "4 CHƯƠNG LÒ BÁNH TỪ BẮC TỚI NAM PHÁP",
+      "fr": "4 FAMILLES DE PAINS & VIENNOISERIES",
+      "en": "FOUR FAMILIES OF FRENCH BAKING"
+    },
+    "essay_title": {
+      "vi": "Sự khác biệt giữa Boulangerie, Viennoiserie và Pâtisserie",
+      "fr": "Boulangerie, Viennoiserie et Pâtisserie : trois métiers",
+      "en": "Boulangerie, Viennoiserie & Patisserie Explained"
+    },
+    "essay_body": {
+      "vi": "Tại Pháp, 'Boulangerie' chuyên các ổ bánh mì men vỏ giòn (Baguette, Pain de Campagne); 'Viennoiserie' đứng giữa bánh mì và bánh ngọt với bột men giàu bơ trứng (Croissant, Brioche, Kouign-Amann); còn 'Boulangerie mặn' tạo nên Gougères, Fougasse và Pissaladière ăn tiệc cực vui.",
+      "fr": "La boulangerie façonne les pains au levain, la viennoiserie marie levure et beurre feuilleté, et les pains salés régionaux animent l'apéritif.",
+      "en": "Boulangerie crafts crusty yeast and sourdough breads; Viennoiserie bridges bread and pastry with butter and eggs; savory bakes star at French apéritifs."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Thức Bánh Lò Nướng Tập 4",
+      "fr": "4 Chapitres · 16 Classiques du Volume 4",
+      "en": "4 Chapters · 16 Bakery Icons"
+    },
+    "table_rows": [
+      {
+        "color": "#9B4A2D",
+        "cols": {
+          "vi": [
+            "Ch.1 · Bánh Mì Lò Củi",
+            "Pain de Campagne, Pain de Mie, Fougasse, Óc chó",
+            "Vỏ giòn nâu, ruột ẩm tổ ong và biến tấu dầu olive Provence."
+          ],
+          "fr": [
+            "Ch.1 · Pains de Caractère",
+            "Campagne, Pain de Mie, Fougasse, Noix",
+            "Croûtes chantantes, mies moelleuses et parfums régionaux."
+          ],
+          "en": [
+            "Ch.1 · Artisan Breads",
+            "Country Loaf, Pain de Mie, Fougasse & Walnut",
+            "Crusty hearth loaves, tender sandwich bread, and olive flatbread."
+          ]
+        }
+      },
+      {
+        "color": "#C99936",
+        "cols": {
+          "vi": [
+            "Ch.2 · Viennoiserie Bơ",
+            "Pain au Chocolat, Nho khô, Chausson táo, Kouign-Amann",
+            "Kỹ thuật cán lớp bơ lạnh và đường caramel giòn tan Bretagne."
+          ],
+          "fr": [
+            "Ch.2 · Viennoiseries",
+            "Pain au Chocolat, Raisins, Chausson, Kouign-Amann",
+            "Feuilletages dorés au beurre et caramel breton."
+          ],
+          "en": [
+            "Ch.2 · Laminated Pastries",
+            "Pain au Chocolat, Raisin Swirl, Apple & Kouign-Amann",
+            "Flaky butter lamination and caramelized Brittany layers."
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.3 · Brioche & Vùng Miền",
+            "Brioche Nanterre, Chouquettes, Kougelhopf, Tarte au Sucre",
+            "Bột trứng bơ xé sợi mềm tơi như bông của Paris, Alsace và miền Bắc."
+          ],
+          "fr": [
+            "Ch.3 · Brioches & Régions",
+            "Nanterre, Chouquettes, Kougelhopf, Tarte au Sucre",
+            "Pâtes levées riches en œufs et beurre des régions."
+          ],
+          "en": [
+            "Ch.3 · Brioche & Regional",
+            "Brioche, Chouquettes, Kougelhopf & Sugar Tart",
+            "Feathery egg-rich breads of Paris, Alsace, and Flanders."
+          ]
+        }
+      },
+      {
+        "color": "#4A6B54",
+        "cols": {
+          "vi": [
+            "Ch.4 · Bánh Mặn & Lễ Hội",
+            "Gougères Comté, Pissaladière, Cake Salé, Galette des Rois",
+            "Từ tiệc khai vị Apéritif đến chiếc Bánh Vua hạnh nhân tháng Giêng."
+          ],
+          "fr": [
+            "Ch.4 · Salé & Galette",
+            "Gougères, Pissaladière, Cake Salé, Galette des Rois",
+            "De l'apéritif convivial à la couronne de l'Épiphanie."
+          ],
+          "en": [
+            "Ch.4 · Savory & Epiphany",
+            "Gougères, Pissaladière, Cake Salé & King Cake",
+            "From convivial cheese puffs to January's almond Galette des Rois."
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Bí quyết Brioche không bị khô:</b> Chỉ thả từng miếng bơ lạnh vào SAU KHI khối bột đã nhồi dai kéo màng nhẹ, rồi ủ lạnh qua đêm cho dễ tạo hình!",
+      "fr": "<b>Secret Brioche :</b> Ajoutez le beurre froid en morceaux une fois le gluten formé, puis réfrigérez toute une nuit !",
+      "en": "<b>Brioche Secret:</b> Knead cold butter in only AFTER dough builds gluten, then chill overnight for effortless shaping!"
+    },
+    "right_note": {
+      "vi": "Chạm từng danh thắng để nhảy thẳng vào chương bánh tương ứng của Tập 4.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 4.",
+      "en": "Tap any card to jump directly into that Volume 4 bakery chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "01-rustic-sourdough-breads",
+        "image": "landmarks/landmark_provence_corse.png",
+        "name": {
+          "vi": "Ch.1 · Bánh Mì Lò Củi & Fougasse",
+          "fr": "Ch.1 · Pains Rustiques",
+          "en": "Ch.1 · Hearth Breads & Fougasse"
+        },
+        "place": {
+          "vi": "Paris · Provence · Auvergne",
+          "fr": "Paris · Provence · Auvergne",
+          "en": "Paris · Provence · Auvergne"
+        },
+        "signature": {
+          "vi": "Campagne, Pain de Mie, Fougasse, Óc chó",
+          "fr": "Campagne, Pain de Mie, Fougasse, Noix",
+          "en": "Country Loaf, Pain de Mie, Fougasse & Walnut"
+        }
+      },
+      {
+        "chapter_id": "02-viennoiserie-lamination",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.2 · Viennoiserie & Kouign-Amann",
+          "fr": "Ch.2 · Viennoiseries",
+          "en": "Ch.2 · Butter Viennoiserie"
+        },
+        "place": {
+          "vi": "Paris · Bretagne",
+          "fr": "Paris · Bretagne",
+          "en": "Paris · Brittany"
+        },
+        "signature": {
+          "vi": "Pain au Chocolat, Nho khô, Táo, Kouign-Amann",
+          "fr": "Chocolat, Raisins, Chausson, Kouign-Amann",
+          "en": "Pain au Chocolat, Raisin, Apple & Kouign-Amann"
+        }
+      },
+      {
+        "chapter_id": "03-brioche-regional-sweet-breads",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.3 · Brioche & Kougelhopf",
+          "fr": "Ch.3 · Brioches & Alsace",
+          "en": "Ch.3 · Brioche & Alsace Bakes"
+        },
+        "place": {
+          "vi": "Nanterre · Alsace · Flandre",
+          "fr": "Nanterre · Alsace · Flandre",
+          "en": "Nanterre · Alsace · Flanders"
+        },
+        "signature": {
+          "vi": "Brioche, Chouquettes, Kougelhopf, Đường nâu",
+          "fr": "Brioche, Chouquettes, Kougelhopf, Sucre",
+          "en": "Brioche, Chouquettes, Kougelhopf & Sugar Tart"
+        }
+      },
+      {
+        "chapter_id": "04-savory-boulangerie",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.4 · Bánh Mặn & Galette des Rois",
+          "fr": "Ch.4 · Apéritif & Galette",
+          "en": "Ch.4 · Savory Bakes & King Cake"
+        },
+        "place": {
+          "vi": "Bourgogne · Nice · Paris",
+          "fr": "Bourgogne · Nice · Paris",
+          "en": "Burgundy · Nice · Paris"
+        },
+        "signature": {
+          "vi": "Gougères, Pissaladière, Cake Salé, Galette",
+          "fr": "Gougères, Pissaladière, Cake Salé, Galette",
+          "en": "Gougères, Pissaladière, Cake Salé & Galette"
+        }
+      }
+    ]
+  }
+}

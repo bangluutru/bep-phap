@@ -1,0 +1,211 @@
+{
+  "id": "fumet-de-poisson",
+  "chapter_id": "01-stocks-mirepoix-roux",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne",
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "pays-de-la-loire",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "coastal",
+  "heritage_tags": [
+    "mother_sauce",
+    "seafood_soup"
+  ],
+  "origin_place": {
+    "vi": "Bờ Biển Bretagne & Normandie",
+    "fr": "Côtes de Bretagne & Normandie",
+    "en": "Brittany & Normandy Coasts"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Nước Hầm Cá",
+    "fr": "Nord & Ouest · Fumet Marin",
+    "en": "North-West · Fish Stock"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "vi": "Xuân – Hè – Thu",
+    "fr": "Printemps – Automne",
+    "en": "Spring – Autumn"
+  },
+  "title": {
+    "vi": "Nước Hầm Cá Biển Fumet de Poisson",
+    "fr": "Fumet de Poisson au Vin Blanc",
+    "en": "Classic White-Wine Fish Fumet"
+  },
+  "phonetic": {
+    "ipa": "/fy.mɛ də pwa.sɔ̃/",
+    "vi_read": "Phuy-mê đơ Poa-xông",
+    "search_ascii": "fumet de poisson nuoc ham ca bien trang vang trang veloute"
+  },
+  "time": "35'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 0
+    },
+    "philosophy": {
+      "position": -0.85,
+      "label": {
+        "vi": "Thanh Mát Biển & Nấu Nhanh 25 Phút",
+        "fr": "Marin, Limpide & Express (25 min)",
+        "en": "Delicate, Briny & Quick (25 min)"
+      },
+      "note": {
+        "vi": "Khác xương bò hầm 3 tiếng, xương cá trắng chỉ được hầm đúng 20–25 phút: đủ lấy hết ngọt thanh mà không bị tanh hay đắng xương.",
+        "fr": "À l'inverse du bœuf, un fumet de poisson ne cuit jamais plus de 25 min pour rester fin et cristallin.",
+        "en": "Unlike beef stock, white-fish fumet simmers strictly 20–25 min—capturing sweet ocean umami without turning bitter."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Xương và đầu cá biển thịt trắng (bỏ mang)",
+      "fr": "Arêtes et têtes de poissons blancs (sans ouïes)",
+      "en": "White-flesh fish bones & heads (gills out)",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Bơ lạt lên men (xào dịu rau thơm)",
+      "fr": "Beurre doux",
+      "en": "Unsalted butter",
+      "amount": "20 g"
+    },
+    {
+      "vi": "Hành tím, phần trắng hành boa-rô & cần tây",
+      "fr": "Échalotes, blanc de poireau et céleri",
+      "en": "Shallots, white leek & celery",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Nấm mỡ trắng thái lát (bí kíp Umami)",
+      "fr": "Champignons de Paris émincés",
+      "en": "Sliced white button mushrooms",
+      "amount": "80 g"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc thay 0% cồn)",
+      "fr": "Vin blanc sec (ou eau citronnée)",
+      "en": "Dry white wine (or 0% swap)",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Nước lạnh, cuống mùi tây, xạ hương, nguyệt quế",
+      "fr": "Eau froide, tiges de persil, thym, laurier",
+      "en": "Cold water, parsley stems, thyme & bay",
+      "amount": "1.4 L"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Chọn cá tại chợ Việt → Dùng xương cá chẽm (cá vược), cá hồng, cá mú, cá bơn — tránh cá dầu đậm mùi như cá thu, cá nục, cá hồi.",
+      "fr": "Choix du poisson → Bar, sole, cabillaud ou vivaneau ; évitez les poissons gras (maquereau, saumon).",
+      "en": "Fish choice → Lean white fish (sea bass, snapper, sole, cod); avoid oily fish like mackerel or salmon."
+    },
+    {
+      "vi": "Bỏ mang và máu sống lưng → Rửa thật sạch xương cá trong nước lạnh pha muối rồi xả ráo để nồi Fumet ngọt tinh khiết không tanh.",
+      "fr": "Bien rincer → Ôtez les ouïes et rincez les arêtes à l'eau froide jusqu'à eau claire pour zéro amertume.",
+      "en": "Clean bones → Remove gills and rinse bloodlines under cold running water for pure, sweet sea broth."
+    },
+    {
+      "vi": "Không dùng vang trắng → Thay 150 ml vang bằng 150 ml nước lọc + 1 tbsp nước cốt chanh vàng tươi giúp khử mùi và giữ nước trong sáng.",
+      "fr": "Sans alcool → Remplacez le vin par 150 ml d'eau + 1 c.à.s de jus de citron frais.",
+      "en": "Alcohol-free → Swap white wine for 150 ml water + 1 tbsp fresh lemon juice."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Bỏ sạch mang cá, chặt xương cá thành miếng lớn và ngâm rửa nước lạnh 5 phút cho sạch máu; thái mỏng hành tím, boa-rô và nấm mỡ.",
+      "fr": "Retirez les ouïes, rincez soigneusement les arêtes à l'eau froide ; émincez échalotes, poireau et champignons.",
+      "en": "Remove gills, rinse fish bones thoroughly in cold water; slice shallots, white leek, and mushrooms."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Đun chảy 20 g bơ ở lửa nhỏ, cho hành tím, boa-rô, cần tây và nấm vào xào dịu (Suer) 3 phút KHÔNG để cháy vàng.",
+      "fr": "Faites suer doucement échalotes, poireau, céleri et champignons dans 20 g de beurre sans coloration.",
+      "en": "Gently sweat shallots, leek, celery, and mushrooms in butter 3 min without any browning."
+    },
+    {
+      "num": 3,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Thả xương cá đã ráo vào đảo nhẹ 2 phút cho thịt bám xương vừa chuyển trắng đục; rưới 150 ml vang trắng đun sôi nhẹ 2 phút.",
+      "fr": "Ajoutez les arêtes 2 min jusqu'à blanchiment, puis mouillez au vin blanc sec et laissez bouillir 2 min.",
+      "en": "Add drained fish bones 2 min until opaque; pour in dry white wine and simmer 2 min."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "20'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ 1.4 L nước lạnh ngập xương cùng cuống mùi tây, xạ hương, nguyệt quế và 6 hạt tiêu trắng; đun vừa sôi thì hớt bọt và hầm liu riu ĐÚNG 20 phút.",
+      "fr": "Couvrez de 1,4 L d'eau froide et herbes ; écumez puis laissez frémir exactement 20 minutes maximum.",
+      "en": "Cover with 1.4 L cold water and herbs; skim foam and simmer gently for strictly 20 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp ngay khi đủ 20 phút, lọc nhẹ nhàng qua rây mịn lót giấy/vải lọc mà không nghiền nát xương cá.",
+      "fr": "Hors du feu, filtrez délicatement au chinois fin sans écraser les arêtes.",
+      "en": "Remove promptly at 20 min and strain gently through a fine sieve without pressing bones."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Để nguội nhanh dùng ngay cho Xốt Mẹ #2 Velouté cá, xốt vang trắng Bercy hoặc cấp đông trong khay đá tối đa 2 tháng.",
+      "fr": "Refroidissez rapidement pour vos veloutés de poisson, sauces Bercy ou congelez jusqu'à 2 mois.",
+      "en": "Cool quickly for fish Velouté, Bercy sauce, or risotto, or freeze up to 2 months."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Vài lát nấm mỡ trắng thả vào nồi Fumet là mẹo bí truyền của bếp Pháp: nấm giàu glutamate tự nhiên đẩy vị ngọt cá biển lên gấp đôi mà vẫn giữ nước trong veo!",
+    "fr": "Les quelques champignons émincés apportent un umami discret qui magnifie tout fumet de poisson !",
+    "en": "Tossing a handful of white mushrooms into fish stock boosts natural sea umami while keeping the broth crystal clear!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng nấu Xốt Velouté cá, xốt Bercy, súp kem hải sản hoặc nấu cơm Risotto tôm sò cực ngọt.",
+      "fr": "Base de luxe pour sauce velouté, sauce au vin blanc, soupes marines et risottos.",
+      "en": "Foundation for fish Velouté, white-wine sauces, seafood chowders, and coastal risottos."
+    },
+    {
+      "vi": "Có thể dùng làm nước chần phi-lê cá hồi hoặc sò điệp chỉ trong 4 phút thơm nức.",
+      "fr": "Parfait aussi pour pocher un filet de bar ou des Saint-Jacques en 4 minutes.",
+      "en": "Ideal for gently poaching white fish fillets or sea scallops in 4 minutes."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

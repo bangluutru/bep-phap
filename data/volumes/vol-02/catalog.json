@@ -1,0 +1,547 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Tam Giác Chất Béo & Cố Vấn",
+      "fr": "Terroirs & Mentors Régionaux",
+      "en": "Fat Triangle & Regional Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 2",
+      "fr": "Sommaire Illustré",
+      "en": "Illustrated Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ 13 Vùng Pháp",
+      "fr": "Calendrier des 13 Régions",
+      "en": "13 Regions Seasonal Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Cụm · 13 Vùng & Danh Thắng",
+      "fr": "5 Territoires · 13 Régions",
+      "en": "5 Clusters · 13 Regions"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "carbonnade-flamande",
+      "chapter": "01-north-northwest-butter",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "regional",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Bò Hầm Bia Nâu Carbonnade Flandre",
+        "fr": "Carbonnade Flamande à la Bière",
+        "en": "Flemish Dark-Beer Beef Stew"
+      }
+    },
+    {
+      "id": "poulet-vallee-d-auge",
+      "chapter": "01-north-northwest-butter",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "regional",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Gà Hầm Rượu Táo Kem Normandie",
+        "fr": "Poulet Vallée d'Auge au Cidre",
+        "en": "Normandy Cider & Cream Chicken"
+      }
+    },
+    {
+      "id": "galette-bretonne-complete",
+      "chapter": "01-north-northwest-butter",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "folk",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Kếp Kiều Mạch Galette Bretagne",
+        "fr": "Galette Bretonne Complète",
+        "en": "Brittany Buckwheat Galette"
+      }
+    },
+    {
+      "id": "poisson-beurre-blanc-nantais",
+      "chapter": "01-north-northwest-butter",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "coastal",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "season": {
+        "vi": "Xuân – Hè",
+        "fr": "Printemps – Été",
+        "en": "Spring – Summer"
+      },
+      "title": {
+        "vi": "Cá Biển Áp Chảo Xốt Beurre Blanc",
+        "fr": "Poisson au Beurre Blanc Nantais",
+        "en": "Sea Bass with Nantais Beurre Blanc"
+      }
+    },
+    {
+      "id": "tarte-tatin-sologne",
+      "chapter": "02-loire-east-alps",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Bánh Táo Lật Ngược Tarte Tatin",
+        "fr": "Tarte Tatin de Sologne",
+        "en": "Caramelized Tarte Tatin"
+      }
+    },
+    {
+      "id": "flammekueche-alsacienne",
+      "chapter": "02-loire-east-alps",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "folk",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Nướng Giòn Flammekueche Alsace",
+        "fr": "Tarte Flambée · Flammekueche",
+        "en": "Alsace Crisp Flammekueche"
+      }
+    },
+    {
+      "id": "escargots-de-bourgogne",
+      "chapter": "02-loire-east-alps",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm · Lễ Hội",
+        "fr": "Toute l'année · Fêtes",
+        "en": "Year-round · Festive"
+      },
+      "title": {
+        "vi": "Ốc Nướng Bơ Tỏi Mùi Tây Bourgogne",
+        "fr": "Escargots de Bourgogne au Beurre Persillé",
+        "en": "Burgundy Garlic-Butter Escargots"
+      }
+    },
+    {
+      "id": "tartiflette-savoyarde",
+      "chapter": "02-loire-east-alps",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "regional",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Khoai Tây Phô Mai Alps Tartiflette",
+        "fr": "Tartiflette Savoyarde au Reblochon",
+        "en": "Alpine Savoyard Tartiflette"
+      }
+    },
+    {
+      "id": "confit-de-canard-sarladaise",
+      "chapter": "03-southwest-terroir",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Đùi Vịt Confit & Khoai Sarladaise",
+        "fr": "Confit de Canard & Pommes Sarladaises",
+        "en": "Crispy Duck Confit & Sarladaise"
+      }
+    },
+    {
+      "id": "poulet-basquaise",
+      "chapter": "03-southwest-terroir",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "regional",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season": {
+        "vi": "Hè – Thu",
+        "fr": "Été – Automne",
+        "en": "Summer – Autumn"
+      },
+      "title": {
+        "vi": "Gà Hầm Ớt Chuông Xứ Basque",
+        "fr": "Poulet Basquaise au Piment d'Espelette",
+        "en": "Basque Chicken & Pepper Stew"
+      }
+    },
+    {
+      "id": "cassoulet-de-toulouse",
+      "chapter": "03-southwest-terroir",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Đậu Trắng Hầm Vịt Cassoulet Toulouse",
+        "fr": "Cassoulet de Toulouse en Cassole",
+        "en": "Toulouse Duck & White Bean Cassoulet"
+      }
+    },
+    {
+      "id": "canele-de-bordeaux",
+      "chapter": "03-southwest-terroir",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Canelé Vỏ Caramel Bordeaux",
+        "fr": "Canelé de Bordeaux Vanille & Rhum",
+        "en": "Bordeaux Caramelized Canelé"
+      }
+    },
+    {
+      "id": "bouillabaisse-de-marseille",
+      "chapter": "04-mediterranean-corsica",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "coastal",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season": {
+        "vi": "Xuân – Hè – Thu",
+        "fr": "Printemps – Automne",
+        "en": "Spring – Autumn"
+      },
+      "title": {
+        "vi": "Súp Hải Sản Nghệ Tây Bouillabaisse",
+        "fr": "Bouillabaisse de Marseille & Rouille",
+        "en": "Marseille Saffron Bouillabaisse"
+      }
+    },
+    {
+      "id": "salade-nicoise",
+      "chapter": "04-mediterranean-corsica",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "seasonal",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "season": {
+        "vi": "Xuân – Hè",
+        "fr": "Printemps – Été",
+        "en": "Spring – Summer"
+      },
+      "title": {
+        "vi": "Salad Địa Trung Hải Salade Niçoise",
+        "fr": "Salade Niçoise Fraîcheur d'Été",
+        "en": "Classic Salade Niçoise"
+      }
+    },
+    {
+      "id": "veau-aux-olives-corse",
+      "chapter": "04-mediterranean-corsica",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "regional",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season": {
+        "vi": "Thu – Đông – Xuân",
+        "fr": "Automne – Printemps",
+        "en": "Autumn – Spring"
+      },
+      "title": {
+        "vi": "Thịt Bê/Bò Hầm Ô-Liu Đảo Corse",
+        "fr": "Sauté de Veau aux Olives Corse",
+        "en": "Corsican Olive & Herb Stew"
+      }
+    },
+    {
+      "id": "fiadone-corse",
+      "chapter": "04-mediterranean-corsica",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "patisserie",
+      "months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "season": {
+        "vi": "Xuân – Hè",
+        "fr": "Printemps – Été",
+        "en": "Spring – Summer"
+      },
+      "title": {
+        "vi": "Bánh Phô Mai Chanh Vàng Fiadone Corse",
+        "fr": "Fiadone Corse au Citron",
+        "en": "Corsican Lemon Fiadone Cheesecake"
+      }
+    }
+  ]
+}

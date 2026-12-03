@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 3 · Bánh Tart Vỏ Giòn & Macaron Paris",
+    "fr": "Chap. 3 · Tartes en Pâte Sucrée & Macarons Parisiens",
+    "en": "Ch.3 · Crisp Sweet-Crust Tarts & Parisian Macarons"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Bánh Tart Vỏ Giòn & Macaron Paris",
+    "fr": "CH.3 · Tartes en Pâte Sucrée & Macarons Parisiens",
+    "en": "CH.3 · Crisp Sweet-Crust Tarts & Parisian Macarons"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Bánh Tart Vỏ…",
+    "fr": "Ch.3 · Tartes en Pâte…",
+    "en": "Ch.3 · Crisp…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "macaron-parisien-ganache",
+    "tarte-au-citron-meringuee",
+    "tarte-aux-fraises-creme",
+    "tarte-au-chocolat-ganache"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 3 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 3 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Bánh Tart Vỏ Giòn & Macaron Paris",
+      "fr": "Tartes en Pâte Sucrée & Macarons Parisiens",
+      "en": "Crisp Sweet-Crust Tarts & Parisian Macarons"
+    },
+    "lead": {
+      "vi": "Vỏ Pâte Sucrée bơ hạnh nhân giòn rụm nâng niu kem chanh vàng, dâu tây tươi, ganache sô-cô-la và vỏ Macaron bóng mịn",
+      "fr": "Pâte sucrée aux amandes, citron meringué, fraises de saison, ganache noire et coques de macarons lisses",
+      "en": "Almond sweet pastry cradling bright lemon curd, fresh strawberries, dark ganache, and smooth macaron shells"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Nướng mù vỏ Tart (Cuisson à blanc) có lót hạt đậu nén giúp đế phẳng đẹp, giòn tan ngay cả khi đổ nhân kem ướt.",
+      "fr": "La cuisson à blanc lestée garde le fond de tarte parfaitement plat et croustillant sous toute garniture.",
+      "en": "Blind-baking weighted tart shells keeps the base flat and crisp beneath lush cream or fruit fillings."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bột hạnh nhân siêu mịn (rây kỹ)",
+        "Vỏ Pâte Sucrée (bơ 100 g, đường bột 65 g, 1…",
+        "Dâu tây tươi Đà Lạt (hoặc Gariguette) chín ngọt"
+      ],
+      "fr": [
+        "Poudre d'amande extra-fine",
+        "Pâte sucrée maison",
+        "Fraises fraîches parfumées"
+      ],
+      "en": [
+        "Superfine almond flour",
+        "Sweet tart dough",
+        "Ripe fresh strawberries"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Nướng mù vỏ Tart (Cuisson à blanc) có lót hạt đậu nén giúp đế phẳng đẹp, giòn tan ngay cả khi đổ nhân kem ướt.</span>",
+      "fr": "<b>Note chap. 3 :</b><span>La cuisson à blanc lestée garde le fond de tarte parfaitement plat et croustillant sous toute garniture.</span>",
+      "en": "<b>Chapter 3 tip:</b><span>Blind-baking weighted tart shells keeps the base flat and crisp beneath lush cream or fruit fillings.</span>"
+    },
+    "card_descs": {
+      "macaron-parisien-ganache": {
+        "vi": "Hai chiếc vỏ hạnh nhân bóng mượt có viền chân ren (Collerette) đều tăm tắp, kẹp nhân ganache sô-cô-la mềm dẻo",
+        "fr": "Deux coques lisses aux amandes ornées de leur collerette dentelée, soudées par une ganache fondante",
+        "en": "Smooth almond-meringue shells with delicate ruffled feet sandwiching velvety dark chocolate ganache"
+      },
+      "tarte-au-citron-meringuee": {
+        "vi": "Vỏ Pâte Sucrée giòn thơm hạnh nhân, nhân kem chanh vàng Menton chua thanh bùng vị dưới chóp meringue khò cháy",
+        "fr": "Pâte sucrée croquante, crémeux citron vif de Menton et meringue italienne légèrement dorée",
+        "en": "Crisp sweet almond crust filled with bright Menton-style lemon curd crowned by toasted meringue peaks"
+      },
+      "tarte-aux-fraises-creme": {
+        "vi": "Viên ngọc mùa xuân vườn Loire: vỏ tart hạnh nhân nướng vàng, kem vani mát dịu và dâu tây chín mọng bóng mượt",
+        "fr": "Joyau printanier : pâte sucrée dorée, crème légère à la vanille et fraises Gariguette lustrées",
+        "en": "Spring jewel of crisp sweet pastry, light Bourbon vanilla cream, and glazed ruby-red strawberries"
+      },
+      "tarte-au-chocolat-ganache": {
+        "vi": "Vỏ tart ca cao giòn rụm ôm lớp ganache sô-cô-la 70% bóng như mặt gương, điểm vài tinh thể hoa muối biển lấp…",
+        "fr": "Pâte sucrée au cacao garnie d'une ganache noire 70 % miroir, rehaussée d'une pointe de fleur de sel",
+        "en": "Crisp cocoa pastry shell filled with mirror-glossy 70% dark chocolate ganache and flaky sea salt"
+      }
+    }
+  }
+}

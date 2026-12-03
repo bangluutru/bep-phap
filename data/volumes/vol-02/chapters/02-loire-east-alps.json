@@ -1,0 +1,111 @@
+{
+  "id": "02-loire-east-alps",
+  "number": 2,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 2 · Thung Lũng Loire, Alsace, Bourgogne & Alps",
+    "fr": "Chap. 2 · Val de Loire, Alsace, Bourgogne & Alpes",
+    "en": "Ch.2 · Loire Valley, Alsace, Burgundy & Alps"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Tarte Tatin, Flammekueche, Escargots & Tartiflette",
+    "fr": "CH.2 · Tarte Tatin, Flammekueche, Escargots & Tartiflette",
+    "en": "CH.2 · Tarte Tatin, Flammekueche, Escargots & Tartiflette"
+  },
+  "pill_label": {
+    "vi": "Ch.2 Đông–Alps",
+    "fr": "Ch.2 Est–Alpes",
+    "en": "Ch.2 East–Alps"
+  },
+  "region": {
+    "vi": "Centre-Loire · Grand Est · Bourgogne · Savoie",
+    "fr": "Centre-Loire · Grand Est · Bourgogne · Savoie",
+    "en": "Loire · Alsace · Burgundy · Alps"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "tarte-tatin-sologne",
+    "flammekueche-alsacienne",
+    "escargots-de-bourgogne",
+    "tartiflette-savoyarde"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · VƯỜN TÁO LOIRE, NHÀ GỖ ALSACE & TUYẾT ALPS",
+      "fr": "CHAPITRE 2 · VERGERS DE LOIRE, ALSACE ET ALPES",
+      "en": "CHAPTER 2 · LOIRE ORCHARDS, ALSACE & ALPINE PEAKS"
+    },
+    "title": {
+      "vi": "Từ Lâu Đài Loire\nĐến Đỉnh Tuyết Alps",
+      "fr": "Des Châteaux de la Loire\naux Sommets des Alpes",
+      "en": "From Loire Châteaux\nto Snowy Alpine Peaks"
+    },
+    "lead": {
+      "vi": "Bốn đặc sản nổi tiếng bậc nhất miền Trung & Đông Pháp: bánh táo lật ngược Tarte Tatin, bánh kem hành Flammekueche, ốc bơ tỏi Bourgogne và Tartiflette tan chảy.",
+      "fr": "Quatre icônes du Centre et de l'Est : Tarte Tatin, Flammekueche croustillante, Escargots persillés et Tartiflette savoyarde.",
+      "en": "Four beloved icons from central and eastern France: caramelized Tarte Tatin, crisp Alsace Flammekueche, garlic-butter Escargots, and bubbling Tartiflette."
+    },
+    "landmark_name": {
+      "vi": "Làng Rượu Vang Alsace & Đỉnh Núi Tuyết Alps",
+      "fr": "Villages d'Alsace & Sommets Alpins",
+      "en": "Alsace Wine Villages & French Alps"
+    },
+    "landmark_place": {
+      "vi": "Centre-Val de Loire · Grand Est · Bourgogne · Alps",
+      "fr": "Centre-Val de Loire · Grand Est · Bourgogne · Alpes",
+      "en": "Loire · Grand Est · Burgundy · Alps"
+    },
+    "story": {
+      "vi": "Nơi mùa thu thơm lừng táo chín caramel, hương tỏi mùi tây trong hầm rượu Dijon và hơi ấm khay phô mai tan chảy sau ngày tuyết rơi trên dãy Alps.",
+      "fr": "Parfums de pommes caramélisées en Sologne, beurre persillé en Bourgogne et fromage fondu au coin du feu en Savoie.",
+      "en": "Where autumn smells of amber apple caramel, garlic parsley butter in Dijon, and molten cheese after snow falls in Savoie."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Táo giòn chua ngọt & Caramel",
+        "Bơ tỏi mùi tây Bourgogne",
+        "Phô mai Reblochon / Brie"
+      ],
+      "fr": [
+        "Pommes & Caramel au beurre",
+        "Beurre persillé à l'ail",
+        "Reblochon & Fromages alpins"
+      ],
+      "en": [
+        "Crisp Apples & Butter Caramel",
+        "Burgundy Garlic-Parsley Butter",
+        "Reblochon & Alpine Cheese"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Lật ngược Tarte Tatin khi bánh còn ấm (sau 8 phút nghỉ)!</b><span>Chờ nguội hẳn caramel sẽ dính đáy khuôn, còn lật nóng quá táo dễ vỡ dáng.</span>",
+      "fr": "<b>Démoulez la Tarte Tatin tiède après 8 min !</b><span>Trop froide le caramel colle, trop chaude les pommes glissent.</span>",
+      "en": "<b>Flip Tarte Tatin warm after 8 min rest!</b><span>Too cold and caramel sticks; too hot and apples slide.</span>"
+    },
+    "card_descs": {
+      "tarte-tatin-sologne": {
+        "vi": "Táo xếp dày áp chảo caramel bơ vàng đậy vỏ ngàn lớp nướng rồi lật ngược (Centre-Val de Loire).",
+        "fr": "Pommes fondantes caramélisées sous pâte feuilletée puis renversées tièdes.",
+        "en": "Upside-down amber caramelized apple tart born in Sologne (Loire Valley)."
+      },
+      "flammekueche-alsacienne": {
+        "vi": "Đế bánh mỏng siêu giòn phết kem Crème fraîche, hành tây thái mảnh và ba chỉ xông khói (Grand Est).",
+        "fr": "Pâte ultra-fine garnie de crème fraîche, oignons émincés et lardons fumés.",
+        "en": "Paper-thin crisp Alsace flatbread topped with crème fraîche, sweet onions, and smoky bacon."
+      },
+      "escargots-de-bourgogne": {
+        "vi": "Ốc nướng bơ tỏi mùi tây thơm lừng chảo sứ (Bourgogne · cầu nối Ốc nướng bơ tỏi Việt Nam).",
+        "fr": "Escargots rôtis au beurre d'ail, échalote et persil plat de Bourgogne.",
+        "en": "Burgundy garlic-parsley butter roasted snails (cousin of Vietnamese garlic-butter shellfish)."
+      },
+      "tartiflette-savoyarde": {
+        "vi": "Khoai tây áp chảo hành tây, ba chỉ xông khói, vang trắng phủ phô mai chảy núi Alps (Auvergne-Rhône-Alpes).",
+        "fr": "Pommes de terre, lardons, oignons et vin blanc gratinés sous Reblochon fondant.",
+        "en": "Alpine ski-lodge potato bake with smoky bacon, white wine, and melted Reblochon cheese."
+      }
+    }
+  }
+}

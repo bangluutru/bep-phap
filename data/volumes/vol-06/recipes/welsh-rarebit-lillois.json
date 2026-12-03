@@ -1,0 +1,216 @@
+{
+  "id": "welsh-rarebit-lillois",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "hauts-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Mì Phô Mai Bia Flandre (Welsh)",
+    "fr": "Welsh Complet Lillois au Cheddar & Bière",
+    "en": "Lille Beer-Cheddar Welsh Rarebit"
+  },
+  "phonetic": {
+    "ipa": "/wɛlʃ li.lwa/",
+    "vi_read": "Uen-sơ Li-loa",
+    "search_ascii": "welsh rarebit lillois cheddar beer estaminet lille nord"
+  },
+  "time": "33'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.85,
+      "label": {
+        "vi": "Nhiệt Nhỏ Chống Tách Dầu Phô Mai",
+        "fr": "Fonte Douce à la Bière Ambrée",
+        "en": "Low-Heat Beer-Cheese Melting"
+      },
+      "note": {
+        "vi": "Axit tự nhiên và cồn nhẹ trong bia giúp đạm phô mai Cheddar tan mượt như lụa thay vì vón cục cao su.",
+        "fr": "L'acidité douce de la bière empêche les protéines du cheddar de filer et assure une crème lisse.",
+        "en": "Gentle acidity in amber ale relaxes Cheddar proteins so the sauce stays velvety instead of stringy."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phô mai Cheddar ủ già bào nhỏ (màu cam/vàng)",
+      "fr": "Cheddar affiné râpé",
+      "en": "Aged Cheddar, grated",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Bia hổ phách hoặc bia đen dịu (150 ml)",
+      "fr": "Bière ambrée ou brune douce",
+      "en": "Amber or brown ale",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Bánh mì đồng quê cắt lát dày 2 cm",
+      "fr": "Pain de campagne (4 tranches)",
+      "en": "Country bread slices",
+      "amount": "4 lát"
+    },
+    {
+      "vi": "Giăm bông trắng lát dày + 4 quả trứng gà",
+      "fr": "Jambon blanc + 4 œufs",
+      "en": "4 ham slices + 4 eggs",
+      "amount": "4 phần"
+    },
+    {
+      "vi": "Mù tạt Dijon (hoặc mù tạt hạt)",
+      "fr": "Moutarde à l'ancienne / Dijon",
+      "en": "Dijon mustard",
+      "amount": "2 tsp"
+    },
+    {
+      "vi": "Xốt Worcestershire & tiêu đen",
+      "fr": "Sauce Worcestershire & poivre",
+      "en": "Worcestershire & pepper",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn → Thay 150 ml bia bằng 120 ml bia không cồn (0.0%) hoặc 150 ml sữa tươi pha 1 tsp xốt Worcestershire vẫn béo mịn…",
+      "fr": "Sans alcool → Utiliser une bière 0,0 % ou du lait chaud relevé de moutarde et Worcestershire.",
+      "en": "0% alcohol swap → Use 0.0% non-alcoholic beer or warm milk with extra mustard and Worcestershire."
+    },
+    {
+      "vi": "Chọn Cheddar nguyên khối tự bào → Tránh phô mai bào sẵn phủ bột chống dính vì dễ làm hỗn hợp tách dầu khi nấu nóng chảy.",
+      "fr": "Cheddar en bloc → Râper soi-même un vrai cheddar affiné pour une fonte lisse sans grains.",
+      "en": "Grate block Cheddar → Pre-shredded cheese contains anti-caking starch that turns grainy when melted."
+    },
+    {
+      "vi": "Ăn kèm khoai tây chiên kiểu Bắc Pháp → Welsh luôn đi đôi với khoai tây chiên giòn chấm thẳng vào lòng phô mai tan chảy!",
+      "fr": "Accompagnement → Indissociable des frites croustillantes du Nord trempées dans le fromage !",
+      "en": "Classic pairing → Serve with crisp French fries for dipping straight into the molten cheese."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Nướng sơ 4 lát bánh mì đồng quê cho hơi giòn mặt, đặt vừa vặn vào 4 đĩa gốm chịu nhiệt sâu lòng.",
+      "fr": "Toaster légèrement les 4 tranches de pain et les déposer dans 4 plats individuels à gratin.",
+      "en": "Lightly toast 4 country bread slices and fit each into an individual ovenproof gratin dish."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Rưới 1 tbsp bia lên từng lát bánh mì, phết 1/2 tsp mù tạt Dijon và phủ 1 lát giăm bông trắng lên trên.",
+      "fr": "Arroser chaque tranche d'1 c. à s. de bière, tartiner de moutarde et couvrir de jambon.",
+      "en": "Moisten each slice with 1 tbsp ale, spread with Dijon mustard, and lay a slice of ham on top."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Đun nóng nhẹ phần bia còn lại trong nồi đáy dày trên lửa thật nhỏ; thả từ từ từng nắm phô mai Cheddar bào vào khuấy liên tục số 8 (tuyệt đối không sôi!).",
+      "fr": "Chauffer doucement le reste de bière et faire fondre le cheddar poignée par poignée à feu très doux.",
+      "en": "Warm remaining ale over very low heat; whisk in grated Cheddar handful by handful until silky (never boil!)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Khuấy thêm 1 tsp xốt Worcestershire và tiêu đen vào dòng phô mai sánh mịn như dung nham vàng óng.",
+      "fr": "Hors du feu, parfumer de sauce Worcestershire et de poivre fraîchement moulu.",
+      "en": "Stir in Worcestershire sauce and freshly cracked black pepper until velvety smooth."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Đổ ngập dòng phô mai nóng lên 4 đĩa bánh mì giăm bông rồi đút lò lửa trên (Grill) 220°C đúng 5–6 phút tới mặt xém vàng phồng nhẹ.",
+      "fr": "Napper généreusement les plats de cheddar fondu et passer 5–6 min sous le gril à 220 °C.",
+      "en": "Ladle molten cheese generously over all 4 dishes and broil 5–6 min at 220°C until bubbling and lightly blistered."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "Chiên 4 quả trứng ốp-la lòng đào thật gọn, đặt lên đỉnh từng đĩa Welsh đang sôi xèo xèo (tạo thành 'Welsh Complet') và dọn ngay!",
+      "fr": "Poser un œuf au plat au jaune coulant sur chaque plat brûlant (Welsh Complet) et servir aussitôt.",
+      "en": "Top each bubbling dish with a sunny-side-up runny egg ('Welsh Complet') and serve immediately."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Luôn nấu phô mai trên lửa nhỏ nhất và nhấc nồi khỏi bếp nếu thấy hơi sôi lăn tăn — phô mai nóng quá 70°C sẽ tách dầu ngay!",
+    "fr": "Ne dépassez jamais 70 °C lors de la fonte : un feu doux garde la crème parfaitement homogène.",
+    "en": "Never let the cheese sauce exceed 70°C—low, patient heat keeps the Cheddar glossy and unified."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xẻ vỡ lòng đỏ trứng cho hòa vào dòng phô mai béo ấm, dùng khoai tây chiên giòn chấm tới giọt cuối cùng!",
+      "fr": "Percer le jaune d'œuf dans le cheddar fondant et déguster avec des frites dorées.",
+      "en": "Break the runny yolk into the molten Cheddar and dunk crisp fries right into the dish."
+    },
+    {
+      "vi": "Cân bằng độ béo bằng salad rau xanh trộn giấm táo hành tím chua sắc bên cạnh.",
+      "fr": "Accompagner d'une salade frisée bien vinaigrée pour rafraîchir le palais.",
+      "en": "Balance the cozy richness with a sharp apple-cider vinaigrette frisée salad."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lát bánh mì đồng quê thấm bia hổ phách và mù tạt, ngập tràn dòng phô mai Cheddar nấu chảy và trứng ốp-la lòng đào",
+    "fr": "Pain de campagne imbibé de bière ambrée, jambon, cascade de cheddar fondu et œuf au plat coulant",
+    "en": "Country toast soaked in amber ale, topped with ham, molten beer-Cheddar lava, and a runny fried egg"
+  },
+  "story": {
+    "vi": "Du nhập từ nước Anh qua cảng Boulogne thế kỷ 16 rồi hóa thành 'vua quán ăn Estaminet' ở Lille (Hauts-de-France), Welsh Complet là món sưởi ấm không thể thiếu những đêm mưa miền Bắc Pháp.",
+    "fr": "Adopté sur la Côte d'Opale puis roi des estaminets lillois, le Welsh complet réchauffe tous les soirs du Nord.",
+    "en": "Adopted across the Channel and crowned king of Lille's cozy estaminets—ultimate northern comfort food."
+  }
+}

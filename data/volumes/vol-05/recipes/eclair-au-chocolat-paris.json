@@ -1,0 +1,225 @@
+{
+  "id": "eclair-au-chocolat-paris",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Su Dài Sô-cô-la (Éclair Chocolat)",
+    "fr": "Éclair au Chocolat Parisien",
+    "en": "Parisian Chocolate Éclair"
+  },
+  "phonetic": {
+    "ipa": "/e.klɛʁ o ʃɔ.kɔ.la/",
+    "vi_read": "Ê-cle ô Sô-cô-la",
+    "search_ascii": "eclair au chocolat paris choux pastry creme patissiere glaze"
+  },
+  "time": "72'",
+  "servings": "10",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Kiến Trúc Bột Choux Rỗng Ruột",
+        "fr": "Architecture Creuse de la Pâte à Choux",
+        "en": "Hollow Choux Architecture"
+      },
+      "note": {
+        "vi": "Hơi nước trong khối bột đã sấy nở tung tạo khoang rỗng tự nhiên mà không cần một hạt bột nở hóa học nào.",
+        "fr": "La vapeur d'eau fait gonfler la pâte naturellement, sans la moindre levure chimique.",
+        "en": "Steam trapped inside gelatinized dough puffs the pastry hollow with zero baking powder."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Nước lọc + sữa tươi (65 ml mỗi loại)",
+      "fr": "Eau + lait entier (65 ml chacun)",
+      "en": "Water + milk (65 ml each)",
+      "amount": "130 ml"
+    },
+    {
+      "vi": "Bơ lạt + bột mì T55 (bột Choux)",
+      "fr": "Beurre + farine T55 (choux)",
+      "en": "Butter + flour (choux)",
+      "amount": "60 g + 75 g"
+    },
+    {
+      "vi": "Trứng gà (2–3 quả cho Choux + 3 lòng đỏ kem)",
+      "fr": "Œufs + jaunes",
+      "en": "Eggs + 3 yolks",
+      "amount": "5–6 quả"
+    },
+    {
+      "vi": "Sữa tươi + đường + bột bắp (kem nhân)",
+      "fr": "Lait, sucre & Maïzena (crème)",
+      "en": "Milk, sugar & cornstarch",
+      "amount": "350 ml"
+    },
+    {
+      "vi": "Sô-cô-la đen 65–70% (nhân + men phủ)",
+      "fr": "Chocolat noir 65–70 %",
+      "en": "Dark chocolate 65–70%",
+      "amount": "220 g"
+    },
+    {
+      "vi": "Kem tươi béo (làm men ganache bóng)",
+      "fr": "Crème liquide (glaçage)",
+      "en": "Heavy cream (glaze)",
+      "amount": "100 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thay men Fondant khó làm bằng Ganache bóng → Đun 100 ml kem tươi đổ lên 100 g sô-cô-la + 15 g bơ khuấy tan mịn là bóng đẹp ngay!",
+      "fr": "Glaçage ganache express → 100 ml de crème chaude sur 100 g de chocolat + 15 g de beurre : brillant garanti.",
+      "en": "Easy glossy glaze → Pour 100 ml hot cream over 100 g dark chocolate + 15 g butter for mirror shine."
+    },
+    {
+      "vi": "Vỏ Éclair không nứt xấu → Dùng đui sao Pháp (French star tip 12 mm) bắt thanh dài 12 cm rồi rắc rất mỏng đường bột lên mặt trước khi…",
+      "fr": "Éclairs réguliers → Pocher à la douille cannelée 12 mm et voiler de sucre glace avant cuisson.",
+      "en": "Even, crack-free tops → Pipe with a 12 mm French star tip and lightly dust with powdered sugar."
+    },
+    {
+      "vi": "Nhân biến tấu cà phê hoặc vani → Thay sô-cô-la trong kem trứng bằng 2 tbsp cà phê phin đậm đặc cho món Éclair au Café chuẩn Paris!",
+      "fr": "Éclair au Café → Remplacer le chocolat par un espresso corsé dans la crème pâtissière.",
+      "en": "Coffee Éclair twist → Swap chocolate for 2 tbsp intense coffee in pastry cream and glaze."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu kem nhân trước: đun sôi 350 ml sữa; đánh 3 lòng đỏ, 65 g đường, 30 g bột bắp; nấu sánh 2 phút rồi tắt bếp khuấy tan 120 g sô-cô-la đen, bọc sát mặt để…",
+      "fr": "Cuire la crème pâtissière au chocolat noir (120 g), filmer au contact et réfrigérer.",
+      "en": "Cook dark chocolate pastry cream (120 g chocolate), press wrap onto surface, and chill completely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Làm bột Choux: đun sôi 130 ml sữa nước, 60 g bơ, 1/2 tsp đường, 1/4 tsp muối; tắt bếp đổ 75 g bột mì khuấy mạnh, bật lửa vừa sấy ráo 90 giây.",
+      "fr": "Faire bouillir eau, lait, beurre, sel ; ajouter la farine hors du feu et dessécher 90 s sur feu moyen.",
+      "en": "Boil water, milk, butter, sugar, salt; stir in flour off heat, then dry 90 seconds over medium heat."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Để khối bột nguội còn 50°C, thêm từng chút trứng đã đánh tan (khoảng 2–2.5 quả) đến khi nhấc phới bột chảy tạo hình chữ V mượt bóng.",
+      "fr": "Hors du feu, incorporer les œufs battus peu à peu jusqu'à obtenir un ruban en V lisse.",
+      "en": "Cool paste to 50°C; beat in whisked eggs gradually until batter hangs in a smooth glossy V-ribbon."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Bắt 10 thanh dài 12 cm cách nhau 4 cm lên khay; nướng 190°C trong 18 phút (KHÔNG mở lò), hạ 170°C nướng thêm 14 phút cho vỏ khô giòn rỗng ruột.",
+      "fr": "Pocher 10 bâtons de 12 cm ; cuire 18 min à 190 °C (four fermé !) puis 14 min à 170 °C.",
+      "en": "Pipe ten 12 cm strips spaced well apart; bake 18 min at 190°C (never open door!), then 14 min at 170°C."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Đánh mượt lại kem sô-cô-la lạnh; chọc 3 lỗ nhỏ dưới đáy mỗi vỏ bánh rồi bơm đầy đặn kem vào ruột đến khi cầm thấy nặng tay.",
+      "fr": "Lisser la crème froide, percer 3 trous sous chaque éclair et garnir généreusement à la poche.",
+      "en": "Whisk chilled cream smooth; poke 3 small holes under each shell and pipe full until weighty."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Đun 100 ml kem tươi đổ lên 100 g sô-cô-la + 15 g bơ khuấy bóng (35°C); nhúng gọn lưng bánh, gạt mép sạch và để lạnh 20 phút trước khi dùng.",
+      "fr": "Préparer la ganache de glaçage tiède (35 °C), tremper le dessus des éclairs et figer 20 min au frais.",
+      "en": "Melt 100 g chocolate with 100 ml hot cream and 15 g butter (35°C); dip tops cleanly and chill 20 min."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Khi nướng xong, tắt lò hé cửa 5 cm để vỏ Éclair nguội từ từ 10 phút — bảo đảm vỏ không bao giờ bị xẹp méo!",
+    "fr": "Finissez en laissant les éclairs 10 min four éteint, porte entrouverte : zéro retombée assuré.",
+    "en": "Cool baked shells 10 minutes inside the turned-off oven with the door cracked—zero collapse."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon nhất trong vòng 4–6 giờ sau khi bơm kem để cảm nhận lớp vỏ giòn rụm đối lập nhân kem mát mượt.",
+      "fr": "À savourer dans les 6 heures suivant le garnissage pour garder tout le croquant de la coque.",
+      "en": "Best enjoyed within 6 hours of filling while the choux shell stays crisp against cold cream."
+    },
+    {
+      "vi": "Tránh để bánh quá 1 ngày sau khi bơm kem vì độ ẩm nhân sẽ làm mềm lớp vỏ Choux giòn.",
+      "fr": "Garnir le jour même pour préserver le contraste pâte sèche et crème onctueuse.",
+      "en": "Fill on the day of serving so the choux crust never loses its crispness."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vỏ Choux thon dài nở rỗng ruột, bơm đẫm kem trứng sô-cô-la đen 70% và nhúng lớp men bóng như gương",
+    "fr": "Coque de pâte à choux bien creuse, garnie de crème pâtissière au chocolat noir et glacée miroir",
+    "en": "Hollow oblong choux shells filled with dark chocolate pastry cream and dipped in glossy glaze"
+  },
+  "story": {
+    "vi": "Tương truyền do đại sư Antonin Carême sáng tạo đầu thế kỷ 19. Tên 'Éclair' (tia chớp) bắt nguồn từ lời khen ngợi: chiếc bánh ngon đến mức người ta ăn hết nhanh như một tia chớp!",
+    "fr": "Attribué à Antonin Carême au XIXe siècle, son nom 'éclair' viendrait du fait qu'on le dévore en un éclair !",
+    "en": "Credited to 19th-century master Antonin Carême—called 'éclair' (lightning) because it disappears in a flash."
+  }
+}

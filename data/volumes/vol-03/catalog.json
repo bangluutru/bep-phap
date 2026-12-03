@@ -1,0 +1,572 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Nghệ Thuật Saucier & Cố Vấn",
+      "fr": "Art du Saucier & Mentors",
+      "en": "Art of the Saucier & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 3",
+      "fr": "Sommaire Tome 3",
+      "en": "Volume 3 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "Sơ Đồ 5 Xốt Mẹ & 4 Chương",
+      "fr": "5 Sauces Mères & 4 Piliers",
+      "en": "5 Mother Sauces & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "fond-blanc-de-volaille",
+      "chapter": "01-stocks-mirepoix-roux",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Nước Hầm Gà Trong Fond Blanc",
+        "fr": "Fond Blanc de Volaille",
+        "en": "Classic White Chicken Stock"
+      }
+    },
+    {
+      "id": "fond-brun-de-boeuf",
+      "chapter": "01-stocks-mirepoix-roux",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông · Quanh năm",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Nước Hầm Bò Nâu Fond Brun",
+        "fr": "Fond Brun de Bœuf Rôti",
+        "en": "Roasted Brown Beef Stock"
+      }
+    },
+    {
+      "id": "fumet-de-poisson",
+      "chapter": "01-stocks-mirepoix-roux",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "coastal",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "season": {
+        "vi": "Xuân – Hè – Thu",
+        "fr": "Printemps – Automne",
+        "en": "Spring – Autumn"
+      },
+      "title": {
+        "vi": "Nước Hầm Cá Biển Fumet de Poisson",
+        "fr": "Fumet de Poisson au Vin Blanc",
+        "en": "Classic White-Wine Fish Fumet"
+      }
+    },
+    {
+      "id": "court-bouillon-et-roux",
+      "chapter": "01-stocks-mirepoix-roux",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Nước Chần Thảo Mộc & 3 Cấp Roux",
+        "fr": "Court-Bouillon & Les Trois Roux",
+        "en": "Court-Bouillon & 3-Stage Roux"
+      }
+    },
+    {
+      "id": "sauce-bechamel-et-mornay",
+      "chapter": "02-white-brown-mother-sauces",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Xốt Mẹ #1 Béchamel & Xốt Mornay",
+        "fr": "Sauce Béchamel & Sauce Mornay",
+        "en": "Mother Sauce #1 Béchamel & Mornay"
+      }
+    },
+    {
+      "id": "sauce-veloute-supreme",
+      "chapter": "02-white-brown-mother-sauces",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Xốt Mẹ #2 Velouté & Xốt Suprême",
+        "fr": "Sauce Velouté & Sauce Suprême",
+        "en": "Mother Sauce #2 Velouté & Suprême"
+      }
+    },
+    {
+      "id": "sauce-espagnole-demi-glace",
+      "chapter": "02-white-brown-mother-sauces",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông · Quanh năm",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Xốt Mẹ #3 Espagnole & Demi-Glace",
+        "fr": "Sauce Espagnole & Demi-Glace",
+        "en": "Mother Sauce #3 Espagnole & Demi-Glace"
+      }
+    },
+    {
+      "id": "sauce-bordelaise-vin-rouge",
+      "chapter": "02-white-brown-mother-sauces",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông · Tiệc",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Xốt Vang Đỏ Hành Tím Bordelaise",
+        "fr": "Sauce Bordelaise au Vin Rouge",
+        "en": "Classic Red-Wine Sauce Bordelaise"
+      }
+    },
+    {
+      "id": "sauce-hollandaise-classique",
+      "chapter": "03-emulsions-butter-sauces",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Xuân – Hè · Quanh năm",
+        "fr": "Printemps – Été",
+        "en": "Spring – Summer"
+      },
+      "title": {
+        "vi": "Xốt Mẹ #4 Hollandaise Trứng Bơ Chanh",
+        "fr": "Sauce Hollandaise Classique",
+        "en": "Mother Sauce #4 Hollandaise"
+      }
+    },
+    {
+      "id": "sauce-tomate-provencale",
+      "chapter": "03-emulsions-butter-sauces",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season": {
+        "vi": "Hè – Thu · Quanh năm",
+        "fr": "Été – Automne",
+        "en": "Summer – Autumn"
+      },
+      "title": {
+        "vi": "Xốt Mẹ #5 Cà Chua Pháp Provençale",
+        "fr": "Sauce Tomate à la Française",
+        "en": "Mother Sauce #5 French Tomato"
+      }
+    },
+    {
+      "id": "sauce-au-poivre-vert",
+      "chapter": "03-emulsions-butter-sauces",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Xốt Tiêu Xanh & Tiêu Đen Bistro",
+        "fr": "Sauce au Poivre de Brasserie",
+        "en": "Brasserie Peppercorn Cream Sauce"
+      }
+    },
+    {
+      "id": "beurre-maitre-d-hotel",
+      "chapter": "03-emulsions-butter-sauces",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bơ Chanh Mùi Tây Maître d'Hôtel",
+        "fr": "Beurre Maître d'Hôtel",
+        "en": "Classic Maître d'Hôtel Herb Butter"
+      }
+    },
+    {
+      "id": "vinaigrette-dijon-echalote",
+      "chapter": "04-vinaigrettes-pan-sauces",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Xốt Dầu Giấm Mù Tạt Vinaigrette Dijon",
+        "fr": "Vinaigrette Classique de Dijon",
+        "en": "Classic Dijon Shallot Vinaigrette"
+      }
+    },
+    {
+      "id": "mayonnaise-maison-dijon",
+      "chapter": "04-vinaigrettes-pan-sauces",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Xốt Trứng Đánh Tay Mayonnaise Pháp",
+        "fr": "Mayonnaise Maison à la Dijon",
+        "en": "French Hand-Whisked Mayonnaise"
+      }
+    },
+    {
+      "id": "aioli-provencal-classique",
+      "chapter": "04-vinaigrettes-pan-sauces",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "folk",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season": {
+        "vi": "Xuân – Hè – Thu",
+        "fr": "Printemps – Automne",
+        "en": "Spring – Autumn"
+      },
+      "title": {
+        "vi": "Xốt Tỏi Dầu Olive Aïoli Provençal",
+        "fr": "Aïoli Provençal au Mortier",
+        "en": "Provençal Golden Garlic Aïoli"
+      }
+    },
+    {
+      "id": "sauce-gribiche-herbes",
+      "chapter": "04-vinaigrettes-pan-sauces",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "season": {
+        "vi": "Xuân – Hè – Thu",
+        "fr": "Printemps – Automne",
+        "en": "Spring – Autumn"
+      },
+      "title": {
+        "vi": "Xốt Trứng Luộc Thảo Mộc Gribiche",
+        "fr": "Sauce Gribiche aux Fines Herbes",
+        "en": "Classic Herbed Sauce Gribiche"
+      }
+    }
+  ]
+}

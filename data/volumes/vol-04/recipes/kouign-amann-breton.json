@@ -1,0 +1,210 @@
+{
+  "id": "kouign-amann-breton",
+  "chapter_id": "02-viennoiserie-lamination",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Thị trấn Biển Douarnenez · Bretagne",
+    "fr": "Douarnenez · Bretagne",
+    "en": "Douarnenez · Brittany"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Bretagne",
+    "fr": "Nord & Ouest · Bretagne",
+    "en": "North-West · Brittany"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Bơ Đường Caramel Kouign-Amann",
+    "fr": "Kouign-Amann Breton Caramélisé",
+    "en": "Brittany Caramelized Kouign-Amann"
+  },
+  "phonetic": {
+    "ipa": "/kwiɲ a.man/",
+    "vi_read": "Quy-nhơ A-măng",
+    "search_ascii": "kouign amann breton banh bo muoi duong caramel bretagne douarnenez"
+  },
+  "time": "55' (+ủ)",
+  "servings": "10",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 2,
+      "herbal": 0,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.55,
+      "label": {
+        "vi": "Vỏ Caramel Mặn Giòn & Lõi Bơ Ngàn Lớp",
+        "fr": "Croûte Caramélisée & Cœur Beurre Salé",
+        "en": "Crackling Salted Caramel & Flaky Butter"
+      },
+      "note": {
+        "vi": "Kỳ quan xứ Bretagne ra đời năm 1860 ở Douarnenez: cán gập bột bánh mì với bơ muối Bretagne và đường cát tạo vỏ caramel nâu hổ phách giòn như kẹo!",
+        "fr": "Merveille née à Douarnenez en 1860 : pâte à pain feuilletée au beurre demi-sel et sucre pour une croûte caramélisée.",
+        "en": "Born in Douarnenez in 1860: bread dough laminated with salted Brittany butter and sugar for shattering amber caramel!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì làm bánh mì số 13 / T55",
+      "fr": "Farine de blé T55/T65",
+      "en": "Bread or T55 flour",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Nước mát & Men khô nở nhanh",
+      "fr": "Eau fraîche et levure sèche",
+      "en": "Cool water & instant yeast",
+      "amount": "185 ml + 4 g"
+    },
+    {
+      "vi": "Bơ muối Bretagne thật lạnh (cán lớp)",
+      "fr": "Beurre demi-sel breton bien froid",
+      "en": "Cold salted Brittany butter",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Đường cát trắng (rắc xen lớp + áo khuôn)",
+      "fr": "Sucre semoule (feuilletage + moules)",
+      "en": "Granulated sugar (folds + tins)",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Muối biển (1/2 tsp cho bột + hoa muối nếu bơ lạt)",
+      "fr": "Sel fin et fleur de sel",
+      "en": "Fine salt & flaky sea salt",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Dùng bơ lạt tại VN → Đập dẻo 200 g bơ lạt lạnh rồi rắc đều 1 tsp hoa muối biển hạt nhỏ (Fleur de sel) vào tấm bơ trước khi cán bánh.",
+      "fr": "Si beurre doux → Ajoutez 1 c.à.c de fleur de sel sur votre beurre doux en le façonnant : goût breton garanti !",
+      "en": "Using unsalted butter → Press 1 tsp flaky sea salt right into cold unsalted butter before laminating!"
+    },
+    {
+      "vi": "Khuôn Muffin siêu tiện → Dùng khay 12 khuôn Muffin kim loại (hoặc khuôn 8 cm) phết bơ rắc dày đường tạo từng chiếc vỏ giòn rụm.",
+      "fr": "En moules à muffins → Moules à muffins métalliques beurrés et sucrés créent des portions individuelles parfaites !",
+      "en": "Muffin-tin magic → Generously buttered and sugared metal muffin cups bake personal Kouign-Amann with crisp caramelized walls!"
+    },
+    {
+      "vi": "Gỡ bánh KHI CÒN NÓNG → Ra lò nghỉ đúng 2 phút rồi lấy ngay khỏi khuôn kẻo lớp caramel nguội sẽ dính cứng như keo vào khuôn kim loại!",
+      "fr": "Démoulage immédiat → Sortez les gâteaux après 2 min seulement, avant que le caramel ne fige au moule !",
+      "en": "Unmold hot! → Wait just 2 minutes out of the oven before popping them out, or cooling caramel glues them to the pan!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Nhồi nhanh bột mì, 185 ml nước mát, 4 g men khô và 1/2 tsp muối trong 6 phút thành khối dẻo (bột ban đầu KHÔNG đường bơ); ủ 45 phút rồi cất lạnh 30 phút.",
+      "fr": "Pétrissez farine, eau, levure et sel 6 min en pâte à pain souple ; levez 45 min puis refroidissez 30 min.",
+      "en": "Knead flour, cool water, yeast, and salt 6 min into plain bread dough; rise 45 min, then chill 30 min."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đập dẻo 200 g bơ muối lạnh thành hình vuông 16×16 cm; cán khối bột lớn hơn bọc kín tấm bơ rồi cán dài 45 cm gấp 3 (Tour simple #1), ủ lạnh 25 phút.",
+      "fr": "Enfermez le beurre demi-sel froid en carré dans la pâte, allongez et donnez un 1er tour simple ; frais 25 min.",
+      "en": "Enclose 200 g cold salted butter in dough, roll to 45 cm, fold in thirds (turn #1), and chill 25 min."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Xoay 90°, cán dài 45 cm; rải đều 70 g đường cát lên toàn bộ mặt bột, ấn nhẹ cho bám rồi gấp 3 (Tour simple #2), ủ lạnh 25 phút.",
+      "fr": "Tournez d'un quart, allongez, saupoudrez de 70 g de sucre, appuyez légèrement et donnez un 2e tour ; frais 25 min.",
+      "en": "Rotate 90°, roll to 45 cm, scatter 70 g sugar evenly, press gently, fold in thirds (turn #2), and chill 25 min."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Xoay 90°, cán dài 45 cm lần cuối; rải tiếp 70 g đường cát nữa rồi gấp 3 (Tour simple #3) — giờ bạn đã có hàng chục lớp bơ muối & đường đan xen!",
+      "fr": "Répétez avec 70 g de sucre supplémentaires pour un 3e tour simple : des dizaines de couches beurre-sucre !",
+      "en": "Rotate 90°, roll again, scatter 70 g more sugar, and fold in thirds (turn #3) for dozens of butter-sugar layers!"
+    },
+    {
+      "num": 5,
+      "icon": "shape",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Cán tấm bột 35×20 cm (dày 5 mm), cắt 10 ô vuông 9×9 cm; gấp 4 góc vào tâm đặt vào khuôn Muffin đã phết bơ rắc 40 g đường còn lại; ủ 35 phút.",
+      "fr": "Détaillez 10 carrés de 9 cm, repliez les 4 coins au centre dans des moules beurrés-sucrés ; poussez 35 min.",
+      "en": "Roll to 5 mm, cut ten 9 cm squares, pinch 4 corners to center inside buttered-sugared muffin cups; proof 35 min."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "28'",
+      "image": "steps/step_6.png",
+      "vi": "Rắc chút đường lên đỉnh, nướng 195°C trong 26–28 phút (lót khay hứng bơ đường) tới màu hổ phách giòn rụm; nghỉ đúng 2 phút rồi lấy ngay khỏi khuôn!",
+      "fr": "Cuisez 26–28 min à 195°C (avec plaque dessous) jusqu'à caramel ambré ; démoulez après 2 min sur grille !",
+      "en": "Dust tops with sugar and bake 26–28 min at 195°C over a drip tray until amber-crisp; unmold after 2 min!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Đừng quên đặt 1 khay nướng lót giấy bạc ở tầng dưới khi nướng Kouign-Amann — bơ muối caramel chảy xèo xèo sẽ không làm khói lò mà đáy bánh lại giòn tan như kẹo!",
+    "fr": "Glissez toujours une plaque de protection sous les moules : le caramel au beurre salé frémit vivement !",
+    "en": "Always slip a foil-lined sheet beneath the muffin tin—bubbling salted caramel stays tidy while bottoms bake glass-crisp!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt phẩm nhất khi ăn ấm nhẹ để nghe tiếng vỏ caramel bơ muối vỡ rốp rốp ôm lấy ruột ngàn lớp dẻo thơm.",
+      "fr": "À savourer tiède : croûte de caramel croquante, cœur feuilleté moelleux et pointe de fleur de sel.",
+      "en": "Heavenly warm—crackling salted caramel shell enveloping tender, buttery laminated layers."
+    },
+    {
+      "vi": "Uống kèm một tách Espresso đen không đường hoặc trà đen đậm để cân vị ngọt caramel.",
+      "fr": "Sublime avec un espresso serré ou un thé noir nature.",
+      "en": "Perfection beside an unsweetened dark espresso or robust black tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "04-classic-patisserie",
+  "number": 4,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 4 · Tiệm Bánh & Patisserie Paris Kinh Điển",
+    "fr": "Chap. 4 · Boulangerie & Pâtisserie de Paris",
+    "en": "Ch.4 · Classic Paris Bakery & Patisserie"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Baguette, Croissant Ngàn Lớp, Crème Brûlée & Mousse Sô-cô-la",
+    "fr": "CH.4 · Baguette, Croissant, Crème Brûlée & Mousse au Chocolat",
+    "en": "CH.4 · Baguette, Croissant, Crème Brûlée & Chocolate Mousse"
+  },
+  "pill_label": {
+    "vi": "Ch.4 Patisserie",
+    "fr": "Ch.4 Pâtisserie",
+    "en": "Ch.4 Patisserie"
+  },
+  "region": {
+    "vi": "Paris · Tiệm Bánh Pháp & Giao Thoa VN",
+    "fr": "Paris · Boulangeries de France",
+    "en": "Paris · Classic French Bakeries"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "baguette-de-tradition",
+    "croissant-au-beurre",
+    "creme-brulee-vanille",
+    "mousse-au-chocolat"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · HƯƠNG BƠ LÒ NƯỚNG & TRÁNG MIỆNG PARIS",
+      "fr": "CHAPITRE 4 · BOULANGERIE ET GRANDS DESSERTS",
+      "en": "CHAPTER 4 · PARIS BAKERY & CLASSIC DESSERTS"
+    },
+    "title": {
+      "vi": "Tiệm Bánh Paris\nBaguette, Croissant & Tráng Miệng",
+      "fr": "Boulangerie de Paris\nPain, Beurre & Douceurs",
+      "en": "Parisian Bakery\nBaguette, Croissant & Sweets"
+    },
+    "lead": {
+      "vi": "Từ ổ Baguette giòn rụm (nguồn cảm hứng của Bánh Mì Việt), Croissant ngàn lớp bơ lạnh đến Crème Brûlée vỡ giòn mặt đường caramel và Mousse 70% ca cao.",
+      "fr": "De la Baguette croustillante au Croissant feuilleté, jusqu'à la Crème Brûlée craquante et la Mousse au Chocolat noir.",
+      "en": "From crusty Baguette (muse of Vietnamese Bánh Mì) and laminated butter Croissants to crackling Crème Brûlée and airy dark Chocolate Mousse."
+    },
+    "landmark_name": {
+      "vi": "Đồng Cỏ Bơ Normandie & Lò Bánh Sớm Paris",
+      "fr": "Terres de Beurre & Fournil Parisien",
+      "en": "Normandy Butter Pastures & Paris Bakery"
+    },
+    "landmark_place": {
+      "vi": "Paris · Normandie",
+      "fr": "Paris · Normandie",
+      "en": "Paris · Normandy"
+    },
+    "story": {
+      "vi": "Trong Pâtisserie Pháp, cân chính xác từng gram và giữ nhiệt độ bơ – lò nướng ổn định biến bột, trứng, bơ, đường thành kiệt tác thanh tao.",
+      "fr": "En pâtisserie française, la pesée précise au gramme et la maîtrise du froid transforment farine, beurre et œufs en merveilles.",
+      "en": "In French patisserie, gram-accurate weighing and calm temperature control turn flour, butter, eggs, and sugar into pure poetry."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bột mì T55/T65 (Số 11/13)",
+        "Bơ lạt 82–84% giữ lạnh",
+        "Vani Bourbon & Sô-cô-la 70%"
+      ],
+      "fr": [
+        "Farine T55/T65",
+        "Beurre sec 82–84%",
+        "Vanille Bourbon & Chocolat 70%"
+      ],
+      "en": [
+        "T55/T65 Flour",
+        "Cold 82–84% Butter",
+        "Bourbon Vanilla & 70% Chocolate"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Khò đường Crème Brûlée ngay trước khi ăn!</b><span>Rắc lớp đường mỏng đều để khi gõ thìa nghe tiếng tách giòn tan.</span>",
+      "fr": "<b>Caramélisez la Crème Brûlée au dernier moment !</b><span>Une fine couche de cassonade garantit le fameux craquement.</span>",
+      "en": "<b>Torch Crème Brûlée right before serving!</b><span>A thin even sugar coat gives that signature glassy crack.</span>"
+    },
+    "card_descs": {
+      "baguette-de-tradition": {
+        "vi": "Bột T65 ủ lạnh chậm qua đêm tạo vỏ vàng giòn, ruột tổ ong thơm ngọt (giao thoa Bánh Mì Việt).",
+        "fr": "Fermentation lente sur farine T65 pour une croûte dorée et une mie alvéolée.",
+        "en": "Overnight cold-fermented crusty Baguette with open crumb (ancestor of Vietnamese Bánh Mì)."
+      },
+      "croissant-au-beurre": {
+        "vi": "Kỹ thuật cán gập 3 vòng bơ lạnh 84% tạo tầng bánh tổ ong giòn rụm thơm bơ béo dịu.",
+        "fr": "Tourage au beurre froid 84% pour un feuilletage alvéolé fondant et croustillant.",
+        "en": "Cold-laminated 84% butter folds yielding honeycomb Parisian croissants."
+      },
+      "creme-brulee-vanille": {
+        "vi": "Kem lòng đỏ vani Bourbon nướng cách thủy mịn mướt phủ đường nâu khò giòn (giao thoa Bánh Flan).",
+        "fr": "Crème vanillée cuite au bain-marie sous une fine croûte de sucre caramélisé.",
+        "en": "Silky Bourbon vanilla custard under a crackling caramelized sugar glass (cousin of Bánh Flan)."
+      },
+      "mousse-au-chocolat": {
+        "vi": "Chỉ 4 nguyên liệu: sô-cô-la đen 70%, trứng tách lòng, bơ và muối biển tạo bọt mịn nhẹ như mây.",
+        "fr": "Seulement 4 ingrédients : chocolat noir 70%, œufs montés en neige, beurre et fleur de sel.",
+        "en": "Four-ingredient Parisian classic: 70% dark chocolate folded into airy whipped egg whites."
+      }
+    }
+  }
+}

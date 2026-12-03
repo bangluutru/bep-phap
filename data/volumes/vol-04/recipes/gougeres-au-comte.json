@@ -1,0 +1,216 @@
+{
+  "id": "gougeres-au-comte",
+  "chapter_id": "04-savory-boulangerie",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "ile-de-france"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie",
+    "cheese_wine"
+  ],
+  "origin_place": {
+    "vi": "Chablis & Dijon · Bourgogne-Franche-Comté",
+    "fr": "Chablis & Dijon · Bourgogne",
+    "en": "Chablis & Dijon · Burgundy"
+  },
+  "region": {
+    "vi": "Đông – Trung · Bourgogne-Franche-Comté",
+    "fr": "Est & Centre · Bourgogne",
+    "en": "East-Central · Burgundy"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Su Phô Mai Gougères Bourgogne",
+    "fr": "Gougères Bourguignonnes au Comté",
+    "en": "Burgundy Comté Cheese Gougères"
+  },
+  "phonetic": {
+    "ipa": "/ɡu.ʒɛʁ o kɔ̃.te/",
+    "vi_read": "Gu-ge ô Công-tê",
+    "search_ascii": "gougeres au comte gruyere banh su pho mai nuong bourgogne khai vi"
+  },
+  "time": "35'",
+  "servings": "24",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.3,
+      "label": {
+        "vi": "Nóng Hổi Rỗng Ruột & Thơm Phô Mai Ủ",
+        "fr": "Soufflé, Doré & Parfumé au Comté",
+        "en": "Puffed, Golden & Aged-Cheese Rich"
+      },
+      "note": {
+        "vi": "Món khai vị truyền thống tại mọi hầm rượu vùng Bourgogne: bột Pâte à Choux trộn thật nhiều phô mai Comté/Gruyère bào, tiêu đen và nhục đậu khấu nướng phồng rỗng ruột.",
+        "fr": "Compagnon royal des vins de Bourgogne : choux salés tout chauds garnis de Comté affiné et muscade.",
+        "en": "Burgundy's iconic wine-cellar welcome bite: airy choux pastry packed with aged Comté, pepper, and nutmeg."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Nước lọc + Sữa tươi nguyên kem (1:1)",
+      "fr": "Eau et lait entier",
+      "en": "Water & whole milk",
+      "amount": "125 ml + 125 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men cắt khối nhỏ",
+      "fr": "Beurre doux en dés",
+      "en": "Unsalted butter, cubed",
+      "amount": "90 g"
+    },
+    {
+      "vi": "Bột mì đa dụng T55 rây mịn",
+      "fr": "Farine de blé T55 tamisée",
+      "en": "Sifted all-purpose flour",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Trứng gà tươi nhiệt độ phòng",
+      "fr": "Œufs frais tempérés",
+      "en": "Room-temp fresh eggs",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Phô mai Comté hoặc Gruyère bào sợi (chia 2 phần)",
+      "fr": "Comté ou Gruyère râpé (en 2 fois)",
+      "en": "Grated Comté or Gruyère (divided)",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, tiêu đen & 3/4 tsp muối",
+      "fr": "Noix de muscade, poivre noir, sel",
+      "en": "Nutmeg, black pepper & sea salt",
+      "amount": "1 bộ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phô mai Comté / Gruyère → Mua tại Annam / AEON, hoặc phối 100 g Emmental/Cheddar ủ + 50 g Parmesan bào cho hương đậm chuẩn Bourgogne.",
+      "fr": "Comté/Gruyère → Un duo 2/3 Emmental ou Cheddar affiné + 1/3 Parmesan donne un goût riche et net.",
+      "en": "Cheese swap → Blend 100 g Emmental or aged Cheddar + 50 g Parmesan for deep Burgundy savoriness!"
+    },
+    {
+      "vi": "Cấp đông sẵn đãi tiệc → Bắt sẵn 24 viên lên khay cấp đông cứng rồi cất túi zip; khi có khách nướng thẳng từ ngăn đá (thêm 5 phút)!",
+      "fr": "Astuce réception → Congelez les boules pochées crues et enfournez directement sans décongeler (+5 min) !",
+      "en": "Party prep hack → Freeze piped raw dough mounds on a tray; bake straight from frozen (+5 min) when guests arrive!"
+    },
+    {
+      "vi": "Nhồi kem phô mai mặn → Xẻ nhẹ bên hông Gougères nguội bơm thêm kem phô mai thảo mộc (Cream cheese + hành tăm + tiêu) thành Canapé tiệc.",
+      "fr": "Version farcie → Garnissez les gougères tièdes d'une mousse de fromage frais aux fines herbes.",
+      "en": "Filled canapés → Split cooled Gougères and pipe in herbed cream cheese or smoked salmon mousse!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Đun sôi nước, sữa, 90 g bơ, 3/4 tsp muối, tiêu đen và nhục đậu khấu cho bơ tan hoàn toàn rồi tắt bếp.",
+      "fr": "Portez eau, lait, 90 g beurre, sel, poivre et muscade à ébullition jusqu'à fonte totale du beurre.",
+      "en": "Boil water, milk, 90 g butter, salt, black pepper, and nutmeg until butter melts completely."
+    },
+    {
+      "num": 2,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Đổ một lượt 140 g bột mì vào quấy mạnh thành khối dẻo; bật lửa vừa sấy đảo liên tục 90 giây cho ráo ẩm đến khi có màng bột mỏng dính đáy nồi.",
+      "fr": "Hors du feu, jetez toute la farine d'un coup puis desséchez 90 s sur feu moyen en remuant vivement.",
+      "en": "Dump all 140 g flour in off-heat and stir smooth; cook over medium heat 90 sec to dry slightly."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Chuyển bột ra tô để nguội 3 phút rồi đánh lần lượt từng quả trứng (4 quả) đến khi bột quyện bóng mịn dẻo vừa.",
+      "fr": "Laissez tiédir 3 min puis incorporez les 4 œufs un par un en mélangeant énergiquement.",
+      "en": "Cool 3 min in a bowl, then beat in 4 eggs one at a time until glossy and smooth."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Trộn đều 120 g phô mai Comté/Gruyère bào vào khối bột (giữ lại 30 g để rắc lên đỉnh bánh tạo vỏ xém thơm).",
+      "fr": "Pliez 120 g de Comté râpé dans la pâte (gardez 30 g pour gratiner le dessus des gougères).",
+      "en": "Fold 120 g grated Comté into the batter, reserving 30 g to sprinkle over tops."
+    },
+    {
+      "num": 5,
+      "icon": "shape",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Múc bằng hai thìa (hoặc bắt túi kem) 24 viên tròn cỡ quả óc chó cách nhau 4 cm lên khay giấy nến; rắc 30 g phô mai còn lại lên đỉnh mỗi viên.",
+      "fr": "Formez 24 boules espacées sur papier cuisson et parsemez du reste de Comté râpé sur chaque sommet.",
+      "en": "Spoon or pipe 24 walnut-sized puffs spaced 4 cm apart on parchment; top each with remaining cheese."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "25'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò nóng sẵn 200°C trong 23–25 phút (không mở cửa lò 15 phút đầu) đến khi phồng tròn vàng ruộm thơm nức; dùng ngay khi nóng hổi!",
+      "fr": "Enfournez 23–25 min à 200°C sans ouvrir ; servez aussitôt tout gonflés, dorés et parfumés !",
+      "en": "Bake 23–25 min at 200°C without peeking until puffed deep golden; serve piping hot right away!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Đừng ngại cho một chút ớt bột Espelette hoặc tiêu đen mới xay thật hào phóng vào bột Gougères — vị cay dịu ẩn sau lớp phô mai Comté nóng hổi cực kỳ gây nghiện!",
+    "fr": "Une belle pincée de poivre noir fraîchement moulu réveille toute la richesse noisette du Comté chaud !",
+    "en": "Generous freshly cracked black pepper wakes up the nutty richness of warm Comté inside every puff!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt phẩm khai vị khi còn nóng hổi bên ly vang trắng Chablis, Champagne hoặc trà hoa quả có ga.",
+      "fr": "Roi absolu de l'apéritif chaud avec un Chablis sec, du Crémant ou un jus pétillant.",
+      "en": "Peerless hot apéritif bite alongside crisp Chablis, sparkling wine, or citrus spritz."
+    },
+    {
+      "vi": "Dọn kèm tô súp hành tây hoặc súp bí đỏ mùa đông thay cho bánh mì cực kỳ sang trọng.",
+      "fr": "Délicieuses aussi à côté d'un velouté de potiron ou d'une salade verte.",
+      "en": "Wonderful served beside winter pumpkin velouté or a sharp green salad."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

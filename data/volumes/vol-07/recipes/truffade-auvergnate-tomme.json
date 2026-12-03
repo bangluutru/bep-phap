@@ -1,0 +1,216 @@
+{
+  "id": "truffade-auvergnate-tomme",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Khoai Áp Chảo Phô Mai Kéo Sợi (Truffade)",
+    "fr": "Truffade Auvergnate à la Tomme Fraîche",
+    "en": "Auvergne Garlic-Potato & Melted Cheese Cake"
+  },
+  "phonetic": {
+    "ipa": "/tʁy.fad/",
+    "vi_read": "Tờ-ruy-phát",
+    "search_ascii": "truffade auvergne cantal tomme fraiche potato garlic cheese pan"
+  },
+  "time": "45'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.75,
+      "label": {
+        "vi": "Giòn Cạnh Khoai Tây & Kéo Sợi Mượt",
+        "fr": "Croustillant Doré & Filant de Cantal",
+        "en": "Crisp Potato Edges & Mountain Stretch"
+      },
+      "note": {
+        "vi": "Áp chảo khoai tây vàng giòn rồi mới tắt lửa ủ phô mai tạo đối lập hoàn mỹ giữa cạnh khoai giòn và dải phô mai kéo mượt.",
+        "fr": "Dorer d'abord les pommes de terre puis fondre la tomme hors du feu préserve à la fois croquant et filant.",
+        "en": "Crisping potatoes first and melting cheese off-heat preserves both golden crunch and lush Alpine pull."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Khoai tây ruột vàng thái lát mỏng 3 mm",
+      "fr": "Pommes de terre fermes en rondelles",
+      "en": "Waxy potatoes, 3 mm slices",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Phô mai Tomme/Cantal non (hoặc Mozzarella + Comté)",
+      "fr": "Tomme fraîche de Cantal",
+      "en": "Young Cantal/Tomme cheese",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói thái nhỏ (hoặc mỡ vịt)",
+      "fr": "Lardons fumés ou graisse de canard",
+      "en": "Smoked bacon or duck fat",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Tỏi tươi băm nhỏ",
+      "fr": "Gousses d'ail hachées",
+      "en": "Minced fresh garlic",
+      "amount": "3 tép"
+    },
+    {
+      "vi": "Ngò tây lá dẹp băm nhỏ",
+      "fr": "Persil plat ciselé",
+      "en": "Chopped flat parsley",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Muối biển & tiêu đen xay mới",
+      "fr": "Sel fin & poivre noir",
+      "en": "Sea salt & black pepper",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phối phô mai thay Tomme tươi Auvergne tại VN → Dùng 200 g phô mai Mozzarella khối thái lát mỏng (tạo độ kéo sợi dài y hệt Tomme tươi!)…",
+      "fr": "Substitut Tomme fraîche → Mélanger 60 % de mozzarella ferme (pour le filant) et 40 % de Cantal jeune ou Laguiole.",
+      "en": "Tomme fraîche swap → Combine 200 g low-moisture Mozzarella (for epic stretch) with 150 g young Cantal or Comté!"
+    },
+    {
+      "vi": "Phiên bản Chay → Bỏ thịt xông khói, áp chảo khoai tây bằng 3 tbsp bơ + 1 tbsp dầu hướng dương vẫn vàng thơm xuất sắc!",
+      "fr": "Version végétarienne → Remplacer les lardons par 35 g de beurre et un filet d'huile neutre.",
+      "en": "Vegetarian version → Skip bacon and crisp potatoes in 35 g butter plus 1 tbsp neutral oil."
+    },
+    {
+      "vi": "KHÔNG rửa khoai tây sau khi thái lát → Giữ nguyên lớp tinh bột tự nhiên trên mặt lát khoai giúp cả chảo kết dính thành bánh tròn đẹp…",
+      "fr": "Ne pas rincer → L'amidon des rondelles lie naturellement la truffade en une belle galette.",
+      "en": "Never rinse sliced potatoes → Natural starch binds the skillet layers into a cohesive golden cake."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ 1 kg khoai tây ruột vàng, rửa nguyên củ rồi lau khô; thái lát mỏng đều 3 mm (KHÔNG xả lại nước để giữ tinh bột!).",
+      "fr": "Peler, sécher puis tailler les pommes de terre en rondelles régulières de 3 mm sans les rincer.",
+      "en": "Peel, dry, and slice waxy potatoes into even 3 mm rounds without rinsing."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Đảo giòn 120 g ba chỉ xông khói trên chảo rộng đáy dày (28 cm) lửa vừa để tứa mỡ thơm; vớt 1/2 thịt xông khói ra rắc mặt sau.",
+      "fr": "Faire fondre les lardons dans une grande poêle de 28 cm ; réserver la moitié bien croustillante.",
+      "en": "Render 120 g bacon in a wide 28 cm heavy skillet; remove half the crisp lardons for garnish."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Cho toàn bộ khoai tây vào chảo mỡ thơm, đảo đều với muối và tiêu; áp chảo lửa vừa 22–25 phút (đậy vung 10 phút đầu cho chín mềm rồi mở vung xém vàng giòn…",
+      "fr": "Cuire les pommes de terre 22–25 min dans le gras (10 min à couvert puis découvert pour bien dorer).",
+      "en": "Fry potato slices 22–25 min (covered first 10 min to soften, then uncovered to crisp golden edges)."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Rắc 3 tép tỏi băm nhỏ và phần thịt xông khói vào đảo thơm 1 phút trên lửa nhỏ (tránh cháy tỏi).",
+      "fr": "Ajouter l'ail haché et les lardons, mélanger 1 min sur feu doux sans brûler l'ail.",
+      "en": "Toss in minced garlic and reserved bacon over low heat for 1 fragrant minute."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Tắt bếp (hoặc giữ lửa cực nhỏ), xếp kín 350 g phô mai thái lát mỏng lên mặt khoai, đậy vung 3 phút cho phô mai chảy mềm rồi dùng phới gỗ gấp đảo nhẹ kéo sợi…",
+      "fr": "Hors du feu, couvrir des 350 g de fromage en lamelles 3 min à couvert puis mélanger pour faire filer !",
+      "en": "Off heat, blanket potatoes with thin cheese slices, cover 3 min until melted, then fold into stretchy ribbons!"
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Rắc tiêu đen mới xay và 2 tbsp ngò tây băm, đặt nguyên chiếc chảo nóng kéo sợi ra giữa bàn ăn thưởng thức ngay!",
+      "fr": "Poivrer, parsemer de persil frais et servir fumant directement dans la poêle.",
+      "en": "Finish with cracked pepper and fresh parsley, bringing the sizzling stretchy skillet straight to the table!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Luôn thêm phô mai khi đã TẮT BẾP hoặc lửa thật nhỏ — nhiệt dư của khoai đủ làm phô mai tan kéo sợi mà không bị cháy dính chảo!",
+    "fr": "Incorporez toujours la tomme hors du feu : la chaleur des pommes de terre suffit pour un filant parfait.",
+    "en": "Always fold in cheese off the heat—hot potatoes melt it into satin strands without scorching!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng ngay khi phô mai còn kéo sợi dài óng ánh cùng giăm bông muối Auvergne và đĩa salad rau xanh giấm tỏi.",
+      "fr": "Déguster brûlante avec jambon cru d'Auvergne et salade verte bien aillée.",
+      "en": "Eat piping hot while cheese stretches high alongside cured mountain ham and garlicky green salad."
+    },
+    {
+      "vi": "Nếu có dư, áp chảo lại sáng hôm sau thành những miếng bánh khoai phô mai giòn hai mặt kèm trứng ốp-la cực ngon!",
+      "fr": "Les restes poêlés le lendemain en galettes croustillantes sont un régal absolu.",
+      "en": "Leftovers pan-fry the next morning into crisp-crusted cheesy hash cakes beneath a fried egg!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chiếc bánh khoai tây áp chảo vàng rụm với tỏi và ba chỉ xông khói, quyện dải phô mai kéo sợi mềm mướt vùng núi lửa Auvergne",
+    "fr": "Galette dorée de pommes de terre poêlées à l'ail et au lard, filante de tomme fraîche du Cantal",
+    "en": "Crisp golden garlic-and-bacon pan-fried potato cake bound together with luscious stretchy Auvergne mountain cheese"
+  },
+  "story": {
+    "vi": "Tên 'Truffade' không hề có nấm cục (Truffle) mà xuất phát từ tiếng cổ vùng Auvergne gọi củ khoai tây là 'truffe'! Món ăn kinh điển của những người chăn bò trên cao nguyên núi lửa Cantal.",
+    "fr": "Sans truffe aucune : en auvergnat, « truffe » désignait jadis la pomme de terre, reine des burons du Cantal !",
+    "en": "Contains zero truffles—in old Auvergne dialect, 'truffe' meant potato, the beloved staple of volcanic Cantal pastures!"
+  }
+}

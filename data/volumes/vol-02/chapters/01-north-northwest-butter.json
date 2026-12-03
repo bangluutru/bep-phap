@@ -1,0 +1,111 @@
+{
+  "id": "01-north-northwest-butter",
+  "number": 1,
+  "color": "#3B6282",
+  "title": {
+    "vi": "Chương 1 · Bắc & Tây Bắc: Bơ, Táo & Biển Manche",
+    "fr": "Chap. 1 · Nord & Ouest : Beurre, Cidre & Mer",
+    "en": "Ch.1 · North & Atlantic Butter Coast"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Carbonnade Flandre, Gà Cidre, Galette & Beurre Blanc",
+    "fr": "CH.1 · Carbonnade, Poulet Vallée d'Auge, Galette & Beurre Blanc",
+    "en": "CH.1 · Carbonnade, Cider Chicken, Galette & Beurre Blanc"
+  },
+  "pill_label": {
+    "vi": "Ch.1 Tây Bắc",
+    "fr": "Ch.1 Nord-Ouest",
+    "en": "Ch.1 North-West"
+  },
+  "region": {
+    "vi": "Hauts-de-France · Normandie · Bretagne · Loire",
+    "fr": "Hauts-de-France · Normandie · Bretagne · Loire",
+    "en": "Flanders · Normandy · Brittany · Loire"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "carbonnade-flamande",
+    "poulet-vallee-d-auge",
+    "galette-bretonne-complete",
+    "poisson-beurre-blanc-nantais"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · VƯƠNG QUỐC BƠ LÊN MEN, BIA & RƯỢU TÁO",
+      "fr": "CHAPITRE 1 · ROYAUME DU BEURRE ET DU CIDRE",
+      "en": "CHAPTER 1 · REALM OF BUTTER, BEER & CIDER"
+    },
+    "title": {
+      "vi": "Bờ Biển Bắc & Tây Bắc\nBơ, Táo & Muối Biển",
+      "fr": "Côtes du Nord & Ouest\nBeurre, Cidre & Sel Marin",
+      "en": "Northern & Atlantic Coast\nButter, Cider & Sea Salt"
+    },
+    "lead": {
+      "vi": "Bốn vùng giáp biển lạnh tạo nên nền ẩm thực béo mượt mà thanh dịu: bia nâu Flandre, gà kem táo Normandie, Galette kiều mạch Bretagne và Beurre Blanc Nantes.",
+      "fr": "Quatre régions maritimes où bière brune, cidre, beurre salé et sarrasin signent une générosité incomparable.",
+      "en": "Four maritime regions where Flemish dark beer, Normandy cider, Brittany buckwheat, and Nantais beurre blanc shine."
+    },
+    "landmark_name": {
+      "vi": "Tu Viện Mont-Saint-Michel & Vườn Táo Normandie",
+      "fr": "Mont-Saint-Michel & Vergers Normands",
+      "en": "Mont-Saint-Michel & Normandy Orchards"
+    },
+    "landmark_place": {
+      "vi": "Hauts-de-France · Normandie · Bretagne · Pays de la Loire",
+      "fr": "Hauts-de-France · Normandie · Bretagne · Pays de la Loire",
+      "en": "North & Northwest France"
+    },
+    "story": {
+      "vi": "Ở đây không trồng được nho làm vang hay cây ô-liu — thay vào đó, thiên nhiên ban tặng đồng cỏ sữa béo bậc nhất, táo thơm và hoa muối Guérande.",
+      "fr": "Sans vignes ni oliviers, le Nord-Ouest célèbre les pâturages d'Isigny, les pommeraies et la fleur de sel de Guérande.",
+      "en": "Too cool for vineyards or olives, the northwest celebrates lush dairy pastures, apple orchards, and Guérande sea salt."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bơ lên men & Bơ muối",
+        "Rượu táo Cidre & Bia nâu",
+        "Bột kiều mạch & Hoa muối"
+      ],
+      "fr": [
+        "Beurre demi-sel & Crème",
+        "Cidre brut & Bière brune",
+        "Sarrasin & Fleur de sel"
+      ],
+      "en": [
+        "Cultured & Salted Butter",
+        "Dry Cider & Dark Beer",
+        "Buckwheat & Sea Salt"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Đánh xốt Beurre Blanc bằng bơ thật lạnh ở lửa thật nhỏ!</b><span>Bơ lạnh hòa từ từ tạo lớp nhũ hóa trắng ngà mịn mượt không bao giờ tách dầu.</span>",
+      "fr": "<b>Montez le Beurre Blanc au beurre bien froid !</b><span>À feu doux, il s'émulsionne en velours nacré sans trancher.</span>",
+      "en": "<b>Whisk cold butter slowly for Beurre Blanc!</b><span>Gentle heat turns cold butter cubes into a pearly satin glaze.</span>"
+    },
+    "card_descs": {
+      "carbonnade-flamande": {
+        "vi": "Bò hầm bia nâu Flandre ngọt dịu bánh mì gừng, hành tây caramel và mù tạt (Hauts-de-France).",
+        "fr": "Bœuf mijoté à la bière brune, oignons fondants et pain d'épices moutardé.",
+        "en": "Flemish dark-beer beef stew enriched with caramelized onions and mustard gingerbread."
+      },
+      "poulet-vallee-d-auge": {
+        "vi": "Gà ta hầm rượu táo Cidre, táo áp chảo bơ và kem Crème fraîche béo dịu (Normandie).",
+        "fr": "Poulet mijoté au cidre brut, pommes dorées et crème fraîche normande.",
+        "en": "Normandy chicken braised in dry apple cider with golden apples and crème fraîche."
+      },
+      "galette-bretonne-complete": {
+        "vi": "Bánh kếp mặn bột kiều mạch giòn rìa kẹp trứng ốp la, giăm bông và phô mai Emmental (Bretagne).",
+        "fr": "Galette de sarrasin croustillante garnie d'œuf, jambon et Emmental.",
+        "en": "Crisp Brittany buckwheat crepe folded over ham, Emmental, and a runny egg."
+      },
+      "poisson-beurre-blanc-nantais": {
+        "vi": "Cá biển áp chảo quyện xốt bơ trắng Beurre Blanc cô cạn hành tím và vang trắng (Pays de la Loire).",
+        "fr": "Filet de poisson blanc nappé de Beurre Blanc nantais aux échalotes.",
+        "en": "Pan-seared white sea fish draped in velvety shallot-wine Nantais Beurre Blanc."
+      }
+    }
+  }
+}

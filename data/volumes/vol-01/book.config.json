@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 1 — Bistro Paris, 5 Xốt Mẹ & Giao Thoa",
+    "fr": "Bếp Pháp Vol. 1 — Bistro Parisien & 5 Sauces Mères",
+    "en": "Bếp Pháp Vol. 1 — Paris Bistro & 5 Mother Sauces"
+  },
+  "subtitle": {
+    "vi": "16 công thức nhập môn từ 5 Xốt Mẹ Escoffier, Bò Hầm Vang, Pot-au-Feu đến Baguette, Croissant & Crème Brûlée",
+    "fr": "16 grands classiques des 5 Sauces Mères au Bœuf Bourguignon, Pot-au-Feu, Baguette, Croissant et Crème Brûlée",
+    "en": "16 foundational dishes from Escoffier's 5 Mother Sauces, Bourguignon & Pot-au-Feu to Baguette, Croissant & Crème Brûlée"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "01-mother-sauces-bistro",
+    "02-classic-braises",
+    "03-family-table",
+    "04-classic-patisserie"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-bordeaux",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#7F2232",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 1 · Bistro Paris, 5 Xốt Mẹ & Giao Thoa Việt–Pháp",
+    "badge": {
+      "vi": "TẬP 1 · BISTRO & 5 XỐT MẸ",
+      "fr": "VOLUME 1 · BISTRO & SAUCES",
+      "en": "VOLUME 1 · PARIS BISTRO"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 1",
+      "fr": "Bếp Pháp · Volume 1",
+      "en": "Bếp Pháp · Volume 1"
+    },
+    "title_sub": {
+      "vi": "Bistro Paris & 5 Xốt Mẹ",
+      "fr": "Bistro Parisien & Sauces Mères",
+      "en": "Paris Bistro & Mother Sauces"
+    },
+    "subtitle": {
+      "vi": "Làm chủ 5 Xốt Mẹ Escoffier, nồi gang Cocotte, bánh mì Paris và các món giao thoa Bếp Việt ngay tại nhà",
+      "fr": "Maîtrisez les 5 Sauces Mères, la cocotte en fonte, la boulangerie parisienne et les ponts franco-vietnamiens",
+      "en": "Master Escoffier's 5 Mother Sauces, cast-iron braises, Parisian patisserie, and Franco-Vietnamese culinary bridges"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 MÓN NỀN TẢNG",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Hôm nay cùng nổi lửa nồi Cocotte nấu Bếp Pháp nhé!",
+      "fr": "<b>Bon appétit !</b> Préparons ensemble les grands classiques parisiens !",
+      "en": "<b>Bon appétit!</b> Let's bring the warm Paris bistro to your kitchen!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 1 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 1",
+      "en": "bếp pháp culinary handbook · volume 1"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "chef_henri_paris",
+      "monsieur_paul_lyon",
+      "madame_claire_normandie"
+    ],
+    "mentor_colors": [
+      "#233D5E",
+      "#7F2232",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#7F2232",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 1 · TRIẾT LÝ TERROIR & SAVOIR-FAIRE",
+      "q": "Kỹ pháp chuẩn mực từ 5 Xốt Mẹ, nồi gang Cocotte và thời gian",
+      "story": "Tập 1 mở cánh cửa vào <b>Terroir & Savoir-Faire</b>: từ Roux bơ bột làm Béchamel–Velouté, nhũ hóa Béarnaise, nồi hầm vang đỏ Bourguignon đến Baguette, Croissant và Crème Brûlée chuẩn tiệm Paris.",
+      "mentors_head": "ĐỒNG HÀNH CÙNG 3 CỐ VẤN BẾP PHÁP TẬP 1",
+      "mentors": [
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Chỉ bí quyết 5 Xốt Mẹ Escoffier, súp hành tây caramel, Steak-Frites và kỹ thuật nướng bánh Paris."
+        ],
+        [
+          "Ông Paul · Lyon & Bourgogne",
+          "Truyền nghệ thuật hầm nồi gang Cocotte lửa liu riu cho Bœuf Bourguignon, Coq au Vin và Gratin Dauphinois."
+        ],
+        [
+          "Bà Claire · Normandie",
+          "Hướng dẫn chọn bơ lên men 82%, ủ Crème fraîche tại nhà và cân bằng độ béo mịn không ngấy."
+        ]
+      ],
+      "b_right": "5 NỐT HƯƠNG PHÁP & THANG FRAIS ↔ MIJOTÉ",
+      "w_title": "1. Năm Nốt Hương & Nhịp Điệu Bàn Ăn Pháp",
+      "w_rules_title": "3 Nguyên tắc vàng trên gian bếp Tập 1",
+      "w_r1": [
+        "Mirepoix 2:1:1 & Bouquet Garni",
+        "Hành tây – cà rốt – cần tây xào dịu lửa cùng bó xạ hương, nguyệt quế dựng tầng hương sâu"
+      ],
+      "w_r2": [
+        "Déglacer đáy chảo & Lửa liu riu",
+        "Rưới vang khô hoặc nước táo/nước hầm lên lớp xém vàng Fond; không đun sôi bùng nồi hầm"
+      ],
+      "w_r3": [
+        "Thay thế thực tế & 0% cồn tại VN",
+        "Mọi món dùng rượu vang đều có phiên bản 0% cồn từ nước nho ép + giấm táo + trà đen"
+      ],
+      "an_tip": "<b>Mẹo mua đồ tại Việt Nam:</b> Hành tím Lý Sơn thay Échalote, tự ủ Crème fraîche bằng whipping + sữa chua cực chuẩn!"
+    },
+    "fr": {
+      "b_left": "VOL. 1 · TERROIR & SAVOIR-FAIRE PARISIEN",
+      "q": "La justesse des 5 Sauces Mères, de la cocotte et du temps long",
+      "story": "Le Volume 1 ouvre les portes du <b>Savoir-Faire</b> : roux, fonds maison, émulsions au beurre, mijotés en cocotte et grands classiques boulangers de Paris.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 1",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Transmet les 5 Sauces Mères, la soupe à l'oignon, le steak-frites et les pâtisseries parisiennes."
+        ],
+        [
+          "Monsieur Paul · Lyon & Bourgogne",
+          "Maîtrise le mijotage doux en cocotte pour le Bourguignon, le Coq au Vin et le Gratin Dauphinois."
+        ],
+        [
+          "Madame Claire · Normandie",
+          "Guide le choix du beurre de baratte, de la crème fraîche et l'équilibre des sauces veloutées."
+        ]
+      ],
+      "b_right": "5 NOTES FRANÇAISES & AXE FRAIS ↔ MIJOTÉ",
+      "w_title": "1. Les 5 Notes Gustatives & L'Échelle Gastronomique",
+      "w_rules_title": "3 Règles d'Or du Volume 1",
+      "w_r1": [
+        "Mirepoix 2:1:1 & Bouquet Garni",
+        "Oignon, carotte et céleri sués doucement avec thym et laurier pour bâtir la profondeur"
+      ],
+      "w_r2": [
+        "Déglacer & Frémir sans Bouillir",
+        "Décoller les sucs au vin sec ou fond maison puis laisser frémir doucement en cocotte"
+      ],
+      "w_r3": [
+        "Options 0% Alcool & Achats VN",
+        "Chaque recette au vin propose une équivalence sans alcool équilibrée et locale"
+      ],
+      "an_tip": "<b>Cuisiner au Vietnam :</b> Les échalotes locales et la crème fraîche fermentée maison réussissent chaque sauce !"
+    },
+    "en": {
+      "b_left": "VOL. 1 · TERROIR & PARISIAN SAVOIR-FAIRE",
+      "q": "Timeless mastery through the 5 Mother Sauces, cocotte & patience",
+      "story": "Volume 1 unlocks French <b>Savoir-Faire</b>: from white-to-brown roux, Béarnaise emulsions, and Burgundy cocotte braises to crusty Baguette, flaky Croissant, and Crème Brûlée.",
+      "mentors_head": "MEET YOUR VOLUME 1 FRENCH MENTORS",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Guides Escoffier's 5 Mother Sauces, caramelized onion soup, steak-frites, and Parisian bakery staples."
+        ],
+        [
+          "Monsieur Paul · Lyon & Burgundy",
+          "Teaches slow cast-iron braising for Bourguignon, Coq au Vin, and creamy Gratin Dauphinois."
+        ],
+        [
+          "Madame Claire · Normandy",
+          "Shares cultured butter wisdom, homemade crème fraîche, and bright sauce balance."
+        ]
+      ],
+      "b_right": "FIVE FRENCH NOTES & FRAIS ↔ MIJOTÉ SCALE",
+      "w_title": "1. Five French Flavor Notes & Table Harmony",
+      "w_rules_title": "Three Golden Rules in Volume 1",
+      "w_r1": [
+        "2:1:1 Mirepoix & Bouquet Garni",
+        "Gently sweat onion, carrot, and celery with thyme and bay to lay deep savory aromatics"
+      ],
+      "w_r2": [
+        "Deglaze Fond & Barely Simmer",
+        "Lift golden pan fond with dry wine or stock, then keep cocotte braises at a gentle shiver"
+      ],
+      "w_r3": [
+        "Practical Vietnam & 0% Wine Swaps",
+        "Every wine dish includes an alcohol-free formula and accessible Vietnam grocery picks"
+      ],
+      "an_tip": "<b>Cooking in Vietnam?</b> Local shallots, DIY cultured cream, and T55 flour conversions are built into every page!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa & Tên <b>p.1–2</b> · Terroir & Cố vấn <b>p.3–4</b> · Lịch Mùa Pháp <b>p.7–8</b> · 5 Xốt Mẹ & 4 Chương <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Terroir & Mentors <b>p.3–4</b> · Saisons <b>p.7–8</b> · 5 Sauces & Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover & Title <b>p.1–2</b> · Terroir & Mentors <b>p.3–4</b> · Seasons <b>p.7–8</b> · 5 Sauces & Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "MÙA XUÂN – HẠ (PRINTEMPS · ÉTÉ)",
+      "sl": "Tháng 3–8 · Cá hồi Velouté, Ratatouille cà chua chín, Gà quay húng tây",
+      "hr": "MÙA THU – ĐÔNG (AUTOMNE · HIVER)",
+      "sr": "Tháng 9–2 · Súp hành tây, Bœuf Bourguignon, Coq au Vin, Pot-au-Feu"
+    },
+    "fr": {
+      "hl": "PRINTEMPS & ÉTÉ (Mars–Août)",
+      "sl": "Saumon velouté aux herbes, Ratatouille d'été, Poulet rôti au thym",
+      "hr": "AUTOMNE & HIVER (Sept–Fév)",
+      "sr": "Soupe à l'oignon, Bœuf Bourguignon, Coq au Vin, Pot-au-Feu"
+    },
+    "en": {
+      "hl": "SPRING & SUMMER (Mar–Aug)",
+      "sl": "Herb Velouté salmon, summer Ratatouille, Sunday roast chicken",
+      "hr": "AUTUMN & WINTER (Sep–Feb)",
+      "sr": "French onion soup, Bœuf Bourguignon, Coq au Vin, Pot-au-Feu"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#7F2232",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "TRIẾT LÝ BẾP PHÁP: TERROIR & SAVOIR-FAIRE",
+      "fr": "PHILOSOPHIE : TERROIR ET SAVOIR-FAIRE",
+      "en": "FRENCH PHILOSOPHY: TERROIR & SAVOIR-FAIRE"
+    },
+    "right_banner": {
+      "vi": "4 CHƯƠNG NỀN TẢNG & DANH THẮNG PHÁP",
+      "fr": "4 PILIERS & TERRITOIRES DU VOLUME 1",
+      "en": "FOUR PILLARS & FRENCH LANDMARKS"
+    },
+    "essay_title": {
+      "vi": "Sức mạnh của 5 Xốt Mẹ Escoffier & Kỹ thuật Fond",
+      "fr": "La puissance des 5 Sauces Mères et des Fonds",
+      "en": "The Power of the 5 Mother Sauces & Stocks"
+    },
+    "essay_body": {
+      "vi": "Từ thế kỷ XIX, Auguste Escoffier đã hệ thống hóa 5 Xốt Mẹ làm xương sống cho cả nền ẩm thực Pháp. Chỉ cần làm chủ Roux, nước hầm Fond và cách cân bằng bơ – axit – thảo mộc, mọi món từ bistro bình dân đến yến tiệc đều mở ra trước mắt bạn.",
+      "fr": "Codifiées par Auguste Escoffier, les 5 Sauces Mères structurent la gastronomie française. En maîtrisant roux, fonds maison et équilibre beurre-acidité, chaque classique devient accessible.",
+      "en": "Codified by Auguste Escoffier, the five mother sauces form the backbone of French cooking. Master roux, clear stocks, and butter-acid balance, and every bistro classic opens effortlessly."
+    },
+    "table_title": {
+      "vi": "Bản Đồ 5 Xốt Mẹ & Ứng Dụng Trong Tập 1",
+      "fr": "Carte des 5 Sauces Mères dans le Volume 1",
+      "en": "5 Mother Sauces Mapped Across Volume 1"
+    },
+    "table_rows": [
+      {
+        "color": "#233D5E",
+        "cols": {
+          "vi": [
+            "Béchamel & Velouté",
+            "Roux trắng/vàng + Sữa hoặc Fond",
+            "Nền của Croque-Monsieur (Mornay) và Cá hồi xốt kem Velouté thảo mộc."
+          ],
+          "fr": [
+            "Béchamel & Velouté",
+            "Roux blanc/blond + Lait ou Fond",
+            "Cœur du Croque-Monsieur et du Saumon sauce velouté aux fines herbes."
+          ],
+          "en": [
+            "Béchamel & Velouté",
+            "White/Blond Roux + Milk or Stock",
+            "Backbone of Croque-Monsieur and herb-kissed salmon Velouté."
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Espagnole & Cocotte",
+            "Roux nâu + Fond bò + Vang đỏ",
+            "Tạo độ sánh bóng sâu vị cho Bœuf Bourguignon và Coq au Vin."
+          ],
+          "fr": [
+            "Espagnole & Cocotte",
+            "Roux brun + Fond brun + Vin",
+            "Donne profondeur et brillance au Bœuf Bourguignon et Coq au Vin."
+          ],
+          "en": [
+            "Espagnole & Braises",
+            "Brown Roux + Beef Stock + Wine",
+            "Gives glossy depth to Bœuf Bourguignon and Coq au Vin."
+          ]
+        }
+      },
+      {
+        "color": "#C99936",
+        "cols": {
+          "vi": [
+            "Hollandaise / Béarnaise",
+            "Lòng đỏ trứng + Bơ trong + Giấm",
+            "Nhũ hóa ấm quyến rũ ăn kèm Steak-Frites áp chảo chảo gang Paris."
+          ],
+          "fr": [
+            "Hollandaise / Béarnaise",
+            "Jaunes + Beurre clarifié + Estragon",
+            "Émulsion tiède indissociable du Steak-Frites de bistro parisien."
+          ],
+          "en": [
+            "Hollandaise / Béarnaise",
+            "Yolks + Clarified Butter + Tarragon",
+            "Warm velvety emulsion crowning seared Parisian Steak-Frites."
+          ]
+        }
+      },
+      {
+        "color": "#4A6B54",
+        "cols": {
+          "vi": [
+            "Sauce Tomate & Patisserie",
+            "Cà chua Provence · Bột bơ Paris",
+            "Nền Ratatouille nắng ấm và tiệm bánh Baguette, Croissant, Crème Brûlée."
+          ],
+          "fr": [
+            "Sauce Tomate & Pâtisserie",
+            "Tomates du Midi · Boulangerie",
+            "Soleil de la Ratatouille et art de la Baguette, Croissant et Crème Brûlée."
+          ],
+          "en": [
+            "Sauce Tomate & Bakery",
+            "Provence Tomatoes · Paris Pastry",
+            "Sunlit Ratatouille plus Baguette, Croissant, and Crème Brûlée."
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Giao thoa Bếp Việt – Pháp:</b> Pot-au-Feu (hành nướng + đinh hương) gợi nhắc Phở bò; Bourguignon là người anh em của Bò Sốt Vang; Baguette sinh ra Bánh Mì Việt Nam!",
+      "fr": "<b>Pont France–Vietnam :</b> Pot-au-Feu et Phở, Bourguignon et Bò Sốt Vang, Baguette et Bánh Mì partagent un dialogue culinaire vivant.",
+      "en": "<b>France ↔ Vietnam Bridge:</b> Pot-au-Feu echoes Phở, Bourguignon inspired Bò Sốt Vang, and the French Baguette evolved into Vietnam's Bánh Mì!"
+    },
+    "right_note": {
+      "vi": "Chạm lên 4 khung ảnh để mở nhanh từng chương của Tập 1.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 1.",
+      "en": "Tap any card above to jump straight into that Volume 1 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "01-mother-sauces-bistro",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.1 · Bistro Paris & 5 Xốt Mẹ",
+          "fr": "Cap. 1 · Bistro & 5 Sauces",
+          "en": "Ch.1 · Paris Bistro & Sauces"
+        },
+        "place": {
+          "vi": "Paris · Île-de-France & Loire",
+          "fr": "Paris · Île-de-France & Loire",
+          "en": "Paris · Île-de-France & Loire"
+        },
+        "signature": {
+          "vi": "Súp hành tây, Croque-Monsieur, Steak Béarnaise, Cá Velouté",
+          "fr": "Soupe à l'oignon, Croque-Monsieur, Béarnaise, Velouté",
+          "en": "Onion Soup, Croque-Monsieur, Béarnaise & Velouté"
+        }
+      },
+      {
+        "chapter_id": "02-classic-braises",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.2 · Nồi Gang Cocotte Huyền Thoại",
+          "fr": "Cap. 2 · Grandes Cocottes",
+          "en": "Ch.2 · Iconic Cocotte Braises"
+        },
+        "place": {
+          "vi": "Bourgogne · Paris & Lyon",
+          "fr": "Bourgogne · Paris & Lyon",
+          "en": "Burgundy · Paris & Lyon"
+        },
+        "signature": {
+          "vi": "Bœuf Bourguignon, Coq au Vin, Pot-au-Feu, Blanquette",
+          "fr": "Bœuf Bourguignon, Coq au Vin, Pot-au-Feu, Blanquette",
+          "en": "Bourguignon, Coq au Vin, Pot-au-Feu & Blanquette"
+        }
+      },
+      {
+        "chapter_id": "03-family-table",
+        "image": "landmarks/landmark_provence_corse.png",
+        "name": {
+          "vi": "Ch.3 · Bàn Ăn Gia Đình & Thảo Mộc",
+          "fr": "Cap. 3 · Table Familiale",
+          "en": "Ch.3 · Family Table & Herbs"
+        },
+        "place": {
+          "vi": "Provence · Lorraine · Alps",
+          "fr": "Provence · Lorraine · Alpes",
+          "en": "Provence · Lorraine · Alps"
+        },
+        "signature": {
+          "vi": "Ratatouille, Quiche Lorraine, Gà quay húng tây, Dauphinois",
+          "fr": "Ratatouille, Quiche Lorraine, Poulet rôti, Dauphinois",
+          "en": "Ratatouille, Quiche Lorraine, Roast Chicken & Gratin"
+        }
+      },
+      {
+        "chapter_id": "04-classic-patisserie",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.4 · Tiệm Bánh & Patisserie Paris",
+          "fr": "Cap. 4 · Boulangerie & Douceurs",
+          "en": "Ch.4 · Paris Bakery & Patisserie"
+        },
+        "place": {
+          "vi": "Paris · Xứ Bơ Normandie",
+          "fr": "Paris · Terres de Beurre",
+          "en": "Paris · Butter Coast"
+        },
+        "signature": {
+          "vi": "Baguette, Croissant, Crème Brûlée, Mousse Sô-cô-la",
+          "fr": "Baguette, Croissant, Crème Brûlée, Mousse Chocolat",
+          "en": "Baguette, Croissant, Crème Brûlée & Chocolate Mousse"
+        }
+      }
+    ]
+  }
+}

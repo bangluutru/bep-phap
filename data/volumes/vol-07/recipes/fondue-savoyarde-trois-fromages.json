@@ -1,0 +1,216 @@
+{
+  "id": "fondue-savoyarde-trois-fromages",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Lẩu Phô Mai Ba Loại (Fondue Savoyarde)",
+    "fr": "Fondue Savoyarde aux Trois Fromages",
+    "en": "Savoyard Three-Cheese Alpine Fondue"
+  },
+  "phonetic": {
+    "ipa": "/fɔ̃.dy sa.vwa.jaʁd/",
+    "vi_read": "Phông-đuy Xa-voa-dác",
+    "search_ascii": "fondue savoyarde comte beaufort emmental alpine cheese pot"
+  },
+  "time": "30'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.9,
+      "label": {
+        "vi": "Khoa Học Nhũ Tương Bột Bắp & Axit",
+        "fr": "Émulsion Parfaite Vin & Fécule",
+        "en": "Science of Smooth Cheese Emulsion"
+      },
+      "note": {
+        "vi": "Axit tartaric trong vang trắng (hoặc chanh) kết hợp chút tinh bột bắp khóa chặt mỡ và đạm phô mai, giúp nồi lẩu mượt suốt bữa ăn.",
+        "fr": "L'acidité du vin et un voile de fécule stabilisent l'émulsion pour une fondue veloutée du début à la fin.",
+        "en": "Wine acidity plus a touch of cornstarch binds cheese fat and protein into unbroken velvety silk."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phô mai Comté ủ 12 tháng bào sợi",
+      "fr": "Comté affiné râpé",
+      "en": "Aged Comté cheese, grated",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Phô mai Beaufort hoặc Gruyère bào sợi",
+      "fr": "Beaufort ou Gruyère râpé",
+      "en": "Beaufort or Gruyère, grated",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Phô mai Emmental bào sợi (giúp kéo sợi mượt)",
+      "fr": "Emmental de Savoie râpé",
+      "en": "Emmental cheese, grated",
+      "amount": "240 g"
+    },
+    {
+      "vi": "Vang trắng khô Savoie/Apremont (hoặc bản 0%)",
+      "fr": "Vin blanc sec de Savoie",
+      "en": "Dry crisp white wine",
+      "amount": "320 ml"
+    },
+    {
+      "vi": "Bột bắp (Maïzena — chống tách dầu 100%)",
+      "fr": "Fécule de maïs (Maïzena)",
+      "en": "Cornstarch",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Bánh mì đồng quê cắt khối 2.5 cm, tỏi & nhục khấu",
+      "fr": "Pain rassis en dés, ail & muscade",
+      "en": "Crusty bread cubes, garlic & nutmeg",
+      "amount": "1 ổ lớn"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phối phô mai dễ mua tại Việt Nam → Dùng 400 g Emmental + 250 g Gruyère/Comté + 150 g Mozzarella khô (hoặc Cheddar trắng) — siêu mượt…",
+      "fr": "Trio classique → Un tiers Beaufort, un tiers Comté, un tiers Emmental (ou Abondance).",
+      "en": "Vietnam cheese trio → Blend 400 g Emmental, 250 g Gruyère/Comté, and 150 g firm white Cheddar or Mozzarella."
+    },
+    {
+      "vi": "Phiên bản 0% cồn hoàn hảo → Thay 320 ml vang trắng bằng 250 ml nước táo ép không đường + 70 ml nước hầm rau củ + 1.5 tbsp nước cốt…",
+      "fr": "Version 0 % alcool → 250 ml jus de pomme sec + 70 ml bouillon léger + 1,5 c. à s. de jus de citron.",
+      "en": "0% alcohol swap → Use 250 ml dry apple juice, 70 ml light stock, and 1.5 tbsp fresh lemon juice."
+    },
+    {
+      "vi": "Bí quyết bánh mì không rơi khỏi nĩa → Dùng bánh mì Baguette/Campagne để qua 1 ngày hơi se, cắt khối 2.5 cm LUÔN có một mặt vỏ cứng để…",
+      "fr": "Pain idéal → Pain de la veille coupé en cubes gardant tous un bout de croûte pour bien tenir sur la fourchette.",
+      "en": "Drop-proof bread → Cut day-old crusty bread into 2.5 cm cubes so every piece has a sturdy crust edge for spearing."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt đôi 1 tép tỏi tươi chà thật kỹ khắp lòng nồi gốm/nồi gang Caquelon (rồi bỏ xác tỏi hoặc băm nhỏ tùy thích).",
+      "fr": "Frotter généreusement l'intérieur du caquelon avec une gousse d'ail coupée en deux.",
+      "en": "Rub the entire inside of a heavy clay pot or enameled Dutch oven thoroughly with a cut garlic clove."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Bào sợi hoặc cắt hạt lựu thật nhỏ cả 3 loại phô mai (tổng 800 g), xóc thật đều với 1 tbsp bột bắp (Maïzena) để bảo vệ phô mai không bao giờ tách dầu!",
+      "fr": "Mélanger les 800 g de fromages râpés avec 1 c. à s. de Maïzena (anti-tranchage infaillible).",
+      "en": "Toss all 800 g freshly grated Alpine cheeses evenly with 1 tbsp cornstarch for guaranteed silky melting."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Rót 320 ml vang trắng khô (hoặc hỗn hợp nước táo + chanh 0% cồn) vào nồi đun nóng sủi tăm nhẹ mép nồi ở lửa vừa nhỏ.",
+      "fr": "Chauffer les 320 ml de vin blanc sec dans le caquelon jusqu'à petits frémissements.",
+      "en": "Heat 320 ml dry white wine (or 0% apple-lemon blend) in the pot until gently shimmering."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Hạ lửa nhỏ, thả từng nắm phô mai vào khuấy liên tục hình số 8 bằng thìa gỗ — đợi nắm trước tan mịn rồi mới thả nắm tiếp theo.",
+      "fr": "Incorporer le fromage poignée par poignée à feu doux en tournant en 8 à la cuillère en bois.",
+      "en": "Lower heat and stir in cheese handful by handful in slow figure-eights until each addition melts glossy."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Nêm 1/4 tsp nhục đậu khấu bào và tiêu đen mới xay (không cần thêm muối vì phô mai đã đủ mặn); nếu đặc quá thêm 2 tbsp vang ấm.",
+      "fr": "Parfumer de muscade râpée et poivre noir (sans sel) ; détendre d'un trait de vin si trop épaisse.",
+      "en": "Season with grated nutmeg and black pepper (no extra salt needed); loosen with a splash of wine if too thick."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt nồi lên bếp cồn/nến giữ ấm lửa liu riu giữa bàn ăn; mọi người xiên khối bánh mì nướng nhúng khuấy số 8 kéo sợi nóng hổi thưởng thức!",
+      "fr": "Poser sur le réchaud à flamme douce au centre de la table et plonger les cubes de pain en formant des 8 !",
+      "en": "Transfer pot to a low tabletop warmer; everyone spears crusty bread cubes, swirling figure-eights to keep fondue smooth!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Khuấy hình số 8 (không khuấy vòng tròn!) để phô mai không bị cuộn thành cục dẻo quanh đũa khuấy!",
+    "fr": "Tournez toujours en 8 et jamais en rond pour empêcher le fromage de faire masse au centre.",
+    "en": "Always stir in figure-eights—never circles—so cheese proteins stay satin-smooth instead of balling up!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn kèm đĩa thịt nguội muối (Charcuterie), dưa chuột bao tử Cornichons và salad rau xanh giấm táo chua sắc để giải…",
+      "fr": "Accompagner de salade verte bien vinaigrée, cornichons et quelques fines tranches de charcuterie de montagne.",
+      "en": "Serve alongside crisp vinegared green salad, cornichons, and thinly sliced mountain cured meats."
+    },
+    {
+      "vi": "Cuối nồi, lớp phô mai cháy vàng giòn dưới đáy gọi là 'La Religieuse' — phần ngon giòn quý nhất ai cũng tranh nhau!",
+      "fr": "Ne ratez pas « la religieuse », cette croûte dorée qui se forme au fond du caquelon en fin de repas !",
+      "en": "Fight playfully over 'la religieuse'—the crisp golden toasted cheese crust left at the bottom of the pot!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Nồi gốm Caquelon nóng hổi chà tỏi thơm, ngập dòng phô mai Comté – Beaufort – Emmental nấu vang trắng sóng sánh kéo sợi",
+    "fr": "Caquelon frotté à l'ail rempli de Beaufort, Comté et Emmental fondus au vin blanc sec de Savoie",
+    "en": "Garlic-rubbed clay pot brimming with molten Comté, Beaufort, and Emmental whisked smooth in crisp Savoy white wine"
+  },
+  "story": {
+    "vi": "Biểu tượng ấm áp nhất mùa đông trên dãy núi Alps (Savoie & Haute-Savoie): ai lỡ đánh rơi miếng bánh mì vào nồi lẩu phô mai phải chịu một hình phạt vui (như hát một bài hoặc rửa bát)!",
+    "fr": "Rite hivernal convivial des Alpes : celui qui perd son morceau de pain dans le caquelon a droit à un gage !",
+    "en": "The cozy social ritual of French Alpine winters—anyone who drops their bread cube in the cheese pot owes a playful forfeit!"
+  }
+}

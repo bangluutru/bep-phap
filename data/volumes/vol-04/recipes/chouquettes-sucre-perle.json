@@ -1,0 +1,209 @@
+{
+  "id": "chouquettes-sucre-perle",
+  "chapter_id": "03-brioche-regional-sweet-breads",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie"
+  ],
+  "origin_place": {
+    "vi": "Mọi Tiệm Bánh Boulangerie · Paris",
+    "fr": "Boulangeries de Paris",
+    "en": "Every Paris Bakery"
+  },
+  "region": {
+    "vi": "Paris · Bánh Su Đường Hạt Ngọc",
+    "fr": "Paris · Pâte à Choux",
+    "en": "Paris · Pearl-Sugar Choux"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Su Đường Hạt Ngọc Chouquettes",
+    "fr": "Chouquettes au Sucre Perlé",
+    "en": "Parisian Pearl-Sugar Chouquettes"
+  },
+  "phonetic": {
+    "ipa": "/ʃu.kɛt o sykʁ pɛʁ.le/",
+    "vi_read": "Su-két ô Xuých-cờ-rơ Péc-lê",
+    "search_ascii": "chouquettes sucre perle banh su rong ruot duong hat paris pate a choux"
+  },
+  "time": "35'",
+  "servings": "24",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 0,
+      "umami": 2,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.1,
+      "label": {
+        "vi": "Nhẹ Tênh Rỗng Ruột & Giòn Đường Hạt",
+        "fr": "Creux, Aérien & Sucre Croquant",
+        "en": "Hollow, Airy & Crunchy Pearl Sugar"
+      },
+      "note": {
+        "vi": "Bài học nhập môn tuyệt nhất về bột Pâte à Choux (nền của Éclair và Paris-Brest): không cần nhân kem, chỉ vỏ bánh thơm bơ rỗng ruột và đường hạt ngọc trắng giòn tan!",
+        "fr": "La meilleure porte d'entrée vers la pâte à choux : légers comme l'air, dorés et croquants de sucre perlé !",
+        "en": "The joyful gateway to Pâte à Choux: feather-light hollow butter puffs sparkling with crunchy white pearl sugar!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Nước lọc + Sữa tươi nguyên kem (1:1)",
+      "fr": "Eau et lait entier (moitié-moitié)",
+      "en": "Water & whole milk (half and half)",
+      "amount": "125 ml + 125 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men cắt khối nhỏ",
+      "fr": "Beurre doux en parcelles",
+      "en": "Unsalted butter, cubed",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Bột mì đa dụng T55 rây mịn",
+      "fr": "Farine de blé T55 tamisée",
+      "en": "Sifted all-purpose flour",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Trứng gà tươi nhiệt độ phòng (đánh tan)",
+      "fr": "Œufs frais tempérés (4 moyens)",
+      "en": "Room-temp eggs, beaten",
+      "amount": "4 quả (~200 g)"
+    },
+    {
+      "vi": "Đường cát 15 g, muối 1/2 tsp & Đường hạt ngọc",
+      "fr": "Sucre, sel et sucre perlé (grains)",
+      "en": "Sugar, salt & white pearl sugar",
+      "amount": "60 g đường hạt"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Đường hạt ngọc (Sucre perlé) → Mua Pearl Sugar tại Baker's Mart/Shopee; nếu chưa kịp mua, giã vỡ nhẹ đường viên trắng thành hạt 3 mm.",
+      "fr": "Sucre perlé → À défaut, concassez grossièrement des morceaux de sucre blanc en grains de 3 mm et tamisez la poudre !",
+      "en": "Pearl sugar → Crushed white sugar cubes sifted to 3 mm nuggets work well if pearl sugar isn't on hand!"
+    },
+    {
+      "vi": "Kiểm tra chữ V bột Choux → Thêm trứng từ từ: nhấc phới thấy bột chảy tạo hình tam giác chữ V mượt bóng là DỪNG, đừng đổ hết nếu đã đạt!",
+      "fr": "Test du ruban en V → Ajoutez les œufs peu à peu : la pâte est parfaite quand elle forme un V souple au bout de la spatule !",
+      "en": "The V-ribbon test → Add beaten egg slowly and stop the moment batter drops off the spatula in a smooth V!"
+    },
+    {
+      "vi": "Sấy ráo đáy nồi (Dessécher) → Đảo khối bột trên lửa vừa 90 giây đến khi có màng trắng mỏng bám đáy nồi để bánh nở rỗng ruột hoàn toàn.",
+      "fr": "Dessécher la panade → Remuez 90 s sur feu moyen jusqu'à fine pellicule au fond : gage de choux bien gonflés !",
+      "en": "Dry the panade → Stir dough over heat 90 sec until a thin film coats the pan bottom so puffs rise sky-high!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Đun sôi bùng 125 ml nước, 125 ml sữa, 100 g bơ, 15 g đường và 1/2 tsp muối cho bơ tan hoàn toàn (bơ phải tan trước khi nước sôi mạnh).",
+      "fr": "Portez eau, lait, beurre, sucre et sel à franche ébullition une fois le beurre totalement fondu.",
+      "en": "Bring water, milk, butter, sugar, and salt to a rolling boil once butter melts completely."
+    },
+    {
+      "num": 2,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Tắt bếp đổ một lượt 140 g bột mì rây vào khuấy mạnh tạo khối dẻo mịn; bật lửa vừa đảo 90 giây sấy ráo ẩm (Dessécher) tới khi có màng mỏng đáy nồi.",
+      "fr": "Hors du feu, versez toute la farine d'un coup, puis desséchez 90 s sur feu moyen en remuant sans arrêt.",
+      "en": "Off heat, dump all 140 g flour in at once and stir smooth; cook over medium heat 90 sec until a pan film forms."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Chuyển bột ra tô để nguội bớt 3 phút; đổ từng đợt nhỏ trứng đã đánh tan vào quết đều tay đến khi bột bóng mịn chảy chữ V đẹp (khoảng 3.5–4 quả trứng).",
+      "fr": "Tiédissez 3 min puis incorporez les œufs battus en 4 fois jusqu'à consistance brillante en ruban V.",
+      "en": "Cool dough 3 min, then beat in egg in 4 additions until glossy batter falls in a smooth V-shaped ribbon."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Cho bột vào túi bắt kem đuôi tròn 12 mm, bắt 24 chóp tròn cỡ quả óc chó cách nhau 4 cm trên khay giấy nến; chấm ngón tay ướt ấn xẹp đầu nhọn.",
+      "fr": "Pochez 24 petites boules espacées sur plaque ; aplatissez les pointes du bout du doigt humide.",
+      "en": "Pipe 24 walnut-sized mounds spaced 4 cm apart on parchment; tap down peaks with a wet fingertip."
+    },
+    {
+      "num": 5,
+      "icon": "shape",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Rắc thật hào phóng đường hạt ngọc Sucre Perlé phủ kín từng chóp bột và ấn nhẹ cho đường dính chắc vào bề mặt.",
+      "fr": "Parsemez très généreusement de sucre perlé en appuyant légèrement pour qu'il adhère bien.",
+      "en": "Press generous white pearl sugar crystals gently onto every mound so they stick cleanly."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "24'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò nóng sẵn 200°C trong 22–24 phút (TUYỆT ĐỐI không mở cửa lò 15 phút đầu) đến khi bánh phồng căng vàng ruộm, tắt lò hé cửa 5 phút cho vỏ khô giòn!",
+      "fr": "Enfournez 22–24 min à 200°C sans ouvrir la porte ; éteignez et laissez 5 min porte entrouverte pour sécher.",
+      "en": "Bake 22–24 min at 200°C without peeking; cool 5 min with oven door cracked so shells stay crisp!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Khi nướng xong, tắt lò và mở hé cửa lò 5 phút cho hơi ẩm thoát ra hết — từng chiếc Chouquette sẽ giòn nhẹ rỗng ruột mà không bao giờ bị xẹp nhăn!",
+    "fr": "Laissez les chouquettes 5 minutes dans le four éteint porte entrouverte : elles restent rondes et craquantes !",
+    "en": "Resting baked Chouquettes 5 minutes in the turned-off cracked oven vents steam so they never collapse!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn bốc tay ngay khi còn ấm giòn như người Paris vừa bước ra khỏi tiệm bánh góc phố!",
+      "fr": "À picorer encore tièdes à la main en sortant du four, comme devant une boulangerie parisienne !",
+      "en": "Eat warm by the handful straight off the tray like stepping out of a Paris boulangerie!"
+    },
+    {
+      "vi": "Trẻ nhỏ cực mê món này vào bữa xế chiều cùng một ly sữa tươi hoặc sô-cô-la nóng.",
+      "fr": "Le goûter rêvé des enfants avec un verre de lait ou un chocolat chaud.",
+      "en": "An instant afternoon favorite for kids alongside cold milk or hot chocolate."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

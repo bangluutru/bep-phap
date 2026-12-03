@@ -1,0 +1,216 @@
+{
+  "id": "baeckeoffe-trois-viandes",
+  "chapter_id": "ch01",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Nồi Gốm Ba Thịt Hầm Vang (Baeckeoffe)",
+    "fr": "Baeckeoffe Alsacien aux Trois Viandes",
+    "en": "Alsace Three-Meat Wine Claypot (Baeckeoffe)"
+  },
+  "phonetic": {
+    "ipa": "/bɛ.kɔf/",
+    "vi_read": "Be-cốp",
+    "search_ascii": "baeckeoffe alsace three meats potatoes riesling claypot"
+  },
+  "time": "180'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.7,
+      "label": {
+        "vi": "Xếp Tầng Không Xào Trước",
+        "fr": "Cuisson à l'Étouffée en Strates",
+        "en": "Layered Sealed-Pot Braising"
+      },
+      "note": {
+        "vi": "Khác Bœuf Bourguignon xào thịt trước, Baeckeoffe ướp vang sống rồi hầm kín cho khoai tây hút trọn nước ngọt từ 3 loại thịt.",
+        "fr": "Sans saisie préalable, les pommes de terre boivent lentement tous les jus parfumés des trois viandes.",
+        "en": "Without searing first, layered potatoes slowly drink in every savory juice from all three meats."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bò bắp + Thịt nạc vai heo (400 g mỗi loại)",
+      "fr": "Bœuf à braiser + échine de porc",
+      "en": "Braising beef + pork shoulder",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Thịt vai cừu (hoặc thêm bò/gà nếu không ăn cừu)",
+      "fr": "Épaule d'agneau (ou veau)",
+      "en": "Lamb shoulder (or extra beef)",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Khoai tây ruột vàng thái lát 4 mm",
+      "fr": "Pommes de terre en rondelles 4 mm",
+      "en": "Waxy potatoes, 4 mm slices",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Hành tây, boa-rô & cà rốt thái lát",
+      "fr": "Oignons, poireaux & carottes",
+      "en": "Sliced onions, leeks & carrots",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Vang trắng khô Alsace (Riesling/Pinot Blanc)",
+      "fr": "Vin blanc sec d'Alsace",
+      "en": "Dry Alsace white wine",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Tỏi, xạ hương, nguyệt quế, đinh hương & tiêu",
+      "fr": "Ail, thym, laurier & girofle",
+      "en": "Garlic, thyme, bay & clove",
+      "amount": "1 bó"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không ăn thịt cừu → Thay 350 g vai cừu bằng 350 g bắp bò (hoặc sườn non heo/thịt bê) — nồi hầm vẫn thơm ngọt nức mũi!",
+      "fr": "Sans agneau → Remplacer l'agneau par du jarret de veau ou davantage de bœuf et porc.",
+      "en": "No lamb swap → Replace lamb shoulder with veal, extra chuck beef, or meaty pork ribs."
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Ướp và hầm với 350 ml nước hầm gà/bò + 150 ml nước táo ép không đường + 1 tbsp giấm táo thanh dịu.",
+      "fr": "Sans alcool → Utiliser bouillon de volaille, jus de pomme non sucré et 1 c. à s. de vinaigre de cidre.",
+      "en": "0% alcohol swap → Marinate and braise with 350 ml stock + 150 ml dry apple juice + 1 tbsp cider vinegar."
+    },
+    {
+      "vi": "Đậy kín không cần dán bột mì → Đặt 1 tờ giấy bạc ép sát miệng nồi gang Cocotte rồi đậy vung nặng lên trên để giữ trọn 100% hơi thơm!",
+      "fr": "Sans lutage à la pâte → Sceller le bord de la cocotte en fonte avec une feuille d'alu sous le couvercle.",
+      "en": "Easy tight seal → Lay foil snugly over a heavy Dutch oven rim beneath the lid instead of bread-dough paste."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "30'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt 3 loại thịt thành khối 4 cm, ướp qua đêm (hoặc tối thiểu 4 giờ) với 500 ml vang trắng khô, hành tây thái lát, tỏi, xạ hương, nguyệt quế, 2 nụ đinh…",
+      "fr": "Couper les 3 viandes en cubes et mariner 12 h (min. 4 h) avec vin blanc, oignons, ail et aromates.",
+      "en": "Cube the 3 meats and marinate 4–12 hours chilled with dry white wine, sliced onion, garlic, and herbs."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "30'",
+      "image": "steps/step_2.png",
+      "vi": "Làm nóng lò 165°C. Thái lát khoai tây dày 4 mm, thái khoanh 2 cây boa-rô và 2 củ cà rốt; vớt thịt ra giữ lại toàn bộ nước ướp vang thơm.",
+      "fr": "Préchauffer à 165 °C ; trancher pommes de terre, poireaux et carottes et égoutter les viandes.",
+      "en": "Preheat oven to 165°C; slice potatoes 4 mm thick, slice leeks and carrots, and reserve the wine marinade."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "30'",
+      "image": "steps/step_3.png",
+      "vi": "Phết bơ nồi gang Cocotte lớn; xếp 1/2 lượng khoai tây, boa-rô và cà rốt kín đáy nồi, rắc nhẹ muối và tiêu.",
+      "fr": "Beurrer la cocotte ; étaler la moitié des pommes de terre, poireaux et carottes au fond.",
+      "en": "Butter a large Dutch oven; layer half the potatoes, leeks, and carrots evenly across the bottom."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "30'",
+      "image": "steps/step_4.png",
+      "vi": "Trải đều toàn bộ 3 loại thịt đã ướp lên lớp khoai tây, đặt kèm bó thảo mộc thơm vào giữa nồi.",
+      "fr": "Répartir l'ensemble des trois viandes marinées sur les légumes avec le bouquet d'herbes.",
+      "en": "Spread all marinated meats evenly over the vegetables with the herb bundle tucked inside."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "30'",
+      "image": "steps/step_5.png",
+      "vi": "Phủ kín phần khoai tây và rau củ còn lại lên mặt trên, rót toàn bộ nước ướp vang trắng (thêm chút nước hầm gà sao cho nước xâm xấp gần mặt khoai).",
+      "fr": "Couvrir du reste de pommes de terre et verser la marinade filtrée à hauteur (compléter de bouillon).",
+      "en": "Blanket with remaining potatoes and pour over the wine marinade plus stock to nearly cover."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "30'",
+      "image": "steps/step_6.png",
+      "vi": "Đậy kín nắp (lót giấy bạc chống thoát hơi) nướng 165°C suốt 2 giờ 30 phút (15 phút cuối mở nắp cho mặt khoai trên cùng vàng xém); rắc ngò tây và múc thẳng…",
+      "fr": "Couvrir hermétiquement et cuire 2 h 30 à 165 °C (15 min découvert à la fin pour dorer) ; servir dans la cocotte.",
+      "en": "Seal tightly and bake 2.5 hours at 165°C (uncover last 15 min to crisp top potatoes); serve right from the pot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Thái khoai tây đúng độ dày 4 mm — mỏng quá sẽ nát thành cháo sau 2.5 giờ, còn dày 4 mm khoai dẻo bùi giữ trọn dáng lát!",
+    "fr": "Taillez les pommes de terre à 4 mm exacts pour qu'elles restent fondantes sans jamais se défaire.",
+    "en": "Slice potatoes a steady 4 mm thick so they turn silky and intact without turning mushy."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đặt nguyên nồi gang nóng giữa bàn ăn mở nắp tỏa hương vang thảo mộc, ăn kèm đĩa salad xanh giòn trộn giấm hành tím.",
+      "fr": "Servir brûlant directement dans la cocotte avec une salade verte bien assaisonnée.",
+      "en": "Unveil steaming at the center of the table alongside a crisp, sharply dressed green salad."
+    },
+    {
+      "vi": "Bữa tiệc cuối tuần không cần đứng bếp — chỉ mất 20 phút xếp nồi rồi để lò làm trọn phần còn lại!",
+      "fr": "Plat de réception idéal : zéro stress devant les fourneaux, tout cuit seul au four.",
+      "en": "Ultimate stress-free dinner-party centerpiece—assemble in minutes and let the oven work magic."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Thịt bò, heo, cừu ướp vang trắng Alsace xếp tầng xen kẽ lát khoai tây, boa-rô hầm chậm 2.5 giờ thơm lừng cả gian nhà",
+    "fr": "Bœuf, porc et agneau marinés au vin blanc d'Alsace, mijotés en strates de pommes de terre et poireaux",
+    "en": "Beef, pork, and lamb marinated in Alsace white wine, slow-baked between layers of potatoes and sweet leeks"
+  },
+  "story": {
+    "vi": "Tên gọi 'Lò của bác thợ bánh' (Baeckeoffe) ra đời từ tập tục ngày giặt giũ thứ Hai ở Alsace: phụ nữ gửi nồi gốm dán kín viền bột mì vào lò bánh mì làng đang nguội dần, chiều về mở vung có ngay tiệc nóng!",
+    "fr": "Littéralement « four du boulanger » : les ménagères d'Alsace déposaient autrefois la terrine scellée chez le boulanger le jour de la lessive.",
+    "en": "Literally 'baker's oven'—Alsace families once dropped sealed clay pots at the village baker on laundry day to bake in residual heat."
+  }
+}

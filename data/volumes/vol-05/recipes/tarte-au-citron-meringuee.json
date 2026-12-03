@@ -1,0 +1,216 @@
+{
+  "id": "tarte-au-citron-meringuee",
+  "chapter_id": "ch03",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Tart Chanh Vàng Meringue (Tarte Citron)",
+    "fr": "Tarte au Citron Meringuée",
+    "en": "French Lemon Meringue Tart"
+  },
+  "phonetic": {
+    "ipa": "/taʁt o si.tʁɔ̃ mə.ʁɛ̃.ɡe/",
+    "vi_read": "Tác-tơ ô Xi-tờ-rông Mơ-răng-ghê",
+    "search_ascii": "tarte au citron meringuee menton lemon curd tart provence"
+  },
+  "time": "70'",
+  "servings": "8",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 5,
+      "umami": 2,
+      "herbal": 2,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.65,
+      "label": {
+        "vi": "Cân Bằng Chua Sắc & Bơ Lạnh",
+        "fr": "Équilibre Acidité & Beurre Froid",
+        "en": "Bright Acid Balanced by Cold Butter"
+      },
+      "note": {
+        "vi": "Đánh bơ lạnh ở 50°C giúp kem chanh mịn mướt, đứng phom tuyệt đẹp mà không cần quá nhiều bột làm đục vị chanh.",
+        "fr": "L'émulsion au beurre froid à 50 °C donne un crémeux soyeux sans alourdir l'acidité.",
+        "en": "Emulsifying cold butter at 50°C yields a silky, clean-tasting curd with razor-sharp citrus freshness."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ Pâte Sucrée (bơ 100 g, đường bột 65 g, 1…",
+      "fr": "Pâte sucrée maison",
+      "en": "Sweet tart dough",
+      "amount": "1 khuôn 22 cm"
+    },
+    {
+      "vi": "Nước cốt chanh vàng tươi (4 quả) + vỏ bào",
+      "fr": "Jus & zestes de citrons jaunes",
+      "en": "Fresh lemon juice & zest",
+      "amount": "160 ml"
+    },
+    {
+      "vi": "Trứng gà tươi (cho kem chanh)",
+      "fr": "Œufs entiers (crémeux)",
+      "en": "Whole eggs (curd)",
+      "amount": "3 quả"
+    },
+    {
+      "vi": "Đường cát (120 g kem + 120 g meringue)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "240 g"
+    },
+    {
+      "vi": "Bơ lạt lạnh cắt khối nhỏ (đánh mượt kem)",
+      "fr": "Beurre froid en dés",
+      "en": "Cold diced butter",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Lòng trắng trứng (cho lớp chóp meringue)",
+      "fr": "Blancs d'œufs (meringue)",
+      "en": "Egg whites (meringue)",
+      "amount": "3 quả (~90 g)"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thay chanh vàng bằng chanh dây hoặc tắc/chanh xanh VN → Phối 100 ml chanh vàng + 60 ml chanh dây tươi (hoặc tắc) cho vị chua thơm cực…",
+      "fr": "Variante agrumes → Remplacer un tiers du jus de citron par du fruit de la passion ou du yuzu.",
+      "en": "Tropical citrus twist → Replace one-third of lemon juice with fresh passionfruit or calamansi."
+    },
+    {
+      "vi": "Không có khò gas làm cháy chóp meringue → Bật lửa trên lò nướng (Grill/Broil) 230°C đặt khay sát thanh nhiệt đúng 90 giây (canh mắt…",
+      "fr": "Sans chalumeau → Passer 90 s sous le gril du four à 230 °C en surveillant de près.",
+      "en": "No kitchen torch → Broil 90 seconds at 230°C watching closely until tips turn golden-amber."
+    },
+    {
+      "vi": "Phiên bản Tarte au Citron không Meringue → Bỏ lớp lòng trắng, chỉ rắc thêm ít vỏ chanh xanh bào lên mặt kem vàng bóng vẫn cực sang!",
+      "fr": "Sans meringue → Simplement parsemée de zeste de citron vert râpé minute : pure élégance.",
+      "en": "No-meringue classic → Skip the meringue and finish glossy yellow curd with fresh lime zest."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn vỏ Pâte Sucrée (bơ mềm, đường bột, muối, trứng, 25 g bột hạnh nhân + 180 g bột mì), cán lót khuôn 22 cm, cất lạnh 30 phút rồi nướng mù có đậu nén 175°C…",
+      "fr": "Foncer le cercle en pâte sucrée, réfrigérer 30 min et cuire à blanc lestée 22 min à 175 °C.",
+      "en": "Line a 22 cm tart pan with sweet dough, chill 30 min, and blind-bake weighted 22 min at 175°C until golden."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Làm kem chanh: đun nóng 160 ml nước cốt chanh + vỏ bào 2 quả; đánh 3 trứng + 120 g đường + 1 tbsp bột bắp rồi đổ nước chanh vào khuấy đều.",
+      "fr": "Chauffer jus et zestes ; verser sur œufs, sucre et 1 c. à s. Maïzena fouettés.",
+      "en": "Heat lemon juice and zest; whisk into eggs, 120 g sugar, and 1 tbsp cornstarch."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Đổ lại nồi khuấy liên tục lửa vừa đến khi sôi đặc mịn (84°C); tắt bếp chờ hạ xuống 50°C rồi đánh từng miếng trong 110 g bơ lạnh vào cho kem vàng bóng.",
+      "fr": "Cuire jusqu'à épaississement (84 °C) ; tiédir à 50 °C et émulsionner les 110 g de beurre froid.",
+      "en": "Cook stirring until thick (84°C); cool to 50°C and blend in 110 g cold diced butter until glossy."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Rót kem chanh đầy vỏ tart đã nguội, gạt phẳng mặt và cất tủ lạnh tối thiểu 2 giờ cho mặt kem se vững.",
+      "fr": "Couler le crémeux dans le fond cuit, lisser et réfrigérer au moins 2 h.",
+      "en": "Pour lemon curd into cooled shell, smooth top, and chill at least 2 hours until firm."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Làm Meringue Thụy Sĩ siêu bền: đun cách thủy 3 lòng trắng + 120 g đường khuấy đến 55°C (hết hạt đường), rồi đánh máy tốc độ cao 6 phút tới chóp bóng cứng.",
+      "fr": "Meringue suisse : chauffer blancs et sucre au bain-marie à 55 °C puis fouetter ferme et brillant.",
+      "en": "Swiss meringue: warm 3 whites and 120 g sugar over water bath to 55°C until dissolved, then whip stiff and glossy."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Bắt chóp hoặc tạo sóng meringue phủ mặt bánh, dùng khò lửa (hoặc chế độ Grill 90 giây) khò cháy vàng các đỉnh sóng rồi thưởng thức mát.",
+      "fr": "Pocher la meringue, dorer les pointes au chalumeau (ou gril) et servir frais.",
+      "en": "Pipe or swirl meringue peaks atop the chilled curd, torch or broil tips golden, and serve cool."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Phết lớp mỏng lòng trắng trứng (hoặc sô-cô-la trắng tan) lên đáy vỏ tart vừa nướng để khóa giòn suốt 2 ngày!",
+    "fr": "Chablonnez le fond tiède d'un voile de chocolat blanc : la pâte reste croquante 48 heures.",
+    "en": "Brush warm crust with a thin glaze of melted white chocolate to keep it crisp for two days."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Nhúng dao vào nước nóng lau khô trước mỗi lần cắt để mặt meringue và kem chanh sắc nét không lem.",
+      "fr": "Tremper la lame dans l'eau chaude et essuyer entre chaque part pour une coupe impeccable.",
+      "en": "Dip knife in hot water and wipe dry between cuts for crisp, clean bakery wedges."
+    },
+    {
+      "vi": "Tuyệt vời kết thúc bữa tối nhiều đạm (như Bœuf Bourguignon) nhờ vị chua thanh giải ngấy tức thì.",
+      "fr": "Dessert idéal après un plat mijoté grâce à sa fraîcheur vive et acidulée.",
+      "en": "The ultimate bright finale after rich French braises like Beef Bourguignon."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vỏ Pâte Sucrée giòn thơm hạnh nhân, nhân kem chanh vàng Menton chua thanh bùng vị dưới chóp meringue khò cháy",
+    "fr": "Pâte sucrée croquante, crémeux citron vif de Menton et meringue italienne légèrement dorée",
+    "en": "Crisp sweet almond crust filled with bright Menton-style lemon curd crowned by toasted meringue peaks"
+  },
+  "story": {
+    "vi": "Tôn vinh giống chanh vàng Menton IGP trứ danh vùng Riviera Provence, Tarte au Citron Meringuée cân bằng hoàn hảo giữa độ chua sắc nét của nước cốt chanh tươi và vị ngọt dịu mềm bông của meringue.",
+    "fr": "Célébrant le célèbre citron de Menton sur la Côte d'Azur, cette tarte marie acidité franche et douceur nuageuse.",
+    "en": "Celebrating Riviera Menton lemons, this tart balances electric citrus tartness against marshmallow-soft toasted meringue."
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "choucroute-garnie-alsacienne",
+  "chapter_id": "ch01",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bắp Cải Muối Hầm Thịt (Choucroute Garnie)",
+    "fr": "Choucroute Garnie Alsacienne au Riesling",
+    "en": "Alsace Choucroute Garnie with Riesling"
+  },
+  "phonetic": {
+    "ipa": "/ʃu.kʁut ɡaʁ.ni/",
+    "vi_read": "Su-cờ-rút Gác-ni",
+    "search_ascii": "choucroute garnie alsace sauerkraut sausages riesling strasbourg"
+  },
+  "time": "115'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 5,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Axit Lên Men Cân Bằng Thịt Xông Khói",
+        "fr": "Acidité Lactique & Charcuteries Fumées",
+        "en": "Fermented Acidity Cuts Rich Smoked Meat"
+      },
+      "note": {
+        "vi": "Bắp cải muối đóng vai trò như 'dưa cải chua' của Việt Nam: vừa làm mềm thớ thịt khi hầm vừa giữ cả mâm tiệc nhẹ bụng.",
+        "fr": "Le chou lacto-fermenté allège et sublime la richesse des viandes fumées tout au long du mijotage.",
+        "en": "Just like Vietnamese pickled greens with pork belly, lacto-fermented cabbage balances rich smoked meats."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bắp cải muối chua (Sauerkraut / Choucroute)",
+      "fr": "Choucroute crue ou au naturel",
+      "en": "Raw or jarred sauerkraut",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Ba chỉ heo xông khói nguyên miếng (cắt dày)",
+      "fr": "Poitrine fumée en gros morceaux",
+      "en": "Thick-cut smoked pork belly",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Thịt cốt-lết heo muối (hoặc nạc vai tươi)",
+      "fr": "Palette ou échine demi-sel",
+      "en": "Pork shoulder or smoked chops",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Xúc xích Đức/Strasbourg & Xúc xích tỏi",
+      "fr": "Saucisses de Strasbourg & Montbéliard",
+      "en": "Smoked & Frankfurt sausages",
+      "amount": "6 cây"
+    },
+    {
+      "vi": "Vang trắng khô Riesling + 250 ml nước hầm gà",
+      "fr": "Riesling sec + fond blanc",
+      "en": "Dry Riesling + chicken stock",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Hành tây, 2 tép tỏi, 8 quả bách xù, tiêu & khoai",
+      "fr": "Oignon, genièvre, laurier & pommes",
+      "en": "Onion, juniper, bay & potatoes",
+      "amount": "600 g khoai"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Mua bắp cải muối tại VN → Có sẵn lọ Sauerkraut Đức/Pháp tại Annam, AEON, Lotte, WinMart — nhớ xả qua nước lạnh 1 lần rồi vắt nhẹ nếu…",
+      "fr": "Dessaler le chou → Rincer brièvement la choucroute crue à l'eau froide si elle est très acide.",
+      "en": "Taming acidity → Rinse jarred or raw sauerkraut briefly in cold water and squeeze dry if overly sharp."
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Thay 250 ml vang Riesling bằng 200 ml nước táo ép không đường + 50 ml nước hầm gà + 1 tbsp giấm táo thơm thanh!",
+      "fr": "Sans alcool → Remplacer le Riesling par 200 ml de jus de pomme sec + 1 c. à s. de vinaigre de cidre.",
+      "en": "0% alcohol swap → Replace Riesling with 200 ml unsweetened apple juice plus 1 tbsp cider vinegar."
+    },
+    {
+      "vi": "Xúc xích tại VN → Chọn xúc xích xông khói kiểu Đức (Bratwurst/Frankfurter vỏ giòn) và thịt chân giò muối bán sẵn tại siêu thị rất đúng…",
+      "fr": "Charcuteries → Combiner lard fumé, saucisse fumée (Morteau/Montbéliard) et knacks de Strasbourg.",
+      "en": "Sausage pairing → Combine smoked bacon with snappy frankfurters and garlic smoked sausages."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "19'",
+      "image": "steps/step_1.png",
+      "vi": "Xả sơ 1 kg bắp cải muối dưới vòi nước lạnh (nếm thử tới độ chua dịu vừa ăn) rồi vắt ráo tơi sợi. Bọc 8 quả bách xù, 8 hạt tiêu đen và 2 lá nguyệt quế vào…",
+      "fr": "Rincer et presser la choucroute ; enfermer genièvre, poivre en grains et laurier dans une gaze.",
+      "en": "Rinse sauerkraut lightly to taste and squeeze dry; tie juniper berries, peppercorns, and bay leaf in cheesecloth."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "19'",
+      "image": "steps/step_2.png",
+      "vi": "Phi thơm 1 củ hành tây thái lát và 2 tép tỏi trong 2 tbsp mỡ vịt (hoặc bơ/dầu) trong nồi gang Cocotte lớn 4 phút.",
+      "fr": "Faire suer oignon émincé et ail 4 min dans la graisse de canard (ou beurre) en grande cocotte.",
+      "en": "Soften sliced onion and garlic 4 min in duck fat or butter inside a large heavy Dutch oven."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "19'",
+      "image": "steps/step_3.png",
+      "vi": "Rải một nửa bắp cải muối xuống đáy, đặt thịt nạc vai và ba chỉ xông khói vào giữa cùng túi gia vị, phủ nốt phần bắp cải muối còn lại lên kín thịt.",
+      "fr": "Déposer la moitié du chou, placer palette, lard fumé et sachet d'épices, puis couvrir du reste de chou.",
+      "en": "Layer half the sauerkraut, nestle pork shoulder, smoked bacon, and spice pouch inside, and top with remaining cabbage."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "19'",
+      "image": "steps/step_4.png",
+      "vi": "Rót 250 ml vang trắng Riesling và 250 ml nước hầm gà vào nồi, đậy nắp thật kín hầm lửa nhỏ (hoặc lò 150°C) trong 1 giờ 15 phút.",
+      "fr": "Mouiller de Riesling et de fond blanc, couvrir hermétiquement et mijoter 1 h 15 à feu très doux.",
+      "en": "Pour in Riesling and chicken stock, cover tightly, and braise gently (stovetop or 150°C oven) for 75 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "19'",
+      "image": "steps/step_5.png",
+      "vi": "Gọt vỏ 600 g khoai tây bi đặt lên mặt bắp cải cùng xúc xích xông khói (đun tiếp 15 phút); 5 phút cuối mới thả xúc xích Strasbourg da mỏng lên hơi nóng cho…",
+      "fr": "Ajouter pommes de terre et saucisses fumées 15 min, puis les knacks de Strasbourg 5 min à la fin.",
+      "en": "Nestle peeled potatoes and thick smoked sausages atop cabbage for 15 min; warm snappy frankfurters the final 5 min."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "19'",
+      "image": "steps/step_6.png",
+      "vi": "Bỏ túi gia vị, đắp núi bắp cải muối ra đĩa bầu dục lớn nóng hổi, xếp thịt cắt lát, xúc xích và khoai tây vây quanh; dọn kèm mù tạt Dijon và mù tạt hạt!",
+      "fr": "Dresser le chou en dôme entouré de viandes tranchées, saucisses et pommes vapeur ; servir avec moutarde.",
+      "en": "Mound fragrant sauerkraut on a warm platter ringed by sliced pork, sausages, and potatoes; pass Dijon mustard!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Luôn thả xúc xích Strasbourg ở 5 phút cuối sau khi tắt lửa nhẹ — luộc sôi mạnh sẽ làm nứt rách lớp vỏ giòn!",
+    "fr": "Ne faites jamais bouillir les knacks de Strasbourg : 5 minutes hors du feu suffisent pour les chauffer sans éclater.",
+    "en": "Never boil thin frankfurters—steeping 5 minutes off the heat keeps their skins snappy and intact."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn từng miếng thịt xông khói, xúc xích chấm mù tạt Dijon kèm gắp bắp cải muối chua ngọt nóng hổi cực kỳ giải ngấy.",
+      "fr": "Marier chaque bouchée de charcuterie et moutarde à une fourchettée de chou parfumé au Riesling.",
+      "en": "Pair every bite of smoky pork and Dijon mustard with forkfuls of bright, aromatic sauerkraut."
+    },
+    {
+      "vi": "Ngon hơn hẳn khi hâm nóng lại ngày hôm sau (như nồi thịt kho Việt) vì cải muối thấm sâu tinh chất thịt!",
+      "fr": "Encore plus savoureuse réchauffée le lendemain, quand le chou s'est imprégné des sucs fumés.",
+      "en": "Tastes even deeper reheated the next day once the cabbage absorbs every smoky pork juice."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Núi bắp cải muối chua om thơm vang trắng Riesling và quả bách xù, phủ đầy xúc xích Strasbourg, ba chỉ xông khói và khoai hấp",
+    "fr": "Chou fermenté mijoté au Riesling et genièvre, couronné de saucisses de Strasbourg, lard fumé et pommes vapeur",
+    "en": "Riesling-and-juniper braised sauerkraut piled high with smoked bacon, Strasbourg sausages, pork, and steamed potatoes"
+  },
+  "story": {
+    "vi": "Món tiệc đại diện lừng danh nhất vùng Alsace (Grand Est) từ thế kỷ 16 — sự hòa quyện hoàn hảo giữa vị chua giòn dịu nhẹ của cải lên men giải ngấy cho đĩa thịt xông khói đậm đà.",
+    "fr": "Emblème festif de l'Alsace depuis le XVIe siècle, mariage parfait d'acidité vive et de charcuteries fumées.",
+    "en": "Alsace's grand festive platter since the 1500s—bright, tangy fermented cabbage cutting effortlessly through smoky meats."
+  }
+}

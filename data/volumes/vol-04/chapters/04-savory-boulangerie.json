@@ -1,0 +1,111 @@
+{
+  "id": "04-savory-boulangerie",
+  "number": 4,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 4 · Bánh Mặn Khai Vị & Bánh Vua Galette des Rois",
+    "fr": "Chap. 4 · Boulangerie Salée & Galette des Rois",
+    "en": "Ch.4 · Savory Bakes & Epiphany Galette"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Gougères Phô Mai, Pissaladière, Cake Salé & Galette des Rois",
+    "fr": "CH.4 · Gougères, Pissaladière, Cake Salé & Galette des Rois",
+    "en": "CH.4 · Comté Gougères, Pissaladière, Cake Salé & King Cake"
+  },
+  "pill_label": {
+    "vi": "Ch.4 Khai Vị & Vua",
+    "fr": "Ch.4 Salé & Rois",
+    "en": "Ch.4 Savory & King"
+  },
+  "region": {
+    "vi": "Bourgogne · Nice · Paris",
+    "fr": "Bourgogne · Nice · Paris",
+    "en": "Burgundy · Nice · Paris"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "gougeres-au-comte",
+    "pissaladiere-nicoise",
+    "cake-sale-olives-jambon",
+    "galette-des-rois-frangipane"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · TIỆC KHAI VỊ APÉRITIF & BÁNH LỄ HỘI PHÁP",
+      "fr": "CHAPITRE 4 · L'APÉRITIF À LA FRANÇAISE & ÉPIPHANIE",
+      "en": "CHAPTER 4 · FRENCH APÉRITIF BAKES & KING CAKE"
+    },
+    "title": {
+      "vi": "Bánh Mặn Đãi Khách\n& Chiếc Bánh Vua Tháng Giêng",
+      "fr": "Gourmandises Salées\n& Galette des Rois",
+      "en": "Convivial Savory Bakes\n& Almond Galette des Rois"
+    },
+    "lead": {
+      "vi": "Bốn món bánh tiệc không thể thiếu trong văn hóa giao tế Pháp: Gougères phô mai ấm nóng, Pissaladière hành ngọt Nice, Cake Salé dã ngoại và Galette des Rois giòn thơm hạnh nhân.",
+      "fr": "Gougères chaudes au Comté, Pissaladière niçoise, Cake salé d'apéritif et Galette des Rois à la frangipane.",
+      "en": "Four beloved celebration bakes: warm Comté Gougères, sweet onion Pissaladière, picnic Cake Salé, and golden Frangipane Galette des Rois."
+    },
+    "landmark_name": {
+      "vi": "Tiệm Bánh & Tiệc Khai Vị Sông Seine",
+      "fr": "Apéritif & Galettes de Paris",
+      "en": "Parisian Apéritif & Bakery"
+    },
+    "landmark_place": {
+      "vi": "Bourgogne · Nice · Paris",
+      "fr": "Bourgogne · Nice · Paris",
+      "en": "Burgundy · Nice · Paris"
+    },
+    "story": {
+      "vi": "Suốt tháng Giêng, cả nước Pháp quây quần cắt bánh Galette des Rois nhân kem hạnh nhân Frangipane — ai ăn trúng hạt đậu nhỏ ẩn bên trong sẽ đội vương miện làm Vua của bữa tiệc!",
+      "fr": "En janvier, toute la France partage la Galette des Rois : qui trouve la fève cachée dans la frangipane est couronné roi !",
+      "en": "All January long, France shares almond-cream Galette des Rois—whoever finds the hidden charm wears the paper crown!"
+    },
+    "local_ingredients": {
+      "vi": [
+        "Phô mai Comté ủ lâu (Gougères)",
+        "Hành tây caramel & Ô-liu đen",
+        "Bột hạnh nhân & Vỏ ngàn lớp"
+      ],
+      "fr": [
+        "Comté affiné",
+        "Oignons confits & Olives",
+        "Poudre d'amandes & Feuilletage"
+      ],
+      "en": [
+        "Aged Comté Cheese",
+        "Caramelized Onions & Olives",
+        "Almond Flour & Puff Pastry"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Khứa hoa văn lá lúa lên mặt Galette des Rois rồi ủ lạnh 20 phút trước khi nướng!</b><span>Lạnh giúp đường khắc sắc nét và vỏ bánh nở thẳng đều tuyệt đẹp.</span>",
+      "fr": "<b>Réfrigérez la Galette 20 min après rayage !</b><span>Les motifs restent nets et le feuilletage monte droit.</span>",
+      "en": "<b>Chill scored Galette des Rois 20 min before baking!</b><span>Cold butter keeps the carved leaf pattern crisp and sharp.</span>"
+    },
+    "card_descs": {
+      "gougeres-au-comte": {
+        "vi": "Bánh su mặn phô mai Comté ủ thơm nồng nhục đậu khấu, vỏ giòn ruột rỗng nóng hổi (Bourgogne).",
+        "fr": "Choux salés au Comté affiné et muscade, servis tout chauds en Bourgogne.",
+        "en": "Airy warm Burgundy cheese puffs studded with aged Comté and a pinch of nutmeg."
+      },
+      "pissaladiere-nicoise": {
+        "vi": "Bánh mì dẹt Nice phủ lớp hành tây xào ngọt 35 phút, xếp ô-liu đen và cá cơm hình ô trám.",
+        "fr": "Tarte niçoise aux oignons longuement confits, olives noires et filets d'anchois.",
+        "en": "Nice's sweet caramelized-onion flatbread latticed with black olives and anchovies."
+      },
+      "cake-sale-olives-jambon": {
+        "vi": "Bánh bông lan mặn truyền thống nhân ô-liu xanh, giăm bông và phô mai Emmental dễ làm siêu ngon.",
+        "fr": "Cake salé moelleux aux olives vertes, jambon et Emmental pour l'apéritif.",
+        "en": "Moist French savory loaf cake studded with green olives, diced ham, and Emmental."
+      },
+      "galette-des-rois-frangipane": {
+        "vi": "Bánh Vua ngàn lớp khứa hoa văn nắng vàng, nhân kem hạnh nhân Frangipane béo bùi thơm lừng.",
+        "fr": "Galette feuilletée dorée garnie de crème frangipane aux amandes et vanille.",
+        "en": "Golden puff-pastry Epiphany cake filled with rich vanilla-almond Frangipane cream."
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "waterzoi-de-volaille",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "hauts-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Gà Hầm Kem Rau Củ Flandre (Waterzoï)",
+    "fr": "Waterzoï de Volaille à la Crème",
+    "en": "Flemish Creamy Chicken & Leek Waterzoï"
+  },
+  "phonetic": {
+    "ipa": "/wa.tɛʁ.zɔj/",
+    "vi_read": "Oa-te-doi",
+    "search_ascii": "waterzoi de volaille flandre lille chicken leek cream stew"
+  },
+  "time": "70'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": -0.1,
+      "label": {
+        "vi": "Kỹ Thuật Liên Kết Liaison Không Sôi",
+        "fr": "Liaison Crème-Jaune Hors du Feu",
+        "en": "Off-Heat Cream-Yolk Liaison"
+      },
+      "note": {
+        "vi": "Hòa kem và lòng đỏ trứng ngoài lửa giúp nước hầm gà sánh mịn màu ngà sang trọng mà không cần bột mì.",
+        "fr": "La liaison hors du feu veloute le bouillon naturellement sans la moindre farine.",
+        "en": "Tempering yolks and cream off the heat thickens the broth to ivory satin with zero flour."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đùi và ức gà ta (có xương càng ngọt)",
+      "fr": "Cuisses et blancs de poulet fermier",
+      "en": "Bone-in chicken thighs & breasts",
+      "amount": "900 g"
+    },
+    {
+      "vi": "Hành boa-rô (phần trắng) thái sợi mảnh",
+      "fr": "Blancs de poireaux en julienne",
+      "en": "Julienne white leeks",
+      "amount": "2 cây"
+    },
+    {
+      "vi": "Cà rốt & Cần tây (thái sợi dài 5 cm)",
+      "fr": "Carottes & céleri en julienne",
+      "en": "Julienne carrots & celery",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Nước hầm gà + 100 ml vang trắng khô",
+      "fr": "Fond blanc + vin blanc sec",
+      "en": "Chicken stock + white wine",
+      "amount": "900 ml"
+    },
+    {
+      "vi": "Kem tươi béo Crème fraîche + 2 lòng đỏ",
+      "fr": "Crème fraîche + 2 jaunes d'œufs",
+      "en": "Crème fraîche + 2 egg yolks",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Khoai tây bi, bơ, Bouquet Garni & ngò tây",
+      "fr": "Pommes de terre grenaille & herbes",
+      "en": "Baby potatoes, butter & herbs",
+      "amount": "350 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng rượu vang trắng → Thay 100 ml vang trắng bằng 100 ml nước hầm gà pha 1 tbsp nước cốt chanh vàng giữ vị thanh ngọt hoàn hảo.",
+      "fr": "Sans vin → Remplacer le vin blanc par du bouillon et un trait de jus de citron.",
+      "en": "0% alcohol swap → Replace white wine with chicken stock plus 1 tbsp fresh lemon juice."
+    },
+    {
+      "vi": "Biến tấu Waterzoï Cá Biển (bản cổ) → Thay gà bằng 700 g phi-lê cá vược/cá hồi cắt khúc chần 8 phút trong nước dùng rau củ cực kỳ thanh…",
+      "fr": "Version poisson → Le waterzoï originel se prépare aussi avec bar, cabillaud ou saumon pochés 8 min.",
+      "en": "Seafood version → Swap chicken for 700 g sea bass or salmon poached gently for 8 minutes."
+    },
+    {
+      "vi": "Thái sợi Julienne nhanh → Dùng dao bào sợi hoặc cắt lát chéo mỏng 3 mm rồi xếp chồng thái sợi dài đồng đều cho đẹp mắt.",
+      "fr": "Julienne rapide → Émincer en bâtonnets fins de 3 mm pour une cuisson douce et régulière.",
+      "en": "Quick julienne → Slice vegetables into thin 3 mm matchsticks so they cook tender yet hold shape."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Thái sợi mảnh (Julienne) 2 cây boa-rô, 2 củ cà rốt và 2 nhánh cần tây. Rửa sạch 350 g khoai tây bi để nguyên vỏ mỏng.",
+      "fr": "Tailler poireaux, carottes et céleri en fine julienne ; laver les pommes de terre grenaille.",
+      "en": "Slice leeks, carrots, and celery into delicate julienne strips; scrub baby potatoes whole."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Xào mềm (không cháy vàng) rau củ sợi với 30 g bơ trên lửa nhỏ 6 phút trong nồi gang Cocotte; vớt 1/3 rau ra để riêng giữ giòn màu đẹp.",
+      "fr": "Faire suer la julienne 6 min au beurre sans colorer ; réserver un tiers pour la finition.",
+      "en": "Sweat julienne vegetables gently in 30 g butter 6 min without browning; reserve one-third for bright garnish."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Xếp gà, khoai tây bi và bó Bouquet Garni vào nồi; rót 100 ml vang trắng và 800 ml nước hầm gà ngập thịt, đun sôi lăn tăn hớt bọt.",
+      "fr": "Ajouter volaille, pommes de terre, bouquet garni, vin blanc et fond ; écumer au premier frémissement.",
+      "en": "Nestle chicken, baby potatoes, and bouquet garni into pot; add wine and stock, skim gently at a simmer."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Đậy vung ninh lửa nhỏ 30–35 phút đến khi thịt gà chín mềm ngọt và khoai bở tơi; thả 1/3 rau củ giữ riêng vào nấu thêm 4 phút.",
+      "fr": "Mijoter à couvert 30–35 min jusqu'à volaille tendre ; ajouter la julienne réservée 4 min en fin de cuisson.",
+      "en": "Cover and simmer 30–35 min until chicken and potatoes are tender; add reserved julienne for the final 4 min."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Vớt gà và rau ra tô giữ ấm; tắt bếp nồi nước dùng. Đánh 2 lòng đỏ trứng với 150 ml kem Crème fraîche và vài giọt chanh, múc 2 muôi nước nóng hòa đều…",
+      "fr": "Hors du feu, lier 2 jaunes, crème fraîche et citron tempérés avec deux louches de bouillon chaud.",
+      "en": "Lift chicken and vegetables warm; turn off heat. Temper 2 yolks, crème fraîche, and lemon with warm broth."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Rót hỗn hợp kem trứng trở lại nồi khuấy mượt (KHÔNG đun sôi nữa!), nêm muối tiêu, rưới ngập gà và khoai rồi rắc ngò tây băm.",
+      "fr": "Reverser la liaison dans le bouillon sans bouillir, rectifier l'assaisonnement, napper et parsemer de persil.",
+      "en": "Stir tempered liaison back into broth (never boil!), adjust salt and white pepper, ladle over chicken, and add parsley."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Luôn tắt bếp hoàn toàn trước khi đổ hỗn hợp kem lòng đỏ vào nồi — chỉ cần sôi lại là lòng đỏ sẽ lợn cợn ngay!",
+    "fr": "Éteignez impérativement le feu avant d'incorporer la liaison aux jaunes d'œufs.",
+    "en": "Always cut the heat completely before stirring in the yolk liaison so it stays flawlessly silky."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Múc ra tô sâu lòng vừa ăn thịt gà rau củ vừa húp nước súp kem thơm bơ bằng muỗng lớn kèm bánh mì nướng.",
+      "fr": "Servir en assiette creuse pour savourer autant le bouillon crémeux que la volaille.",
+      "en": "Serve in deep soup bowls with big spoons to savor both tender chicken and velvety herb broth."
+    },
+    {
+      "vi": "Nhỏ thêm vài giọt chanh vàng tươi ngay trên bàn nếu muốn vị nước dùng bừng sáng hơn.",
+      "fr": "Un trait de citron frais à table réveille magnifiquement la crème.",
+      "en": "Add a fresh squeeze of lemon at the table to lift the silky cream broth."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Thịt gà mềm ngọt ninh cùng sợi boa-rô, cà rốt, cần tây thái chỉ mảnh trong nước dùng kem lòng đỏ trứng vàng dịu",
+    "fr": "Volaille tendre mijotée avec julienne de poireaux, carottes et céleri dans un bouillon lié à la crème et au jaune",
+    "en": "Tender chicken simmered with fine julienne leeks, carrots, and celery in a silky cream-and-egg-yolk broth"
+  },
+  "story": {
+    "vi": "Món súp hầm quý tộc của vùng Flandre Pháp–Bỉ (Lille & Gand), nhẹ nhàng thanh tao hơn Blanquette nhờ rau củ thái sợi mảnh julienne và nước dùng lỏng vừa uống như súp.",
+    "fr": "Plat emblématique des Flandres françaises et belges, plus aérien qu'une blanquette grâce à sa julienne de légumes.",
+    "en": "An heirloom specialty of French-Belgian Flanders—lighter than Blanquette, defined by delicate julienne vegetables and creamy broth."
+  }
+}

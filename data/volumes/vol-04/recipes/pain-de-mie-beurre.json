@@ -1,0 +1,209 @@
+{
+  "id": "pain-de-mie-beurre",
+  "chapter_id": "01-rustic-sourdough-breads",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "hauts-de-france"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie"
+  ],
+  "origin_place": {
+    "vi": "Tiệm Bánh Boulangerie Paris",
+    "fr": "Boulangeries de Paris",
+    "en": "Parisian Boulangeries"
+  },
+  "region": {
+    "vi": "Paris · Bánh Mì Gối Bơ Sữa",
+    "fr": "Paris · Pain de Mie",
+    "en": "Paris · Butter Sandwich Loaf"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mì Gối Bơ Sữa Pain de Mie",
+    "fr": "Pain de Mie Pur Beurre",
+    "en": "All-Butter French Pain de Mie"
+  },
+  "phonetic": {
+    "ipa": "/pɛ̃ də mi o bœʁ/",
+    "vi_read": "Panh đơ Mi ô Bơ",
+    "search_ascii": "pain de mie beurre banh mi goi bo sua sandwich croque monsieur"
+  },
+  "time": "45' (+ủ)",
+  "servings": "10",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 0,
+      "umami": 2,
+      "herbal": 0,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Ruột Mịn Như Lụa & Vỏ Mỏng Vàng",
+        "fr": "Mie Fine Soyeuse & Croûte Tendre",
+        "en": "Velvet Fine Crumb & Soft Crust"
+      },
+      "note": {
+        "vi": "Khác bánh mì sandwich siêu thị xốp khô, Pain de Mie chuẩn tiệm bánh Pháp dùng sữa nguyên kem và bơ lên men cho thớ ruột mịn chắc nhưng mềm tan.",
+        "fr": "Bien loin du pain industriel : lait entier et beurre de baratte donnent une mie dense, fine et délicieusement tendre.",
+        "en": "Far superior to grocery bread: whole milk and cultured butter give a tight, plush, melt-in-the-mouth crumb."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì làm bánh mì số 13 / T55",
+      "fr": "Farine de blé T55 ou gruau",
+      "en": "Bread or T55 flour",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem mát + Nước mát",
+      "fr": "Lait entier et eau fraîche",
+      "en": "Cool whole milk & water",
+      "amount": "200 ml + 110 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men cắt miếng mềm",
+      "fr": "Beurre doux en parcelles",
+      "en": "Soft unsalted butter",
+      "amount": "50 g"
+    },
+    {
+      "vi": "Đường cát mịn & Muối biển",
+      "fr": "Sucre semoule et sel fin",
+      "en": "Fine sugar & sea salt",
+      "amount": "25 g + 9 g"
+    },
+    {
+      "vi": "Men khô nở nhanh (Instant yeast)",
+      "fr": "Levure boulangère sèche",
+      "en": "Instant dry yeast",
+      "amount": "6 g (2 tsp)"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Khuôn Pullman có nắp → Dùng khuôn chữ nhật dài 25–28 cm có nắp trượt tạo lát vuông vức; nếu không có nắp, bánh nở mái vòm vẫn cực đẹp.",
+      "fr": "Moule Pullman → Avec couvercle pour des tranches bien carrées, ou sans couvercle pour une belle croûte bombée.",
+      "en": "Pullman pan → Use a lidded 25 cm loaf tin for square café slices, or open-top for a handsome domed loaf!"
+    },
+    {
+      "vi": "Đế Croque-Monsieur chuẩn Paris → Để ổ bánh nghỉ qua 1 đêm cho hơi se mặt rồi cắt lát dày 1.5 cm nướng cực giòn ngon, không bị bở.",
+      "fr": "Spécial Croque-Monsieur → Tranchez le pain de la veille à 1,5 cm : il tient parfaitement sous la Béchamel !",
+      "en": "Croque-Monsieur tip → Day-old loaves slice cleaner and toast crisper under rich Béchamel!"
+    },
+    {
+      "vi": "Thay bằng sữa thực vật → Có thể dùng sữa đậu nành không đường và dầu dừa không mùi nếu muốn giảm sữa bò.",
+      "fr": "Sans produits laitiers → Lait de soja nature et huile neutre donnent une mie très moelleuse.",
+      "en": "Dairy-free → Unsweetened soy milk and neutral oil yield an impressively soft crumb."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn bột mì, đường, muối, men khô, sữa và nước; nhồi tay hoặc máy khoảng 8 phút đến khi khối bột mịn dẻo không dính thành tô.",
+      "fr": "Pétrissez farine, sucre, sel, levure, lait et eau 8 min jusqu'à pâte lisse qui se décolle des parois.",
+      "en": "Knead flour, sugar, salt, yeast, milk, and water 8 min until smooth and clearing bowl sides."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Cho từng miếng nhỏ 50 g bơ mềm vào nhồi tiếp 6 phút cho đến khi bơ hòa tan hoàn toàn và kéo được màng mỏng đàn hồi.",
+      "fr": "Incorporez les 50 g de beurre mou petit à petit et pétrissez 6 min jusqu'à pâte souple et satinée.",
+      "en": "Work in 50 g soft butter gradually and knead 6 min until glossy, smooth, and elastic."
+    },
+    {
+      "num": 3,
+      "icon": "clock",
+      "badge": "60'",
+      "image": "steps/step_3.png",
+      "vi": "Vê tròn khối bột cho vào tô quét chút dầu, đậy kín ủ ở nơi mát mẻ 60 phút đến khi nở gấp đôi.",
+      "fr": "Boulez dans un saladier huilé et laissez lever 60 min à couvert jusqu'à doublement de volume.",
+      "en": "Round into a lightly oiled bowl, cover, and proof 60 min until doubled."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Ấn xẹp khí, cán dẹt hình chữ nhật dài bằng chiều dài khuôn rồi cuộn tròn thật chắc tay, miết kín mép đặt vào khuôn đã phết bơ.",
+      "fr": "Dégazez, étalez en rectangle puis roulez bien serré ; posez soudure dessous dans le moule beurré.",
+      "en": "Deflate, pat into a rectangle matching tin length, roll tightly, and place seam-down in a buttered tin."
+    },
+    {
+      "num": 5,
+      "icon": "clock",
+      "badge": "50'",
+      "image": "steps/step_5.png",
+      "vi": "Ủ nở lần 2 khoảng 45–55 phút đến khi bột cao cách miệng khuôn 1.5 cm (nếu đậy nắp) hoặc nhô lên trên miệng 2 cm (nếu không nắp).",
+      "fr": "Laissez pousser 45–55 min jusqu'à 1,5 cm sous le bord (avec couvercle) ou bien bombé au-dessus.",
+      "en": "Proof 45–55 min until 1.5 cm shy of rim (if lidded) or domed 2 cm above tin (if open)."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "32'",
+      "image": "steps/step_6.png",
+      "vi": "Quét lớp sữa tươi mỏng (nếu không nắp), nướng lò 185°C trong 30–32 phút cho chín vàng đều; lấy ra khỏi khuôn ngay đặt trên vỉ nguội hẳn.",
+      "fr": "Cuisez 30–32 min à 185°C jusqu'à croûte blonde dorée ; démoulez aussitôt sur grille pour garder le moelleux.",
+      "en": "Bake at 185°C for 30–32 min until golden; turn out immediately onto a wire rack to cool completely."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Lấy ổ bánh ra khỏi khuôn NGAY sau khi ra lò đặt lên vỉ lưới thoáng — để yên trong khuôn hơi nóng đọng lại sẽ làm đáy bánh bị ướt và thắt eo!",
+    "fr": "Démoulez dès la sortie du four sur grille : la vapeur dans le moule ramollirait la croûte et tasserait la mie !",
+    "en": "Unmold immediately onto a wire rack—leaving hot bread in the tin traps steam and makes the sides collapse!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt phẩm để làm Croque-Monsieur, bánh mì nướng bơ mứt sáng hoặc bánh mì nướng kiểu Pháp Pain Perdu.",
+      "fr": "Roi du Croque-Monsieur, des tartines grillées au beurre et du Pain Perdu doré.",
+      "en": "Supreme for Croque-Monsieur, morning butter-and-jam toast, or custardy Pain Perdu."
+    },
+    {
+      "vi": "Cắt lát sẵn trữ ngăn đá trong túi zip, mỗi sáng nướng 2 phút thơm phức như mới ra lò.",
+      "fr": "Tranchez et congelez : 2 min au grille-pain le matin redonnent tout le parfum du beurre chaud.",
+      "en": "Pre-slice and freeze; 2 minutes in the toaster delivers fresh bakery warmth any morning."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

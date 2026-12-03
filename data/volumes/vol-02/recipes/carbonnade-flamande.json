@@ -1,0 +1,215 @@
+{
+  "id": "carbonnade-flamande",
+  "chapter_id": "01-north-northwest-butter",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "hauts-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "grand-est"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "regional",
+  "heritage_tags": [
+    "braise_cocotte",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Thành phố Lille · Flandre (Hauts-de-France)",
+    "fr": "Lille · Flandre (Hauts-de-France)",
+    "en": "Lille · Flanders (Hauts-de-France)"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Hauts-de-France",
+    "fr": "Nord & Ouest · Hauts-de-France",
+    "en": "North-West · Hauts-de-France"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Bò Hầm Bia Nâu Carbonnade Flandre",
+    "fr": "Carbonnade Flamande à la Bière",
+    "en": "Flemish Dark-Beer Beef Stew"
+  },
+  "phonetic": {
+    "ipa": "/kaʁ.bɔ.nad fla.mɑ̃d/",
+    "vi_read": "Các-bô-nát Phờ-la-măng",
+    "search_ascii": "carbonnade flamande bo ham bia nau lille hauts de france flandre"
+  },
+  "time": "140'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.85,
+      "label": {
+        "vi": "Ngọt Mạch Nha & Đậm Đà Miền Bắc",
+        "fr": "Malté, Doux-Acidulé & Réconfortant",
+        "en": "Malty, Sweet-Tangy & Hearty"
+      },
+      "note": {
+        "vi": "Đáp lời Bourguignon vùng nho, miền Bắc Pháp dùng bia nâu mạch nha cùng lát bánh mì gừng phết mù tạt tạo vị ngọt ấm caramel khó quên.",
+        "fr": "Réponse du Nord au Bourguignon : la bière brune et le pain d'épices moutardé lient la sauce en un velours malté.",
+        "en": "Northern France's answer to Bourguignon: malty dark abbey beer and mustard-spread gingerbread melt into a rich velvety glaze."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt nạc vai hoặc gầu bò cắt khối 4 cm",
+      "fr": "Paleron ou gîte de bœuf en cubes",
+      "en": "Beef chuck cut in 4 cm cubes",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Bia nâu/bia đen (Abbey / Dark Ale)",
+      "fr": "Bière brune d'abbaye",
+      "en": "Dark malty abbey beer",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Hành tây vàng thái lát mỏng",
+      "fr": "Oignons jaunes émincés",
+      "en": "Thinly sliced yellow onions",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Ba chỉ xông khói cắt thanh nhỏ",
+      "fr": "Lardons fumés",
+      "en": "Smoky bacon lardons",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Bánh mì gừng (hoặc bánh mì nâu) & Mù tạt Dijon",
+      "fr": "Pain d'épices et moutarde de Dijon",
+      "en": "Gingerbread (or dark bread) & Dijon",
+      "amount": "3 lát + 2 tbsp"
+    },
+    {
+      "vi": "Đường nâu mật mía & Giấm vang đỏ",
+      "fr": "Cassonade brune et vinaigre",
+      "en": "Dark brown sugar & vinegar",
+      "amount": "1 tbsp + 1 tbsp"
+    },
+    {
+      "vi": "Bơ lạt & Bó thảo mộc Bouquet Garni",
+      "fr": "Beurre doux et bouquet garni",
+      "en": "Butter & bouquet garni",
+      "amount": "30 g + 1 bó"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng bia cồn → Thay bằng 500 ml bia 0.0% mạch nha, hoặc 450 ml nước hầm bò + 1 tbsp mật mía + 1 tbsp giấm táo.",
+      "fr": "Sans alcool → Utilisez une bière brune 0% maltée ou 450 ml de bouillon + 1 c.à.s de cassonade et vinaigre.",
+      "en": "Alcohol-free → Use 0.0% malty dark beer, or 450 ml beef stock + 1 tbsp molasses/brown sugar + 1 tbsp cider vinegar."
+    },
+    {
+      "vi": "Bánh mì gừng → Thay bằng 3 lát bánh mì nâu phết 1 tbsp mật ong + 1/4 tsp bột quế + nhúm gừng bột trước khi phết mù tạt!",
+      "fr": "Pain d'épices → Tartinez 3 tranches de pain complet de miel, une pincée de cannelle et gingembre puis de moutarde.",
+      "en": "Gingerbread → Spread whole-wheat toast with 1 tbsp honey, a pinch of cinnamon/ginger, then Dijon mustard!"
+    },
+    {
+      "vi": "Bia nấu ăn → Chọn bia đen mạch nha ngọt dịu (Leffe Brune, bia nâu); tránh bia IPA vì khi cô đặc sẽ bị đắng gắt.",
+      "fr": "Choix de la bière → Prenez une bière brune ronde et maltée ; évitez les bières très houblonnées (IPA) trop amères.",
+      "en": "Beer pick → Pick malty abbey or dark ale; avoid hoppy IPAs which turn bitter when reduced."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "cocotte",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Áp chảo ba chỉ xông khói trong nồi gang với chút bơ, vớt riêng; áp chảo từng mẻ thịt bò lau khô cho nâu sậm cạnh rồi gắp ra.",
+      "fr": "Dorez les lardons en cocotte, réservez ; saisissez les cubes de bœuf bien secs à feu vif puis réservez.",
+      "en": "Crisp bacon in butter and set aside; brown patted-dry beef cubes in batches over high heat."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Hạ lửa vừa xào 400 g hành tây thái lát 10 phút tới vàng ngọt; rắc 1 tbsp đường nâu đảo thêm 2 phút cho lên màu caramel ấm.",
+      "fr": "Faites fondre les oignons 10 min, saupoudrez de cassonade brune et caramélisez 2 min.",
+      "en": "Cook sliced onions 10 min until golden; sprinkle dark brown sugar and caramelize 2 min."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Rưới 1 tbsp giấm vang đỏ tẩy đáy nồi cho dịu ngọt, xếp thịt bò, ba chỉ và bó Bouquet Garni trở lại nồi.",
+      "fr": "Déglacez au vinaigre pour équilibrer la douceur, puis remettez bœuf, lardons et bouquet garni.",
+      "en": "Deglaze with vinegar to brighten sweetness, then return beef, bacon, and bouquet garni."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Rót 500 ml bia nâu ngập xâm xấp thịt (thêm 100 ml nước hầm bò nếu cần); phết dày mù tạt Dijon lên 3 lát bánh mì gừng đặt úp mặt lên trên.",
+      "fr": "Versez la bière brune à hauteur ; posez dessus les tranches de pain d'épices tartinées de Dijon.",
+      "en": "Pour dark beer over meat; float mustard-slathered gingerbread slices right on top."
+    },
+    {
+      "num": 5,
+      "icon": "cocotte",
+      "badge": "105'",
+      "image": "steps/step_5.png",
+      "vi": "Đậy vung hầm thật nhỏ lửa 1 giờ 45 phút; thi thoảng khuấy nhẹ — bánh mì gừng sẽ tự tan biến vào nước bia tạo độ sánh bóng tuyệt diệu.",
+      "fr": "Couvrez et mijotez très doucement 1h45 : le pain d'épices fond lentement et épaissit naturellement la sauce.",
+      "en": "Cover and gently braise 1 hr 45 min; the gingerbread melts slowly into a glossy, spiced glaze."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Vớt bó thảo mộc, mở vung đun nhẹ 5 phút nếu muốn xốt sánh đậm hơn; nêm muối tiêu và dọn nóng cùng khoai tây chiên.",
+      "fr": "Retirez les herbes, rectifiez l'assaisonnement et servez brûlant avec des frites dorées.",
+      "en": "Discard herbs, adjust salt and pepper, and serve piping hot alongside crisp golden fries."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Bí mật kỳ diệu của vùng Flandre là miếng bánh mì gừng phết mù tạt đặt trên mặt nồi — không cần bột mì, bánh tự tan ra làm xốt sánh mịn thơm dịu gia vị!",
+    "fr": "Le pain d'épices moutardé remplace tout roux : il fond doucement et parfume la sauce d'une douceur épicée !",
+    "en": "Mustard-coated gingerbread replaces flour roux completely—melting gently into a spiced, satin-smooth glaze!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Chuẩn miền Bắc nước Pháp là ăn cùng khoai tây chiên giòn Frites để chấm trọn phần xốt bia nâu sánh óng.",
+      "fr": "Traditionnellement servie dans le Nord avec de vraies frites dorées pour saucer.",
+      "en": "Traditionally paired in Flanders with crisp golden frites for dipping into the malty glaze."
+    },
+    {
+      "vi": "Cũng cực ngon khi ăn kèm khoai tây nghiền bơ hoặc bánh mì nướng nóng giòn.",
+      "fr": "Délicieuse également avec une purée maison ou du pain de campagne grillé.",
+      "en": "Equally satisfying over creamy mashed potatoes or crusty country bread."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

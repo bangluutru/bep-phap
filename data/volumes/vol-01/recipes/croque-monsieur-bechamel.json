@@ -1,0 +1,222 @@
+{
+  "id": "croque-monsieur-bechamel",
+  "chapter_id": "01-mother-sauces-bistro",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "hauts-de-france",
+    "normandie"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic",
+    "cheese_wine"
+  ],
+  "origin_place": {
+    "vi": "Quán Café Boulevard des Capucines · Paris",
+    "fr": "Boulevard des Capucines · Paris",
+    "en": "Boulevard des Capucines · Paris"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Île-de-France",
+    "fr": "Paris & Val de Loire · Île-de-France",
+    "en": "Paris & Loire · Île-de-France"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Nướng Croque-Monsieur Béchamel",
+    "fr": "Croque-Monsieur Sauce Béchamel",
+    "en": "Croque-Monsieur with Béchamel"
+  },
+  "phonetic": {
+    "ipa": "/kʁɔk mə.sjø be.ʃa.mɛl/",
+    "vi_read": "Cờ-rốc mơ-xiơ Bê-sa-men",
+    "search_ascii": "croque monsieur bechamel xot me 1 banh mi nuong pho mai paris"
+  },
+  "time": "25'",
+  "servings": "2",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Béo Mịn Xốt Mẹ #1 Béchamel",
+        "fr": "Onctueux · Sauce Mère #1",
+        "en": "Velvety Mother Sauce #1"
+      },
+      "note": {
+        "vi": "Bánh mì café kinh điển Paris ra đời năm 1910: điểm làm nên đẳng cấp Bistro chính là lớp Xốt Mẹ #1 Béchamel thơm nhục đậu khấu nướng xém vàng.",
+        "fr": "Né dans un café parisien en 1910, son secret réside dans une Béchamel soyeuse parfumée à la noix de muscade.",
+        "en": "Born in a 1910 Paris café, its bistro magic comes from nutmeg-scented Mother Sauce #1 Béchamel broiled golden."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bánh mì gối ruột đặc (Pain de mie)",
+      "fr": "Tranches de pain de mie épais",
+      "en": "Thick white country bread slices",
+      "amount": "4 lát"
+    },
+    {
+      "vi": "Giăm bông nấu kiểu Paris (Jambon)",
+      "fr": "Jambon blanc de Paris",
+      "en": "Cooked Parisian ham slices",
+      "amount": "4 lát"
+    },
+    {
+      "vi": "Phô mai Gruyère / Emmental bào sợi",
+      "fr": "Gruyère ou Emmental râpé",
+      "en": "Grated Gruyère or Emmental",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Bơ lạt lên men & Bột mì đa dụng",
+      "fr": "Beurre doux et farine (Roux)",
+      "en": "Butter & flour (White Roux)",
+      "amount": "25 g + 25 g"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem không đường",
+      "fr": "Lait entier tiède",
+      "en": "Warm whole milk",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Mù tạt Dijon mịn",
+      "fr": "Moutarde de Dijon",
+      "en": "Smooth Dijon mustard",
+      "amount": "2 tsp"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, muối & tiêu trắng",
+      "fr": "Noix de muscade, sel, poivre blanc",
+      "en": "Grated nutmeg, salt & white pepper",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Pain de mie → Dùng bánh mì sandwich lát dày (loại vuông ít đường tại tiệm bánh hoặc siêu thị) để khi nướng giòn rụm không bị ngọt.",
+      "fr": "Pain de mie → Choisissez un pain de mie peu sucré en tranches épaisses ou du pain de campagne.",
+      "en": "Pain de mie → Choose thick-cut low-sugar sandwich bread or country sourdough loaf."
+    },
+    {
+      "vi": "Jambon de Paris → Mua thịt nguội giăm bông vai (Cooked Ham) ở siêu thị Annam, Lotte, WinMart hoặc thịt nguội thủ công.",
+      "fr": "Jambon de Paris → Remplacez par un jambon cuit artisanal peu fumé et finement tranché.",
+      "en": "Paris ham → Any thinly sliced mild cooked ham from the deli counter works smoothly."
+    },
+    {
+      "vi": "Phô mai Gruyère → Dùng Emmental lát/bào, hoặc trộn Cheddar vàng dịu + Mozzarella để lớp mặt phồng thơm bắt mắt.",
+      "fr": "Gruyère → Emmental ou Comté jeune, voire un mélange Cheddar doux et Mozzarella.",
+      "en": "Gruyère → Emmental, young Comté, or mild Cheddar blended with Mozzarella melts beautifully."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu Roux trắng: đun chảy 25 g bơ ở lửa vừa, rắc 25 g bột mì đảo đều tay 2 phút cho bột chín mùi thơm dịu nhưng vẫn giữ màu trắng ngà.",
+      "fr": "Roux blanc : faites fondre le beurre, ajoutez la farine et fouettez 2 min sans laisser colorer.",
+      "en": "Make white roux: melt butter over medium heat, whisk in flour 2 min until fragrant without browning."
+    },
+    {
+      "num": 2,
+      "icon": "whisk",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Rót từ từ sữa ấm từng đợt, vừa rót vừa khuấy phới lồng tới khi Xốt Béchamel sánh mượt; nêm muối, tiêu trắng và 1 nhúm nhục đậu khấu.",
+      "fr": "Versez le lait tiède peu à peu en fouettant jusqu'à épaississement ; assaisonnez de sel, poivre et muscade.",
+      "en": "Gradually whisk in warm milk until thick and velvety; season with salt, white pepper, and nutmeg."
+    },
+    {
+      "num": 3,
+      "icon": "knife",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Nướng sơ 4 lát bánh mì trong lò 2 phút cho hơi se mặt giúp bánh không bị ỉu khi phết xốt.",
+      "fr": "Faites légèrement toaster les 4 tranches de pain pour qu'elles restent croustillantes sous la sauce.",
+      "en": "Lightly toast all four bread slices so they stay crisp beneath the rich Béchamel."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Phết mù tạt Dijon lên 2 lát đáy, xếp giăm bông gấp sóng, rắc nửa phần phô mai bào và 2 thìa Béchamel, đậy lát bánh còn lại lên trên.",
+      "fr": "Tartinez de Dijon, garnissez de jambon, moitié du fromage et Béchamel, puis refermez le sandwich.",
+      "en": "Spread Dijon on two slices, layer folded ham, half the cheese, and Béchamel, then top with remaining bread."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Phủ đều lớp Xốt Béchamel còn lại kín mặt trên bánh mì, rắc đầy phô mai Gruyère bào (biến tấu thành xốt Mornay khi chảy quyện).",
+      "fr": "Nappez généreusement le dessus de Béchamel puis couvrez du reste de Gruyère râpé.",
+      "en": "Spread remaining Béchamel evenly over the tops and blanket with the rest of the grated cheese."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò 210°C trong 6–7 phút (hoặc bật lửa trên 2 phút cuối) đến khi mặt bánh phồng xém vàng óng; cắt đôi ăn nóng.",
+      "fr": "Enfournez à 210°C pendant 6–7 min jusqu'à un gratin doré et bullant ; tranchez en diagonale.",
+      "en": "Bake at 210°C for 6–7 min until blistered and golden brown; slice diagonally and serve hot."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Muốn biến thành Croque-Madame? Chỉ cần ốp la thêm 1 quả trứng gà lòng đào đặt lên đỉnh bánh — nhìn giống chiếc mũ rộng vành quý cô Paris!",
+    "fr": "Envie d'un Croque-Madame ? Posez simplement un œuf au plat coulant au sommet du sandwich gratiné !",
+    "en": "Turn this into a Croque-Madame anytime by crowning the blistered sandwich with a runny sunny-side-up egg!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng ngay bằng dao nĩa kiểu quán café Paris để lớp vỏ giòn quyện xốt Béchamel ấm mượt.",
+      "fr": "Dégustez bien chaud au couteau et à la fourchette comme en brasserie parisienne.",
+      "en": "Eat hot with knife and fork like a Paris café regular while the crust is crackling."
+    },
+    {
+      "vi": "Kèm dưa chuột bao tử Cornichons chua giòn và xà lách trộn giấm để giảm ngấy tuyệt vời.",
+      "fr": "Servez avec des cornichons croquants et une petite salade verte vinaigrée.",
+      "en": "Serve beside tart cornichons and a crisp mustard-dressed green salad."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

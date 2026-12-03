@@ -1,0 +1,231 @@
+{
+  "id": "tarte-au-chocolat-ganache",
+  "chapter_id": "ch03",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Tart Sô-cô-la Bóng Gương (Tarte Chocolat)",
+    "fr": "Tarte au Chocolat Noir & Fleur de Sel",
+    "en": "Glossy Dark Chocolate Ganache Tart"
+  },
+  "phonetic": {
+    "ipa": "/taʁt o ʃɔ.kɔ.la/",
+    "vi_read": "Tác-tơ ô Sô-cô-la",
+    "search_ascii": "tarte au chocolat noir ganache fleur de sel paris tart"
+  },
+  "time": "50'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.65,
+      "label": {
+        "vi": "Nhũ Tương Ganache & Hoa Muối Biển",
+        "fr": "Émulsion Ganache & Fleur de Sel",
+        "en": "Ganache Emulsion & Sea Salt"
+      },
+      "note": {
+        "vi": "Khuấy chậm bằng phới dẹt từ tâm ra giúp chất béo bơ ca cao liên kết hoàn hảo với nước kem mà không lẫn bọt khí.",
+        "fr": "Mélanger lentement à la maryse depuis le centre crée une émulsion miroir sans aucune bulle.",
+        "en": "Slow spatula stirring from the center binds cocoa butter and cream into bubble-free dark silk."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ Pâte Sucrée ca cao nướng mù (khuôn 22 cm)",
+      "fr": "Fond de pâte sucrée cacao cuit",
+      "en": "Blind-baked cocoa crust",
+      "amount": "1 đế (22 cm)"
+    },
+    {
+      "vi": "Sô-cô-la đen 65–70% băm nhuyễn",
+      "fr": "Chocolat noir 65–70 % haché",
+      "en": "Finely chopped 70% chocolate",
+      "amount": "240 g"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream 35%)",
+      "fr": "Crème liquide entière",
+      "en": "Heavy cream",
+      "amount": "220 ml"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "50 ml"
+    },
+    {
+      "vi": "Bơ lạt mềm cắt khối nhỏ",
+      "fr": "Beurre doux en dés",
+      "en": "Soft unsalted butter",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Hoa muối biển (Fleur de sel)",
+      "fr": "Fleur de sel de Guérande",
+      "en": "Flaky sea salt",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Độ ngọt vừa khẩu vị người Việt → Dùng sô-cô-la 65–70% không cần thêm đường; nếu thích vị dịu hơn phối 160 g đen 70% + 80 g sô-cô-la sữa.",
+      "fr": "Plus doux → Remplacer un tiers du chocolat noir par du chocolat au lait 40 %.",
+      "en": "Milder sweetness → Blend 160 g 70% dark chocolate with 80 g milk chocolate for kids."
+    },
+    {
+      "vi": "Phiên bản không lò nướng → Nghiền 200 g bánh quy bơ ca cao trộn 80 g bơ chảy ép chặt đáy khuôn, cất lạnh 30 phút rồi đổ ganache vẫn…",
+      "fr": "Sans cuisson → Un fond de biscuits sablés cacao mixés au beurre fondu fonctionne à merveille.",
+      "en": "No-bake crust → Press 200 g crushed cocoa butter cookies with 80 g melted butter into the pan and chill."
+    },
+    {
+      "vi": "Bản thuần chay (Vegan) siêu mượt → Thay kem tươi & bơ bằng 250 ml nước cốt dừa béo đặc + 2 tbsp dầu dừa tinh luyện cực kỳ ăn ý!",
+      "fr": "Version végétale → Remplacer crème et beurre par 250 ml de crème de coco épaisse.",
+      "en": "Dairy-free silk → Swap heavy cream and butter for 250 ml thick coconut cream."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Nướng mù vỏ Pâte Sucrée (thay 20 g bột mì bằng 20 g bột ca cao không đường) ở 175°C trong 20 phút tới thơm giòn; để nguội hoàn toàn.",
+      "fr": "Cuire à blanc le fond de pâte sucrée au cacao 20 min à 175 °C puis refroidir complètement.",
+      "en": "Blind-bake cocoa sweet tart shell 20 min at 175°C until crisp and fragrant; cool completely."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Băm thật nhỏ 240 g sô-cô-la đen (băm càng nhỏ tan càng đều bóng) cho vào tô sứ chịu nhiệt.",
+      "fr": "Hacher très finement les 240 g de chocolat noir dans un grand cul-de-poule.",
+      "en": "Finely chop 240 g dark chocolate into uniform shavings and place in a heatproof bowl."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Đun 220 ml kem tươi và 50 ml sữa tươi vừa sôi lăn tăn mép nồi (không đun cạn bốc hơi mạnh).",
+      "fr": "Porter la crème et le lait à frémissement doux sans laisser réduire.",
+      "en": "Bring heavy cream and milk just to a gentle simmer around the pot edges."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ 1/3 kem nóng lên sô-cô-la, khuấy tròn nhỏ ngay chính giữa tô (Kỹ thuật Nhũ tương) tạo nhân bóng dẻo; lặp lại với 2/3 kem còn lại (tránh đánh tạo bọt khí).",
+      "fr": "Verser en trois fois en frictionnant au centre à la maryse pour créer un noyau élastique et brillant.",
+      "en": "Pour hot cream in 3 additions, stirring small tight circles at the center with a spatula (no air bubbles)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Khi ganache hạ về 40°C, thêm 45 g bơ mềm khuấy nhẹ tới khi bề mặt láng mịn soi gương được.",
+      "fr": "À 40 °C, incorporer les 45 g de beurre mou jusqu'à obtenir un miroir noir parfait.",
+      "en": "Once ganache cools to 40°C, stir in 45 g soft butter until the surface gleams like black glass."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Rót ganache vào vỏ tart nguội, lắc nhẹ phẳng mặt; để mát 2 giờ cho định hình rồi rắc nhẹ vài tinh thể hoa muối biển ngay trước khi cắt.",
+      "fr": "Couler dans le fond, laisser figer 2 h au frais et parsemer de fleur de sel au service.",
+      "en": "Pour into cooled shell, jiggle smooth, chill 2 hours until set, and scatter flaky sea salt before slicing."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Tuyệt đối dùng phới dẹt (Spatula) thay phới lồng khi trộn ganache — phới lồng bơm khí sẽ làm mặt bánh bị rỗ mờ!",
+    "fr": "Utilisez toujours une maryse, jamais un fouet, pour garder le miroir impeccable de la ganache.",
+    "en": "Always stir ganache with a rubber spatula, never a whisk, to keep the mirror finish spotless."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Để bánh ra nhiệt độ phòng 15 phút trước khi ăn để ganache mềm tan mịn mượt cùng cà phê đen hoặc trà đỏ.",
+      "fr": "Sortir 15 min avant dégustation pour un fondant parfait avec un espresso ou un vin doux.",
+      "en": "Temper 15 minutes at room temp before serving so the ganache melts effortlessly on the tongue."
+    },
+    {
+      "vi": "Rắc nhẹ chút bột ca cao không đường và ăn kèm một thìa kem Crème fraîche lạnh để cân bằng độ đậm.",
+      "fr": "Une cuillerée de crème fraîche froide ou des framboises équilibrent l'intensité du cacao.",
+      "en": "Pair with cold unsweetened crème fraîche or tart berries to balance the 70% cocoa intensity."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vỏ tart ca cao giòn rụm ôm lớp ganache sô-cô-la 70% bóng như mặt gương, điểm vài tinh thể hoa muối biển lấp lánh",
+    "fr": "Pâte sucrée au cacao garnie d'une ganache noire 70 % miroir, rehaussée d'une pointe de fleur de sel",
+    "en": "Crisp cocoa pastry shell filled with mirror-glossy 70% dark chocolate ganache and flaky sea salt"
+  },
+  "story": {
+    "vi": "Đỉnh cao của chủ nghĩa tối giản Paris: không bột bắp, không nướng lại nhân — chỉ cần kỹ thuật nhũ tương (Émulsion) giữa kem tươi nóng, sô-cô-la đơn vùng và bơ lên men Pháp.",
+    "fr": "Sommet du minimalisme parisien : une simple émulsion parfaite de chocolat grand cru, de crème et de beurre.",
+    "en": "Pure Parisian minimalism: no baking the filling—just a flawless silky emulsion of fine dark chocolate, cream, and butter."
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Sô-cô-la ca cao đơn vùng Việt Nam (Marou Tiền Giang/Bến Tre 70% do hai nhà sáng lập Pháp làm tại Việt Nam) tạo nên chiếc Tarte au Chocolat đẳng cấp quốc tế!",
+    "fr": "Pont Vietnam–France : un chocolat noir 70 % d'origine Vietnam (type Marou) sublime cette tarte par ses notes fruitées.",
+    "en": "Franco-Vietnamese bridge: Single-origin 70% Vietnamese dark chocolate (like French-founded Marou) gives this tart world-class depth."
+  }
+}

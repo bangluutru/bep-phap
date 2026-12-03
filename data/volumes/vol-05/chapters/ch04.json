@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 4 · Bánh Nướng Bơ Cháy, Sô-cô-la & Gâteau Opéra",
+    "fr": "Chap. 4 · Gâteaux de Voyage, Chocolat & Opéra",
+    "en": "Ch.4 · Brown-Butter Cakes, Molten Chocolate & Opéra"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Bánh Nướng Bơ Cháy, Sô-cô-la & Gâteau Opéra",
+    "fr": "CH.4 · Gâteaux de Voyage, Chocolat & Opéra",
+    "en": "CH.4 · Brown-Butter Cakes, Molten Chocolate & Opéra"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Bánh Nướng Bơ…",
+    "fr": "Ch.4 · Gâteaux de…",
+    "en": "Ch.4 · Brown-Butter…"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "madeleines-de-commercy",
+    "financiers-beurre-noisette",
+    "fondant-au-chocolat-coeur-coulant",
+    "gateau-opera-cafe-chocolat"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · ĐÔNG – TRUNG · LYON & ALPS",
+      "fr": "CHAPITRE 4 · EST, BOURGOGNE & ALPES",
+      "en": "CHAPTER 4 · EAST, BURGUNDY, LYON & ALPS"
+    },
+    "title": {
+      "vi": "Bánh Nướng Bơ Cháy, Sô-cô-la & Gâteau Opéra",
+      "fr": "Gâteaux de Voyage, Chocolat & Opéra",
+      "en": "Brown-Butter Cakes, Molten Chocolate & Opéra"
+    },
+    "lead": {
+      "vi": "Madeleine gù cao, Financier bơ nâu hạt dẻ, Fondant nhân chảy ấm nóng và kiệt tác 6 tầng Opéra cà phê",
+      "fr": "Madeleines bossues, financiers au beurre noisette, fondant coulant et gâteau Opéra au café",
+      "en": "Domed madeleines, brown-butter financiers, molten chocolate fondant, and six-layer coffee Opéra cake"
+    },
+    "landmark_name": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "landmark_place": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "story": {
+      "vi": "Bơ nấu nâu hạt dẻ (Beurre Noisette) và cú sốc nhiệt lạnh-nóng là hai tuyệt kỹ vàng của bánh nướng nhỏ kiểu Pháp.",
+      "fr": "Le beurre noisette et le choc thermique froid-chaud signent le parfum et la bosse des petits gâteaux français.",
+      "en": "Nutty brown butter and cold-to-hot oven shock create the signature aroma and dome of French tea cakes."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Trứng gà tươi",
+        "Bơ lạt nấu bơ nâu (Beurre Noisette)",
+        "Sô-cô-la đen 70% chất lượng cao"
+      ],
+      "fr": [
+        "Œufs frais",
+        "Beurre doux (pour noisette)",
+        "Chocolat noir 70 %"
+      ],
+      "en": [
+        "Fresh eggs",
+        "Unsalted butter (to brown)",
+        "70% dark chocolate"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Bơ nấu nâu hạt dẻ (Beurre Noisette) và cú sốc nhiệt lạnh-nóng là hai tuyệt kỹ vàng của bánh nướng nhỏ kiểu Pháp.</span>",
+      "fr": "<b>Note chap. 4 :</b><span>Le beurre noisette et le choc thermique froid-chaud signent le parfum et la bosse des petits gâteaux français.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>Nutty brown butter and cold-to-hot oven shock create the signature aroma and dome of French tea cakes.</span>"
+    },
+    "card_descs": {
+      "madeleines-de-commercy": {
+        "vi": "Chiếc bánh vỏ sò vàng óng có chiếc 'gù bụng' (Bosse) phồng cao đặc trưng, thơm nức bơ nâu, mật ong và vỏ…",
+        "fr": "Coquillages dorés à la célèbre bosse rebondie, parfumés au beurre noisette, miel et zeste de citron",
+        "en": "Golden scalloped shell cakes boasting the iconic tall hump, scented with brown butter, honey, and lemon zest"
+      },
+      "financiers-beurre-noisette": {
+        "vi": "Những thỏi vàng nhỏ giòn mép, ẩm bùi bên trong với hương bơ nâu hạt dẻ hòa bột hạnh nhân rang say đắm",
+        "fr": "Petits lingots dorés aux bords croquants et cœur fondant, parfumés au beurre noisette et à l'amande",
+        "en": "Crisp-edged golden ingot cakes bursting with nutty brown butter and toasted almond tenderness"
+      },
+      "fondant-au-chocolat-coeur-coulant": {
+        "vi": "Lớp vỏ mỏng nóng hổi vừa chạm muỗng đã vỡ òa dòng suối sô-cô-la đen 70% sóng sánh đậm đặc thơm bơ",
+        "fr": "Une croûte fine qui cède sous la cuillère pour libérer un cœur brûlant de chocolat noir fluide",
+        "en": "Delicate warm chocolate crust yielding at the touch of a spoon to a rich flowing river of 70% dark chocolate"
+      },
+      "gateau-opera-cafe-chocolat": {
+        "vi": "Kiệt tác kiến trúc 6 tầng mỏng dưới 3.5 cm: bạt hạnh nhân Joconde thấm cà phê đậm, kem bơ cà phê, ganache…",
+        "fr": "Chef-d'œuvre d'architecture : biscuit Joconde imbibé au café, crème au beurre café, ganache noire et glaçage miroir",
+        "en": "Architectural six-layer Parisian torte: espresso-soaked almond Joconde sponge, coffee buttercream, dark ganache &…"
+      }
+    }
+  }
+}

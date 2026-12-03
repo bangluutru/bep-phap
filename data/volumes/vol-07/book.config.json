@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 7 — Đông – Trung Pháp: Lyon, Bourgogne & Alps",
+    "fr": "Bếp Pháp Vol. 7 — Lyon, Bourgogne, Alsace & Sommets Alpins",
+    "en": "Bếp Pháp Vol. 7 — Lyon, Burgundy, Alsace & Alpine Hearths"
+  },
+  "subtitle": {
+    "vi": "16 món đậm đà miền Đông–Trung: Choucroute, Œufs en Meurette, Salade Lyonnaise, Quenelles, Fondue & Truffade",
+    "fr": "16 grands plats : Choucroute, Œufs en Meurette, Salade Lyonnaise, Quenelles Nantua, Fondue & Raclette",
+    "en": "16 hearty classics: Alsace Choucroute, Œufs en Meurette, Salade Lyonnaise, Quenelles, Fondue & Raclette"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-pinot",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#7A283B",
+    "ring_dash_color": "#C99936",
+    "ring_sub": "Bếp Pháp · Tập 7 · Đông – Trung Pháp: Lyon, Bourgogne & Alps",
+    "badge": {
+      "vi": "TẬP 7 · ĐÔNG – TRUNG: LYON & ALPS",
+      "fr": "TOME 7 · BOURGOGNE, ALSACE, LYON & ALPES",
+      "en": "VOL. 7 · BURGUNDY, ALSACE, LYON & ALPS"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 7",
+      "fr": "Bếp Pháp · Volume 7",
+      "en": "Bếp Pháp · Volume 7"
+    },
+    "title_sub": {
+      "vi": "Đông – Trung Pháp: Lyon, Bourgogne & Alps",
+      "fr": "Lyon, Bourgogne, Alsace & Sommets Alpins",
+      "en": "Lyon, Burgundy, Alsace & Alpine Hearths"
+    },
+    "subtitle": {
+      "vi": "16 món đậm đà miền Đông–Trung: Choucroute, Œufs en Meurette, Salade Lyonnaise, Quenelles, Fondue & Truffade",
+      "fr": "16 grands plats : Choucroute, Œufs en Meurette, Salade Lyonnaise, Quenelles Nantua, Fondue & Raclette",
+      "en": "16 hearty classics: Alsace Choucroute, Œufs en Meurette, Salade Lyonnaise, Quenelles, Fondue & Raclette"
+    },
+    "footer": {
+      "vi": "TERROIR × SAVOIR-FAIRE · 16 CÔNG THỨC TẬP 7",
+      "fr": "TERROIR × SAVOIR-FAIRE · 16 RECETTES VOL. 7",
+      "en": "TERROIR × SAVOIR-FAIRE · 16 RECIPES VOL. 7"
+    },
+    "hello": {
+      "vi": "<b>Bon appétit!</b> Chào mừng bạn mở trang sách Bếp Pháp!",
+      "fr": "<b>Bon appétit !</b> Bienvenue dans ce carnet de cuisine française !",
+      "en": "<b>Bon appétit!</b> Welcome into this chapter of French home cooking!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 7 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 7",
+      "en": "bếp pháp culinary handbook · volume 7"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "monsieur_paul_lyon",
+      "chef_henri_paris",
+      "madame_claire_normandie"
+    ],
+    "mentor_colors": [
+      "#7A283B",
+      "#233D5E",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#7A283B",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 7 · ĐÔNG – TRUNG PHÁP: LYON, BOURGOGNE & ALPS",
+      "q": "Kinh Đô Ẩm Thực Lyon, Đồi Nho & Lò Sưởi Núi Tuyết",
+      "story": "Từ Alsace–Lorraine vang trắng thơm thảo mộc, đồi nho đỏ Bourgogne, các quán Bouchon huyền thoại của các Mères Lyonnaises đến những nồi lẩu phô mai bốc khói giữa đỉnh tuyết Alps — Tập 7 là bản trường ca ấm áp của miền Đông–Trung nước Pháp.",
+      "mentors_head": "3 CỐ VẤN ĐỒNG HÀNH TẬP 7",
+      "mentors": [
+        [
+          "Ông Paul · Lyon & Bourgogne",
+          "Dẫn dắt kỹ thuật cốt lõi và chuẩn vị vùng miền của tập sách."
+        ],
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Gợi ý chọn bơ, gia vị và mẹo thay thế nguyên liệu thực tế tại nhà."
+        ],
+        [
+          "Bà Claire · Normandie",
+          "Khóa nhịp lửa, thời gian nướng–hầm và cách bày biện bàn ăn Pháp."
+        ]
+      ],
+      "b_right": "NGUYÊN TẮC VÀNG KHI THỰC HÀNH",
+      "w_title": "1. Chuẩn Bị Sẵn Sàng (Mise en Place)",
+      "w_rules_title": "3 Bí quyết thành công ngay lần đầu",
+      "w_r1": [
+        "Cân đong chính xác nguyên liệu",
+        "Đọc trọn 6 bước và cân sẵn bơ, bột, gia vị trước khi bật bếp"
+      ],
+      "w_r2": [
+        "Tôn trọng nhiệt độ và thời gian nghỉ",
+        "Nhiệt độ phòng, ủ lạnh hay hầm lửa nhỏ quyết định 80% độ ngon"
+      ],
+      "w_r3": [
+        "Linh hoạt nguyên liệu Việt Nam",
+        "Tận dụng bảng gợi ý thay thế và phiên bản 0% cồn cuối mỗi trang"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Mỗi món đều có phiên âm IPA & cách đọc ngắn để bạn gọi tên chuẩn như người Paris!"
+    },
+    "fr": {
+      "b_left": "VOL. 7 · LYON, BOURGOGNE, ALSACE & SOMMETS ALPINS",
+      "q": "Capitale de la Gastronomie, Vignobles & Chalets",
+      "story": "De l'Alsace viticole aux grands crus bourguignons, des bouchons des Mères lyonnaises aux chalets savoyards, le Tome 7 célèbre la générosité de l'Est.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 7",
+      "mentors": [
+        [
+          "Monsieur Paul · Lyon",
+          "Guide les gestes clés et l'équilibre des saveurs."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Partage ses astuces d'ingrédients et d'équivalences maison."
+        ],
+        [
+          "Madame Claire · Normandie",
+          "Veille aux cuissons justes et à l'art de la table française."
+        ]
+      ],
+      "b_right": "RÈGLES D'OR EN CUISINE",
+      "w_title": "1. La Mise en Place avant tout",
+      "w_rules_title": "3 Clés pour réussir dès la première fois",
+      "w_r1": [
+        "Peser avec précision",
+        "Préparer chaque ingrédient avant d'allumer le feu"
+      ],
+      "w_r2": [
+        "Respecter températures et repos",
+        "Chaleur douce ou repos au frais font la texture"
+      ],
+      "w_r3": [
+        "Adapter avec justesse",
+        "Chaque fiche propose des alternatives pratiques sans alcool"
+      ],
+      "an_tip": "<b>Astuce :</b> Chaque recette inclut sa prononciation IPA et son équilibre des 5 notes."
+    },
+    "en": {
+      "b_left": "VOL. 7 · LYON, BURGUNDY, ALSACE & ALPINE HEARTHS",
+      "q": "France's Gastronomic Capital, Vineyards & Alpine Chalets",
+      "story": "From Alsace wine villages and Burgundy slopes to Lyon's legendary Bouchons and snowbound Alpine chalets, Volume 7 celebrates France's warmest, most convivial tables.",
+      "mentors_head": "YOUR VOLUME 7 MENTORS",
+      "mentors": [
+        [
+          "Monsieur Paul · Lyon",
+          "Guides the core French techniques and flavor balance."
+        ],
+        [
+          "Chef Henri · Paris",
+          "Shares practical ingredient tips and home-cook swaps."
+        ],
+        [
+          "Madame Claire · Normandy",
+          "Masters heat timing, finishing touches, and French table craft."
+        ]
+      ],
+      "b_right": "GOLDEN HOME-KITCHEN RULES",
+      "w_title": "1. Start with Calm Mise en Place",
+      "w_rules_title": "Three keys to first-try success",
+      "w_r1": [
+        "Weigh ingredients upfront",
+        "Measure butter, flour, and aromatics before heating the pan"
+      ],
+      "w_r2": [
+        "Honor temperature & resting",
+        "Gentle heat and proper chilling create authentic French texture"
+      ],
+      "w_r3": [
+        "Use practical local swaps",
+        "Every spread includes real Vietnam swaps and 0% alcohol options"
+      ],
+      "an_tip": "<b>Kitchen Tip:</b> Every dish includes IPA phonetics and 5-note balance guidance!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Dẫn Nhập <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · 4 Chương Tập 7 <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Intro <b>p.3–4</b> · Saisons <b>p.7–8</b> · 4 Chapitres <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Intro <b>p.3–4</b> · Seasons <b>p.7–8</b> · 4 Chapters <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "HƯƠNG VỊ XUÂN – HẠ",
+      "sl": "Nguyên liệu tươi sáng, chua thanh, thảo mộc vườn và trái cây chín mọng",
+      "hr": "HƯƠNG VỊ THU – ĐÔNG",
+      "sr": "Nồi hầm ấm áp, bơ cháy thơm nồng, phô mai tan chảy và bánh lò nóng"
+    },
+    "fr": {
+      "hl": "SAVEURS PRINTEMPS–ÉTÉ",
+      "sl": "Produits frais, herbes du jardin, agrumes et fruits de saison",
+      "hr": "SAVEURS AUTOMNE–HIVER",
+      "sr": "Mijotés réconfortants, beurre noisette, fromages et four chaud"
+    },
+    "en": {
+      "hl": "SPRING–SUMMER TABLE",
+      "sl": "Bright herbs, fresh citrus, tender produce, and sunlit flavors",
+      "hr": "AUTUMN–WINTER TABLE",
+      "sr": "Cozy braises, brown butter, melted cheese, and warm oven bakes"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#7A283B",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "BẢN ĐỒ 4 CHƯƠNG TẬP 7",
+      "fr": "CARTE DES 4 CHAPITRES · VOL. 7",
+      "en": "FOUR CHAPTERS OF VOLUME 7"
+    },
+    "right_banner": {
+      "vi": "ĐIỂM NHẤN TERROIR & KỸ PHÁP",
+      "fr": "TERROIR & SAVOIR-FAIRE",
+      "en": "TERROIR & TECHNIQUE HIGHLIGHTS"
+    },
+    "essay_title": {
+      "vi": "Kinh Đô Ẩm Thực Lyon, Đồi Nho & Lò Sưởi Núi Tuyết",
+      "fr": "Capitale de la Gastronomie, Vignobles & Chalets",
+      "en": "France's Gastronomic Capital, Vineyards & Alpine Chalets"
+    },
+    "essay_body": {
+      "vi": "Từ Alsace–Lorraine vang trắng thơm thảo mộc, đồi nho đỏ Bourgogne, các quán Bouchon huyền thoại của các Mères Lyonnaises đến những nồi lẩu phô mai bốc khói giữa đỉnh tuyết Alps — Tập 7 là bản trường ca ấm áp của miền Đông–Trung nước Pháp.",
+      "fr": "De l'Alsace viticole aux grands crus bourguignons, des bouchons des Mères lyonnaises aux chalets savoyards, le Tome 7 célèbre la générosité de l'Est.",
+      "en": "From Alsace wine villages and Burgundy slopes to Lyon's legendary Bouchons and snowbound Alpine chalets, Volume 7 celebrates France's warmest, most convivial tables."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Công Thức Tập 7",
+      "fr": "4 Chapitres · 16 Recettes Vol. 7",
+      "en": "4 Chapters · 16 Recipes Vol. 7"
+    },
+    "table_rows": [
+      {
+        "color": "#4A6B54",
+        "cols": {
+          "vi": [
+            "Ch.1 · Alsace &…",
+            "Bắp Cải Muối Hầm Thịt, Nồi Gốm Ba Thịt Hầm Vang…",
+            "Choucroute Garnie bắp cải muối, nồi hầm Baeckeoffe, mì tươi…"
+          ],
+          "fr": [
+            "Ch.1 · Alsace &…",
+            "Choucroute Garnie Alsacienne au Riesling…",
+            "Choucroute garnie, Baeckeoffe aux trois viandes, Spätzle au…"
+          ],
+          "en": [
+            "Ch.1 · Alsace &…",
+            "Alsace Choucroute Garnie with Riesling, Alsace…",
+            "Classic Choucroute Garnie, three-meat Baeckeoffe, buttered…"
+          ]
+        }
+      },
+      {
+        "color": "#7A283B",
+        "cols": {
+          "vi": [
+            "Ch.2 · Bourgogne &…",
+            "Trứng Chần Xốt Vang Đỏ, Gà Hầm Vang Vàng Jura &…",
+            "Trứng chần vang đỏ Œufs en Meurette, gà hầm nấm Jura, giăm bông…"
+          ],
+          "fr": [
+            "Ch.2 · Bourgogne & Jura…",
+            "Œufs en Meurette à la Bourguignonne, Poulet au Vin…",
+            "Œufs en Meurette, Poulet au Vin Jaune & morilles, Jambon…"
+          ],
+          "en": [
+            "Ch.2 · Burgundy & Jura…",
+            "Burgundy Red-Wine Poached Eggs, Jura Chicken in…",
+            "Burgundy wine-poached eggs, Jura creamy morel chicken, parsleyed…"
+          ]
+        }
+      },
+      {
+        "color": "#9C4A2D",
+        "cols": {
+          "vi": [
+            "Ch.3 · Bouchon Lyon…",
+            "Salad Lyon Ba Chỉ & Trứng Chần, Chả Cá Nướng Phồng…",
+            "Salade Lyonnaise trứng chần, chả cá Quenelles xốt Nantua, gà om…"
+          ],
+          "fr": [
+            "Ch.3 · Bouchons…",
+            "Salade Lyonnaise aux Lardons & Œuf Poché…",
+            "Salade Lyonnaise, Quenelles sauce Nantua, Poulet au vinaigre et…"
+          ],
+          "en": [
+            "Ch.3 · Lyon Bouchons…",
+            "Classic Salade Lyonnaise with Poached Egg, Lyon…",
+            "Warm bacon Salade Lyonnaise, souffléed fish Quenelles, tangy…"
+          ]
+        }
+      },
+      {
+        "color": "#233D5E",
+        "cols": {
+          "vi": [
+            "Ch.4 · Savoie, Alps &…",
+            "Lẩu Phô Mai Ba Loại, Tiệc Phô Mai Nướng Khoai Tây…",
+            "Lẩu phô mai Fondue Savoyarde, tiệc Raclette khoai nóng, khoai…"
+          ],
+          "fr": [
+            "Ch.4 · Alpes, Savoie &…",
+            "Fondue Savoyarde aux Trois Fromages, Raclette de…",
+            "Fondue savoyarde, Raclette d'alpage, Truffade auvergnate et…"
+          ],
+          "en": [
+            "Ch.4 · Alps, Savoy &…",
+            "Savoyard Three-Cheese Alpine Fondue, Alpine Melted…",
+            "Alpine cheese Fondue, bubbling Raclette, stretchy Auvergne…"
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Hành trình Tập 7:</b> 16 công thức chọn lọc với định lượng gam/ml chuẩn xác, 6 bước minh họa màu nước và hướng dẫn mua nguyên liệu tại Việt Nam.",
+      "fr": "<b>Parcours Vol. 7 :</b> 16 recettes illustrées étape par étape à l'aquarelle avec grammages précis et astuces terroir.",
+      "en": "<b>Volume 7 Journey:</b> 16 curated recipes with gram-accurate ratios, 6 watercolor step panels, and practical swaps."
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ chương để đi thẳng đến nhóm món yêu thích trong Tập 7.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 7.",
+      "en": "Tap any card to jump directly into that Volume 7 chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "ch01",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.1 · Alsace &…",
+          "fr": "Ch.1 · Alsace &…",
+          "en": "Ch.1 · Alsace &…"
+        },
+        "place": {
+          "vi": "Đông – Trung · Lyon & Alps",
+          "fr": "Est, Bourgogne & Alpes",
+          "en": "East, Burgundy, Lyon & Alps"
+        },
+        "signature": {
+          "vi": "Bắp Cải Muối Hầm Thịt, Nồi Gốm Ba Thịt Hầm…",
+          "fr": "Choucroute Garnie Alsacienne au Riesling…",
+          "en": "Alsace Choucroute Garnie with Riesling, Alsace…"
+        }
+      },
+      {
+        "chapter_id": "ch02",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.2 · Bourgogne &…",
+          "fr": "Ch.2 · Bourgogne & Jura…",
+          "en": "Ch.2 · Burgundy & Jura…"
+        },
+        "place": {
+          "vi": "Đông – Trung · Lyon & Alps",
+          "fr": "Est, Bourgogne & Alpes",
+          "en": "East, Burgundy, Lyon & Alps"
+        },
+        "signature": {
+          "vi": "Trứng Chần Xốt Vang Đỏ, Gà Hầm Vang Vàng Jura…",
+          "fr": "Œufs en Meurette à la Bourguignonne, Poulet au…",
+          "en": "Burgundy Red-Wine Poached Eggs, Jura Chicken…"
+        }
+      },
+      {
+        "chapter_id": "ch03",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.3 · Bouchon Lyon…",
+          "fr": "Ch.3 · Bouchons…",
+          "en": "Ch.3 · Lyon Bouchons…"
+        },
+        "place": {
+          "vi": "Đông – Trung · Lyon & Alps",
+          "fr": "Est, Bourgogne & Alpes",
+          "en": "East, Burgundy, Lyon & Alps"
+        },
+        "signature": {
+          "vi": "Salad Lyon Ba Chỉ & Trứng Chần, Chả Cá Nướng…",
+          "fr": "Salade Lyonnaise aux Lardons & Œuf Poché…",
+          "en": "Classic Salade Lyonnaise with Poached Egg…"
+        }
+      },
+      {
+        "chapter_id": "ch04",
+        "image": "landmarks/landmark_bourgogne_alps.png",
+        "name": {
+          "vi": "Ch.4 · Savoie, Alps &…",
+          "fr": "Ch.4 · Alpes, Savoie &…",
+          "en": "Ch.4 · Alps, Savoy &…"
+        },
+        "place": {
+          "vi": "Đông – Trung · Lyon & Alps",
+          "fr": "Est, Bourgogne & Alpes",
+          "en": "East, Burgundy, Lyon & Alps"
+        },
+        "signature": {
+          "vi": "Lẩu Phô Mai Ba Loại, Tiệc Phô Mai Nướng Khoai…",
+          "fr": "Fondue Savoyarde aux Trois Fromages, Raclette…",
+          "en": "Savoyard Three-Cheese Alpine Fondue, Alpine…"
+        }
+      }
+    ]
+  }
+}

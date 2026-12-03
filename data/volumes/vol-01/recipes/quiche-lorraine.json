@@ -1,0 +1,222 @@
+{
+  "id": "quiche-lorraine",
+  "chapter_id": "03-family-table",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Vùng Lorraine (Nancy · Metz) · Grand Est",
+    "fr": "Lorraine (Nancy · Metz) · Grand Est",
+    "en": "Lorraine (Nancy · Metz) · Grand Est"
+  },
+  "region": {
+    "vi": "Đông – Trung · Grand Est (Lorraine)",
+    "fr": "Est & Centre · Grand Est",
+    "en": "East-Central · Grand Est (Lorraine)"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mặn Quiche Lorraine Cổ Điển",
+    "fr": "Quiche Lorraine Authentique",
+    "en": "Classic Quiche Lorraine"
+  },
+  "phonetic": {
+    "ipa": "/kiʃ lɔ.ʁɛn/",
+    "vi_read": "Kít-sơ Lo-ren",
+    "search_ascii": "quiche lorraine banh man kem trung thit xong khoi grand est"
+  },
+  "time": "60'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.5,
+      "label": {
+        "vi": "Vỏ Bơ Giòn & Kem Trứng Tan Mịn",
+        "fr": "Pâte Croustillante & Migaine Soyeuse",
+        "en": "Crisp Pastry & Silky Custard"
+      },
+      "note": {
+        "vi": "Bản Quiche Lorraine nguyên bản xứ Nancy chỉ dùng vỏ bơ Pâte Brisée, thịt ba chỉ xông khói và hỗn hợp kem trứng (Migaine) thơm nhục đậu khấu.",
+        "fr": "À Nancy, la vraie Quiche Lorraine marie pâte brisée, lardons dorés et migaine d'œufs-crème à la muscade.",
+        "en": "True Nancy Quiche Lorraine relies purely on cold-butter pastry, crisp bacon, and nutmeg egg-cream custard (migaine)."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng T55 (làm vỏ Pâte Brisée)",
+      "fr": "Farine T55 (pour pâte brisée)",
+      "en": "All-purpose flour (crust)",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Bơ lạt thật lạnh cắt hạt lựu",
+      "fr": "Beurre froid en dés",
+      "en": "Ice-cold cubed butter",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Nước đá lạnh & 1 nhúm muối biển",
+      "fr": "Eau glacée et pincée de sel",
+      "en": "Ice water & pinch of salt",
+      "amount": "50 ml"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói cắt thanh nhỏ",
+      "fr": "Lardons fumés",
+      "en": "Smoky bacon lardons",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Trứng gà tươi (3 nguyên quả + 1 lòng đỏ)",
+      "fr": "3 œufs entiers + 1 jaune",
+      "en": "3 whole eggs + 1 yolk",
+      "amount": "4 cái"
+    },
+    {
+      "vi": "Kem tươi Crème fraîche + Sữa tươi",
+      "fr": "Crème fraîche et lait entier",
+      "en": "Crème fraîche & whole milk",
+      "amount": "200 ml + 100 ml"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, tiêu trắng (phô mai tùy chọn)",
+      "fr": "Noix de muscade et poivre blanc",
+      "en": "Grated nutmeg & white pepper",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Vỏ bánh Pâte Brisée → Có thể dùng sẵn đế bánh tart mặn đông lạnh bán tại tiệm làm bánh (nhớ nướng mù 12 phút trước khi đổ nhân).",
+      "fr": "Pâte brisée → Une pâte brisée pur beurre du commerce fonctionne bien si vous la précuisez à blanc 12 min.",
+      "en": "Pastry shell → Store-bought all-butter shortcrust works well as long as you blind-bake it 12 min first."
+    },
+    {
+      "vi": "Thêm phô mai → Bản gốc Nancy không dùng phô mai, nhưng rắc thêm 60 g Gruyère/Emmental sẽ thành Quiche Vosgienne béo thơm.",
+      "fr": "Fromage → La recette historique n'en met pas, mais 60 g de Gruyère en font une délicieuse quiche vosgienne.",
+      "en": "Cheese twist → Traditional Lorraine omits cheese, though adding 60 g Gruyère creates beloved Quiche Vosgienne."
+    },
+    {
+      "vi": "Ba chỉ xông khói → Dùng Bacon lát dày siêu thị Việt (tránh loại có hương khói hóa học nồng), cắt sợi 1 cm áp chảo ráo mỡ.",
+      "fr": "Lardons → Remplacez par de la poitrine fumée en tranches épaisses coupée en allumettes et bien égouttée.",
+      "en": "Lardons → Thick-cut slab bacon sliced into batons and drained well works cleanly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "shape",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Bóp nhanh bột mì, muối và bơ lạnh thành vụn cát, thêm nước đá gom thành khối bột Pâte Brisée, bọc kín ủ mát 30 phút.",
+      "fr": "Sablez farine, sel et beurre froid, liez à l'eau glacée en boule ; laissez reposer 30 min au frais.",
+      "en": "Rub cold butter into flour and salt until sandy, bring together with ice water, and chill 30 min."
+    },
+    {
+      "num": 2,
+      "icon": "oven",
+      "badge": "15'",
+      "image": "steps/step_2.png",
+      "vi": "Cán bột lót khuôn tart 22 cm, xăm đáy nĩa, lót giấy nến đè đậu khô nướng mù ở 190°C trong 12 phút rồi bỏ đậu nướng thêm 3 phút cho se đáy.",
+      "fr": "Foncez un moule de 22 cm, piquez et cuisez à blanc avec des billes 12 min à 190°C puis 3 min à nu.",
+      "en": "Line a 22 cm tart pan, dock base, blind-bake weighted at 190°C for 12 min, then 3 min uncovered."
+    },
+    {
+      "num": 3,
+      "icon": "flame",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Áp chảo thịt ba chỉ xông khói không dầu 5 phút cho xém vàng thơm, đổ ra giấy thấm bớt mỡ thừa.",
+      "fr": "Faites dorer les lardons à sec 5 min puis égouttez-les soigneusement sur papier absorbant.",
+      "en": "Crisp bacon lardons in a dry pan 5 min until golden, then drain thoroughly on paper towels."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh nhẹ trứng, lòng đỏ, Crème fraîche, sữa tươi, chút muối, tiêu trắng và nhục đậu khấu (tránh đánh nổi bọt quá nhiều).",
+      "fr": "Fouettez doucement œufs, jaune, crème fraîche, lait, muscade, poivre et sel sans trop mousser.",
+      "en": "Gently whisk eggs, extra yolk, crème fraîche, milk, nutmeg, pepper, and a pinch of salt without foaming."
+    },
+    {
+      "num": 5,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Rải đều thịt ba chỉ xông khói lên đáy vỏ bánh đã nướng sơ, rót nhẹ hỗn hợp kem trứng vào cách mép khuôn 5 mm.",
+      "fr": "Répartissez les lardons sur le fond précuit puis versez doucement la migaine jusqu'à 5 mm du bord.",
+      "en": "Scatter crisp bacon over the par-baked crust and carefully pour custard to 5 mm below the rim."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "32'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò 175°C khoảng 30–32 phút đến khi mặt bánh phồng nhẹ vàng ruộm và tâm bánh còn rung rinh nhẹ; để nghỉ 15 phút trước khi cắt.",
+      "fr": "Enfournez à 175°C pendant 30–32 min jusqu'à centre légèrement tremblotant ; laissez tiédir 15 min.",
+      "en": "Bake at 175°C for 30–32 min until lightly golden with a subtle center jiggle; rest 15 min before slicing."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Nhớ nướng mù vỏ bánh (Cuisson à blanc) và lấy bánh ra khi tâm còn rung nhẹ như bánh flan — nhân kem sẽ tan mượt như lụa chứ không bị khô rỗ!",
+    "fr": "Sortez la quiche dès que le centre frémit encore légèrement : elle finit de prendre hors du four sans jamais grainer !",
+    "en": "Pull the quiche while the center still has a gentle wobble—carryover heat sets it into pure silk!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức khi còn ấm (không quá nóng bỏng) cùng salad xà lách xanh trộn dầu giấm mù tạt Dijon.",
+      "fr": "Dégustez tiède avec une salade croquante à la vinaigrette moutardée.",
+      "en": "Enjoy warm alongside crisp greens tossed in tangy Dijon vinaigrette."
+    },
+    {
+      "vi": "Cực tiện mang đi dã ngoại hoặc hâm lại bằng nồi chiên không dầu 160°C trong 5 phút vỏ giòn như mới nướng.",
+      "fr": "Délicieuse aussi en pique-nique ou réchauffée 5 min au four doux pour retrouver tout le croustillant.",
+      "en": "Packs cleanly for picnics or crisps back up in 5 min at 160°C."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

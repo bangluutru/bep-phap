@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 3 · Bretagne: Bơ Muối Hoa Biển & Gió Đại Tây Dương",
+    "fr": "Chap. 3 · Bretagne : Beurre Demi-Sel & Océan",
+    "en": "Ch.3 · Brittany: Salted Butter & Ocean Winds"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Bretagne: Bơ Muối Hoa Biển & Gió Đại Tây Dương",
+    "fr": "CH.3 · Bretagne : Beurre Demi-Sel & Océan",
+    "en": "CH.3 · Brittany: Salted Butter & Ocean Winds"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Bretagne: Bơ…",
+    "fr": "Ch.3 · Bretagne …",
+    "en": "Ch.3 · Brittany: Salted…"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "crepes-suzette-orange",
+    "far-breton-aux-pruneaux",
+    "cotriade-bretonne-poisson",
+    "caramel-au-beurre-sale"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · BẮC & TÂY BẮC BƠ–TÁO",
+      "fr": "CHAPITRE 3 · NORD & OUEST BEURRE–CIDRE",
+      "en": "CHAPTER 3 · NORTH & ATLANTIC BUTTER COAST"
+    },
+    "title": {
+      "vi": "Bretagne: Bơ Muối Hoa Biển & Gió Đại Tây Dương",
+      "fr": "Bretagne : Beurre Demi-Sel & Océan",
+      "en": "Brittany: Salted Butter & Ocean Winds"
+    },
+    "lead": {
+      "vi": "Crêpes Suzette xốt cam, bánh Far Breton mận khô, nồi súp cá Cotriade và hũ Caramen Bơ Muối gây nghiện",
+      "fr": "Crêpes Suzette flambées, Far Breton aux pruneaux, Cotriade de mer et Caramel au beurre salé",
+      "en": "Orange-butter Crêpes Suzette, prune Far Breton, coastal Cotriade fish stew, and salted-butter caramel"
+    },
+    "landmark_name": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "landmark_place": {
+      "vi": "Bắc & Tây Bắc Bơ–Táo",
+      "fr": "Nord & Ouest Beurre–Cidre",
+      "en": "North & Atlantic Butter Coast"
+    },
+    "story": {
+      "vi": "Người Bretagne không bao giờ dùng bơ lạt — từng hạt muối biển Guérande làm bừng tỉnh cả món ngọt lẫn súp cá biển.",
+      "fr": "En Bretagne, le beurre demi-sel et la fleur de sel de Guérande subliment sucré comme salé.",
+      "en": "Brittany insists on salted butter—Guérande sea salt crystals heighten both sweet caramel and sea stews."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Vỏ crêpe ngọt (125 g bột, 2 trứng, 280 ml sữa…",
+        "Mận khô tách hạt (Pruneaux) ngâm ấm",
+        "3 loại cá biển thịt chắc cắt khúc (thu, vược…"
+      ],
+      "fr": [
+        "8 crêpes fines sucrées",
+        "Pruneaux dénoyautés",
+        "Poissons variés (lieu, maquereau, lotte)"
+      ],
+      "en": [
+        "8 thin sweet crêpes",
+        "Pitted prunes",
+        "3 firm ocean fish, chunked"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Người Bretagne không bao giờ dùng bơ lạt — từng hạt muối biển Guérande làm bừng tỉnh cả món ngọt lẫn súp cá biển.</span>",
+      "fr": "<b>Note chap. 3 :</b><span>En Bretagne, le beurre demi-sel et la fleur de sel de Guérande subliment sucré comme salé.</span>",
+      "en": "<b>Chapter 3 tip:</b><span>Brittany insists on salted butter—Guérande sea salt crystals heighten both sweet caramel and sea stews.</span>"
+    },
+    "card_descs": {
+      "crepes-suzette-orange": {
+        "vi": "Lá crêpe mềm thơm gấp hình quạt tam giác, thấm đẫm xốt bơ caramen nước cam vàng sóng sánh thơm ngát vỏ cam…",
+        "fr": "Crêpes fines pliées en éventail, mijotées dans un beurre caramélisé au jus et zeste d'orange",
+        "en": "Silky folded crêpes bathed in glistening caramelized orange butter sauce scented with bright citrus zest"
+      },
+      "far-breton-aux-pruneaux": {
+        "vi": "Mặt bánh phồng vàng nâu rám mật, ruột đặc mịn dẻo thơm hương bơ muối Bretagne quyện trái mận khô ngâm trà…",
+        "fr": "Gâteau-flan dense et fondant au beurre demi-sel, constellé de pruneaux moelleux infusés au thé noir",
+        "en": "Dense, silky salted-butter baked custard cake studded with tea-plumped prunes beneath a caramelized top"
+      },
+      "cotriade-bretonne-poisson": {
+        "vi": "Phiên bản Đại Tây Dương của Bouillabaisse: cá biển tươi hầm khoai tây, boa-rô, vang trắng và bơ mặn thanh…",
+        "fr": "La bouillabaisse de l'Atlantique : poissons variés, pommes de terre, poireaux, cidre ou vin blanc et beurre demi-sel",
+        "en": "Brittany's answer to Bouillabaisse: varied firm ocean fish simmered with leeks, potatoes, white wine, and salted butter"
+      },
+      "caramel-au-beurre-sale": {
+        "vi": "Hũ vàng lỏng của xứ Bretagne: đường thắng hổ phách quyện kem tươi nóng, bơ lên men và tinh thể hoa muối…",
+        "fr": "Or liquide breton : caramel ambré déglacé à la crème chaude, beurre demi-sel et fleur de sel de Guérande",
+        "en": "Brittany's liquid gold: deep amber caramel whisked with warm cream, cultured butter, and flaky Guérande salt"
+      }
+    }
+  }
+}

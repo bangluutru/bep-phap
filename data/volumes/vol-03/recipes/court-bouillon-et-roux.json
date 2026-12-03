@@ -1,0 +1,210 @@
+{
+  "id": "court-bouillon-et-roux",
+  "chapter_id": "01-stocks-mirepoix-roux",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france",
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "pays-de-la-loire",
+    "normandie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "seafood_soup"
+  ],
+  "origin_place": {
+    "vi": "Kỹ Pháp Trường Bếp · Paris & Loire",
+    "fr": "Savoir-Faire Classique · France",
+    "en": "Classical Technique · France"
+  },
+  "region": {
+    "vi": "Paris · Kỹ Pháp Chần & Tạo Sánh",
+    "fr": "Paris · Techniques de Base",
+    "en": "Paris · Essential Techniques"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Nước Chần Thảo Mộc & 3 Cấp Roux",
+    "fr": "Court-Bouillon & Les Trois Roux",
+    "en": "Court-Bouillon & 3-Stage Roux"
+  },
+  "phonetic": {
+    "ipa": "/kuʁ bu.jɔ̃ e ʁu/",
+    "vi_read": "Cua Bui-yông & Ru",
+    "search_ascii": "court bouillon et roux trang vang nau 3 cap do tao sanh bep phap"
+  },
+  "time": "25'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 2,
+      "herbal": 4,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.3,
+      "label": {
+        "vi": "Hai Khóa Chìa Vàng Của Bếp Pháp",
+        "fr": "Deux Clés Universelles du Métier",
+        "en": "Two Universal French Keys"
+      },
+      "note": {
+        "vi": "Nắm trọn cặp kỹ thuật cốt lõi: nước chần chua thơm Court-Bouillon cho hải sản/rau củ và 3 sắc thái Roux (Trắng – Vàng – Nâu) tạo sánh mọi xốt.",
+        "fr": "Maîtrisez le court-bouillon pour pocher poissons et crustacés ainsi que les trois cuissons du roux (blanc, blond, brun).",
+        "en": "Master both aromatic Court-Bouillon for poaching seafood and the three stages of roux (white, blond, brown)."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bơ lạt lên men (cho 1 mẻ Roux chuẩn)",
+      "fr": "Beurre doux (pour le roux 1:1)",
+      "en": "Unsalted butter (for 1:1 roux)",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Bột mì đa dụng T55 (bằng đúng khối lượng bơ)",
+      "fr": "Farine de blé T55 (même poids)",
+      "en": "All-purpose flour (equal weight)",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Nước lạnh & Vang trắng/Giấm vang (Court-Bouillon)",
+      "fr": "Eau froide et vin blanc/vinaigre",
+      "en": "Cold water & wine or vinegar",
+      "amount": "1.5 L + 120 ml"
+    },
+    {
+      "vi": "Cà rốt, hành tây, cần tây thái lát mỏng",
+      "fr": "Carotte, oignon et céleri émincés",
+      "en": "Thinly sliced carrot, onion & celery",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Chanh vàng, Bouquet Garni, tiêu hạt & muối",
+      "fr": "Citron, bouquet garni, poivre et sel",
+      "en": "Lemon, bouquet garni, pepper & salt",
+      "amount": "1 bộ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Roux không gluten → Thay bột mì T55 bằng bột gạo tẻ mịn hoặc bột bắp tỷ lệ 1:1 với bơ để làm Béchamel sánh mượt không gluten.",
+      "fr": "Roux sans gluten → Remplacez la farine T55 par de la farine de riz fine à poids égal avec le beurre.",
+      "en": "Gluten-free roux → Swap wheat flour 1:1 with fine white rice flour for smooth, gluten-free sauces."
+    },
+    {
+      "vi": "Sức tạo sánh của Roux → Roux càng nâu càng thơm mùi hạt dẻ nhưng giảm sức tạo sánh so với Roux trắng — hãy tăng thêm 25% Roux nâu.",
+      "fr": "Pouvoir liant → Plus un roux est brun, plus il est parfumé mais moins il épaissit : augmentez la dose de 25%.",
+      "en": "Thickening power → Darker brown roux tastes nuttier but thickens less than white roux—use 25% more."
+    },
+    {
+      "vi": "Không dùng vang trong Court-Bouillon → Dùng 3 tbsp giấm táo hoặc nước cốt nửa quả chanh vàng để giữ thịt cá/tôm săn trắng thơm dịu.",
+      "fr": "Sans alcool → Utilisez 3 c.à.s de vinaigre de cidre ou jus de citron pour raffermir la chair des poissons.",
+      "en": "Alcohol-free → Use 3 tbsp cider vinegar or lemon juice to keep poached fish and shrimp firm and bright."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Thái lát thật mỏng cà rốt, hành tây, cần tây và 2 lát chanh vàng để tinh dầu tiết nhanh trong 20 phút nấu Court-Bouillon.",
+      "fr": "Émincez finement carotte, oignon, céleri et rondelles de citron pour une infusion rapide en 20 min.",
+      "en": "Thinly slice carrot, onion, celery, and lemon rounds so aromatics infuse rapidly."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "20'",
+      "image": "steps/step_2.png",
+      "vi": "Cho rau củ, 1.5 L nước, vang/giấm, Bouquet Garni, 1 tbsp muối và tiêu hạt đun sôi nhẹ 20 phút thành nước chần thơm ngát cho cá, tôm, sò điệp.",
+      "fr": "Faites frémir légumes, eau, vin/vinaigre, bouquet garni, sel et poivre 20 min : le court-bouillon est prêt.",
+      "en": "Simmer veg, water, wine/vinegar, herbs, salt, and pepper 20 min to finish aromatic Court-Bouillon."
+    },
+    {
+      "num": 3,
+      "icon": "pot",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Nấu Roux Trắng (Béchamel): đun chảy 60 g bơ lửa vừa-nhỏ, rắc 60 g bột mì khuấy đều đúng 2 phút đến khi sủi bọt mịn thơm mà vẫn trắng ngà.",
+      "fr": "Roux Blanc (Béchamel) : fondez 60 g beurre, ajoutez 60 g farine et remuez 2 min sans colorer.",
+      "en": "White Roux (Béchamel): melt 60 g butter, whisk in 60 g flour, and cook 2 min until foaming pale."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Nấu Roux Vàng (Velouté): tiếp tục đảo đều tay thêm 2–3 phút trên lửa nhỏ tới khi hỗn hợp chuyển màu rơm vàng và thơm nhẹ mùi bánh quy bơ.",
+      "fr": "Roux Blond (Velouté) : poursuivez 2–3 min à feu doux jusqu'à teinte paille dorée au parfum biscuité.",
+      "en": "Blond Roux (Velouté): cook 2–3 min longer over low heat until straw-gold and biscuit-scented."
+    },
+    {
+      "num": 5,
+      "icon": "flame",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Nấu Roux Nâu (Espagnole): tiếp tục khuấy liên tục thêm 4–5 phút ở lửa nhỏ đến sắc nâu hạt dẻ thơm bùi (không để cháy đen khét).",
+      "fr": "Roux Brun (Espagnole) : continuez encore 4–5 min en remuant sans arrêt jusqu'à couleur noisette.",
+      "en": "Brown Roux (Espagnole): stir continuously 4–5 min more until nutty hazelnut-brown, never scorched."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Đổ Roux chín ra chén sứ cho ngừng nhiệt ngay; khi pha xốt luôn tuân thủ quy tắc 'Roux ấm – Nước mát' hoặc 'Roux nguội – Nước nóng' để tan không vón.",
+      "fr": "Transvasez le roux pour stopper la cuisson ; respectez toujours un écart thermique en mouillant.",
+      "en": "Transfer roux to a bowl to stop cooking; always pair cool roux with hot liquid (or vice versa) for smoothness."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Luôn nấu chín Roux tối thiểu 2 phút để khử hoàn toàn mùi bột sống — một chảo Béchamel hay Velouté sang trọng không bao giờ được có hậu vị bột mì!",
+    "fr": "Cuisez toujours le roux au moins 2 minutes pour faire disparaître tout goût de farine crue !",
+    "en": "Always cook roux at least 2 full minutes so every trace of raw flour taste disappears!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng Court-Bouillon chần tôm sú, phi-lê cá hồi hoặc mực chỉ 3–5 phút rồi chấm Mayonnaise hay Aïoli.",
+      "fr": "Pochez crevettes, saumon ou cabillaud 3–5 min au court-bouillon avant de servir avec aïoli.",
+      "en": "Poach shrimp, salmon, or white fish 3–5 min in Court-Bouillon to serve with Aïoli or Mayo."
+    },
+    {
+      "vi": "Làm sẵn mẻ Roux cất hũ tủ lạnh dùng trong 1 tuần để pha xốt nhanh bất cứ lúc nào.",
+      "fr": "Un roux préparé d'avance se garde 1 semaine au frais pour lier soupes et sauces en un clin d'œil.",
+      "en": "Keep prepared roux chilled up to 1 week to thicken soups and sauces in minutes."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

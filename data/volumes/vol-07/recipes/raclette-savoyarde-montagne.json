@@ -1,0 +1,216 @@
+{
+  "id": "raclette-savoyarde-montagne",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "grand-est"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "cheese_wine",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Tiệc Phô Mai Nướng Khoai Tây (Raclette)",
+    "fr": "Raclette de Savoie & Pommes en Robe",
+    "en": "Alpine Melted Raclette & Jacket Potatoes"
+  },
+  "phonetic": {
+    "ipa": "/ʁa.klɛt/",
+    "vi_read": "Ra-cờ-lét",
+    "search_ascii": "raclette savoie alps melted cheese potatoes charcuterie cornichons"
+  },
+  "time": "40'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.85,
+      "label": {
+        "vi": "Đồ Chua & Trà Nóng Cân Bằng Phô Mai",
+        "fr": "Pickles Acidulés & Chaleur Alpine",
+        "en": "Tangy Pickles Balance Molten Cheese"
+      },
+      "note": {
+        "vi": "Lượng Cornichons giòn chua, salad giấm sắc và tách trà nóng là đối trọng thông minh giúp bữa tiệc phô mai luôn nhẹ nhõm.",
+        "fr": "Cornichons, petits oignons et salade vinaigrée allègent chaque bouchée de fromage fondant.",
+        "en": "Snappy vinegared cornichons, crisp greens, and hot tea keep a molten-cheese feast refreshing."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phô mai Raclette cắt lát dày 5 mm (200 g/người)",
+      "fr": "Fromage à raclette en tranches",
+      "en": "Sliced Raclette cheese",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Khoai tây bi ruột vàng hấp nguyên vỏ",
+      "fr": "Pommes de terre grenaille fermes",
+      "en": "Waxy baby potatoes",
+      "amount": "1 kg"
+    },
+    {
+      "vi": "Đĩa thịt nguội (Giăm bông muối, Salami, Ba chỉ)",
+      "fr": "Assortiment de charcuteries fines",
+      "en": "Assorted cured meats & ham",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Dưa chuột bao tử Cornichons & Hành tím muối",
+      "fr": "Cornichons & petits oignons blancs",
+      "en": "Cornichons & pickled pearl onions",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Nấm mỡ áp chảo, bông cải hấp & salad xanh",
+      "fr": "Champignons, brocoli & salade verte",
+      "en": "Sautéed mushrooms & green salad",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Tiêu đen xay mới & nhục đậu khấu",
+      "fr": "Poivre noir du moulin & muscade",
+      "en": "Cracked black pepper & nutmeg",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có máy nướng Raclette chuyên dụng → Đun chảy lát phô mai trong chảo chống dính nhỏ (hoặc nướng khay lò 220°C 4 phút / nồi chiên…",
+      "fr": "Sans appareil à raclette → Fondre les tranches 3–4 min dans une petite poêle antiadhésive ou sous le gril.",
+      "en": "No Raclette grill → Melt slices 3–4 min in a tiny nonstick skillet, air fryer, or under the broiler and pour!"
+    },
+    {
+      "vi": "Thay phô mai Raclette tại VN → Có sẵn Raclette Pháp tại Annam/AEON; hoặc thay bằng phô mai Reblochon, Morbier hay hỗn hợp Emmental +…",
+      "fr": "Variantes fromages → Raclette nature, fumée, au poivre, ou Morbier et Saint-Nectaire fondants.",
+      "en": "Cheese swap → Look for sliced Raclette at specialty grocers, or substitute Morbier, Fontina, or thick Emmental."
+    },
+    {
+      "vi": "Phiên bản Chay rực rỡ sắc màu → Thay thịt nguội bằng nấm đùi gà áp chảo, bí ngòi nướng, súp lơ hấp và ớt chuông ngọt rưới phô mai nóng…",
+      "fr": "Raclette végétarienne → Champignons rôtis, chou-fleur vapeur, potimarron rôti et noix grillées.",
+      "en": "Vegetarian Raclette → Swap cured meats for roasted squash, seared mushrooms, steamed cauliflower, and walnuts."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch 1 kg khoai tây bi (để nguyên vỏ mỏng cho bùi thơm), hấp hoặc luộc nước muối 20–25 phút tới chín bở xuyên tăm; vớt ra bọc khăn vải giữ thật nóng.",
+      "fr": "Cuire les pommes de terre en robe des champs 20–25 min dans l'eau salée ou vapeur ; garder bien chaudes.",
+      "en": "Boil or steam 1 kg scrubbed baby potatoes in skins 20–25 min until fork-tender; wrap in a towel to stay piping hot."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Xếp đẹp 400 g các loại thịt nguội (giăm bông Paris, thịt muối Jambon cru, xúc xích khô), nấm xào và rau củ nướng lên thớt gỗ lớn giữa bàn.",
+      "fr": "Dresser harmonieusement charcuteries, légumes rôtis et salade fraîche sur de grands plats au centre.",
+      "en": "Arrange cured meats, Paris ham, roasted vegetables, and crisp salad on large platters across the table."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "7'",
+      "image": "steps/step_3.png",
+      "vi": "Bày chén dưa chuột bao tử muối chua Cornichons, hành trắng ngâm giấm và cối xay tiêu đen bên cạnh để cắt béo hoàn hảo.",
+      "fr": "Disposer cornichons, petits oignons au vinaigre et moulin à poivre à portée de chaque convive.",
+      "en": "Set out bowls of tangy cornichons, pickled pearl onions, and a black pepper mill within easy reach."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Xếp 800 g phô mai Raclette cắt lát đều 5 mm (giữ nguyên viền vỏ nâu sạch có thể ăn được rất thơm!) ra đĩa lớn.",
+      "fr": "Disposer les tranches de raclette (croûte comestible comprise) en éventail sur une planche.",
+      "en": "Fan out 5 mm slices of Raclette cheese (natural rind is edible and delicious!) on a serving board."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "7'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng vỉ Raclette (hoặc chảo nhỏ/lò nướng 220°C); nướng từng lát phô mai 2–4 phút cho tan chảy lỏng mịn và hơi xém vàng bọt mép.",
+      "fr": "Faire fondre chaque tranche dans son poêlon (ou petite poêle) 2–4 min jusqu'à léger gratinage.",
+      "en": "Melt cheese slices 2–4 min in Raclette pans (or small skillet/broiler) until bubbling and lightly blistered."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "7'",
+      "image": "steps/step_6.png",
+      "vi": "Bổ đôi củ khoai tây nóng trên đĩa cá nhân, gạt dòng phô mai Raclette nóng chảy phủ kín lên khoai, rắc tiêu đen xay và thưởng thức cùng đồ chua & thịt nguội!",
+      "fr": "Ouvrir une pomme de terre brûlante, y verser le fromage fondu, poivrer et déguster avec pickles et charcuterie.",
+      "en": "Halve a steaming potato on your plate, scrape molten golden cheese over top, crack pepper, and eat with pickles!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Bọc khoai tây nóng trong chiếc khăn vải sạch đặt trong rổ mây để khoai giữ nhiệt bốc khói suốt hơn 1 giờ ăn tiệc!",
+    "fr": "Enveloppez les pommes de terre chaudes dans un torchon épais pour qu'elles restent brûlantes tout le repas.",
+    "en": "Tuck steaming potatoes inside a clean folded cloth in a basket so they stay hot all evening!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Uống cùng trà nóng (truyền thống núi Alps giúp tiêu hóa phô mai cực dễ!), vang trắng khô Savoie hoặc nước táo ép có…",
+      "fr": "Traditionnellement accompagnée d'un vin blanc sec de Savoie ou d'un thé noir chaud qui facilite la digestion !",
+      "en": "Pair with crisp Savoy white wine—or hot black tea, the classic Alpine secret for digesting rich cheese!"
+    },
+    {
+      "vi": "Tiệc gia đình không cần nấu cầu kỳ — mọi người vừa tự nướng phô mai vừa trò chuyện ấm áp suốt buổi tối!",
+      "fr": "Le repas le plus convivial d'hiver : chacun fait fondre son fromage à son rythme autour de la table.",
+      "en": "Winter's ultimate zero-stress gathering—everyone melts cheese at their own pace around the table."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lát phô mai Raclette núi Alps nướng chảy sủi bọt thơm lừng, rưới tràn lên khoai tây hấp nguyên vỏ, thịt nguội và dưa chuột muối",
+    "fr": "Fromage à raclette fondu et doré raclé sur pommes de terre vapeur, charcuteries fines et pickles croquants",
+    "en": "Bubbling golden Alpine Raclette cheese scraped molten over steaming baby potatoes, cured meats, and crisp pickles"
+  },
+  "story": {
+    "vi": "Tên gọi bắt nguồn từ động từ 'racler' (cạo gạt) — xưa kia người chăn bò vùng Alps hơ nửa bánh phô mai cạnh lửa củi rồi cạo lớp phô mai nóng chảy rưới lên khoai tây nóng.",
+    "fr": "Du verbe « racler » : les bergers alpins approchaient la meule du feu et raclaient la couche fondante sur les pommes de terre.",
+    "en": "From 'racler' (to scrape)—Alpine shepherds heated a cheese wheel beside wood embers and scraped molten cheese onto hot potatoes."
+  }
+}

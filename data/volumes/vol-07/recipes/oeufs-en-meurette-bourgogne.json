@@ -1,0 +1,216 @@
+{
+  "id": "oeufs-en-meurette-bourgogne",
+  "chapter_id": "ch02",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Trứng Chần Xốt Vang Đỏ (Œufs en Meurette)",
+    "fr": "Œufs en Meurette à la Bourguignonne",
+    "en": "Burgundy Red-Wine Poached Eggs (Meurette)"
+  },
+  "phonetic": {
+    "ipa": "/œf ɑ̃ mø.ʁɛt/",
+    "vi_read": "Ớp ăng Mơ-rét",
+    "search_ascii": "oeufs en meurette bourgogne dijon poached eggs red wine sauce"
+  },
+  "time": "45'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.55,
+      "label": {
+        "vi": "Lòng Đỏ Tan Chảy Làm Xốt Thứ Hai",
+        "fr": "Le Jaune Coulant Comme Liant Ultime",
+        "en": "Runny Yolk Meets Burgundy Reduction"
+      },
+      "note": {
+        "vi": "Khi lòng đỏ béo mịn vỡ ra hòa quyện với vị chua chát thanh của xốt vang đỏ cô đặc, món ăn bùng nổ vị ngon khó tả.",
+        "fr": "L'onctuosité du jaune d'œuf adoucit instantanément la puissance fruitée du Pinot Noir réduit.",
+        "en": "Rich molten egg yolk naturally softens and rounds out the bright intensity of reduced Burgundy wine."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Trứng gà thật tươi (lòng trắng gom gọn khi chần)",
+      "fr": "Œufs extra-frais",
+      "en": "Extra-fresh eggs",
+      "amount": "4–8 quả"
+    },
+    {
+      "vi": "Vang đỏ Pinot Noir / Bourgogne (hoặc bản 0%)",
+      "fr": "Vin rouge de Bourgogne",
+      "en": "Dry red Burgundy wine",
+      "amount": "450 ml"
+    },
+    {
+      "vi": "Nước hầm bò nâu (hoặc nước hầm gà đậm)",
+      "fr": "Fond brun de veau/bœuf",
+      "en": "Rich beef or chicken stock",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói & Nấm mỡ bổ tư",
+      "fr": "Lardons fumés & champignons",
+      "en": "Smoked bacon & mushrooms",
+      "amount": "150 g + 200 g"
+    },
+    {
+      "vi": "Hành tím, tỏi, Bouquet Garni & bơ lạnh (35 g)",
+      "fr": "Échalotes, ail, herbes & beurre",
+      "en": "Shallots, garlic, herbs & butter",
+      "amount": "1 phần"
+    },
+    {
+      "vi": "Bánh mì đồng quê nướng giòn chà tỏi & giấm",
+      "fr": "Pain grillé à l'ail & vinaigre",
+      "en": "Garlic toast & vinegar",
+      "amount": "4 lát"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn → Thay 450 ml vang đỏ bằng 300 ml nước ép nho đỏ không đường + 150 ml nước hầm bò + 1.5 tbsp giấm vang đỏ cô sánh cực…",
+      "fr": "Version 0 % alcool → 300 ml jus de raisin rouge sec + 150 ml fond brun + 1,5 c. à s. vinaigre de vin.",
+      "en": "0% alcohol swap → Reduce 300 ml dry red grape juice, 150 ml beef stock, and 1.5 tbsp red-wine vinegar."
+    },
+    {
+      "vi": "Mẹo chần trứng tròn xoe 100% thành công → Đập từng quả trứng qua rây nhỏ 5 giây bỏ phần lòng trắng loãng rồi trượt nhẹ vào nước sôi…",
+      "fr": "Œufs pochés parfaits → Égoutter le blanc liquide 5 s dans une petite passoire avant de glisser dans l'eau vinaigrée.",
+      "en": "Neat poached eggs → Strain each raw egg 5 sec in a fine sieve to shed watery white before poaching."
+    },
+    {
+      "vi": "Làm sánh bóng xốt Meurette → Nghiền 15 g bơ mềm với 15 g bột mì (Beurre Manié) đánh tan vào xốt đang sôi rồi kết thúc bằng 20 g bơ lạnh!",
+      "fr": "Liaison express → Un beurre manié (15 g beurre + 15 g farine) donne une brillance de grand chef.",
+      "en": "Restaurant gloss → Whisk in kneaded butter-flour paste (Beurre Manié) plus cold butter at the finish."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Áp chảo giòn 150 g thịt xông khói và 200 g nấm mỡ bổ tư với 10 g bơ trong 5 phút, vớt ra đĩa để riêng giữ giòn.",
+      "fr": "Faire dorer lardons et champignons en quartiers 5 min au beurre, puis réserver à part.",
+      "en": "Brown smoked bacon and quartered mushrooms 5 min in butter; remove and reserve separately."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Phi thơm 3 củ hành tím băm và 2 tép tỏi trong chảo đó, rót 450 ml vang đỏ và bó Bouquet Garni đun sôi cô cạn còn phân nửa (~10 phút).",
+      "fr": "Suer échalotes et ail, mouiller de vin rouge avec bouquet garni et réduire de moitié (10 min).",
+      "en": "Soften shallots and garlic, add red wine and bouquet garni, and boil down by half (~10 min)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Thêm 250 ml nước hầm bò nâu đun sôi nhẹ 8 phút, lọc bỏ xác hành và thảo mộc để lấy dòng xốt vang trong mượt.",
+      "fr": "Ajouter 250 ml de fond brun, frémir 8 min puis chinoiser pour une sauce lisse.",
+      "en": "Add beef stock, simmer 8 min, and strain through a fine sieve into a clean saucepan."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Đánh tan hỗn hợp 15 g bơ + 15 g bột mì (Beurre Manié) vào xốt sôi sánh 3 phút; tắt bếp đánh thêm 20 g bơ lạnh tạo độ bóng gương, thả thịt xông khói và nấm…",
+      "fr": "Lier au beurre manié 3 min, monter hors du feu avec 20 g de beurre froid et remettre la garniture.",
+      "en": "Whisk in Beurre Manié 3 min to glaze, swirl in 20 g cold butter off heat, and return bacon and mushrooms."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Đun nồi nước sôi lăn tăn (85°C, KHÔNG sôi sục) pha 2 tbsp giấm trắng; chần từng quả trứng tươi đúng 3 phút tới lòng trắng ôm gọn lòng đỏ chảy dẻo; vớt ra…",
+      "fr": "Pocher les œufs 3 min dans une eau vinaigrée frémissante (sans gros bouillons) ; égoutter sur papier.",
+      "en": "Poach strained eggs 3 min in barely simmering vinegared water until whites set and yolks stay runny; drain."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Đặt lát bánh mì đồng quê nướng giòn chà tỏi vào đĩa sâu, xếp 1–2 trứng chần lên trên, chan ngập xốt vang đỏ thịt nấm bóng loáng và rắc ngò tây!",
+      "fr": "Poser les œufs sur pain grillé aillé, napper généreusement de sauce meurette brûlante et persil.",
+      "en": "Place poached eggs atop garlic-rubbed toast, ladle glossy red-wine bacon sauce over, and finish with parsley!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Bạn có thể chần sẵn trứng thả vào bát nước lạnh trước 2 giờ; khi ăn chỉ nhúng lại nước nóng 45 giây là hoàn hảo không vội vàng!",
+    "fr": "Pochez les œufs à l'avance dans l'eau froide et réchauffez-les 45 secondes à l'eau chaude au service.",
+    "en": "Poach eggs hours ahead into cold water, then dip 45 seconds in hot water right before saucing!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng dao nĩa xẻ vỡ lòng đỏ trứng vàng ươm hòa vào dòng xốt vang đỏ bóng gương — quết sạch đĩa bằng bánh mì nướng giòn!",
+      "fr": "Percer le jaune coulant dans la sauce au vin et saucer jusqu'à la dernière goutte avec le croûton.",
+      "en": "Split the molten golden yolk into the velvety red-wine sauce and mop the plate clean with garlic toast."
+    },
+    {
+      "vi": "Phù hợp hoàn hảo cho bữa Brunch Chủ nhật sang trọng hoặc món khai vị ấm áp bữa tối mùa đông.",
+      "fr": "Entrée emblématique ou brunch chic du dimanche par excellence.",
+      "en": "Showstopping Sunday brunch centerpiece or unforgettable winter dinner starter."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Trứng gà lòng đào chần mềm đặt trên bánh mì nướng chà tỏi, tắm đẫm xốt vang đỏ Bourgogne, thịt xông khói và nấm áp chảo",
+    "fr": "Œufs pochés au jaune coulant sur croûton aillé, nappés de sauce au vin rouge, lardons et champignons",
+    "en": "Runny poached eggs perched on garlic croutons drenched in glossy Burgundy red-wine, bacon, and mushroom sauce"
+  },
+  "story": {
+    "vi": "Món khai vị kiêu hãnh bậc nhất đất Dijon và Beaune (Bourgogne) — thậm chí có cả Giải Vô Địch Thế Giới Œufs en Meurette tổ chức hằng năm tại lâu đài rượu vang Clos de Vougeot!",
+    "fr": "Fierté absolue de Dijon et Beaune, célébrée chaque année par un championnat mondial au Château du Clos de Vougeot !",
+    "en": "The pride of Dijon and Beaune—so revered it has its own annual World Championship at Château du Clos de Vougeot!"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "endives-au-jambon-gratin",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "hauts-de-france"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Rau Diếp Cuộn Giăm Bông Nướng Phô Mai",
+    "fr": "Endives au Jambon Gratinées",
+    "en": "Gratinated Ham-Wrapped Endives"
+  },
+  "phonetic": {
+    "ipa": "/ɑ̃.div o ʒɑ̃.bɔ̃/",
+    "vi_read": "Ăng-đíp ô Dăm-bông",
+    "search_ascii": "endives au jambon gratin bechamel hauts de france chicory"
+  },
+  "time": "65'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Đắng Dịu Cân Bằng Béo Phô Mai",
+        "fr": "Amertume Douce & Gratin Crémeux",
+        "en": "Gentle Bitterness Meets Rich Gratin"
+      },
+      "note": {
+        "vi": "Vị thanh đắng thoang thoảng của rau diếp om cắt gọn độ béo của Béchamel và Gruyère, ăn mãi không ngán.",
+        "fr": "La légère amertume de l'endive équilibre la richesse de la béchamel et du fromage fondu.",
+        "en": "Subtle endive bitterness cuts effortlessly through rich nutmeg Béchamel and melted Gruyère."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Rau diếp trắng (Endive) hoặc cải thảo búp nhỏ",
+      "fr": "Endives (chicons) fermes",
+      "en": "Firm Belgian endives",
+      "amount": "8 búp"
+    },
+    {
+      "vi": "Giăm bông trắng lát mỏng (Jambon blanc)",
+      "fr": "Tranches de jambon blanc",
+      "en": "Cooked ham slices",
+      "amount": "8 lát"
+    },
+    {
+      "vi": "Bơ lạt + 1 tsp đường + nước cốt 1/2 quả chanh",
+      "fr": "Beurre, sucre & jus de citron",
+      "en": "Butter, sugar & lemon",
+      "amount": "40 g"
+    },
+    {
+      "vi": "Sữa tươi + 35 g bơ + 35 g bột (Béchamel)",
+      "fr": "Lait, beurre & farine (Béchamel)",
+      "en": "Milk, butter & flour",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Phô mai Gruyère / Emmental bào sợi",
+      "fr": "Gruyère ou Comté râpé",
+      "en": "Grated Gruyère cheese",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, muối & tiêu trắng",
+      "fr": "Muscade, sel & poivre blanc",
+      "en": "Nutmeg, salt & pepper",
+      "amount": "1/4 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không mua được rau diếp trắng Endive → Thay bằng búp cải thảo baby (nướng ngọt cực kỳ!) hoặc bó măng tây xanh to — hợp xốt Béchamel mê…",
+      "fr": "Alternative légumes → Des poireaux fondants ou cœurs de chou chinois fonctionnent très bien.",
+      "en": "Vietnam swap → Use baby napa cabbage halves or thick braised leeks—just as sweet under Béchamel."
+    },
+    {
+      "vi": "Khử sạch vị đắng của Endive → Dùng mũi dao khoét bỏ hình chóp nón lõi cứng dưới gốc búp và om cùng 1 tsp đường + chút nước chanh.",
+      "fr": "Ôter l'amertume → Creuser le cône dur à la base de l'endive et ajouter une pincée de sucre.",
+      "en": "Tame bitterness → Carve out the bitter cone at the root base and braise with a pinch of sugar."
+    },
+    {
+      "vi": "Phiên bản chay → Bỏ giăm bông, rắc thêm hạt óc chó giã dập và phô mai xanh Roquefort (hoặc Comté) lên trên trước khi đút lò.",
+      "fr": "Version végétarienne → Sans jambon, avec quelques noix concassées et un peu de Comté.",
+      "en": "Vegetarian twist → Omit ham and scatter toasted walnuts with extra aged Comté over the Béchamel."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "11'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt bỏ phần gốc khô và khoét hình nón sâu 2 cm dưới đáy 8 búp Endive để khử vị đắng tự nhiên.",
+      "fr": "Parer la base des endives et retirer le petit cône central amer au couteau d'office.",
+      "en": "Trim endive bases and carve out the bitter 2 cm central core cone with a paring knife."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_2.png",
+      "vi": "Đặt Endive vào chảo sâu với 20 g bơ, 1 tsp đường, nước 1/2 quả chanh, chút muối và 80 ml nước; đậy vung om lửa nhỏ 20 phút đến khi mềm xuyên tăm.",
+      "fr": "Braiser les endives à couvert 20 min avec beurre, sucre, citron et 80 ml d'eau jusqu'à tendreté.",
+      "en": "Braise endives covered 20 min with butter, sugar, lemon, salt, and 80 ml water until knife-tender."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "11'",
+      "image": "steps/step_3.png",
+      "vi": "Vớt Endive ra rổ ép thật ráo nước thừa (quan trọng để khay nướng không bị loãng xốt!).",
+      "fr": "Égoutter soigneusement les endives en pressant doucement pour chasser toute l'eau.",
+      "en": "Drain endives thoroughly in a colander, gently pressing out excess water so sauce stays thick."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_4.png",
+      "vi": "Nấu Béchamel: xào 35 g bơ + 35 g bột mì 2 phút, rót từ từ 500 ml sữa nóng khuấy sánh 5 phút; nêm muối, tiêu, nhục đậu khấu và 40 g phô mai bào.",
+      "fr": "Préparer une béchamel liée (beurre, farine, 500 ml lait), assaisonner de muscade et 40 g de fromage.",
+      "en": "Whisk classic Béchamel from 35 g butter, 35 g flour, and 500 ml milk; season with nutmeg and 40 g cheese."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "11'",
+      "image": "steps/step_5.png",
+      "vi": "Cuộn từng búp Endive ráo nước vào 1 lát giăm bông, xếp khít vào khay gốm; rưới kín xốt Béchamel và rắc đều 80 g phô mai còn lại.",
+      "fr": "Enrouler chaque endive dans une tranche de jambon, napper de béchamel et couvrir du reste de fromage.",
+      "en": "Roll each dry endive in a ham slice, nestle in a baking dish, blanket with Béchamel and remaining cheese."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "11'",
+      "image": "steps/step_6.png",
+      "vi": "Đút lò 200°C trong 22–25 phút đến khi mặt phô mai sôi sục vàng nâu hấp dẫn; nghỉ 5 phút trước khi múc ăn nóng.",
+      "fr": "Gratiner 22–25 min à 200 °C jusqu'à belle croûte dorée et bouillonnante ; reposer 5 min.",
+      "en": "Bake 22–25 min at 200°C until deeply golden and bubbling; rest 5 minutes before serving."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Đừng quên ép thật ráo nước búp Endive trước khi cuộn giăm bông — đó là ranh giới giữa khay Gratin sánh mịn và khay bị tách nước!",
+    "fr": "Bien égoutter les endives est le secret absolu pour éviter un gratin aqueux.",
+    "en": "Draining braised endives thoroughly is the golden rule against watery gratin sauce."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng nóng hổi với bánh mì vỏ giòn chấm xốt Béchamel phô mai tan chảy và chút salad xanh giấm táo.",
+      "fr": "Servir brûlant avec du bon pain croustillant et une salade verte vinaigrée.",
+      "en": "Serve bubbling hot with crusty bread to scoop up cheesy Béchamel and a crisp green salad."
+    },
+    {
+      "vi": "Hấp nóng lại hôm sau vẫn ngon tuyệt — lý tưởng nấu trước cho bữa tối giữa tuần bận rộn.",
+      "fr": "Parfait préparé à l'avance et réchauffé au four pour les soirs de semaine.",
+      "en": "Reheats brilliantly the next day—an ideal make-ahead comfort dinner."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Búp rau diếp xoăn om bơ đường dịu đắng, cuộn lát giăm bông Paris phủ kín xốt Béchamel và phô mai Gruyère cháy cạnh",
+    "fr": "Endives braisées fondantes roulées dans le jambon blanc, nappées de béchamel et gratinées au gruyère",
+    "en": "Butter-braised endives wrapped in Paris ham, smothered in nutmeg Béchamel and bubbling golden Gruyère"
+  },
+  "story": {
+    "vi": "Món ăn gia đình mùa đông kinh điển vùng Hauts-de-France — nơi sản xuất 90% sản lượng rau diếp trắng Endive (Chicon) của nước Pháp.",
+    "fr": "Grand classique familial des Hauts-de-France, berceau des chicons (endives) cultivés à l'abri de la lumière.",
+    "en": "The quintessential winter supper of northern France, home to over 90% of French white endives."
+  }
+}

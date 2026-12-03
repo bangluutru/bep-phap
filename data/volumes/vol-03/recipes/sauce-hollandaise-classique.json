@@ -1,0 +1,204 @@
+{
+  "id": "sauce-hollandaise-classique",
+  "chapter_id": "03-emulsions-butter-sauces",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Xứ Bơ Normandie & Paris",
+    "fr": "Normandie & Paris",
+    "en": "Normandy & Paris"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Xốt Mẹ #4 Escoffier",
+    "fr": "Nord & Ouest · Sauce Mère #4",
+    "en": "North-West · Mother Sauce #4"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "vi": "Xuân – Hè · Quanh năm",
+    "fr": "Printemps – Été",
+    "en": "Spring – Summer"
+  },
+  "title": {
+    "vi": "Xốt Mẹ #4 Hollandaise Trứng Bơ Chanh",
+    "fr": "Sauce Hollandaise Classique",
+    "en": "Mother Sauce #4 Hollandaise"
+  },
+  "phonetic": {
+    "ipa": "/sos ɔ.lɑ̃.dɛz/",
+    "vi_read": "Xốt Ô-lăng-đe",
+    "search_ascii": "sauce hollandaise classique xot me 4 trung bo chanh mang tay benedict"
+  },
+  "time": "15'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Vàng Óng Bơ Trong & Chua Thanh Chanh",
+        "fr": "Or Velouté & Acidité Citronnée",
+        "en": "Golden Silk & Bright Lemon"
+      },
+      "note": {
+        "vi": "Xốt Mẹ #4 kinh điển của mùa xuân Pháp: nhũ hóa ấm từ lòng đỏ trứng gà, bơ làm trong ấm và nước cốt chanh vàng sánh mịn như kem.",
+        "fr": "Émulsion tiède emblématique du printemps : jaunes d'œufs, beurre clarifié tiède et jus de citron frais.",
+        "en": "France's iconic spring warm emulsion: egg yolks whisked with warm clarified butter and fresh lemon."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Lòng đỏ trứng gà tươi (nhiệt độ phòng)",
+      "fr": "Jaunes d'œufs frais tempérés",
+      "en": "Room-temp fresh egg yolks",
+      "amount": "3 cái"
+    },
+    {
+      "vi": "Bơ lạt lên men (làm trong hoặc đun chảy ấm)",
+      "fr": "Beurre doux clarifié tiède",
+      "en": "Warm clarified cultured butter",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Nước cốt chanh vàng tươi",
+      "fr": "Jus de citron jaune frais",
+      "en": "Fresh lemon juice",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Nước lọc nguội (tạo bọt mịn cho lòng đỏ)",
+      "fr": "Eau froide (pour monter les jaunes)",
+      "en": "Cold water (aerates yolks)",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Muối biển, tiêu trắng & 1 nhúm nhỏ ớt Cayenne",
+      "fr": "Sel fin, poivre blanc, pointe de Cayenne",
+      "en": "Sea salt, white pepper & cayenne pinch",
+      "amount": "vừa đủ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bơ làm trong (Beurre Clarifié) → Đun chảy 175 g bơ lửa nhỏ, hớt bọt trắng rồi gạn lấy dầu bơ vàng trong (bỏ cặn sữa) cho xốt bền mịn!",
+      "fr": "Beurre clarifié → Fondez le beurre doucement, écumez et récupérez le gras doré pur sans le petit-lait.",
+      "en": "Clarified butter → Gently melt butter, skim foam, and decant clear golden fat off the milk solids."
+    },
+    {
+      "vi": "Siêu tốc 60 giây (máy xay cầm tay) → Cho lòng đỏ, chanh, nước, muối vào ca hẹp, đặt sát đáy rồi rót chậm bơ 70°C kéo máy lên từ từ.",
+      "fr": "Version express 60 s → Au mixeur plongeant en pichet étroit, versez le beurre chaud à 70°C en filet lent !",
+      "en": "60-second blender trick → Blend yolks, lemon, and water in a tall jar while slowly streaming in hot 70°C butter!"
+    },
+    {
+      "vi": "Biến thành Xốt Maltaise (mùa đông) → Thay nửa nước cốt chanh bằng nước cốt và vỏ cam đỏ bào mịn — cực kỳ hợp măng tây và cá hấp!",
+      "fr": "Sauce Maltaise → Remplacez la moitié du citron par jus et zeste d'orange sanguine pour les asperges !",
+      "en": "Sauce Maltaise → Swap half the lemon for blood orange juice and zest—divine on steamed asparagus!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Đun chảy 150–175 g bơ trên lửa thật nhỏ không sôi, hớt lớp bọt trắng rồi gạn lấy 150 g bơ vàng trong giữ ấm khoảng 55–60°C.",
+      "fr": "Faites fondre doucement le beurre, écumez et décantez le beurre clarifié doré ; gardez tiède (55–60°C).",
+      "en": "Gently melt butter, skim foam, and decant clear golden butterfat; keep warm at 55–60°C."
+    },
+    {
+      "num": 2,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Cho 3 lòng đỏ trứng và 1.5 tbsp nước lạnh vào tô inox, đặt lên nồi nước sôi liu riu (đáy tô KHÔNG chạm nước) đánh phới lồng hình số 8 trong 2–3 phút.",
+      "fr": "Fouettez les 3 jaunes et l'eau au bain-marie doux (bol hors de l'eau) en formant des 8 pendant 2–3 min.",
+      "en": "Whisk 3 yolks and water in a bowl over barely simmering water (bottom dry) in figure-8s for 2–3 min."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh đến khi lòng đỏ chuyển màu vàng kem nhạt, đặc sệt tạo thành dải ruy-băng rõ nét (Sabayon) rồi nhấc tô ra khỏi nồi nước nóng.",
+      "fr": "Quand le sabayon épaissit et forme un ruban pâle au fouet, retirez le bol du bain-marie.",
+      "en": "Once yolks turn pale, thick, and hold a ribbon trail (sabayon), lift bowl off the steam."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Nhỏ từng giọt bơ ấm vào tô vừa nhỏ vừa đánh liên tục; khi xốt bắt đầu sánh đặc thì rót thành dòng thật mảnh đến hết lượng bơ.",
+      "fr": "Incorporez le beurre tiède d'abord goutte à goutte puis en filet très fin en fouettant sans cesse.",
+      "en": "Drizzle warm butter drop by drop while whisking; once thickened, pour in a steady thin stream."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "1'",
+      "image": "steps/step_5.png",
+      "vi": "Khuấy 1.5 tbsp nước cốt chanh vàng tươi, muối biển, tiêu trắng và 1 nhúm nhỏ ớt bột Cayenne cho hậu vị thanh sắc.",
+      "fr": "Ajoutez le jus de citron frais, sel, poivre blanc et une minuscule pointe de piment de Cayenne.",
+      "en": "Whisk in fresh lemon juice, sea salt, white pepper, and a tiny pinch of cayenne."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Nếu xốt hơi đặc có thể pha thêm 1 thìa nước ấm; dọn ngay khi còn ấm mượt lên măng tây hấp, cá hồi hoặc trứng chần Benedict.",
+      "fr": "Détendez d'une cuillère d'eau tiède si besoin et servez aussitôt sur asperges, poisson ou œufs pochés.",
+      "en": "Thin with 1 tbsp warm water if thick; serve right away over asparagus, salmon, or poached eggs."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Tuyệt đối đừng để đáy tô chạm nước sôi và đừng để xốt quá 65°C — nếu thấy tô hơi nóng tay hãy nhấc ra đánh trên khăn ẩm 10 giây rồi đặt lại!",
+    "fr": "Si le bol chauffe trop, posez-le 10 secondes sur un torchon humide tout en fouettant : zéro œuf brouillé !",
+    "en": "If the bowl feels hot, rest it on a damp towel for 10 seconds while whisking—never scrambled!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cặp đôi huyền thoại mùa xuân với măng tây trắng/xanh hấp chín tới hoặc trứng chần bánh mì Brioche.",
+      "fr": "Accord divin avec asperges vapeur de printemps, œufs Bénédicte ou saumon poché.",
+      "en": "Classic spring pairing with steamed white or green asparagus, Eggs Benedict, or poached salmon."
+    },
+    {
+      "vi": "Xốt Hollandaise ngon nhất khi ăn trong vòng 30 phút sau khi đánh (giữ ấm nhẹ, không đun sôi lại).",
+      "fr": "À déguster tiède dans la demi-heure sans jamais la remettre sur feu direct.",
+      "en": "Best enjoyed warm within 30 minutes of whisking—never reboil."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

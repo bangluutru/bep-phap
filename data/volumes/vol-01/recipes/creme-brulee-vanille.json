@@ -1,0 +1,220 @@
+{
+  "id": "creme-brulee-vanille",
+  "chapter_id": "04-classic-patisserie",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "occitanie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Bếp Hoàng Gia Pháp (1691) · Paris",
+    "fr": "Cuisine Royale (1691) · Paris",
+    "en": "French Royal Kitchen (1691) · Paris"
+  },
+  "region": {
+    "vi": "Paris & Val de Loire · Pâtisserie Cổ Điển",
+    "fr": "Paris & Val de Loire · Pâtisserie",
+    "en": "Paris & Loire · Classic Patisserie"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Kem Trứng Khò Đường Crème Brûlée",
+    "fr": "Crème Brûlée à la Vanille",
+    "en": "Bourbon Vanilla Crème Brûlée"
+  },
+  "phonetic": {
+    "ipa": "/kʁɛm bʁy.le/",
+    "vi_read": "Cờ-rem Bờ-ruy-lê",
+    "search_ascii": "creme brulee vanille kem trung kho duong banh flan caramel paris"
+  },
+  "viet_bridge": {
+    "vi": "Người chị em quý tộc của Bánh Flan Việt Nam: nếu Bánh Flan (từ Crème Caramel) dùng sữa đặc/sữa tươi và lật ngược lớp caramel lỏng dưới đáy, thì Crème Brûlée dùng kem tươi nguyên chất và khò lớp kính đường giòn ngay trên đỉnh!",
+    "fr": "Sœur de la Crème Caramel devenue Bánh Flan au Vietnam : ici, la crème entière est couronnée d'un miroir de sucre craquant caramélisé au chalumeau.",
+    "en": "Aristocratic sibling of Vietnam's Bánh Flan (from Crème Caramel): instead of flipped liquid caramel, Crème Brûlée uses pure cream crowned with torched glass-crisp sugar!"
+  },
+  "time": "50' (+lạnh)",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 0,
+      "umami": 1,
+      "herbal": 3,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.3,
+      "label": {
+        "vi": "Lớp Kính Giòn & Kem Vani Mát Lạnh",
+        "fr": "Croûte Craquante & Crème Veloutée",
+        "en": "Glassy Crack & Cold Silk Custard"
+      },
+      "note": {
+        "vi": "Sự tương phản xúc giác tuyệt diệu của Pâtisserie Pháp: lớp đường caramel nóng giòn tan vỡ ngay trên mặt lớp kem trứng vani mát lạnh.",
+        "fr": "Contraste magique entre la croûte chaude de cassonade caramélisée et la crème froide infusée de vanille.",
+        "en": "Iconic French textural contrast: warm shattering amber caramel cracking right over cold silky vanilla custard."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Kem tươi Whipping cream 35%",
+      "fr": "Crème liquide entière 35%",
+      "en": "Heavy whipping cream (35%)",
+      "amount": "400 ml"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem không đường",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Lòng đỏ trứng gà tươi",
+      "fr": "Jaunes d'œufs frais",
+      "en": "Fresh egg yolks",
+      "amount": "5 cái"
+    },
+    {
+      "vi": "Đường cát trắng (cho phần kem)",
+      "fr": "Sucre semoule (pour la crème)",
+      "en": "Fine sugar (for custard)",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Quả vani Bourbon rạch đôi cạo hạt",
+      "fr": "Gousse de vanille Bourbon",
+      "en": "Split Bourbon vanilla pod",
+      "amount": "1 quả"
+    },
+    {
+      "vi": "Đường nâu hạt mịn Cassonade (rắc khò mặt)",
+      "fr": "Cassonade blonde (pour caraméliser)",
+      "en": "Fine golden brown sugar (topping)",
+      "amount": "4 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Quả vani Bourbon → Thay bằng 1.5 tsp chiết xuất vani tự nhiên có hạt (Vanilla Bean Paste), tránh dùng hương liệu tổng hợp.",
+      "fr": "Gousse de vanille → Utilisez 1,5 c.à.c de pâte de vanille naturelle avec grains si la gousse manque.",
+      "en": "Vanilla bean → Swap with 1.5 tsp real vanilla bean paste if whole pods are unavailable."
+    },
+    {
+      "vi": "Không có đèn khò gas → Đặt chén kem lạnh lên tầng trên cùng sát thanh nhiệt Broil 250°C trong 2–3 phút canh sát cho đường chảy vàng.",
+      "fr": "Sans chalumeau → Caramélisez 2–3 min tout en haut sous le gril brûlant du four en surveillant de près.",
+      "en": "No kitchen torch → Place chilled ramekins right under a blazing 250°C broiler for 2–3 min, watching closely."
+    },
+    {
+      "vi": "Đường nâu Cassonade → Dùng đường vàng tinh luyện hoặc đường cát trắng hạt nhỏ rắc thật mỏng để đường tan đều không bị cháy đắng.",
+      "fr": "Cassonade → Un sucre blond fin ou du sucre cristal en couche fine donne un caramel net et doré.",
+      "en": "Cassonade → Fine golden or granulated sugar in a thin even coat caramelizes cleanly without scorching."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Rạch đôi quả vani cạo hạt cho vào nồi cùng vỏ vani, kem tươi và sữa; đun vừa chớm sôi mép nồi rồi tắt bếp ủ thơm 10 phút.",
+      "fr": "Fendez et grattez la vanille dans la crème et le lait ; chauffez à frémissement puis infusez 10 min à couvert.",
+      "en": "Split and scrape vanilla into cream and milk; bring just to a scald, then steep covered 10 min."
+    },
+    {
+      "num": 2,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh nhẹ 5 lòng đỏ trứng với 60 g đường bằng phới lồng vừa tan đều (tránh đánh bông tạo nhiều bọt khí làm rỗ mặt kem).",
+      "fr": "Mélangez doucement les 5 jaunes et le sucre sans blanchir ni incorporer de bulles d'air.",
+      "en": "Gently whisk 5 egg yolks and sugar just until combined—avoid whipping in air bubbles."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Vớt vỏ vani, rót từ từ kem ấm vào tô trứng vừa rót vừa khuấy nhẹ tay; lọc hỗn hợp qua rây mịn vào ca có mỏ rót.",
+      "fr": "Retirez la gousse, versez la crème tiède en filet sur les jaunes en remuant doucement puis passez au chinois.",
+      "en": "Discard pod, slowly stir warm cream into yolks, and strain through a fine sieve into a pouring jug."
+    },
+    {
+      "num": 4,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Rót kem vào 4 chén sứ nông (Ramekins), đặt vào khay sâu lòng rồi rót nước nóng ngập nửa chiều cao chén (nướng cách thủy Bain-Marie).",
+      "fr": "Répartissez en 4 ramequins plats dans un grand plat et versez de l'eau chaude à mi-hauteur.",
+      "en": "Divide among 4 shallow ramekins in a deep baking pan and pour hot water halfway up their sides."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "35'",
+      "image": "steps/step_5.png",
+      "vi": "Nướng lò 150°C khoảng 32–35 phút đến khi mép kem định hình còn giữa rung rinh nhẹ; lấy ra để nguội hẳn rồi ủ lạnh ít nhất 4 giờ.",
+      "fr": "Cuisez 32–35 min à 150°C (cœur encore légèrement tremblotant), refroidissez puis réfrigérez 4 h minimum.",
+      "en": "Bake at 150°C for 32–35 min until edges set and centers jiggle gently; cool and chill at least 4 hrs."
+    },
+    {
+      "num": 6,
+      "icon": "flame",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Thấm khô hơi nước mặt kem, rắc 1 tbsp đường nâu mỏng đều mỗi chén và dùng đèn khò xoay tròn tạo lớp kính caramel hổ phách; chờ 2 phút cho cứng giòn.",
+      "fr": "Saupoudrez de cassonade en fine couche et caramélisez au chalumeau ; patientez 2 min avant de servir.",
+      "en": "Blot surface dry, dust thinly with sugar, torch evenly to amber glass, and wait 2 min to harden."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Chọn chén sứ nông rộng miệng thay vì cốc sâu: vừa giúp kem chín đều mịn không bị rỗ, vừa tạo tỷ lệ lớp đường giòn thơm ngon nhất ở mỗi thìa!",
+    "fr": "Choisissez toujours des ramequins plats et larges : plus de surface de caramel craquant à chaque cuillerée !",
+    "en": "Always choose wide, shallow ramekins—custard bakes evenly and every spoonful gets crisp caramel!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Gõ nhẹ lưng thìa nghe tiếng 'tách' giòn tan vỡ lớp caramel hổ phách, múc sâu chạm lớp kem vani lạnh thơm.",
+      "fr": "Cassez la croûte du dos de la cuillère pour marier caramel tiède et crème glacée.",
+      "en": "Tap the glassy crust with the back of your spoon to pair warm caramel with cold vanilla silk."
+    },
+    {
+      "vi": "Tuyệt hảo khi kết thúc bữa tối Bistro cùng trà đen bá tước hoặc một tách Espresso nóng.",
+      "fr": "Finale parfaite d'un dîner de bistro avec un espresso ou un thé noir.",
+      "en": "An iconic Paris bistro finale alongside an espresso or fragrant black tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

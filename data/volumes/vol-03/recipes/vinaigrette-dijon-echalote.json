@@ -1,0 +1,210 @@
+{
+  "id": "vinaigrette-dijon-echalote",
+  "chapter_id": "04-vinaigrettes-pan-sauces",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur",
+    "normandie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Dijon (Bourgogne) & Mọi Gia Đình Pháp",
+    "fr": "Dijon · Table Quotidienne Française",
+    "en": "Dijon · Every French Table"
+  },
+  "region": {
+    "vi": "Đông – Trung · Xốt Salad Chuẩn Pháp",
+    "fr": "Est & Centre · Vinaigrette",
+    "en": "East-Central · French Dressing"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Xốt Dầu Giấm Mù Tạt Vinaigrette Dijon",
+    "fr": "Vinaigrette Classique de Dijon",
+    "en": "Classic Dijon Shallot Vinaigrette"
+  },
+  "phonetic": {
+    "ipa": "/vi.nɛ.ɡʁɛt də di.ʒɔ̃/",
+    "vi_read": "Vi-ne-gờ-rét Đơ Đi-giông",
+    "search_ascii": "vinaigrette dijon echalote xot dau giam mu tat salad phap 3 1"
+  },
+  "time": "5'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 5,
+      "umami": 3,
+      "herbal": 3,
+      "roasted": 0
+    },
+    "philosophy": {
+      "position": -0.95,
+      "label": {
+        "vi": "Sắc Nét, Tươi Thanh & Nhũ Hóa Sánh",
+        "fr": "Vif, Équilibré & Émulsionné",
+        "en": "Bright, Sharp & Emulsified"
+      },
+      "note": {
+        "vi": "Tỷ lệ bất hủ 3 phần dầu : 1 phần giấm cùng 1 thìa mù tạt Dijon làm cầu nối nhũ hóa giúp lớp xốt bám đều mượt từng chiếc lá xà lách không đọng nước.",
+        "fr": "Ratio d'or 3 huiles : 1 vinaigre lié à la moutarde de Dijon : l'assaisonnement qui habille chaque feuille sans couler.",
+        "en": "France's timeless 3:1 oil-to-vinegar ratio emulsified with Dijon mustard so dressing clings to every leaf."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Mù tạt Dijon mịn (Moutarde de Dijon)",
+      "fr": "Moutarde de Dijon forte",
+      "en": "Smooth strong Dijon mustard",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Giấm vang đỏ hoặc giấm vang trắng/táo",
+      "fr": "Vinaigre de vin rouge ou cidre",
+      "en": "Red wine or apple cider vinegar",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Hành tím Échalote băm siêu mịn",
+      "fr": "Échalote finement ciselée",
+      "en": "Very finely minced shallot",
+      "amount": "1 củ nhỏ"
+    },
+    {
+      "vi": "Dầu olive EVOO (hoặc pha 1/2 dầu hạt óc chó)",
+      "fr": "Huile d'olive EVOO (ou noix)",
+      "en": "Extra-virgin olive oil",
+      "amount": "6 tbsp"
+    },
+    {
+      "vi": "Muối biển hạt mịn, tiêu đen & hành tăm",
+      "fr": "Sel fin, poivre noir et ciboulette",
+      "en": "Fine salt, pepper & chives",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Hòa muối vào giấm TRƯỚC khi đổ dầu → Muối tan hoàn toàn trong giấm nhưng KHÔNG tan trong dầu — mẹo nhỏ giúp salad đậm đà đều tăm tắp!",
+      "fr": "Dissoudre le sel dans le vinaigre → Le sel ne fond pas dans l'huile : mélangez-le d'abord avec vinaigre et Dijon !",
+      "en": "Dissolve salt in vinegar first → Salt dissolves in vinegar, never in oil—yielding perfectly seasoned greens!"
+    },
+    {
+      "vi": "Biến tấu 3 vùng → Giấm táo + dầu cải (Normandie); dầu óc chó + giấm vang đỏ (Périgord); dầu olive + chanh + húng quế (Provence).",
+      "fr": "3 terroirs → Cidre en Normandie, huile de noix en Périgord, huile d'olive-citron en Provence !",
+      "en": "3 regional riffs → Cider vinegar (Normandy), walnut oil (Périgord), or olive oil + lemon (Provence)!"
+    },
+    {
+      "vi": "Lắc trong hũ thủy tinh → Nếu không dùng phới, cho tất cả vào lọ mứt nắp kín lắc mạnh 10 giây là sánh mượt ngay, cất tủ lạnh 5 ngày.",
+      "fr": "En bocal → Secouez tous les ingrédients 10 s dans un petit bocal fermé ; se conserve 5 jours au frais.",
+      "en": "Jar hack → Shake all ingredients 10 sec in a lidded jam jar; keeps chilled up to 5 days."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "1'",
+      "image": "steps/step_1.png",
+      "vi": "Băm hành tím Échalote thật mịn (có thể ngâm hành tím trong 2 tbsp giấm 3 phút cho dịu vị hăng sống và lên màu hồng đẹp).",
+      "fr": "Ciselez l'échalote très finement et laissez-la macérer 3 min dans le vinaigre pour l'adoucir.",
+      "en": "Mince shallot very finely and steep 3 min in the vinegar to mellow raw bite."
+    },
+    {
+      "num": 2,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_2.png",
+      "vi": "Cho 1/2 tsp muối biển mịn và tiêu đen vào chén giấm hành khuấy tan hoàn toàn tinh thể muối.",
+      "fr": "Faites dissoudre le sel fin et le poivre noir dans le vinaigre avant tout ajout d'huile.",
+      "en": "Stir fine sea salt and cracked pepper into the vinegar until salt dissolves completely."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "1'",
+      "image": "steps/step_3.png",
+      "vi": "Thêm 1 tbsp mù tạt Dijon đánh đều với giấm hành — chất nhũ hóa tự nhiên trong hạt mù tạt sẽ giữ dầu và giấm không tách lớp.",
+      "fr": "Ajoutez la moutarde de Dijon et fouettez jusqu'à obtenir une base homogène lisse.",
+      "en": "Whisk in Dijon mustard until smooth—natural mustard emulsifiers bind oil and acid effortlessly."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "1'",
+      "image": "steps/step_4.png",
+      "vi": "Rót từ từ 6 tbsp dầu olive theo dòng mảnh vừa rót vừa đánh nhanh tay đến khi xốt sánh mịn màu vàng kem đục.",
+      "fr": "Versez les 6 c.à.s d'huile en mince filet tout en fouettant jusqu'à émulsion crémeuse.",
+      "en": "Drizzle in 6 tbsp olive oil slowly while whisking briskly until thick and creamy."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "1'",
+      "image": "steps/step_5.png",
+      "vi": "Chấm 1 chiếc lá xà lách nếm thử: nếu gắt chua thêm 1 thìa dầu, nếu hơi béo thêm vài giọt giấm; rắc thêm hành tăm băm tươi.",
+      "fr": "Goûtez sur une feuille de salade pour ajuster huile ou vinaigre, puis ajoutez la ciboulette.",
+      "en": "Taste on a crisp lettuce leaf to fine-tune oil or acid, then fold in snipped chives."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Chỉ trộn xốt vào rau đã vẩy thật khô nước ngay trước khi bưng ra bàn để lá rau luôn giòn tươi mọng vị.",
+      "fr": "Mélangez la salade parfaitement essorée au tout dernier moment pour préserver le croquant.",
+      "en": "Toss with thoroughly spun-dry greens right before serving so leaves stay crisp."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Bí mật của tô salad Bistro Pháp ngon khó tả không chỉ ở Vinaigrette mà còn ở việc VẨY THẬT KHÔ LÁ RAU — lá còn đọng nước sẽ làm xốt dầu giấm trượt tuột xuống đáy tô!",
+    "fr": "Essorez parfaitement la salade avant de l'habiller : l'eau sur les feuilles empêche la vinaigrette d'adhérer !",
+    "en": "Spin salad greens bone-dry before dressing—water droplets repel oil and wash vinaigrette straight to the bottom!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Món đi kèm không thể thiếu của Quiche Lorraine, Tartiflette, Cassoulet, Croque-Monsieur và Bít-tết.",
+      "fr": "Accompagne quiches, tartiflette, cassoulet, croque-monsieur et steaks de bistro.",
+      "en": "Essential partner to Quiche Lorraine, Tartiflette, Cassoulet, Croque-Monsieur, and steak."
+    },
+    {
+      "vi": "Rưới lên hành boa-rô luộc ấm (Poireaux Vinaigrette) hoặc măng tây hấp tạo món khai vị chuẩn Paris.",
+      "fr": "Sublime aussi sur poireaux tièdes (Poireaux Vinaigrette) ou asperges vapeur.",
+      "en": "Spoon over warm boiled leeks (Poireaux Vinaigrette) or steamed asparagus for a Paris starter."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "id": "cassoulet-de-toulouse",
+  "chapter_id": "03-southwest-terroir",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "braise_cocotte",
+    "confit_roast"
+  ],
+  "origin_place": {
+    "vi": "Toulouse & Castelnaudary · Occitanie",
+    "fr": "Toulouse & Castelnaudary · Occitanie",
+    "en": "Toulouse & Castelnaudary · Occitanie"
+  },
+  "region": {
+    "vi": "Nam & Tây Nam · Occitanie (Toulouse)",
+    "fr": "Occitanie · Toulouse & Languedoc",
+    "en": "Occitanie · Toulouse & Languedoc"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Đậu Trắng Hầm Vịt Cassoulet Toulouse",
+    "fr": "Cassoulet de Toulouse en Cassole",
+    "en": "Toulouse Duck & White Bean Cassoulet"
+  },
+  "phonetic": {
+    "ipa": "/ka.su.lɛ də tu.luz/",
+    "vi_read": "Ca-xu-lê đơ Tu-lu-dơ",
+    "search_ascii": "cassoulet de toulouse dau trang ham vit xuc xich occitanie"
+  },
+  "time": "120' (+ngâm)",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 1.0,
+      "label": {
+        "vi": "Đỉnh Cao Nồi Đất Hầm Chậm",
+        "fr": "Généreux, Fondant & Gratiné",
+        "en": "Ultimate Clay-Pot Slow Comfort"
+      },
+      "note": {
+        "vi": "Vua các món hầm vùng Occitanie (cầu nối Toulouse–Languedoc): đậu trắng bở ngậy hòa quyện vịt Confit, xúc xích tỏi và 3 lần ấn vỡ lớp váng vàng nướng lò.",
+        "fr": "Roi d'Occitanie : haricots lingots fondants, canard confit et saucisse de Toulouse liés sous une croûte dorée enfoncée trois fois.",
+        "en": "King of Occitanie: creamy white beans, duck confit, and garlic sausage baked in a pot whose golden crust is folded in three times."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đậu trắng hạt to khô (Haricots blancs, ngâm đêm)",
+      "fr": "Haricots blancs lingots secs (trempés)",
+      "en": "Dried white cannellini/lingot beans",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Đùi vịt áp chảo vàng (hoặc đùi vịt Confit)",
+      "fr": "Cuisses de canard confites ou rôties",
+      "en": "Duck confit or seared duck legs",
+      "amount": "2 cái"
+    },
+    {
+      "vi": "Xúc xích heo tươi thơm tỏi kiểu Toulouse",
+      "fr": "Saucisses fraîches de Toulouse à l'ail",
+      "en": "Fresh garlic pork sausages",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Thịt ba chỉ heo tươi (hoặc bì heo tạo sánh)",
+      "fr": "Poitrine de porc fraîche et couenne",
+      "en": "Fresh pork belly slices",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Hành tây găm 2 đinh hương, cà rốt, 4 tép tỏi",
+      "fr": "Oignon clouté, carotte et 4 gousses d'ail",
+      "en": "Clove onion, carrot & 4 garlic cloves",
+      "amount": "1 bộ"
+    },
+    {
+      "vi": "Cà chua băm nhuyễn & Nước hầm gà/xương",
+      "fr": "Tomates concassées et bouillon",
+      "en": "Crushed tomatoes & rich stock",
+      "amount": "150 g + 800 ml"
+    },
+    {
+      "vi": "Bó Bouquet Garni, mỡ vịt (hoặc dầu) & tiêu",
+      "fr": "Bouquet garni, graisse de canard, poivre",
+      "en": "Bouquet garni, duck fat & pepper",
+      "amount": "1 bó + 2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Đậu trắng Lingot → Dùng đậu Cannellini khô ngâm qua đêm (hoặc 3 hộp đậu trắng đóng hộp xả ráo giúp rút ngắn 50 phút).",
+      "fr": "Haricots lingots → Utilisez des haricots blancs cannellini secs trempés ou 3 boîtes rincées en version rapide.",
+      "en": "White beans → Cannellini or Great Northern beans soaked overnight (or 3 drained cans for a shortcut) work well."
+    },
+    {
+      "vi": "Xúc xích Toulouse → Mua xúc xích heo tươi kiểu Đức/Pháp (Fresh Pork Garlic Sausage) tại Annam, AEON hoặc các tiệm thịt nguội thủ công.",
+      "fr": "Saucisse de Toulouse → Remplacez par de bonnes saucisses de porc fraîches à l'ail et au poivre.",
+      "en": "Toulouse sausage → Any fresh coarse-ground garlic pork sausage from the butcher works wonderfully."
+    },
+    {
+      "vi": "Nồi đất Cassole → Dùng nồi gang Cocotte hoặc khuôn nướng gốm sâu lòng đặt vào lò nướng vẫn tạo được lớp váng vàng béo ngậy chuẩn Toulouse!",
+      "fr": "Sans cassole → Une cocotte en fonte ou un plat en terre profond donne une croûte tout aussi authentique.",
+      "en": "No clay cassole → A heavy cast-iron cocotte or deep ceramic casserole builds that signature golden skin cleanly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "45'",
+      "image": "steps/step_1.png",
+      "vi": "Ngâm đậu trắng qua đêm, luộc lửa nhỏ 40 phút với hành găm đinh hương, cà rốt, tỏi và Bouquet Garni đến khi vừa mềm; giữ nước luộc.",
+      "fr": "Faites cuire les haricots trempés 40 min à feu doux avec oignon clouté, carotte, ail et herbes ; gardez le bouillon.",
+      "en": "Simmer soaked white beans 40 min with clove onion, carrot, garlic, and herbs until tender but intact; reserve broth."
+    },
+    {
+      "num": 2,
+      "icon": "flame",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Áp chảo ba chỉ heo, xúc xích tươi và đùi vịt trong nồi gang cho vàng cạnh thơm lừng; gắp ra để riêng (nếu dùng vịt sống, om thêm 25 phút với chút nước dùng).",
+      "fr": "Faites dorer poitrine de porc, saucisses et canard en cocotte ; réservez (précuisez le canard cru 25 min).",
+      "en": "Brown pork belly, sausages, and duck in the cocotte; set aside (braise raw duck 25 min if not using confit)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Xào cà chua băm và 2 tép tỏi băm trong chảo mỡ thơm 4 phút, nêm tiêu đen (nên cho thật hào phóng tiêu đen — đặc trưng Cassoulet!).",
+      "fr": "Faites revenir tomates concassées et ail 4 min dans le gras parfumé avec beaucoup de poivre noir.",
+      "en": "Sauté crushed tomatoes and minced garlic 4 min in savory pan drippings with generous black pepper."
+    },
+    {
+      "num": 4,
+      "icon": "cocotte",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Trộn đậu trắng cùng xốt cà chua tỏi; xếp xen kẽ lớp đậu, ba chỉ heo, đùi vịt và xúc xích nổi mặt trên trong nồi gang, chan nước luộc đậu vừa xâm xấp.",
+      "fr": "Alternez haricots à la tomate, porc, canard et saucisses sur le dessus ; mouillez de bouillon juste à hauteur.",
+      "en": "Layer tomato-tossed beans with pork, duck, and sausages nestled on top; ladle bean broth flush with top."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "45'",
+      "image": "steps/step_5.png",
+      "vi": "Đưa nồi KHÔNG VUNG vào lò 160°C nướng 45 phút; mỗi 20 phút dùng thìa ấn lớp váng nâu chìm xuống đậu, châm chút nước dùng nếu khô.",
+      "fr": "Enfournez à découvert à 160°C : toutes les 20 min, enfoncez doucement la croûte dorée dans les haricots.",
+      "en": "Bake uncovered at 160°C for 45 min; every 20 min gently press the browned crust into the beans to enrich."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "15'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng tiếp 15 phút cuối không ấn nữa để hình thành lớp vỏ nâu cánh gián giòn nhẹ trên đỉnh nồi cùng khúc xúc xích vàng rộm; dọn nóng tại bàn.",
+      "fr": "Laissez former une dernière belle croûte ambrée pendant 15 min ; servez fumant directement dans le plat.",
+      "en": "Bake 15 final minutes undisturbed to form a last amber crust over sizzling sausages; serve straight from the pot."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Truyền thuyết Toulouse nói phải ấn lớp váng Cassoulet 7 lần, ở nhà chỉ cần ấn 2–3 lần là từng hạt đậu đã thấm đẫm vị béo ngọt của thịt và collagen rồi!",
+    "fr": "La légende parle de sept croûtes enfoncées : à la maison, deux ou trois suffisent pour un moelleux divin !",
+    "en": "Legend insists on breaking the crust seven times—at home, folding it in two or three times creates total perfection!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Múc sâu từ trên xuống dưới để mỗi bát có đủ lớp váng giòn, hạt đậu bở béo, khúc xúc xích tỏi và miếng vịt mềm.",
+      "fr": "Plongez la cuillère bien au fond pour réunir croûte dorée, haricots crémeux, saucisse et canard.",
+      "en": "Dig deep to capture crispy crust, creamy beans, garlicky sausage, and tender duck in every bowl."
+    },
+    {
+      "vi": "Nhất định ăn kèm rau xà lách giòn trộn giấm vang đỏ và chút tỏi băm để cân bằng bữa tiệc mùa đông.",
+      "fr": "Servez avec une salade verte croquante bien relevée au vinaigre de vin.",
+      "en": "Pair with a crisp red-wine-vinaigrette salad to refresh the palate."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

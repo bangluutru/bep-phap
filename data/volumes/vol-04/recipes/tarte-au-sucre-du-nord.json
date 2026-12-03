@@ -1,0 +1,209 @@
+{
+  "id": "tarte-au-sucre-du-nord",
+  "chapter_id": "03-brioche-regional-sweet-breads",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "hauts-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "grand-est"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "folk",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie"
+  ],
+  "origin_place": {
+    "vi": "Thành phố Lille · Flandre (Hauts-de-France)",
+    "fr": "Lille · Hauts-de-France",
+    "en": "Lille · Northern France"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Hauts-de-France",
+    "fr": "Nord & Ouest · Hauts-de-France",
+    "en": "North-West · Hauts-de-France"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông · Quanh năm",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Bánh Brioche Đường Nâu Tarte au Sucre",
+    "fr": "Tarte au Sucre du Nord",
+    "en": "Northern French Brown Sugar Tart"
+  },
+  "phonetic": {
+    "ipa": "/taʁt o sykʁ dy nɔʁ/",
+    "vi_read": "Tác-tơ ô Xuých-cờ-rơ",
+    "search_ascii": "tarte au sucre du nord banh brioche duong nau vergeoise lille hauts de france"
+  },
+  "time": "40' (+ủ)",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 0,
+      "umami": 2,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Mềm Bông & Ngọt Ấm Đường Nâu Mật",
+        "fr": "Moelleux & Caramel Doux de Vergeoise",
+        "en": "Cloud-Soft & Warm Brown-Sugar Caramel"
+      },
+      "note": {
+        "vi": "Đặc sản chiều mưa xứ Lille (Hauts-de-France): nền bột Brioche mềm mịn được ấn hõm ngón tay đầy bơ, kem tươi và đường nâu ẩm Vergeoise tan chảy vàng ươm.",
+        "fr": "Spécialité chaleureuse du Nord : pâte briochée tendre garnie de trous remplis de beurre, crème et vergeoise brune fondante.",
+        "en": "Northern France's cozy treasure: plush brioche dimpled with pools of melting butter, cream, and soft dark brown sugar."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng T55 / số 11",
+      "fr": "Farine de blé T55",
+      "en": "All-purpose flour",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Sữa tươi ấm & Men khô nở nhanh",
+      "fr": "Lait tiède et levure sèche",
+      "en": "Warm milk & instant yeast",
+      "amount": "90 ml + 4 g"
+    },
+    {
+      "vi": "Trứng gà (1 quả vào bột + 1 quả trộn kem)",
+      "fr": "2 œufs frais (1 pâte + 1 garniture)",
+      "en": "2 eggs (1 dough + 1 topping)",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Bơ lạt lên men (50 g vào bột + 40 g chấm mặt)",
+      "fr": "Beurre doux (50 g pâte + 40 g dessus)",
+      "en": "Butter (50 g dough + 40 g top)",
+      "amount": "90 g"
+    },
+    {
+      "vi": "Đường nâu ẩm Vergeoise (hoặc đường nâu Hàn/VN)",
+      "fr": "Vergeoise brune ou cassonade molle",
+      "en": "Soft dark brown sugar",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Kem Crème fraîche, vani & 1/2 tsp muối",
+      "fr": "Crème fraîche, vanille et sel",
+      "en": "Crème fraîche, vanilla & salt",
+      "amount": "70 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Đường nâu Vergeoise → Thay cực sát vị bằng đường nâu mềm Hàn Quốc (Soft Brown Sugar) hoặc đường mía nâu mật ẩm bán sẵn tại siêu thị VN.",
+      "fr": "Vergeoise → Une cassonade brune bien humide ou du sucre muscovado clair reproduit exactement le fondant du Nord.",
+      "en": "Vergeoise sugar → Soft dark brown sugar or light muscovado mimics Flanders' caramel melt cleanly!"
+    },
+    {
+      "vi": "Tạo 'giếng caramel' → Ấn 15–20 hõm sâu trên bột đã ủ, nhét mẩu bơ, đổ kem trứng và rắc đường nâu để caramel đọng trong từng giếng siêu mê!",
+      "fr": "Puits de caramel → Enfoncez 20 creux au doigt pour retenir beurre fondu et vergeoise en petits lacs dorés !",
+      "en": "Caramel dimples → Press 20 deep finger dimples across the proofed dough so butter and brown sugar pool into golden pockets!"
+    },
+    {
+      "vi": "Giảm ngọt nhẹ → Nếu thích vị thanh hơn, giảm đường mặt xuống 75 g và rắc thêm 1 nhúm hoa muối biển (Fleur de sel) cho hậu vị sang trọng.",
+      "fr": "Moins sucré → Réduisez à 75 g de sucre brun et ajoutez une pincée de fleur de sel pour un contraste raffiné.",
+      "en": "Less sweet → Use 75 g brown sugar topped with a tiny pinch of flaky sea salt for gourmet balance."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Hòa men vào sữa ấm 5 phút; nhồi bột mì, 15 g đường, 1/2 tsp muối, 1 trứng và sữa men 5 phút, sau đó nhồi tiếp 50 g bơ mềm 4 phút thành khối mịn.",
+      "fr": "Pétrissez farine, 15 g sucre, sel, 1 œuf et lait-levure 5 min puis incorporez 50 g beurre mou 4 min.",
+      "en": "Knead flour, 15 g sugar, salt, 1 egg, and warm milk-yeast 5 min, then work in 50 g soft butter 4 min."
+    },
+    {
+      "num": 2,
+      "icon": "clock",
+      "badge": "60'",
+      "image": "steps/step_2.png",
+      "vi": "Đậy kín tô bột ủ ấm 60 phút đến khi nở phồng gấp đôi.",
+      "fr": "Couvrez et laissez lever la pâte briochée 60 min jusqu'à volume doublé.",
+      "en": "Cover bowl and let brioche dough rise 60 min until doubled."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Ấn xẹp khí, dàn đều bột vào khuôn tart/tròn 24 cm đã phết bơ lót giấy nến (tạo gờ viền cao nhẹ 1.5 cm giữ đường chảy); ủ nở lần 2 thêm 30 phút.",
+      "fr": "Étalez dans un moule rond de 24 cm beurré avec petit rebord de 1,5 cm ; laissez pousser 30 min.",
+      "en": "Press dough into a buttered 24 cm round tin with a 1.5 cm lip to hold syrup; proof 30 min."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Dùng đầu ngón tay chấm bột ấn 15–20 hõm tròn sâu đều khắp mặt bột; nhét các mẩu nhỏ 40 g bơ lạnh vào các hõm đó.",
+      "fr": "Creusez 15–20 alvéoles régulières au doigt sur toute la surface et logez-y les 40 g de beurre en dés.",
+      "en": "Press 15–20 deep fingertip dimples all over the dough and tuck 40 g cubed butter into them."
+    },
+    {
+      "num": 5,
+      "icon": "whisk",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Đánh nhẹ 1 quả trứng còn lại với 70 ml Crème fraîche và 1/2 tsp vani rồi rưới đều khắp mặt bánh; phủ kín 85–100 g đường nâu ẩm lên trên.",
+      "fr": "Fouettez l'œuf restant avec 70 ml de crème fraîche et vanille, versez dessus puis couvrez de vergeoise brune.",
+      "en": "Whisk remaining egg with 70 ml crème fraîche and vanilla, drizzle across, and blanket with brown sugar."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "24'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò nóng sẵn 185°C trong 22–24 phút đến khi rìa bánh vàng ruộm và lớp kem đường nâu sôi sủi bọt hổ phách; để ấm 15 phút rồi cắt miếng thưởng thức!",
+      "fr": "Enfournez 22–24 min à 185°C jusqu'à surface ambrée bouillonnante ; dégustez tiède après 15 min.",
+      "en": "Bake 22–24 min at 185°C until golden edges frame bubbling amber brown-sugar custard; cool 15 min and slice!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nhớ tạo gờ bột cao khoảng 1.5 cm quanh mép khuôn giống chiếc đĩa nông — gờ bánh giữ trọn dòng kem bơ đường nâu béo ngậy không bị chảy tràn ra khay!",
+    "fr": "Relevez bien un petit rebord autour du moule pour retenir toute la garniture fondante de beurre et vergeoise !",
+    "en": "Shape a gentle 1.5 cm rim around the pan edge so every drop of melting brown-sugar cream stays inside!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon tuyệt vời khi ăn ấm chiều đông cùng tách cà phê sữa hoặc trà đen đậm kiểu miền Bắc Pháp.",
+      "fr": "Irrésistible encore tiède au goûter avec un café au lait ou un thé noir du Nord.",
+      "en": "Irresistible warm in the afternoon alongside Café au Lait or strong black tea."
+    },
+    {
+      "vi": "Hâm lại nhẹ 3 phút trong lò nướng hôm sau là lớp đường nâu lại tan mềm như mới ra lò.",
+      "fr": "Réchauffée 3 min au four doux le lendemain, elle retrouve tout son moelleux caramel.",
+      "en": "Warms right back to gooey caramel softness in 3 minutes the next morning."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

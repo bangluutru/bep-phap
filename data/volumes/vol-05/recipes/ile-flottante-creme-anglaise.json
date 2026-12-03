@@ -1,0 +1,225 @@
+{
+  "id": "ile-flottante-creme-anglaise",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Đảo Bồng Bềnh Kem Anh (Île Flottante)",
+    "fr": "Île Flottante à la Crème Anglaise",
+    "en": "Floating Island with Crème Anglaise"
+  },
+  "phonetic": {
+    "ipa": "/il flɔ.tɑ̃t/",
+    "vi_read": "In Phờ-lốt-tăng",
+    "search_ascii": "ile flottante oeufs a la neige creme anglaise meringue caramel"
+  },
+  "time": "45'",
+  "servings": "4",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 2,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.45,
+      "label": {
+        "vi": "Kỹ Pháp Kem Anh À La Nappe",
+        "fr": "Cuisson À La Nappe (83 °C)",
+        "en": "83°C À La Nappe Custard"
+      },
+      "note": {
+        "vi": "Giữa 82–84°C kem Anh đạt độ mượt hoàn hảo; vượt 85°C lòng đỏ sẽ lợn cợn ngay — kiểm soát lửa nhỏ là linh hồn món ăn.",
+        "fr": "Entre 82 et 84 °C la crème est velours ; au-delà de 85 °C elle tourne : la maîtrise du feu fait tout.",
+        "en": "Between 82–84°C crème anglaise turns velvety; above 85°C it scrambles—gentle heat is mastery."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Trứng gà tươi (tách riêng 4 đỏ, 4 trắng)",
+      "fr": "Œufs frais séparés",
+      "en": "Fresh eggs, separated",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Đường cát (50 g kem + 50 g meringue)",
+      "fr": "Sucre (crème + meringue)",
+      "en": "Sugar (custard + whites)",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Đường làm caramen rưới mặt",
+      "fr": "Sucre pour caramel",
+      "en": "Sugar for caramel",
+      "amount": "80 g"
+    },
+    {
+      "vi": "Vani Bourbon & hạnh nhân lát rang vàng",
+      "fr": "Vanille & amandes effilées",
+      "en": "Vanilla & toasted almonds",
+      "amount": "20 g"
+    },
+    {
+      "vi": "Muối biển & vài giọt chanh",
+      "fr": "Sel & jus de citron",
+      "en": "Pinch salt & lemon drop",
+      "amount": "1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Chần đảo mây siêu dễ bằng lò vi sóng → Cho lòng trắng đánh bông vào 4 chén phết bơ, quay vi sóng công suất trung bình 35–45 giây là…",
+      "fr": "Pochage express → Cuire les blancs moulés 40 s au micro-ondes puissance moyenne : inratable.",
+      "en": "Foolproof microwave poach → Spoon meringue into buttered cups and microwave medium power 40 sec."
+    },
+    {
+      "vi": "Kiểm tra kem Anh 83°C không cần nhiệt kế → Nhúng muỗng gỗ vào kem, quệt ngón tay qua lưng muỗng thấy vệt rãnh sắc nét không chảy liền…",
+      "fr": "Test à la nappe sans thermomètre → Le doigt trace un sillon net sur le dos de la cuillère.",
+      "en": "No-thermometer 83°C test → Swipe a finger across the spoon back; a clean line means stop heat."
+    },
+    {
+      "vi": "Dùng lại sữa chần đảo mây → Tận dụng chính sữa vani để chần lòng trắng rồi lọc sạch nấu luôn kem Anh cực thơm không phí.",
+      "fr": "Pochage au lait → Pocher les blancs dans le lait vanillé avant de le filtrer pour la crème.",
+      "en": "Zero-waste poaching → Poach meringue in the vanilla milk, strain it, then cook crème anglaise."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Đun nóng 500 ml sữa với vani đến gần sôi. Đánh tan 4 lòng đỏ với 50 g đường đến khi nhạt màu.",
+      "fr": "Chauffer le lait vanillé ; blanchir les 4 jaunes avec 50 g de sucre.",
+      "en": "Scald milk with vanilla; whisk 4 yolks and 50 g sugar until pale."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Rót sữa ấm vào lòng đỏ khuấy đều rồi đổ lại nồi, khuấy số 8 lửa nhỏ đến 83°C (kem bám dày lưng muỗng — KHÔNG để sôi); lọc qua rây làm lạnh.",
+      "fr": "Reverser dans la casserole et cuire à la nappe à 83 °C sans bouillir ; chinoiser et refroidir.",
+      "en": "Return to pot, stir figure-eights on low to 83°C until spoon-coating (never boil); strain and chill."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh 4 lòng trắng trứng với muối và vài giọt chanh đến bông mềm, thêm từ từ 50 g đường đánh tới chóp cứng bóng mượt.",
+      "fr": "Monter les 4 blancs en neige ferme en serrant progressivement avec 50 g de sucre.",
+      "en": "Whip 4 egg whites with salt and lemon until soft peaks, gradually adding 50 g sugar to glossy stiff peaks."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Múc từng khối mây lớn thả vào nồi nước sôi lăn tăn 85°C (không sôi sục), chần 2 phút mỗi mặt rồi vớt ra khăn giấy ráo nước.",
+      "fr": "Pocher de grosses quenelles de blancs dans de l'eau frémissante 2 min par face, puis égoutter.",
+      "en": "Poach large scoops of meringue in barely simmering water 2 min per side, then drain on paper towels."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Thắng 80 g đường với 2 tbsp nước thành caramen màu hổ phách vàng óng, để nguội 30 giây cho hơi sánh lại.",
+      "fr": "Cuire 80 g de sucre et 2 c. à s. d'eau en caramel doré, laisser tiédir 30 secondes.",
+      "en": "Cook 80 g sugar with 2 tbsp water to golden amber caramel; let thicken 30 seconds."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Múc kem Anh lạnh ra đĩa sâu lòng, đặt đảo mây lên trên, dùng nĩa vẩy sợi caramen óng ánh và rắc hạnh nhân lát rang giòn.",
+      "fr": "Verser la crème anglaise froide, déposer l'île, filer le caramel et parsemer d'amandes grillées.",
+      "en": "Ladle cold crème anglaise into shallow bowls, float meringue on top, drizzle caramel, and add toasted almonds."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nếu kem Anh lỡ hơi lợn cợn nhẹ, đừng vứt đi! Xay nhanh bằng máy xay cầm tay 15 giây rồi lọc rây sẽ cứu mượt trở lại.",
+    "fr": "Crème légèrement grainée ? Un coup de mixeur plongeant 15 secondes la sauve instantanément.",
+    "en": "Slightly curdled custard? Blitz 15 seconds with an immersion blender and strain to rescue it."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xắn muỗng xuyên từ sợi caramen giòn qua đám mây mềm xốp xuống lớp kem vani mát lạnh cùng một lúc.",
+      "fr": "Plonger la cuillère du caramel croquant au nuage aérien jusqu'à la crème fraîche.",
+      "en": "Scoop through crisp caramel, weightless cloud, and chilled vanilla custard in every spoonful."
+    },
+    {
+      "vi": "Lắp ráp ngay trước khi dọn để sợi caramen giữ trọn độ giòn tan không bị chảy nước.",
+      "fr": "Caraméliser au moment du service pour garder tout le croquant du caramel.",
+      "en": "Drizzle caramel right before serving so spun threads remain crisp and snappy."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Đám mây lòng trắng trứng bông xốp nổi bồng bềnh trên hồ kem vani mát lạnh, kéo chỉ caramen giòn tan",
+    "fr": "Nuages de blancs en neige pochés sur une crème anglaise vanillée, nappés de caramel filé",
+    "en": "Pillowy poached meringue clouds floating on chilled vanilla crème anglaise with spun caramel"
+  },
+  "story": {
+    "vi": "Tên cũ là Œufs à la Neige (Trứng Tuyết), món tráng miệng lãng mạn bậc nhất các tiệm Bouillon Paris vì tận dụng trọn vẹn 100% cả lòng đỏ làm kem Anh lẫn lòng trắng làm đảo mây.",
+    "fr": "Autrefois appelée Œufs à la Neige, c'est la star zéro-gaspi des bouillons parisiens : jaunes en crème, blancs en nuage.",
+    "en": "A zero-waste Paris bouillon classic: yolks become velvety crème anglaise while whites whip into floating clouds."
+  }
+}

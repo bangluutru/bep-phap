@@ -1,0 +1,216 @@
+{
+  "id": "crepes-suzette-orange",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Crêpe Xốt Bơ Cam (Crêpes Suzette)",
+    "fr": "Crêpes Suzette au Beurre d'Orange",
+    "en": "Classic Orange-Butter Crêpes Suzette"
+  },
+  "phonetic": {
+    "ipa": "/kʁɛp sy.zɛt/",
+    "vi_read": "Cờ-rép Xuy-dét",
+    "search_ascii": "crepes suzette orange butter grand marnier flambe bretagne"
+  },
+  "time": "38'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": -0.15,
+      "label": {
+        "vi": "Nhũ Tương Caramen – Bơ – Cam",
+        "fr": "Émulsion Caramel–Beurre–Agrumes",
+        "en": "Caramel-Butter-Citrus Emulsion"
+      },
+      "note": {
+        "vi": "Đường thắng nhẹ kết hợp bơ mặn Bretagne và nước cam tươi tạo loại xốt lấp lánh chua ngọt béo hài hòa không ngấy.",
+        "fr": "Caramel blond, beurre demi-sel et jus d'orange forment un glaçage vif et soyeux.",
+        "en": "Blond caramel, salted butter, and fresh citrus juice fuse into a bright, glossy, never-cloying glaze."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ crêpe ngọt (125 g bột, 2 trứng, 280 ml sữa…",
+      "fr": "8 crêpes fines sucrées",
+      "en": "8 thin sweet crêpes",
+      "amount": "8 lá"
+    },
+    {
+      "vi": "Nước cam vàng tươi vắt + vỏ 2 quả cam bào",
+      "fr": "Jus & zestes d'oranges bio",
+      "en": "Fresh orange juice & zest",
+      "amount": "220 ml"
+    },
+    {
+      "vi": "Bơ mặn nhẹ Bretagne (hoặc bơ lạt + 1 nhúm muối)",
+      "fr": "Beurre demi-sel (ou doux + sel)",
+      "en": "Salted butter",
+      "amount": "75 g"
+    },
+    {
+      "vi": "Đường cát trắng (thắng caramen nhẹ)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "65 g"
+    },
+    {
+      "vi": "Nước cốt 1/2 quả chanh vàng (cân vị ngọt)",
+      "fr": "Jus d'un demi-citron",
+      "en": "Juice of 1/2 lemon",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Rượu cam Grand Marnier (tùy chọn — xem bản 0%)",
+      "fr": "Grand Marnier (facultatif)",
+      "en": "Orange liqueur (optional)",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn ngon 100% → Bỏ hoàn toàn rượu cam, thay bằng 30 ml nước quýt/cam tươi + 1/2 tsp vỏ cam bào thêm — an toàn tuyệt đối…",
+      "fr": "Version 0 % alcool → Remplacer la liqueur par 30 ml de jus de mandarine + zeste d'orange supplémentaire.",
+      "en": "0% alcohol swap → Skip liqueur and add 30 ml fresh tangerine juice plus extra orange zest—kid-safe and bright!"
+    },
+    {
+      "vi": "Mẹo đốt rượu (Flambé) an toàn nếu dùng → Tắt quạt hút mùi, nghiêng chảo xa mặt và chỉ dùng 2–3 tbsp rượu cam; lửa sẽ tự tắt sau 15 giây!",
+      "fr": "Flambage sûr → Couper la hotte aspirante avant d'enflammer 2–3 c. à s. de Grand Marnier tiède.",
+      "en": "Safe flambé rule → Always turn off the overhead vent hood before igniting warm liqueur away from your face."
+    },
+    {
+      "vi": "Tráng sẵn vỏ Crêpe từ hôm trước → Bọc kín cất tủ lạnh giúp bữa tráng miệng hoàn thành trên chảo nóng chỉ trong đúng 6 phút!",
+      "fr": "Préparation minute → Cuire les crêpes la veille : la sauce Suzette ne prend que 6 minutes !",
+      "en": "Make-ahead ease → Cook crêpes a day ahead so finishing the orange butter skillet takes just 6 minutes."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn bột crêpe ngọt (125 g bột, 2 trứng, 15 g đường, 280 ml sữa, 20 g bơ chảy, 1/2 tsp vỏ cam), nghỉ 20 phút rồi tráng 8 lá mỏng vàng đẹp.",
+      "fr": "Préparer la pâte à crêpes parfumée à l'orange, reposer 20 min et cuire 8 crêpes fines.",
+      "en": "Whisk orange-scented crêpe batter, rest 20 min, and fry 8 lacy, golden thin crêpes."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Gấp đôi rồi gấp tư từng lá bánh thành 8 hình quạt tam giác gọn gàng để sẵn bên cạnh bếp.",
+      "fr": "Plier chaque crêpe en quatre (en éventail) et réserver près du feu.",
+      "en": "Fold each crêpe in half, then in quarters into 8 neat triangular fans ready beside the stove."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Đun chảy 65 g đường khô trên chảo rộng lửa vừa đến màu caramen vàng hổ phách nhạt (không cháy khét).",
+      "fr": "Faire fondre 65 g de sucre à sec dans une grande poêle jusqu'à caramel blond doré.",
+      "en": "Melt 65 g sugar dry in a wide skillet over medium heat until light golden caramel."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Thả ngay 75 g bơ cắt khối vào lắc đều cho quyện, sau đó rót 220 ml nước cam tươi, vỏ cam bào và 1 tbsp nước chanh vào đun sôi 3 phút thành xốt bóng mượt.",
+      "fr": "Ajouter le beurre en dés puis jus d'orange, zestes et citron ; réduire 3 min en sirop brillant.",
+      "en": "Swirl in 75 g diced butter, then pour in orange juice, zest, and lemon; simmer 3 min into glossy syrup."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Xếp 8 miếng crêpe hình quạt vào chảo xốt cam, trở mặt nhẹ nhàng để từng lớp bánh thấm đẫm xốt bơ cam óng ánh (~2 phút).",
+      "fr": "Déposer les crêpes pliées dans la poêle et les retourner délicatement 2 min pour bien les imbiber.",
+      "en": "Nestle folded crêpes into the simmering orange butter, turning gently 2 minutes until drenched and glazed."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "6'",
+      "image": "steps/step_6.png",
+      "vi": "(Tùy chọn) Rưới 3 tbsp rượu cam làm ấm rồi đốt lửa nhanh (hoặc bỏ qua cho bản 0% cồn); dọn nóng kèm múi cam tươi và kem vani!",
+      "fr": "(Facultatif) Flamber au Grand Marnier ; servir brûlant avec suprêmes d'orange ou glace vanille.",
+      "en": "(Optional) Warm and flambé with orange liqueur (or keep 0% alcohol); serve hot with fresh orange segments!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Luôn bào CHỈ phần vỏ cam vàng bên ngoài (tránh cùi trắng đắng) để xốt Suzette thơm tinh dầu cam thanh khiết!",
+    "fr": "Ne prélevez que le zeste orange sans la peau blanche amère pour un parfum d'agrume pur.",
+    "en": "Zest only the bright orange skin—never the bitter white pith—for pure citrus perfume."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng ngay từ chảo kèm một viên kem vani lạnh tan chảy vào dòng xốt bơ cam caramen cực phẩm.",
+      "fr": "Irrésistibles servies brûlantes avec une boule de glace vanille fondante.",
+      "en": "Serve steaming hot with a cold scoop of vanilla ice cream melting into the amber orange sauce."
+    },
+    {
+      "vi": "Rắc thêm chút hạnh nhân lát rang vàng tạo độ giòn vui miệng trên lớp crêpe mềm mượt.",
+      "fr": "Quelques amandes effilées grillées ajoutent un croquant délicieux.",
+      "en": "Scatter toasted sliced almonds over top for delicate crunch against silky crêpes."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lá crêpe mềm thơm gấp hình quạt tam giác, thấm đẫm xốt bơ caramen nước cam vàng sóng sánh thơm ngát vỏ cam tươi",
+    "fr": "Crêpes fines pliées en éventail, mijotées dans un beurre caramélisé au jus et zeste d'orange",
+    "en": "Silky folded crêpes bathed in glistening caramelized orange butter sauce scented with bright citrus zest"
+  },
+  "story": {
+    "vi": "Tương truyền ra đời năm 1895 bởi chàng phụ bếp trẻ Henri Charpentier tại Monte-Carlo phục vụ Hoàng tử xứ Wales — trở thành màn trình diễn tráng miệng chảo đồng lừng danh nhất nước Pháp.",
+    "fr": "Née en 1895 d'un heureux hasard culinaire, devenue le dessert flambé le plus théâtral de la gastronomie française.",
+    "en": "Born in 1895 from a lucky kitchen spark and perfected as France's most theatrical copper-pan dessert."
+  }
+}

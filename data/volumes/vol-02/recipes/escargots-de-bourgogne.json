@@ -1,0 +1,220 @@
+{
+  "id": "escargots-de-bourgogne",
+  "chapter_id": "02-loire-east-alps",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Dijon · Bourgogne-Franche-Comté",
+    "fr": "Dijon · Bourgogne-Franche-Comté",
+    "en": "Dijon · Burgundy-Franche-Comté"
+  },
+  "region": {
+    "vi": "Đông – Trung · Bourgogne-Franche-Comté",
+    "fr": "Est & Centre · Bourgogne-Franche-Comté",
+    "en": "East-Central · Burgundy-Franche-Comté"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm · Lễ Hội",
+    "fr": "Toute l'année · Fêtes",
+    "en": "Year-round · Festive"
+  },
+  "title": {
+    "vi": "Ốc Nướng Bơ Tỏi Mùi Tây Bourgogne",
+    "fr": "Escargots de Bourgogne au Beurre Persillé",
+    "en": "Burgundy Garlic-Butter Escargots"
+  },
+  "phonetic": {
+    "ipa": "/ɛs.kaʁ.ɡo də buʁ.ɡɔɲ/",
+    "vi_read": "Ét-xờ-các-gô đơ Buốc-go-nhơ",
+    "search_ascii": "escargots de bourgogne oc nuong bo toi mui tay viet nam dijon"
+  },
+  "viet_bridge": {
+    "vi": "Một sự đồng điệu ẩm thực kỳ diệu với Việt Nam: từ công thức Bơ tỏi mùi tây Bourgogne (Beurre Persillé) nướng sôi lăn tăn, người yêu ẩm thực Việt sáng tạo vô vàn món ốc hương, ốc bươu nướng bơ tỏi chấm bánh mì!",
+    "fr": "Un écho gourmand immédiat avec le Vietnam : le beurre persillé bourguignon résonne avec les célèbres escargots et coquillages grillés au beurre d'ail vietnamiens !",
+    "en": "An instant flavor kinship with Vietnam: Burgundy's sizzling garlic-parsley butter directly echoes Vietnam's beloved garlic-butter roasted snails and shellfish!"
+  },
+  "time": "25'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Bơ Tỏi Sôi Xèo & Thảo Mộc Xanh",
+        "fr": "Beurre Persillé Frémissant",
+        "en": "Sizzling Garlic-Herb Butter"
+      },
+      "note": {
+        "vi": "Linh hồn của món không chỉ nằm ở thịt ốc giòn sần sật mà chính là công thức 'Beurre Bourguignon' — bơ lên men nghiền mịn cùng tỏi, hành tím và mùi tây xanh rực.",
+        "fr": "L'âme du plat repose sur le beurre bourguignon : beurre de baratte travaillé avec ail, échalote et persil plat frais.",
+        "en": "The soul of the dish is Beurre Bourguignon—cultured butter whipped emerald green with garlic, shallots, and flat-leaf parsley."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Ốc Pháp đóng hộp (hoặc ốc bươu/ốc hương làm sạch)",
+      "fr": "Escargots de Bourgogne cuits au naturel",
+      "en": "Cooked snails (or sea snails/mushrooms)",
+      "amount": "24 con"
+    },
+    {
+      "vi": "Bơ lạt lên men mềm (nhiệt độ phòng)",
+      "fr": "Beurre doux de baratte pommade",
+      "en": "Softened cultured butter",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Mùi tây lá dẹt (Persil plat) băm thật mịn",
+      "fr": "Persil plat frais haché finement",
+      "en": "Finely minced flat-leaf parsley",
+      "amount": "35 g"
+    },
+    {
+      "vi": "Tỏi tươi băm nhuyễn & Hành tím băm mịn",
+      "fr": "Ail et échalote finement hachés",
+      "en": "Finely minced garlic & shallot",
+      "amount": "4 tép + 1 củ"
+    },
+    {
+      "vi": "Vang trắng khô (hoặc 1 tsp nước cốt chanh)",
+      "fr": "Vin blanc sec (ou trait de citron)",
+      "en": "Dry white wine (or lemon splash)",
+      "amount": "1 tbsp"
+    },
+    {
+      "vi": "Muối biển, tiêu đen & Bánh mì Baguette nóng",
+      "fr": "Fleur de sel, poivre et baguette",
+      "en": "Sea salt, pepper & crusty baguette",
+      "amount": "vừa đủ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Ốc Escargots → Mua ốc Pháp hộp tại Annam, hoặc thay bằng ốc bươu/ốc hương VN luộc sả gừng khêu sạch ruột cực hợp!",
+      "fr": "Escargots → Au Vietnam, les gros bulots, escargots d'eau douce ou même de beaux champignons farcis réussissent à merveille.",
+      "en": "Snails → Fresh sea snails, apple snails, or button mushroom caps (for vegetarians) shine with this Burgundy butter!"
+    },
+    {
+      "vi": "Không cần khay lỗ chuyên dụng → Xếp ốc (hoặc nấm mỡ) vào khuôn sứ nhỏ chịu nhiệt, phủ đầy bơ tỏi nướng bình thường.",
+      "fr": "Sans caquelon → Utilisez un petit plat à gratin en céramique ou des ramequins individuels pour retenir le beurre fondu.",
+      "en": "No snail dish → Bake snails nestled inside small ceramic ramekins so all that garlicky butter pools for dipping."
+    },
+    {
+      "vi": "Bơ tỏi Bourgogne dư → Cuộn giấy nến thành thanh tròn cấp đông dùng dần trong 2 tháng cho bít-tết, tôm nướng hay bánh mì bơ tỏi!",
+      "fr": "Beurre en surplus → Roulez le reste en boudin et congelez-le pour sublimer steaks, crevettes ou pains à l'ail !",
+      "en": "Extra butter → Roll spare herb butter in parchment and freeze up to 2 months for steaks, shrimp, or garlic bread!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch, vẩy thật khô mùi tây lá dẹt rồi băm thật nhỏ; băm nhuyễn 4 tép tỏi bỏ mầm và 1 củ hành tím.",
+      "fr": "Lavez, séchez parfaitement le persil plat et hachez-le finement avec l'ail dégermé et l'échalote.",
+      "en": "Wash, dry thoroughly, and finely chop flat-leaf parsley along with germ-removed garlic and shallot."
+    },
+    {
+      "num": 2,
+      "icon": "bowl",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Dùng nĩa tán bơ mềm nhuyễn cùng tỏi, hành tím, mùi tây, 1 tbsp vang trắng (hoặc chanh), 1/2 tsp muối và tiêu đen thành khối bơ xanh mướt.",
+      "fr": "Travaillez le beurre pommade avec ail, échalote, persil, vin blanc, sel et poivre jusqu'à pâte verte homogène.",
+      "en": "Mash soft butter with garlic, shallot, parsley, wine, salt, and pepper into a vibrant emerald paste."
+    },
+    {
+      "num": 3,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Rửa ráo ốc đã luộc chín (nếu dùng ốc bươu Việt, luộc sơ 3 phút với sả gừng rồi khêu lấy phần đầu giòn sạch).",
+      "fr": "Égouttez et séchez soigneusement les escargots déjà cuits au court-bouillon.",
+      "en": "Drain and pat dry cooked snails (if using local snails, parboil 3 min with ginger and clean thoroughly)."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Nhét 1 viên bơ nhỏ vào đáy vỏ ốc (hoặc hõm khay sứ), đặt con ốc vào rồi trét đầy bơ tỏi mùi tây kín miệng vỏ.",
+      "fr": "Déposez une noisette de beurre dans chaque coquille ou alvéole, glissez l'escargot et bouchez généreusement de beurre.",
+      "en": "Press a tiny dab of herb butter into each shell or dish hollow, tuck in a snail, and seal with plenty of butter."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Đặt khay vào lò đã làm nóng 210°C nướng 8–10 phút đến khi bơ sôi sùng sục xanh ngọc và mùi tỏi mùi tây tỏa thơm nức gian bếp.",
+      "fr": "Enfournez à 210°C pendant 8–10 min jusqu'à ce que le beurre persillé bouillonne vivement.",
+      "en": "Bake at 210°C for 8–10 min until the emerald garlic butter sizzles vigorously and smells irresistible."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Đưa ngay khay ốc đang sôi xèo xèo ra bàn kèm rổ bánh mì Baguette ấm giòn để chấm trọn phần bơ tỏi thơm lừng.",
+      "fr": "Servez immédiatement tout grésillant avec une belle baguette chaude pour saucer le beurre parfumé.",
+      "en": "Bring the sizzling dish straight to the table with warm baguette for dipping into every drop."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Hãy nhớ bỏ phần mầm xanh trong tép tỏi trước khi băm và KHÔNG nướng quá 10 phút — tỏi cháy sẽ đắng, còn nướng vừa 8–9 phút bơ giữ sắc xanh ngọc thơm nức!",
+    "fr": "Dégermez toujours l'ail et ne dépassez pas 10 minutes de four pour garder le beurre bien vert et doux !",
+    "en": "Always remove green garlic shoots and never bake past 10 minutes—keeping the butter emerald green and sweet!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng nĩa nhỏ lấy thịt ốc nóng hổi, rồi xé lát bánh mì Baguette chấm cạn vũng bơ tỏi mùi tây béo thơm dưới đáy khay.",
+      "fr": "Piquez l'escargot brûlant puis trempez la baguette croustillante dans le beurre persillé brûlant.",
+      "en": "Lift sizzling snails with a cocktail fork, then mop up the fragrant butter pool with crusty bread."
+    },
+    {
+      "vi": "Rất hợp làm món khai vị buổi tiệc gia đình cuối tuần kèm ly vang trắng Chablis Bourgogne hoặc trà chanh mát.",
+      "fr": "Entrée festive idéale avec un Chablis frais ou une limonade citronnée.",
+      "en": "A festive weekend starter paired with crisp Burgundy Chablis or chilled sparkling lemonade."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

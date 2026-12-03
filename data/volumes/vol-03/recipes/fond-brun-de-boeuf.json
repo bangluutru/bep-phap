@@ -1,0 +1,209 @@
+{
+  "id": "fond-brun-de-boeuf",
+  "chapter_id": "01-stocks-mirepoix-roux",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "braise_cocotte"
+  ],
+  "origin_place": {
+    "vi": "Trường Bếp Pháp · Lyon & Paris",
+    "fr": "Lyon & Paris",
+    "en": "Lyon & Paris"
+  },
+  "region": {
+    "vi": "Đông – Trung · Nền Xốt Nâu",
+    "fr": "Est & Paris · Base Brune",
+    "en": "East & Paris · Brown Base"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông · Quanh năm",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Nước Hầm Bò Nâu Fond Brun",
+    "fr": "Fond Brun de Bœuf Rôti",
+    "en": "Roasted Brown Beef Stock"
+  },
+  "phonetic": {
+    "ipa": "/fɔ̃ bʁœ̃ də bœf/",
+    "vi_read": "Phông Bờ-ranh đơ Bớp",
+    "search_ascii": "fond brun de boeuf nuoc ham bo nau nuong xuong demi glace espagnole"
+  },
+  "time": "240'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.85,
+      "label": {
+        "vi": "Nâu Hổ Phách & Đậm Maillard",
+        "fr": "Ambré & Riche en Maillard",
+        "en": "Deep Amber & Maillard-Rich"
+      },
+      "note": {
+        "vi": "Nướng vàng xương ống bò và rau củ trước khi hầm giúp tạo màu nâu hổ phách tự nhiên và hương vị sâu thẳm cho Súp hành tây và Espagnole.",
+        "fr": "Os et mirepoix rôtis au four libèrent des sucs profonds indispensables à l'Espagnole et la Soupe à l'Oignon.",
+        "en": "Oven-roasting beef bones and mirepoix builds deep mahogany color and savoriness for Onion Soup and Espagnole."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Xương ống bò, xương khớp chặt khúc",
+      "fr": "Os de bœuf et jarret concassés",
+      "en": "Meaty beef marrow & knuckle bones",
+      "amount": "1.5 kg"
+    },
+    {
+      "vi": "Hành tây bổ tư (giữ lớp vỏ nâu sạch)",
+      "fr": "Oignons en quartiers (peau dorée)",
+      "en": "Quartered onions (clean brown skins)",
+      "amount": "2 củ lớn"
+    },
+    {
+      "vi": "Cà rốt & Cần tây cắt khúc 4 cm",
+      "fr": "Carottes et céleri en gros morceaux",
+      "en": "Chunky carrots & celery",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Cà chua cô đặc (Concentré de tomate)",
+      "fr": "Concentré de tomate",
+      "en": "Tomato paste",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Rượu vang đỏ khô (tẩy khay nướng, tùy chọn)",
+      "fr": "Vin rouge sec (déglacer, facultatif)",
+      "en": "Dry red wine to deglaze (optional)",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Nước lạnh, tỏi nguyên củ, Bouquet Garni",
+      "fr": "Eau froide, ail et bouquet garni",
+      "en": "Cold water, garlic & bouquet garni",
+      "amount": "3 L + 1 bó"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Xương bò tại chợ Việt → Chọn xương khớp đầu gối hoặc xương đuôi bò (rất giàu gân và tủy) thay vì chỉ xương ống trơn để nước hầm dẻo bóng.",
+      "fr": "Choix des os → Privilégiez les os à jointure riches en cartilage pour obtenir un fond nappant.",
+      "en": "Bone pick → Ask for knuckle or oxtail joints rich in cartilage for naturally glossy body."
+    },
+    {
+      "vi": "Giữ vỏ hành tây sạch → Rửa sạch lớp vỏ lụa vàng nâu bên ngoài củ hành tây thả vào hầm giúp màu nước dùng hổ phách đẹp tự nhiên!",
+      "fr": "Peau d'oignon → Gardez la peau dorée bien lavée : elle colore naturellement le bouillon en bel ambre.",
+      "en": "Onion skins → Clean golden outer skins tint the stock a gorgeous natural mahogany."
+    },
+    {
+      "vi": "Nồi áp suất rút gọn → Nếu bận, sau khi nướng xương cho vào nồi áp suất nấu 75 phút rồi xả áp tự nhiên vẫn đạt độ đậm tuyệt vời.",
+      "fr": "Autocuiseur → Après rôtissage au four, 75 min sous pression donnent un fond brun riche en un tiers du temps.",
+      "en": "Pressure cooker → After oven-roasting, 75 min at high pressure with natural release yields deep stock fast."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "oven",
+      "badge": "35'",
+      "image": "steps/step_1.png",
+      "vi": "Xếp xương bò lên khay nướng lò 220°C trong 35 phút đến khi xương chuyển nâu sậm thơm lừng (nhớ lật mặt giữa chừng).",
+      "fr": "Rôtissez les os sur plaque à 220°C pendant 35 min en les retournant à mi-cuisson jusqu'à belle couleur brune.",
+      "en": "Roast beef bones on a sheet at 220°C for 35 min, turning once, until deeply browned."
+    },
+    {
+      "num": 2,
+      "icon": "oven",
+      "badge": "15'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn hành tây, cà rốt, cần tây, tỏi với 2 tbsp cà chua cô đặc rải quanh xương nướng thêm 15 phút cho rau xém cạnh caramel.",
+      "fr": "Ajoutez oignons, carottes, céleri et concentré de tomate sur la plaque et rôtissez encore 15 min.",
+      "en": "Toss onions, carrots, celery, garlic, and tomato paste onto the tray and roast 15 min more."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Chuyển xương và rau vào nồi hầm lớn; chắt bỏ mỡ thừa trên khay nướng, rót vang đỏ (hoặc nước nóng) cạo sạch toàn bộ lớp cháy nâu thơm đổ vào nồi.",
+      "fr": "Mettez os et légumes en marmite ; dégraissez la plaque et déglacez les sucs au vin rouge ou eau chaude.",
+      "en": "Transfer bones and veg to a stockpot; pour off fat and deglaze all browned tray bits with wine or hot water."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "15'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ 3 L nước lạnh ngập xương, đun vừa sôi lăn tăn thì hớt sạch bọt rồi thả Bouquet Garni và 10 hạt tiêu nguyên hạt.",
+      "fr": "Couvrez de 3 L d'eau froide, écumez soigneusement à l'approche du frémissement puis ajoutez bouquet garni.",
+      "en": "Cover with 3 L cold water, skim thoroughly as it nears a simmer, then add bouquet garni and peppercorns."
+    },
+    {
+      "num": 5,
+      "icon": "pot",
+      "badge": "180'",
+      "image": "steps/step_5.png",
+      "vi": "Hầm lửa nhỏ liu riu không đậy nắp 3 giờ (châm thêm chút nước sôi nếu cạn quá nhiều) để collagen tan trọn vào nước nâu.",
+      "fr": "Laissez frémir doucement 3 heures à découvert en écumant la graisse de temps en temps.",
+      "en": "Barely simmer uncovered for 3 hours, skimming surface fat occasionally as collagen dissolves."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Lọc kỹ qua rây mịn, làm nguội nhanh rồi cất tủ lạnh qua đêm; hôm sau vớt bỏ lớp mỡ bò đông trắng trên mặt là có Fond nâu chuẩn nhà hàng.",
+      "fr": "Filtrez au chinois, refroidissez une nuit puis retirez la croûte de graisse figée en surface.",
+      "en": "Strain finely, chill overnight, and lift off the solidified fat cap for pure restaurant brown stock."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Đừng nướng cháy đen cà chua cô đặc vì sẽ tạo vị đắng! Màu nâu cánh gián thơm mùi bánh mì nướng (Pincer la tomate) mới là điểm vàng của Fond Brun.",
+    "fr": "Caramélisez le concentré sans jamais le noircir : la teinte acajou offre douceur et profondeur sans amertume.",
+    "en": "Caramelize the tomato paste to deep russet, never black—that sweet roast unlocks rich flavor with zero bitterness."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Nền không thể thiếu cho Súp hành tây Pháp, Bœuf Bourguignon, Xốt Espagnole và Demi-Glace.",
+      "fr": "Indispensable pour Soupe à l'Oignon, Bourguignon, Espagnole et Demi-Glace.",
+      "en": "Essential foundation for French Onion Soup, Bourguignon, Espagnole, and Demi-Glace."
+    },
+    {
+      "vi": "Cô cạn tiếp 3/4 thể tích sẽ thành Glace de Viande keo đặc cất ngăn đá dùng quanh năm.",
+      "fr": "Réduit aux trois quarts, il devient une Glace de Viande concentrée prête en 1 cuillère.",
+      "en": "Reduce by three-quarters into syrupy Glace de Viande to enrich any pan sauce by the spoonful."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

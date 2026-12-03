@@ -1,0 +1,211 @@
+{
+  "id": "pain-au-chocolat-beurre",
+  "chapter_id": "02-viennoiserie-lamination",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france",
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris (Pain au Chocolat) & Toulouse (Chocolatine)",
+    "fr": "Paris & Sud-Ouest (Chocolatine)",
+    "en": "Paris & Southwest France"
+  },
+  "region": {
+    "vi": "Paris · Viennoiserie Kinh Điển",
+    "fr": "Paris · Viennoiserie",
+    "en": "Paris · Morning Viennoiserie"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Sô-cô-la Ngàn Lớp Pain au Chocolat",
+    "fr": "Pain au Chocolat · Chocolatine",
+    "en": "All-Butter Pain au Chocolat"
+  },
+  "phonetic": {
+    "ipa": "/pɛ̃ o ʃɔ.kɔ.la/",
+    "vi_read": "Panh ô Sô-cô-la",
+    "search_ascii": "pain au chocolat chocolatine banh ngan lop so co la viennoiserie"
+  },
+  "time": "60' (+ủ)",
+  "servings": "10",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 2,
+      "herbal": 0,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Giòn Rộp Bơ Lạnh & Nhân Ca Cao Đen",
+        "fr": "Feuilletage Doré & Double Chocolat",
+        "en": "Shattering Layers & Double Chocolate"
+      },
+      "note": {
+        "vi": "Sử dụng chung kỹ thuật cán 27 lớp bơ lạnh như Croissant nhưng tạo hình khối chữ nhật ôm trọn 2 thanh sô-cô-la đen 55–70% nóng chảy.",
+        "fr": "Même pâte levée feuilletée que le croissant, roulée autour de deux barres de chocolat noir fondant.",
+        "en": "Same 27-layer cold-butter lamination as croissants, folded snugly around twin batons of melting dark chocolate."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì số 11/13 (T55 trộn T45)",
+      "fr": "Farine de blé T55/T45",
+      "en": "All-purpose + bread flour blend",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Bơ khô 84% cán lớp + 40 g trộn bột",
+      "fr": "Beurre sec 84% de tourage + 40 g",
+      "en": "84% dry pastry butter + 40 g",
+      "amount": "250 g + 40 g"
+    },
+    {
+      "vi": "Sữa lạnh, nước lạnh, đường 55 g, muối 10 g, men 7 g",
+      "fr": "Lait, eau, sucre, sel et levure sèche",
+      "en": "Cold milk, water, sugar, salt & yeast",
+      "amount": "1 bộ"
+    },
+    {
+      "vi": "Thanh sô-cô-la đen nướng bánh (Bâtons 55–70%)",
+      "fr": "Bâtons de chocolat noir pâtissier",
+      "en": "Dark baking chocolate batons",
+      "amount": "20 thanh (140 g)"
+    },
+    {
+      "vi": "1 quả trứng + 1 tbsp sữa (quét mặt vàng bóng)",
+      "fr": "Dorure : 1 œuf + 1 c.à.s de lait",
+      "en": "Egg wash (1 egg + 1 tbsp milk)",
+      "amount": "1 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thanh sô-cô-la nướng → Mua hộp Bâtons Callebaut/Puratos tại Baker's Mart, hoặc cắt thanh rộng 1 cm dài 9 cm từ sô-cô-la đen Marou 65%.",
+      "fr": "Bâtons de chocolat → Taillez des barres de 9 cm dans une tablette de chocolat noir 65–70% bien épaisse.",
+      "en": "Chocolate batons → Cut 9 cm strips from a thick 65–70% dark chocolate bar if bakery batons aren't handy."
+    },
+    {
+      "vi": "Pain au Chocolat hay Chocolatine? → Tranh luận vui: Paris & miền Bắc gọi 'Pain au Chocolat', Bordeaux & Toulouse gọi 'Chocolatine'!",
+      "fr": "Pain au Chocolat ou Chocolatine ? → À Paris on dit Pain au Chocolat, dans le Sud-Ouest on défend la Chocolatine !",
+      "en": "Fun fact → Paris and northern France call it Pain au Chocolat; Bordeaux and Toulouse proudly call it Chocolatine!"
+    },
+    {
+      "vi": "Làm nhanh với Puff Pastry → Khi bận, cuộn sô-cô-la bằng vỏ Puff Pastry bơ nguyên chất nướng 200°C trong 18 phút vẫn giòn rụm cực ngon.",
+      "fr": "Version express → Une pâte feuilletée pur beurre roulée autour de deux barres de chocolat dépanne en 20 min.",
+      "en": "Quick shortcut → All-butter store puff pastry wrapped around dark chocolate makes a crisp 20-minute treat!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Nhồi khối bột Détrempe (bột, đường, muối, men, sữa lạnh, nước lạnh, 40 g bơ) 8 phút cho mịn dẻo; ép phẳng bọc kín ủ lạnh 4 giờ.",
+      "fr": "Pétrissez la détrempe 8 min en boule souple, aplatissez en rectangle et réfrigérez 4 h minimum.",
+      "en": "Knead détrempe dough 8 min until smooth, flatten into a rectangle, and chill 4 hrs."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "15'",
+      "image": "steps/step_2.png",
+      "vi": "Đập dẻo 250 g bơ lạnh thành tấm vuông 18×18 cm, gói kín trong bột; cán dài 60 cm gấp 4 (Tour double), ủ lạnh 30 phút.",
+      "fr": "Enfermez le beurre froid en carré dans la pâte, allongez à 60 cm et donnez un tour double ; reposez 30 min.",
+      "en": "Enclose 250 g cold butter square in dough, roll to 60 cm, fold in a book turn, and chill 30 min."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "10'",
+      "image": "steps/step_3.png",
+      "vi": "Xoay 90°, cán dài 55 cm gấp 3 kiểu phong thư (Tour simple) đạt 27 lớp bơ chuẩn; bọc kín ủ lạnh 40 phút cho gluten nghỉ hoàn toàn.",
+      "fr": "Tournez d'un quart, allongez à 55 cm et donnez un tour simple (27 couches) ; réfrigérez 40 min.",
+      "en": "Rotate 90°, roll to 55 cm, fold in a letter turn for 27 layers, and chill 40 min."
+    },
+    {
+      "num": 4,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Cán tấm bột mỏng 4 mm, cắt đều 10 hình chữ nhật 9×15 cm bằng dao sắc để các lớp mép bơ không bị dính bết.",
+      "fr": "Abaissez à 4 mm et détaillez nettement 10 rectangles de 9×15 cm au couteau bien aiguisé.",
+      "en": "Roll chilled dough to 4 mm and trim cleanly into 10 rectangles (9×15 cm) with a sharp knife."
+    },
+    {
+      "num": 5,
+      "icon": "shape",
+      "badge": "6'",
+      "image": "steps/step_5.png",
+      "vi": "Đặt thanh sô-cô-la thứ 1 cách mép 1 cm gấp bọc kín 1 vòng, đặt thanh thứ 2 song song rồi cuộn hết chiều dài sao cho mép dính nằm úp xuống khay.",
+      "fr": "Posez un premier bâton, roulez un tour, posez le second et finissez de rouler soudure dessous sur plaque.",
+      "en": "Place first chocolate baton near edge, fold once, set second baton parallel, and roll seam-side down."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "18'",
+      "image": "steps/step_6.png",
+      "vi": "Ủ nở ở 26°C khoảng 2 giờ đến khi bánh rung rinh gấp đôi; quét trứng sữa mỏng (tránh quét lên mặt cắt lớp) và nướng 200°C trong 16–18 phút.",
+      "fr": "Poussez 2 h à 26°C jusqu'à volume doublé ; dorez le dessus (sans toucher les tranches) et cuisez 16–18 min à 200°C.",
+      "en": "Proof 2 hrs at 26°C until doubled and wobbly; egg-wash tops only (avoiding cut sides) and bake 16–18 min at 200°C."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Chỉ quét trứng sữa lên mặt trên cong của bánh — tuyệt đối đừng quét vào hai đầu cắt có lớp ngàn bơ, nếu không trứng chín sẽ 'dán keo' làm lớp không bung phồng!",
+    "fr": "Ne badigeonnez jamais de dorure les côtés feuilletés coupés : l'œuf collerait les couches au four !",
+    "en": "Never brush egg wash onto the exposed layered cut sides—baked egg acts like glue and seals the puff shut!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức ấm sau khi ra lò 15 phút để vỏ giòn vỡ vụn ôm lấy hai lõi sô-cô-la đen mềm mịn.",
+      "fr": "Dégustez tiède 15 min après cuisson pour le contraste feuilletage croquant et chocolat fondant.",
+      "en": "Enjoy warm 15 min after baking while flaky shells surround melting dark chocolate centers."
+    },
+    {
+      "vi": "Bữa sáng tiệm café Paris chuẩn mực bên ly Café Crème hoặc ca cao nóng.",
+      "fr": "Classique absolu du petit-déjeuner parisien avec un café crème ou un chocolat chaud.",
+      "en": "Quintessential Paris café breakfast beside Café Crème or rich hot chocolate."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

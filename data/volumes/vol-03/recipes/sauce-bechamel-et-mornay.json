@@ -1,0 +1,209 @@
+{
+  "id": "sauce-bechamel-et-mornay",
+  "chapter_id": "02-white-brown-mother-sauces",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "normandie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "cheese_wine"
+  ],
+  "origin_place": {
+    "vi": "Cung Đình Versailles & Paris",
+    "fr": "Versailles & Paris",
+    "en": "Versailles & Paris"
+  },
+  "region": {
+    "vi": "Paris · Xốt Mẹ #1 Escoffier",
+    "fr": "Paris · Sauce Mère #1",
+    "en": "Paris · Mother Sauce #1"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Xốt Mẹ #1 Béchamel & Xốt Mornay",
+    "fr": "Sauce Béchamel & Sauce Mornay",
+    "en": "Mother Sauce #1 Béchamel & Mornay"
+  },
+  "phonetic": {
+    "ipa": "/sos be.ʃa.mɛl e mɔʁ.nɛ/",
+    "vi_read": "Xốt Bê-sa-men & Moóc-nay",
+    "search_ascii": "sauce bechamel mornay xot me 1 pho mai comte gruyere nhuc dau khau"
+  },
+  "time": "20'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 0,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.3,
+      "label": {
+        "vi": "Trắng Ngà, Nhục Đậu Khấu & Phô Mai",
+        "fr": "Velours Blanc, Muscade & Fromage",
+        "en": "Ivory Velvet, Nutmeg & Cheese"
+      },
+      "note": {
+        "vi": "Xốt Mẹ #1 tinh tế nhất nhờ ủ sữa cùng hành tây găm đinh hương (Oignon Piqué) trước khi đánh Roux; thêm Comté và lòng đỏ sẽ thành Xốt Mornay đút lò.",
+        "fr": "Le secret des grands chefs : infuser le lait d'un oignon piqué de girofle ; avec du Comté, elle devient Mornay.",
+        "en": "Infusing milk with clove-studded onion elevates Béchamel; whisking in Comté and yolk transforms it into Mornay."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Sữa tươi nguyên kem không đường",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men & Bột mì đa dụng T55",
+      "fr": "Beurre doux et farine T55",
+      "en": "Unsalted butter & flour",
+      "amount": "40 g + 40 g"
+    },
+    {
+      "vi": "1/2 củ hành tây găm 1 đinh hương & lá nguyệt quế",
+      "fr": "1/2 oignon piqué de girofle et laurier",
+      "en": "½ onion studded with clove & bay",
+      "amount": "1 bộ"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, muối & tiêu trắng",
+      "fr": "Noix de muscade, sel, poivre blanc",
+      "en": "Nutmeg, salt & white pepper",
+      "amount": "1 nhúm"
+    },
+    {
+      "vi": "Phô mai Comté/Gruyère bào & 1 lòng đỏ (cho Mornay)",
+      "fr": "Comté/Gruyère râpé & 1 jaune (Mornay)",
+      "en": "Grated Comté & 1 yolk (for Mornay)",
+      "amount": "90 g + 1 cái"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Sữa ít béo / Sữa hạt → Có thể dùng sữa yến mạch không đường (Oat milk) + bơ thực vật cho bản Béchamel chay thanh nhẹ không sữa bò.",
+      "fr": "Version végétale → Lait d'avoine non sucré et margarine végétale réussissent une Béchamel douce.",
+      "en": "Dairy-free → Unsweetened oat milk and plant butter create a surprisingly creamy vegan Béchamel."
+    },
+    {
+      "vi": "Phô mai cho Mornay → Trộn 60 g Emmental/Cheddar dịu + 30 g Parmesan bào mịn giúp xốt Mornay vừa thơm vừa không bị vón sợi.",
+      "fr": "Fromages → Un duo 2/3 Emmental + 1/3 Parmesan fond sans jamais filer en paquets.",
+      "en": "Mornay cheese → Blending 2/3 Emmental + 1/3 Parmesan melts silky without stringiness."
+    },
+    {
+      "vi": "Chống đóng váng mặt → Nếu chưa dùng ngay, áp sát màng bọc thực phẩm chạm trực tiếp lên mặt xốt (Filmer au contact) để không bị màng khô.",
+      "fr": "Sans croûte → Filmez au contact ou passez une noisette de beurre sur la surface encore chaude.",
+      "en": "Prevent skin → Press parchment or wrap directly onto the hot sauce surface until ready to serve."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Găm 1 nụ đinh hương giữ 1 lá nguyệt quế lên nửa củ hành tây; thả vào 500 ml sữa đun vừa chớm sôi rồi tắt bếp ủ thơm 8 phút.",
+      "fr": "Piquez un clou de girofle et un laurier sur le demi-oignon ; chauffez le lait à frémissement et infusez 8 min.",
+      "en": "Pin a bay leaf to half an onion with a clove; scald in milk and steep off-heat 8 min."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Trong nồi đáy dày khác, đun chảy 40 g bơ lửa nhỏ, cho 40 g bột mì đảo đều tay 2 phút tạo Roux trắng chín thơm không đổi màu.",
+      "fr": "Faites fondre 40 g de beurre, ajoutez 40 g de farine et cuisez ce roux blanc 2 min sans coloration.",
+      "en": "Melt 40 g butter in a heavy saucepan, stir in 40 g flour, and cook white roux 2 min without browning."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Vớt bỏ hành khỏi sữa; rót 1/3 sữa ấm vào nồi Roux khuấy nhanh tay cho mịn dẻo, sau đó rót tiếp hết phần sữa còn lại đánh đều phới lồng.",
+      "fr": "Ôtez l'oignon, versez le lait infusé en trois fois sur le roux en fouettant vigoureusement.",
+      "en": "Discard onion; whisk infused warm milk into roux in three additions until totally smooth."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_4.png",
+      "vi": "Đun nhỏ lửa khuấy đáy nồi 5–6 phút cho Xốt Béchamel sánh mượt phủ đều lưng thìa; nêm muối, tiêu trắng và 1 nhúm nhục đậu khấu bào.",
+      "fr": "Laissez cuire 5–6 min à feu très doux en remuant ; assaisonnez de sel, poivre blanc et muscade râpée.",
+      "en": "Simmer very gently 5–6 min while stirring; season with salt, white pepper, and freshly grated nutmeg."
+    },
+    {
+      "num": 5,
+      "icon": "whisk",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Biến tấu Xốt Mornay: tắt bếp hạ nhiệt 1 phút, đánh tan 1 lòng đỏ trứng rồi thả từng nắm phô mai Comté/Gruyère bào khuấy tan bóng mịn.",
+      "fr": "Pour passer en Sauce Mornay : hors du feu, incorporez 1 jaune d'œuf puis le Comté râpé par poignées.",
+      "en": "To convert to Mornay: off-heat, whisk in 1 egg yolk followed by grated Comté in small handfuls."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Dùng ngay rưới lên súp lơ nướng đút lò, Croque-Monsieur, mì ống hoặc hải sản nướng phô mai.",
+      "fr": "Nappez aussitôt chou-fleur gratiné, Croque-Monsieur, pâtes ou coquilles de poisson.",
+      "en": "Spoon immediately over roasted cauliflower gratin, Croque-Monsieur, pasta, or baked seafood."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Muốn chuyển sang Xốt Soubise ngọt dịu? Chỉ cần xào mềm 2 củ hành tây thái mỏng bằng bơ không cháy rồi xay nhuyễn trộn vào Xốt Mẹ Béchamel!",
+    "fr": "Pour une Sauce Soubise, mixez simplement 2 oignons fondus au beurre dans votre Béchamel chaude !",
+    "en": "Want sweet Sauce Soubise? Puree 2 butter-sweated white onions directly into finished Béchamel!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Béchamel là trái tim của Croque-Monsieur, Lasagne, súp lơ đút lò Gratin de Chou-fleur và bánh nhân thịt.",
+      "fr": "Indispensable pour Croque-Monsieur, gratins de légumes, endives au jambon et lasagnes.",
+      "en": "Essential for Croque-Monsieur, vegetable gratins, baked endives, and creamy bakes."
+    },
+    {
+      "vi": "Mornay phủ lên cá trắng, trứng chần hay bông cải xanh đút lò 220°C trong 6 phút sẽ nở vàng óng.",
+      "fr": "La Mornay gratine en 6 min à 220°C sur poissons blancs, œufs pochés ou brocolis.",
+      "en": "Mornay blisters golden in 6 min under the broiler over white fish, poached eggs, or broccoli."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

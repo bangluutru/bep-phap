@@ -1,0 +1,111 @@
+{
+  "id": "02-classic-braises",
+  "number": 2,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 2 · Những Nồi Hầm Cocotte Huyền Thoại",
+    "fr": "Chap. 2 · Les Grandes Cocottes Mijotées",
+    "en": "Ch.2 · Iconic Cast-Iron Cocotte Braises"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Bœuf Bourguignon, Coq au Vin, Pot-au-Feu & Blanquette",
+    "fr": "CH.2 · Bœuf Bourguignon, Coq au Vin, Pot-au-Feu & Blanquette",
+    "en": "CH.2 · Bourguignon, Coq au Vin, Pot-au-Feu & Blanquette"
+  },
+  "pill_label": {
+    "vi": "Ch.2 Nồi Hầm",
+    "fr": "Ch.2 Cocottes",
+    "en": "Ch.2 Braises"
+  },
+  "region": {
+    "vi": "Bourgogne · Paris · Toàn Nước Pháp",
+    "fr": "Bourgogne · Paris · France",
+    "en": "Burgundy · Paris · All France"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "boeuf-bourguignon",
+    "coq-au-vin",
+    "pot-au-feu",
+    "blanquette-de-veau"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · NGHỆ THUẬT NỒI GANG COCOTTE & GIAO THOA VIỆT–PHÁP",
+      "fr": "CHAPITRE 2 · L'ART DE LA COCOTTE EN FONTE",
+      "en": "CHAPTER 2 · CAST-IRON COCOTTE & FRANCO-VIETNAMESE BRIDGES"
+    },
+    "title": {
+      "vi": "Bốn Nồi Hầm Huyền Thoại\nTừ Bourgogne Đến Paris",
+      "fr": "Quatre Grands Mijotés\nde Bourgogne à Paris",
+      "en": "Four Legendary Braises\nFrom Burgundy to Paris"
+    },
+    "lead": {
+      "vi": "Nồi gang Cocotte nặng nắp giữ từng giọt hương rượu vang, xương bò, thảo mộc và mở ra cầu nối kỳ thú với Phở bò & Bò sốt vang Việt Nam.",
+      "fr": "La cocotte en fonte capture chaque arôme de vin, de fond et de bouquet garni pour des viandes fondantes à la cuillère.",
+      "en": "Heavy enameled cocottes lock in wine, collagen, and bouquet garni—revealing surprising historical bridges to Vietnamese Phở and Bò Sốt Vang."
+    },
+    "landmark_name": {
+      "vi": "Đồi Nho Bourgogne & Hầm Rượu Đá Cổ",
+      "fr": "Vignobles de Bourgogne & Caves Anciennes",
+      "en": "Burgundy Vineyards & Stone Cellars"
+    },
+    "landmark_place": {
+      "vi": "Bourgogne-Franche-Comté & Paris",
+      "fr": "Bourgogne-Franche-Comté & Paris",
+      "en": "Burgundy-Franche-Comté & Paris"
+    },
+    "story": {
+      "vi": "Từ bàn ăn chủ nhật ở Dijon đến nồi Pot-au-Feu tỏa khói ấm chiều đông Paris, mọi món hầm Pháp đều ngon gấp đôi khi để nghỉ qua đêm.",
+      "fr": "Des tables dominicales de Dijon au pot-au-feu fumant de Paris, un grand mijoté devient encore meilleur réchauffé le lendemain.",
+      "en": "From Sunday tables in Dijon to steaming winter Pot-au-Feu in Paris, every French braise tastes twice as deep the next day."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Vang đỏ Pinot Noir / 0% cồn",
+        "Bó Bouquet Garni tươi",
+        "Nạc vai bò & Thịt gà ta"
+      ],
+      "fr": [
+        "Vin rouge sec / 0% alcool",
+        "Bouquet Garni frais",
+        "Paleron de bœuf & Volaille"
+      ],
+      "en": [
+        "Dry Red Wine / 0% Swap",
+        "Fresh Bouquet Garni",
+        "Beef Chuck & Free-Range Poultry"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Lau thật khô miếng thịt trước khi áp chảo!</b><span>Thịt khô mới lên lớp vỏ nâu Maillard thơm lừng cho cả nồi hầm.</span>",
+      "fr": "<b>Séchez bien la viande avant de saisir !</b><span>C'est le secret des sucs dorés au fond de la cocotte.</span>",
+      "en": "<b>Pat meat bone-dry before searing!</b><span>Dry surfaces create the golden Maillard crust that flavors the entire pot.</span>"
+    },
+    "card_descs": {
+      "boeuf-bourguignon": {
+        "vi": "Nạc vai bò hầm vang đỏ Bourgogne, nấm mỡ và thịt ba chỉ xông khói (cầu nối Bò Sốt Vang).",
+        "fr": "Bœuf mijoté au vin rouge de Bourgogne, lardons et champignons.",
+        "en": "Burgundy red-wine beef braise with mushrooms and bacon (cousin of Bò Sốt Vang)."
+      },
+      "coq-au-vin": {
+        "vi": "Gà ta ướp rượu vang đỏ, hầm mềm cùng nấm hương, hành bi và bó thảo mộc Bouquet Garni.",
+        "fr": "Volaille marinée et mijotée au vin rouge, champignons et petits oignons.",
+        "en": "Chicken braised in red wine with pearl onions, mushrooms, and herbs."
+      },
+      "pot-au-feu": {
+        "vi": "Bò hầm nước trong hành tây nướng găm đinh hương & rau củ (giao thoa lịch sử với Phở bò).",
+        "fr": "Bœuf et légumes mijotés au bouillon clair, oignon piqué de clous de girofle.",
+        "en": "Clear clove-onion beef and root vegetable simmer (historic cousin of Vietnamese Phở)."
+      },
+      "blanquette-de-veau": {
+        "vi": "Thịt bê hoặc gà hầm trắng không xém chảo, sánh mượt kem tươi, lòng đỏ trứng và chanh vàng.",
+        "fr": "Mijoté blanc de veau ou volaille lié à la crème fraîche, jaune d'œuf et citron.",
+        "en": "Delicate white-simmered veal or poultry bound with crème fraîche, yolk, and lemon."
+      }
+    }
+  }
+}

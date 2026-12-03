@@ -1,0 +1,216 @@
+{
+  "id": "teurgoule-riz-cannelle",
+  "chapter_id": "ch02",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "hauts-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Chè Gạo Sữa Nướng Niêu (Teurgoule)",
+    "fr": "Teurgoule Normande à la Cannelle",
+    "en": "Normandy Baked Cinnamon Rice Pudding"
+  },
+  "phonetic": {
+    "ipa": "/tœʁ.ɡul/",
+    "vi_read": "Tơ-gun",
+    "search_ascii": "teurgoule normande riz au lait cannelle baked rice pudding"
+  },
+  "time": "160'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Kiên Nhẫn Lửa Chậm Không Khuấy",
+        "fr": "Cuisson Lente Sans Jamais Remuer",
+        "en": "Hands-Off Slow Oven Reduction"
+      },
+      "note": {
+        "vi": "Không mở khuấy trong suốt 2.5 giờ cho phép lớp váng sữa tự kết thành màng caramen nâu ngọt bảo vệ chè bên dưới.",
+        "fr": "Ne jamais remuer permet à la peau de lait de caraméliser tout en protégeant le cœur fondant.",
+        "en": "Leaving the pot untouched lets milk proteins form a caramelized blanket sealing in tender rice below."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Gạo hạt tròn dẻo (gạo Nhật/Arborio/gạo tám)",
+      "fr": "Riz rond spécial dessert",
+      "en": "Short-grain round rice",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem không đường",
+      "fr": "Lait entier fermier",
+      "en": "Whole milk",
+      "amount": "1.5 L"
+    },
+    {
+      "vi": "Đường cát trắng (hoặc đường vàng nhạt)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "125 g"
+    },
+    {
+      "vi": "Bột quế thơm (hoặc 1 thanh quế Việt Nam)",
+      "fr": "Cannelle moulue (ou bâton)",
+      "en": "Ground cinnamon (or stick)",
+      "amount": "1.5 tsp"
+    },
+    {
+      "vi": "Vani Bourbon & 1 nhúm hoa muối biển",
+      "fr": "Vanille & pincée de sel",
+      "en": "Vanilla & pinch of salt",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "Bơ lạt Normandie (phết niêu & chấm mặt)",
+      "fr": "Beurre doux",
+      "en": "Unsalted butter",
+      "amount": "20 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Gạo tròn Việt Nam siêu hợp → Dùng gạo Nhật Japonica (bán khắp siêu thị VN) hoặc phối 100 g gạo tẻ dẻo + 20 g gạo nếp không vo quá kỹ…",
+      "fr": "Choix du riz → Ne pas rincer le riz rond afin que l'amidon lie naturellement la crème de lait.",
+      "en": "Rice tip → Use Japanese short-grain rice unwashed so natural starch thickens the milk into silk."
+    },
+    {
+      "vi": "Không có niêu đất sâu Teurgoule → Dùng nồi gang Cocotte không nắp hoặc thố gốm sâu lòng đường kính 20 cm (chừa miệng 4 cm chống trào…",
+      "fr": "Plat adapté → Une cocotte en fonte ou un plat en grès profond à bords hauts fonctionne très bien.",
+      "en": "Baking vessel → Use an uncovered enameled Dutch oven or deep ceramic baking dish with high sides."
+    },
+    {
+      "vi": "Phiên bản nhanh trên bếp 35 phút (Riz au Lait) → Khi bận có thể đun nhỏ lửa trên bếp 35 phút rồi rắc đường khò mặt vẫn thơm ngon ấm…",
+      "fr": "Version rapide → Cuire 35 min à la casserole à feu très doux pour un riz au lait classique.",
+      "en": "Quick stovetop version → Simmer gently on the stove 35 min if short on time for classic Riz au Lait."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "27'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 150°C. Phết đều 10 g bơ vào đáy và thành niêu gốm sâu lòng (dung tích tối thiểu 2.2 L để sữa không trào).",
+      "fr": "Préchauffer à 150 °C ; beurrer généreusement un plat profond en grès ou cocotte (min. 2,2 L).",
+      "en": "Preheat oven to 150°C; generously butter a deep 2.2 L ceramic baker or Dutch oven."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "27'",
+      "image": "steps/step_2.png",
+      "vi": "Rải đều 120 g gạo tròn (KHÔNG vo kỹ để giữ lớp tinh bột tạo sánh), 125 g đường, 1.5 tsp bột quế, vani và 1 nhúm muối vào đáy niêu.",
+      "fr": "Déposer riz rond non rincé, sucre, cannelle, vanille et sel au fond du plat ; mélanger à sec.",
+      "en": "Combine unwashed short-grain rice, sugar, cinnamon, vanilla, and pinch of salt in the dish."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "27'",
+      "image": "steps/step_3.png",
+      "vi": "Đun nóng 1.5 L sữa tươi đến gần sôi (85°C) để rút ngắn thời gian lò, rồi rót từ từ vào niêu khuấy tan đường.",
+      "fr": "Chauffer le lait entier à 85 °C puis le verser doucement sur le riz en remuant pour dissoudre le sucre.",
+      "en": "Scald 1.5 L whole milk to 85°C and pour slowly over the rice, stirring well to dissolve sugar."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "27'",
+      "image": "steps/step_4.png",
+      "vi": "Thả vài mẩu nhỏ 10 g bơ lên mặt sữa; đặt niêu lên khay lót rồi nướng không đậy nắp ở 150°C trong 1 giờ đầu (KHÔNG khuấy!).",
+      "fr": "Parsemer de noisettes de beurre et enfourner à découvert 1 h à 150 °C sans jamais remuer.",
+      "en": "Dot surface with 10 g butter; bake uncovered at 150°C for 1 hour without stirring."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "27'",
+      "image": "steps/step_5.png",
+      "vi": "Hạ nhiệt xuống 140°C nướng tiếp 1 giờ 30 phút nữa đến khi sữa cô sánh mịn, hạt gạo nở tan và mặt trên kết lớp da caramen nâu vàng thơm ngất.",
+      "fr": "Baisser à 140 °C et poursuivre 1 h 30 jusqu'à belle croûte ambrée et cœur crémeux.",
+      "en": "Lower to 140°C and bake 90 min longer until milk thickens into custard under a deeply caramelized crust."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "27'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy niêu ra nghỉ 25 phút cho hơi se sánh lại; phá lớp da caramen múc ăn ấm hoặc để mát tùy thích!",
+      "fr": "Laisser tiédir 25 min hors du four avant de briser la croûte dorée à la cuillère.",
+      "en": "Rest 25 minutes so custard settles; crack through the golden skin and spoon warm into bowls."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Nhất định dùng sữa tươi nguyên kem (Full Cream ≥ 3.5% béo) — sữa tách béo sẽ không tạo được lớp da vàng bùi đặc trưng!",
+    "fr": "Utilisez exclusivement du lait entier : sa crème naturelle crée la croûte dorée inimitable.",
+    "en": "Always use full-fat whole milk—its natural cream forms that iconic golden caramelized crust."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Đúng điệu Normandie là ăn Teurgoule ấm nóng kèm lát bánh mì Brioche (Fallue) và ly nước táo ép.",
+      "fr": "Traditionnellement dégustée tiède avec une tranche de brioche normande (fallue) et un verre de cidre.",
+      "en": "Traditionally served warm alongside thick slices of Normandy brioche and crisp apple cider."
+    },
+    {
+      "vi": "Ăn lạnh hôm sau từ tủ lạnh cũng sánh béo mịn màng như bánh flan gạo hương quế.",
+      "fr": "Aussi irrésistible bien fraîche le lendemain en dessert familial.",
+      "en": "Equally delightful chilled the next day like silky cinnamon rice custard."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Gạo tròn nướng chậm trong sữa tươi nguyên kem và quế thơm suốt 2.5 giờ tạo lớp da caramen nâu óng bao ruột chè sánh mướt",
+    "fr": "Riz rond cuit lentement au four dans du lait entier à la cannelle sous une croûte caramélisée dorée",
+    "en": "Short-grain rice slow-baked in whole milk and cinnamon beneath a luscious amber caramelized milk crust"
+  },
+  "story": {
+    "vi": "Xuất hiện từ thế kỷ 17 khi các tàu biển cảng Honfleur và Caen (Normandie) mang gạo và quế từ phương Đông về hòa cùng dòng sữa bò đồng cỏ trù phú nhất nước Pháp.",
+    "fr": "Née au XVIIe siècle grâce aux marins normands rapportant riz et cannelle dans les ports de Caen et Honfleur.",
+    "en": "Born in 17th-century Normandy ports where sailors brought cinnamon and rice home to France's richest dairy pastures."
+  }
+}

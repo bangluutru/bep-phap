@@ -1,0 +1,216 @@
+{
+  "id": "pains-d-epices-de-dijon",
+  "chapter_id": "ch02",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Mật Ong Ngũ Vị Dijon (Pain d'Épices)",
+    "fr": "Pain d'Épices Moelleux au Miel de Dijon",
+    "en": "Dijon Spiced Honey Loaf (Pain d'Épices)"
+  },
+  "phonetic": {
+    "ipa": "/pɛ̃ de.pis də di.ʒɔ̃/",
+    "vi_read": "Păng đê-pít đơ Đi-giông",
+    "search_ascii": "pain d epices dijon honey spice cake bourgogne rye gingerbread"
+  },
+  "time": "65'",
+  "servings": "10",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.35,
+      "label": {
+        "vi": "Nhiệt Dịu 160°C Bảo Toàn Hương Mật Ong",
+        "fr": "Cuisson Douce à 160 °C au Miel",
+        "en": "Gentle 160°C Honey Baking"
+      },
+      "note": {
+        "vi": "Mật ong cháy nhanh ở nhiệt cao — nướng chậm 160°C giúp ổ bánh chín đều sâu vào tâm mà vỏ nâu bóng mềm mại.",
+        "fr": "Le miel colore vite : 160 °C garantit un cœur bien cuit sous une croûte souple et parfumée.",
+        "en": "Honey browns fast—baking gently at 160°C cooks the loaf through under a supple, fragrant mahogany crust."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Mật ong nguyên chất (mật hoa rừng/cà phê càng…",
+      "fr": "Miel parfumé (châtaignier/fleurs)",
+      "en": "Fragrant honey",
+      "amount": "240 g"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem & 60 g bơ lạt",
+      "fr": "Lait entier & beurre doux",
+      "en": "Whole milk & unsalted butter",
+      "amount": "150 ml + 60 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (150 g) + Bột lúa mạch đen (100 g)",
+      "fr": "Farine T55 + farine de seigle",
+      "en": "All-purpose + rye flour",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Đường nâu mềm & 1 quả trứng gà",
+      "fr": "Cassonade + 1 œuf",
+      "en": "Brown sugar + 1 egg",
+      "amount": "50 g"
+    },
+    {
+      "vi": "Gia vị: quế (1.5 tsp), gừng, hồi, nhục đậu khấu",
+      "fr": "Épices : cannelle, gingembre, anis",
+      "en": "Cinnamon, ginger, anise, nutmeg",
+      "amount": "3 tsp tổng"
+    },
+    {
+      "vi": "Vỏ 1 quả cam bào, 6 g baking soda + 4 g bột nở",
+      "fr": "Zeste d'orange & bicarbonate",
+      "en": "Orange zest & leaveners",
+      "amount": "1 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có bột lúa mạch đen (Rye) → Dùng 100% bột mì đa dụng T55 hoặc phối 180 g bột mì + 70 g bột nguyên cám (Whole wheat) đều ra ổ…",
+      "fr": "Sans farine de seigle → Utiliser 100 % farine T55 ou 70 % T55 + 30 % farine complète.",
+      "en": "No rye flour swap → Use 100% all-purpose flour or blend 70% white flour with 30% whole-wheat flour."
+    },
+    {
+      "vi": "Mật ong Việt Nam cực hợp → Mật ong hoa cà phê Tây Nguyên hoặc mật hoa nhãn có màu hổ phách đậm và mùi nồng ấm lý tưởng cho Pain…",
+      "fr": "Choix du miel → Plus le miel est corsé (châtaignier, sapin, forêt), plus le pain d'épices est aromatique.",
+      "en": "Honey tip → Darker, bold-flavored forest or coffee-blossom honey builds deeper Dijon character."
+    },
+    {
+      "vi": "Ủ bánh 24 giờ sau khi nướng → Bọc kín ổ bánh nguội để qua 1 đêm trước khi cắt — độ ẩm mật ong tỏa đều giúp bánh mềm dẻo kỳ diệu suốt…",
+      "fr": "Maturation 24 h → Envelopper le cake refroidi 24 h : le miel assouplit la mie pour 10 jours !",
+      "en": "24-hour rest magic → Wrap cooled loaf overnight so honey equalizes moisture for week-long tenderness."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "11'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 160°C. Lót giấy nến khuôn bánh mì chữ nhật (24×11 cm) phết bơ kỹ để mật ong không dính khuôn.",
+      "fr": "Préchauffer à 160 °C ; beurrer et chemiser de papier cuisson un moule à cake de 24 cm.",
+      "en": "Preheat oven to 160°C; butter and parchment-line a 24×11 cm loaf pan to prevent honey sticking."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_2.png",
+      "vi": "Đun ấm 150 ml sữa, 240 g mật ong, 60 g bơ và vỏ 1 quả cam bào trên lửa nhỏ tới vừa tan chảy hết (KHÔNG đun sôi làm mất hương mật ong), để nguội ấm 45°C.",
+      "fr": "Faire fondre doucement lait, miel, beurre et zeste d'orange sans bouillir ; tiédir à 45 °C.",
+      "en": "Gently melt honey, milk, butter, and orange zest together without boiling; cool until warm (~45°C)."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "11'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn đều 250 g bột (bột mì + lúa mạch đen), 50 g đường nâu, 3 tsp hỗn hợp gia vị (quế, gừng, hồi, nhục đậu khấu, 1 nhúm đinh hương), 6 g baking soda, 4 g…",
+      "fr": "Mélanger farines, cassonade, toutes les épices, bicarbonate, levure et une pincée de sel.",
+      "en": "Whisk flours, brown sugar, warming spices, baking soda, baking powder, and 1/2 tsp salt in a large bowl."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ hỗn hợp sữa mật ong ấm và 1 quả trứng đánh tan vào tô bột, khuấy mượt nhẹ tay bằng phới lồng vừa đủ hết bột khô.",
+      "fr": "Verser le mélange miel-lait tiède et l'œuf battu sur les poudres ; mélanger juste jusqu'à pâte lisse.",
+      "en": "Pour warm honey-milk and beaten egg into dry mix; whisk gently just until smooth."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "11'",
+      "image": "steps/step_5.png",
+      "vi": "Đổ bột vào khuôn, nướng ở nhiệt dịu 160°C trong 48–55 phút (nếu mặt bánh sậm sớm phủ nhẹ tờ giấy bạc lên trên) tới khi xiên tăm rút ra sạch.",
+      "fr": "Cuire 48–55 min à 160 °C (couvrir d'alu si le dessus colore vite) jusqu'à lame sèche.",
+      "en": "Pour into lined pan and bake gently 48–55 min at 160°C (tent foil if browning fast) until skewer emerges clean."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "11'",
+      "image": "steps/step_6.png",
+      "vi": "Gỡ bánh ra rack để nguội hoàn toàn rồi bọc kín ủ 24 giờ ở nhiệt độ phòng trước khi cắt lát thưởng thức (hoặc nướng giòn nhẹ lát bánh ăn kèm bơ/phô mai!).",
+      "fr": "Démouler, refroidir sur grille puis filmer 24 h avant de trancher pour une texture fondante.",
+      "en": "Unmold, cool completely on a rack, and wrap 24 hours before slicing for peak honey-spiced tenderness."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Quét thêm 1 lớp mỏng mật ong ấm lên mặt bánh ngay khi vừa ra lò để tạo độ bóng mượt đẹp như tiệm Mulot & Petitjean ở Dijon!",
+    "fr": "Badigeonnez le dessus encore chaud d'un voile de miel tiède pour une brillance irrésistible.",
+    "en": "Brush the hot crust with a thin glaze of warm honey fresh from the oven for iconic Dijon sheen!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết lát bơ mặn Bretagne (hoặc mứt cam đắng) vào bữa sáng cùng tách trà đen nóng hay cà phê sữa.",
+      "fr": "Tartiné de beurre demi-sel ou marmelade d'orange au petit-déjeuner avec un thé chaud.",
+      "en": "Spread slices with salted butter or bitter orange marmalade for breakfast with hot tea."
+    },
+    {
+      "vi": "Nướng giòn nhẹ cắt miếng nhỏ đặt lát patê gan, phô mai xanh Roquefort hay phô mai dê mật ong tạo món khai vị 5 sao!",
+      "fr": "Toasté en canapés avec foie gras, terrine ou fromage bleu Roquefort : accord royal !",
+      "en": "Toast thin slices as party canapés topped with duck pâté, Roquefort blue cheese, or honeyed goat cheese!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Ổ bánh nâu bóng ẩm dẻo từ mật ong hoa rừng, bột lúa mạch đen, vỏ cam bào và hương quế hồi đinh hương ấm áp",
+    "fr": "Gâteau moelleux au miel parfumé, farine de seigle, zeste d'orange, cannelle, anis étoilé et gingembre",
+    "en": "Moist, fragrant honey-and-rye spice loaf scented with orange zest, cinnamon, star anise, nutmeg, and ginger"
+  },
+  "story": {
+    "vi": "Được Công tước Bourgogne du nhập vào Dijon từ thế kỷ 14 (thậm chí mang hơi thở bánh mật ong gia vị phương Đông), Pain d'Épices là linh hồn mùa Thu–Đông Pháp, ăn ngọt hay kẹp phô mai/gan ngỗng đều tuyệt!",
+    "fr": "Introduit à Dijon au XIVe siècle par les ducs de Bourgogne, indispensable de l'automne aux fêtes de Noël.",
+    "en": "Brought to Dijon in the 14th century by the Dukes of Burgundy—essential from autumn tea to Christmas feasts."
+  }
+}

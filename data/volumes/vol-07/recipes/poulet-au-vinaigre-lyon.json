@@ -1,0 +1,225 @@
+{
+  "id": "poulet-au-vinaigre-lyon",
+  "chapter_id": "ch03",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Gà Om Giấm Vang & Tỏi Mềm (Vinaigre)",
+    "fr": "Poulet au Vinaigre de Vin à la Lyonnaise",
+    "en": "Lyon Vinegar Chicken with Soft Garlic"
+  },
+  "phonetic": {
+    "ipa": "/pu.lɛ o vi.nɛɡʁ/",
+    "vi_read": "Pu-lê ô Vi-ne-gờ",
+    "search_ascii": "poulet au vinaigre lyon paul bocuse vinegar tomato garlic chicken"
+  },
+  "time": "55'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 5,
+      "umami": 4,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.2,
+      "label": {
+        "vi": "Cô Giấm Sôi Mạnh Bay Hơi Gắt",
+        "fr": "Réduction du Vinaigre & Beurre Froid",
+        "en": "Mellowing Vinegar + Cold Butter Gloss"
+      },
+      "note": {
+        "vi": "Giấm đun sôi mở nắp sẽ bay đi mùi hăng axit dễ bay hơi, chỉ giữ lại vị chua trái cây dịu ngọt rồi được làm mượt bằng bơ lạnh.",
+        "fr": "L'ébullition à découvert adoucit l'acidité volatile du vinaigre, puis le beurre froid veloute la sauce.",
+        "en": "Boiling vinegar uncovered drives off sharp fumes, leaving fruity brightness rounded by cold butter."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đùi & má đùi gà ta (hoặc gà nguyên con chặt 8)",
+      "fr": "Poulet fermier découpé en 8",
+      "en": "Bone-in chicken pieces",
+      "amount": "1.1 kg"
+    },
+    {
+      "vi": "Giấm vang đỏ chất lượng tốt (hoặc giấm táo)",
+      "fr": "Vinaigre de vin rouge (ou cidre)",
+      "en": "Good red-wine vinegar",
+      "amount": "100 ml"
+    },
+    {
+      "vi": "Cà chua chín bóc vỏ băm (hoặc 1 hộp 400 g)",
+      "fr": "Tomates concassées mûres",
+      "en": "Crushed ripe tomatoes",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Tỏi nguyên vỏ (8 tép) & hành tím băm (3 củ)",
+      "fr": "8 gousses d'ail en chemise & échalotes",
+      "en": "8 unpeeled garlic cloves & shallots",
+      "amount": "1 phần"
+    },
+    {
+      "vi": "Nước hầm gà & 45 g bơ lạnh (chia 2 lần)",
+      "fr": "Fond blanc & beurre froid",
+      "en": "Chicken stock & cold butter",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Lá ngải giấm tươi (Estragon) hoặc ngò tây & xạ…",
+      "fr": "Estragon frais & thym",
+      "en": "Fresh tarragon & thyme",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "100% tự nhiên không cần rượu vang → Chính giấm vang đỏ (hoặc giấm táo hữu cơ) thay thế hoàn hảo axit rượu vang, phù hợp cả nhà và trẻ…",
+      "fr": "Sans alcool naturel → Le vinaigre de vin ou de cidre cuit apporte complexité et vivacité sans vin.",
+      "en": "Naturally alcohol-free → Simmered red-wine or cider vinegar creates wine-like complexity with zero alcohol."
+    },
+    {
+      "vi": "Không có lá ngải giấm (Estragon) tươi → Dùng 1 tsp Estragon khô (hoặc thay bằng lá húng quế Tây + chút ngò tây băm nhỏ) thơm dịu thanh…",
+      "fr": "Herbes → L'estragon frais est roi ; à défaut estragon séché ou persil plat + cerfeuil.",
+      "en": "Herb swap → If fresh tarragon isn't available, use 1 tsp dried tarragon or fresh flat-leaf parsley."
+    },
+    {
+      "vi": "Cân vị chua ngọt hợp khẩu vị Việt → Nếu giấm hơi gắt, thêm đúng 1 tsp mật ong (hoặc đường vàng) ở bước cô giấm cho xốt tròn vị…",
+      "fr": "Équilibre → Si le vinaigre est très vif, une pointe de miel ou de crème fraîche arrondit la sauce.",
+      "en": "Balance tip → A tiny 1 tsp drizzle of honey (or 2 tbsp cream) smooths overly sharp supermarket vinegar."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Thấm thật khô 1.1 kg thịt gà, ướp muối tiêu; áp chảo gà với 20 g bơ + 1 tbsp dầu trong nồi gang rộng lửa vừa 10 phút tới da vàng giòn hai mặt, gắp ra đĩa.",
+      "fr": "Dorer les morceaux de poulet 10 min sur toutes les faces en cocotte avec beurre et huile ; réserver.",
+      "en": "Season dry chicken and brown 10 min on all sides in butter and oil inside a Dutch oven; set aside."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Bỏ bớt mỡ thừa (chừa 1.5 tbsp), xào thơm 3 củ hành tím băm và 8 tép tỏi nguyên vỏ trong 2 phút cho dịu mùi.",
+      "fr": "Dégraisser légèrement la cocotte ; faire suer échalotes hachées et 8 gousses d'ail en chemise 2 min.",
+      "en": "Pour off excess fat, then soften minced shallots and 8 unpeeled garlic cloves gently for 2 minutes."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Rót 100 ml giấm vang đỏ vào nồi cạo sạch lớp cháy nâu đáy nồi; đun sôi mở nắp 3–4 phút cho bay hết hơi chua gắt và cô sánh còn một nửa!",
+      "fr": "Déglacer avec 100 ml de vinaigre de vin rouge et laisser réduire de moitié à découvert (3–4 min).",
+      "en": "Deglaze with 100 ml red-wine vinegar scraping fond; boil uncovered 3–4 min until reduced by half and mellowed."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Thêm 350 g cà chua băm nhỏ, 200 ml nước hầm gà, 2 nhánh cỏ xạ hương và 1 tbsp tương cà đặc (tùy chọn); xếp gà trở lại nồi (phần da hướng lên).",
+      "fr": "Ajouter tomates concassées, fond blanc et thym ; replacer le poulet peau vers le haut.",
+      "en": "Stir in crushed tomatoes, chicken stock, and thyme; nestle chicken back in skin-side up."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Đậy vung hé nhẹ om lửa nhỏ 25–30 phút đến khi thịt gà chín mọng róc xương và những tép tỏi nguyên vỏ mềm nhừ như bơ.",
+      "fr": "Mijoter à feu doux 25–30 min couvercle entrouvert jusqu'à poulet juteux et ail confit tendre.",
+      "en": "Simmer partially covered 25–30 min until chicken is juicy and unpeeled garlic turns buttery soft."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Vớt gà và tỏi ra đĩa nóng; đun cô nhẹ xốt 3 phút, tắt bếp đánh tan 25 g bơ lạnh tạo độ bóng mượt (Monter au beurre), thả lá ngải giấm băm rồi rưới phủ gà!",
+      "fr": "Réserver le poulet ; réduire la sauce 3 min, monter hors du feu de 25 g de beurre froid, ajouter l'estragon et napper.",
+      "en": "Lift chicken and garlic warm; reduce sauce 3 min, swirl in 25 g cold butter off heat, add tarragon, and glaze!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Luôn nấu giấm sôi mở vung ít nhất 3 phút trước khi đổ cà chua — bước đó biến vị chua gắt thành hương vị tinh tế chuẩn sao Michelin!",
+    "fr": "Ne sautez jamais la réduction à découvert du vinaigre : c'est elle qui crée la magie douce-acidulée.",
+    "en": "Never skip boiling the vinegar down uncovered—that transforms sharp acidity into mellow bistro magic!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn cực kỳ hợp với cơm trắng nóng Việt Nam, mì tươi Spätzle hoặc khoai tây nghiền bơ — bóp nhẹ tép tỏi mềm phết lên…",
+      "fr": "Délicieux avec riz blanc, purée ou pommes vapeur ; presser les gousses d'ail confit sur du pain !",
+      "en": "Phenomenal with steamed rice, mashed potatoes, or Spätzle—squeeze sweet roasted garlic cloves onto crusty bread!"
+    },
+    {
+      "vi": "Nếu thích phiên bản xốt kem hồng của Paul Bocuse, chỉ cần thêm 3 tbsp kem Crème fraîche vào bước 6!",
+      "fr": "Variante Bocuse : ajouter 3 c. à s. de crème fraîche en finition pour une sauce rosée soyeuse.",
+      "en": "Paul Bocuse upgrade: swirl in 3 tbsp crème fraîche at the end for a silky rosy-amber pan sauce."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Món gà huyền thoại của Paul Bocuse và các quán Bouchon: gà rán vàng om trong giấm vang đỏ cô dịu, cà chua, ngải giấm và bơ bóng",
+    "fr": "Volaille dorée braisée au vinaigre de vin rouge adouci, tomates fraîches, ail confit, estragon et beurre",
+    "en": "Golden chicken braised in mellowed red-wine vinegar, crushed tomatoes, sweet whole garlic cloves, tarragon & butter"
+  },
+  "story": {
+    "vi": "Từ món gia truyền của các bà nội trợ Lyon được đại sư Paul Bocuse đưa lên đỉnh cao thế giới: giấm vang đỏ nấu cô hóa ngọt dịu tinh tế, tạo nước xốt chua thanh cực kỳ bắt cơm và bánh mì — KHÔNG cần rượu!",
+    "fr": "Classique des Mères lyonnaises immortalisé par Paul Bocuse : le vinaigre réduit perd son mordant pour offrir un brillant incomparable.",
+    "en": "A Lyon Bouchon treasure elevated by Paul Bocuse—reduced wine vinegar mellows into a tangy, ruby-glossy sauce with zero alcohol needed!"
+  }
+}

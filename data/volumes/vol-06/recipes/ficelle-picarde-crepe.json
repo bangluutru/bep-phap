@@ -1,0 +1,216 @@
+{
+  "id": "ficelle-picarde-crepe",
+  "chapter_id": "ch01",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "hauts-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Crêpe Cuộn Nấm Giăm Bông (Ficelle Picarde)",
+    "fr": "Ficelle Picarde aux Champignons & Crème",
+    "en": "Picardy Baked Mushroom-Ham Crêpes"
+  },
+  "phonetic": {
+    "ipa": "/fi.sɛl pi.kaʁd/",
+    "vi_read": "Phi-xen Pi-các",
+    "search_ascii": "ficelle picarde crepe duxelles mushroom ham gratin amiens"
+  },
+  "time": "55'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Kỹ Pháp Xào Nấm Duxelles Cô Vị",
+        "fr": "Duxelles Sèche & Concentrée",
+        "en": "Moisture-Free Mushroom Duxelles"
+      },
+      "note": {
+        "vi": "Xào nấm băm nhỏ tới khô ráo hoàn toàn cô đặc hương umami gấp 3 lần và giữ lá crêpe không bao giờ bị ướt bở.",
+        "fr": "Sécher totalement les champignons concentre l'umami et préserve la finesse de la crêpe.",
+        "en": "Cooking all water out of minced mushrooms triples umami and prevents soggy crêpes."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Vỏ crêpe mặn (125 g bột, 2 trứng, 280 ml sữa)",
+      "fr": "8 crêpes salées fines",
+      "en": "8 thin savory crêpes",
+      "amount": "8 lá"
+    },
+    {
+      "vi": "Nấm mỡ Paris (Champignons) băm thật nhỏ",
+      "fr": "Champignons de Paris hachés",
+      "en": "Finely chopped mushrooms",
+      "amount": "400 g"
+    },
+    {
+      "vi": "Hành tím Échalote băm nhỏ & 30 g bơ",
+      "fr": "Échalotes hachées & beurre",
+      "en": "Minced shallots & butter",
+      "amount": "3 củ"
+    },
+    {
+      "vi": "Giăm bông trắng cắt lát vừa lá crêpe",
+      "fr": "Jambon blanc fin",
+      "en": "Thin cooked ham slices",
+      "amount": "4–8 lát"
+    },
+    {
+      "vi": "Kem tươi béo Crème fraîche đặc",
+      "fr": "Crème fraîche épaisse",
+      "en": "Thick crème fraîche",
+      "amount": "220 ml"
+    },
+    {
+      "vi": "Phô mai Emmental/Comté bào & nhục đậu khấu",
+      "fr": "Comté râpé & muscade",
+      "en": "Grated Comté & nutmeg",
+      "amount": "100 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Nấm tại Việt Nam → Phối 300 g nấm mỡ trắng + 100 g nấm đùi gà (hoặc nấm hương tươi) băm nhỏ xào khô nước cho nhân Duxelles siêu thơm!",
+      "fr": "Mélange de champignons → Champignons de Paris et pleurotes hachés donnent une duxelles intense.",
+      "en": "Mushroom blend → Mix button mushrooms with king oyster or fresh shiitake for deeper umami duxelles."
+    },
+    {
+      "vi": "Crêpe không bị rách → Để bột crêpe nghỉ 20 phút rồi tráng chảo chống dính phết thật ít bơ lửa vừa, bánh mỏng dai cực dễ cuộn.",
+      "fr": "Crêpes souples → Laisser reposer la pâte 20 min pour des crêpes fines qui ne déchirent jamais.",
+      "en": "Tear-proof crêpes → Rest batter 20 minutes so gluten relaxes and thin crêpes roll cleanly."
+    },
+    {
+      "vi": "Làm trước cực tiện đãi tiệc → Cuộn sẵn 8 ống crêpe xếp khay cất tủ lạnh từ sáng; tối về rưới kem phô mai nướng 15 phút là xong!",
+      "fr": "Idéal pour recevoir → Rouler les ficelles le matin et gratiner 15 min avant de passer à table.",
+      "en": "Party prep dream → Roll all 8 crêpes in the morning, then cream, cheese, and bake 15 min at dinnertime."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn bột crêpe (125 g bột mì, 2 trứng, 280 ml sữa, 15 g bơ chảy, 1/4 tsp muối), nghỉ 20 phút rồi tráng 8 lá bánh mỏng mềm.",
+      "fr": "Préparer la pâte à crêpes, reposer 20 min et cuire 8 crêpes fines et souples.",
+      "en": "Whisk savory crêpe batter, rest 20 min, and cook 8 thin, pliable crêpes in a lightly buttered skillet."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Làm nhân Duxelles nấm: phi thơm 3 củ hành tím băm với 30 g bơ, cho 400 g nấm băm nhỏ xào lửa vừa lớn 10 phút đến khi cạn sạch nước thơm nồng.",
+      "fr": "Faire suer les échalotes au beurre, ajouter les champignons hachés et sécher 10 min à feu vif.",
+      "en": "Sauté minced shallots in butter, add chopped mushrooms, and cook briskly 10 min until completely dry."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn 80 ml kem tươi, muối, tiêu đen, nhục đậu khấu và ngò tây băm vào nấm xào, đun sánh sệt 2 phút rồi tắt bếp.",
+      "fr": "Lier la duxelles avec 80 ml de crème, muscade, sel, poivre et persil ; cuire 2 min.",
+      "en": "Stir 80 ml cream, nutmeg, salt, pepper, and parsley into the mushroom duxelles; simmer 2 min to bind."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Trải từng lá crêpe, đặt 1/2–1 lát giăm bông và múc 2 tbsp nhân nấm Duxelles dàn dọc giữa rồi cuộn tròn chặt tay thành điếu dài gọn.",
+      "fr": "Garnir chaque crêpe de jambon et de duxelles, puis rouler fermement en cigare.",
+      "en": "Lay ham and 2 tbsp mushroom duxelles down the center of each crêpe and roll snugly into neat cylinders."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Xếp khít 8 cuộn crêpe (mép gấp úp xuống) vào khay gốm phết bơ; chan 140 ml kem tươi còn lại phủ đều và rắc kín 100 g phô mai bào.",
+      "fr": "Ranger les ficelles pliure dessous dans un plat beurré, napper du reste de crème et de fromage râpé.",
+      "en": "Arrange rolled crêpes seam-down in a buttered gratin dish; pour over remaining cream and top with grated cheese."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở 200°C trong 15–18 phút đến khi phô mai sủi bọt vàng ruộm mép; rắc hành tăm thái nhỏ và dọn nóng.",
+      "fr": "Gratiner 15–18 min à 200 °C jusqu'à surface dorée ; parsemer de ciboulette et servir chaud.",
+      "en": "Bake 15–18 min at 200°C until golden and bubbling at the edges; scatter snipped chives and serve hot."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Đừng nêm muối vào nấm trước khi nước nấm bay hơi hết — muối sớm làm nấm ra nhiều nước khó xào thơm vàng!",
+    "fr": "Salez les champignons uniquement une fois leur eau évaporée pour une duxelles bien dorée.",
+    "en": "Wait to salt mushrooms until their moisture evaporates so they brown deeply instead of steaming."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng 1 cuộn làm món khai vị sang trọng hoặc 2 cuộn cùng đĩa salad rau mầm trộn mù tạt cho bữa tối hoàn chỉnh.",
+      "fr": "1 ficelle en entrée de fête, ou 2 avec une salade verte pour un dîner complet.",
+      "en": "Serve 1 crêpe as an elegant starter or 2 alongside mustard-dressed greens for dinner."
+    },
+    {
+      "vi": "Nhấm nháp cùng vang trắng khô Chardonnay hoặc nước táo ép có ga lạnh rất hợp vị nấm kem.",
+      "fr": "Accord parfait avec un cidre brut ou un Chardonnay sec bien frais.",
+      "en": "Pairs wonderfully with dry Normandy cider, crisp Chardonnay, or chilled sparkling apple juice."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lá bánh crêpe mặn mỏng mềm cuộn nhân nấm xào hành tím Duxelles và giăm bông, nướng phồng phô mai kem béo",
+    "fr": "Crêpe fine garnie d'une duxelles de champignons aux échalotes et de jambon, gratinée à la crème",
+    "en": "Delicate savory crêpes rolled around shallot-mushroom duxelles and ham, baked under bubbling Gruyère cream"
+  },
+  "story": {
+    "vi": "Được sáng tạo tại Amiens (Picardie, Hauts-de-France) năm 1950 trong hội chợ triển lãm vùng và ngay lập tức trở thành món khai vị tự hào nhất của miền Bắc nước Pháp.",
+    "fr": "Créée à Amiens en 1950 lors de la Foire Exposition, devenue l'entrée chaude la plus célébrée de Picardie.",
+    "en": "Invented in Amiens in 1950 for a regional fair and swiftly crowned Picardy's proudest hot bistro starter."
+  }
+}

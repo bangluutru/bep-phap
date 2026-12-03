@@ -1,0 +1,672 @@
+{
+  "series": {
+    "title": {
+      "vi": "Sổ Tay Ẩm Thực Pháp — Bếp Pháp",
+      "fr": "Carnet de Cuisine Française — Bếp Pháp",
+      "en": "Handbook of French Cuisine — Bếp Pháp"
+    },
+    "subtitle": {
+      "vi": "Từ Bistro Paris & 5 Xốt Mẹ Escoffier đến Tinh Hoa 5 Cụm · 13 Vùng Pháp (Régions + Corse)",
+      "fr": "Des bistros parisiens et 5 Sauces Mères aux terroirs des 5 Grands Territoires & 13 Régions",
+      "en": "From Paris Bistros & 5 Mother Sauces to Terroir Heritage Across 5 Clusters & 13 French Regions"
+    },
+    "tagline": {
+      "vi": "Tam ngữ VI · Français · EN · Kèm Phiên Âm IPA · Terroir & Savoir-Faire · Màu Nước Thủ Công",
+      "fr": "Trilingue VI · Français · EN · Phonétique IPA · Terroir & Savoir-Faire · Aquarelle Artisanale",
+      "en": "Trilingual VI · Français · EN · IPA Phonetics · Terroir & Savoir-Faire · Hand-Painted Watercolor"
+    }
+  },
+  "landmarks": {
+    "paris-loire": {
+      "id": "paris-loire",
+      "region_id": "paris-loire",
+      "image": "landmarks/landmark_paris_loire.png",
+      "name": {
+        "vi": "Sông Seine, Tiệm Bistro Paris & Lâu Đài Loire",
+        "fr": "Bords de Seine, Bistro Parisien & Châteaux de la Loire",
+        "en": "Seine River, Paris Bistro & Loire Valley Châteaux"
+      },
+      "place": {
+        "vi": "Île-de-France (Paris) & Centre-Val de Loire",
+        "fr": "Île-de-France & Centre-Val de Loire",
+        "en": "Île-de-France (Paris) & Centre-Val de Loire"
+      },
+      "caption": {
+        "vi": "Trái tim Bistro, 5 Xốt Mẹ Escoffier, tiệm bánh Baguette – Croissant Paris và vườn táo Tarte Tatin thung lũng Loire.",
+        "fr": "Cœur des bistros parisiens, des 5 Sauces Mères, des boulangeries et des vergers de Sologne où naquit la Tarte Tatin.",
+        "en": "Heart of Parisian bistros, Escoffier's 5 Mother Sauces, artisan bakeries, and the royal orchards of Tarte Tatin."
+      }
+    },
+    "nord-ouest": {
+      "id": "nord-ouest",
+      "region_id": "nord-ouest",
+      "image": "landmarks/landmark_normandie_bretagne.png",
+      "name": {
+        "vi": "Tu Viện Mont-Saint-Michel & Vườn Táo Normandie – Bretagne",
+        "fr": "Mont-Saint-Michel, Vergers de Normandie & Côte Bretonne",
+        "en": "Mont-Saint-Michel, Normandy Orchards & Brittany Coast"
+      },
+      "place": {
+        "vi": "Hauts-de-France · Normandie · Bretagne · Pays de la Loire",
+        "fr": "Hauts-de-France · Normandie · Bretagne · Pays de la Loire",
+        "en": "Hauts-de-France · Normandy · Brittany · Pays de la Loire"
+      },
+      "caption": {
+        "vi": "Dải đất bơ lên men Isigny, kem Crème fraîche, rượu táo Cidre, hoa muối Guérande, bánh Galette và xốt Beurre Blanc.",
+        "fr": "Terres de beurre d'Isigny, crème fraîche, cidre, fleur de sel de Guérande, galettes de sarrasin et beurre blanc.",
+        "en": "Realm of Isigny butter, crème fraîche, dry apple cider, Guérande sea salt, buckwheat galettes, and beurre blanc."
+      }
+    },
+    "est-centre": {
+      "id": "est-centre",
+      "region_id": "est-centre",
+      "image": "landmarks/landmark_bourgogne_alps.png",
+      "name": {
+        "vi": "Đồi Nho Bourgogne, Nhà Gỗ Alsace & Đỉnh Alps Tuyết Trắng",
+        "fr": "Vignobles de Bourgogne, Maisons d'Alsace & Sommets Alpins",
+        "en": "Burgundy Vineyards, Alsace Timber Houses & Alpine Peaks"
+      },
+      "place": {
+        "vi": "Grand Est · Bourgogne-Franche-Comté · Auvergne-Rhône-Alpes",
+        "fr": "Grand Est · Bourgogne-Franche-Comté · Auvergne-Rhône-Alpes",
+        "en": "Grand Est · Burgundy-Franche-Comté · Lyon & Alps"
+      },
+      "caption": {
+        "vi": "Kinh đô ẩm thực Lyon, hầm vang đỏ Bœuf Bourguignon, Quiche Lorraine, Flammekueche và phô mai tan chảy núi Alps.",
+        "fr": "Capitale gastronomique de Lyon, bœuf bourguignon mijoté, quiche lorraine, flammekueche et fromages fondants des Alpes.",
+        "en": "Gastronomic Lyon, Burgundy wine braises, Quiche Lorraine, crisp Alsace flammekueche, and melted Alpine cheeses."
+      }
+    },
+    "sud-ouest": {
+      "id": "sud-ouest",
+      "region_id": "sud-ouest",
+      "image": "landmarks/landmark_bordeaux_perigord.png",
+      "name": {
+        "vi": "Lâu Đài Vang Bordeaux & Thung Lũng Dordogne Périgord",
+        "fr": "Châteaux de Bordeaux & Vallée de la Dordogne en Périgord",
+        "en": "Bordeaux Wine Châteaux & Dordogne Valley of Périgord"
+      },
+      "place": {
+        "vi": "Nouvelle-Aquitaine (Bordeaux · Périgord · Pays Basque)",
+        "fr": "Nouvelle-Aquitaine (Bordeaux · Périgord · Pays Basque)",
+        "en": "Nouvelle-Aquitaine (Bordeaux · Périgord · Basque Country)"
+      },
+      "caption": {
+        "vi": "Xứ sở vịt Confit vàng giòn, nấm cục đen Périgord, rượu vang Bordeaux, bánh Canelé caramel và ớt Espelette xứ Basque.",
+        "fr": "Royaume du confit de canard, de la truffe noire, des grands Bordeaux, des canelés caramélisés et du piment d'Espelette.",
+        "en": "Land of crispy duck confit, black Périgord truffles, Bordeaux reds, caramelized canelés, and Basque Espelette spice."
+      }
+    },
+    "mediterranee": {
+      "id": "mediterranee",
+      "region_id": "mediterranee",
+      "image": "landmarks/landmark_provence_corse.png",
+      "name": {
+        "vi": "Cánh Đồng Oải Hương Provence, Cảng Marseille & Đảo Corse",
+        "fr": "Lavandes de Provence, Vieux-Port de Marseille & Calanques de Corse",
+        "en": "Provence Lavender, Marseille Old Port & Corsican Coves"
+      },
+      "place": {
+        "vi": "Occitanie · Provence-Alpes-Côte d'Azur · Đảo Corse",
+        "fr": "Occitanie · Provence-Alpes-Côte d'Azur · Corse",
+        "en": "Occitanie · Provence-Côte d'Azur · Corsica"
+      },
+      "caption": {
+        "vi": "Miền nắng dầu olive, Herbes de Provence, nồi súp hải sản Bouillabaisse, Cassoulet Toulouse và thảo mộc đảo Corse.",
+        "fr": "Midi ensoleillé d'huile d'olive, herbes de Provence, bouillabaisse, cassoulet toulousain et saveurs corses au brocciu.",
+        "en": "Sunlit south of olive oil, Herbes de Provence, saffron bouillabaisse, Toulouse cassoulet, and Corsican maquis herbs."
+      }
+    }
+  },
+  "regions": [
+    {
+      "id": "paris-loire",
+      "color": "#233D5E",
+      "map_pin": [179.1, 98.0],
+      "name": {
+        "vi": "Paris & Thung Lũng Hoàng Gia",
+        "fr": "Paris & Val de Loire",
+        "en": "Paris & Royal Loire Valley"
+      },
+      "phonetic": {
+        "ipa": "/pa.ʁi e val də lwaʁ/",
+        "vi_read": "Pa-ri & Van đơ Loa",
+        "search_ascii": "paris ile de france centre val de loire bistro patisserie tarte tatin"
+      },
+      "provinces": {
+        "vi": "Île-de-France (Paris) · Centre-Val de Loire (Tours · Orléans · Sologne)",
+        "fr": "Île-de-France (Paris) · Centre-Val de Loire (Tours · Orléans · Sologne)",
+        "en": "Île-de-France (Paris) · Centre-Val de Loire (Tours · Orléans · Sologne)"
+      },
+      "climate": {
+        "vi": "Ôn hòa bốn mùa quanh lưu vực sông Seine & thung lũng lâu đài sông Loire",
+        "fr": "Climat tempéré des bassins de la Seine et des jardins royaux de la Loire",
+        "en": "Temperate four-season river valleys of the Seine and royal Loire gardens"
+      },
+      "philosophy_note": {
+        "vi": "Nơi chuẩn hóa 5 Xốt Mẹ Escoffier, nhịp sống Bistro Paris (Soupe à l'Oignon, Croque-Monsieur, Steak-Frites), tiệm bánh Baguette–Croissant và Tarte Tatin hoàng gia.",
+        "fr": "Berceau des 5 Sauces Mères d'Escoffier, des bistros parisiens, des grandes pâtisseries et de la Tarte Tatin de Sologne.",
+        "en": "Cradle of Escoffier's 5 Mother Sauces, classic Paris bistros, world-famous boulangerie-patisserie, and royal Loire gardens."
+      },
+      "landmark_id": "paris-loire"
+    },
+    {
+      "id": "nord-ouest",
+      "color": "#3B6282",
+      "map_pin": [144.2, 77.8],
+      "name": {
+        "vi": "Bắc & Tây Bắc Bơ – Táo – Biển",
+        "fr": "Nord & Ouest Beurre–Cidre",
+        "en": "North & Atlantic Butter Coast"
+      },
+      "phonetic": {
+        "ipa": "/nɔʁ e wɛst/",
+        "vi_read": "Noóc & U-ét",
+        "search_ascii": "nord ouest hauts de france normandie bretagne pays de la loire beurre cidre"
+      },
+      "provinces": {
+        "vi": "Hauts-de-France · Normandie · Bretagne · Pays de la Loire",
+        "fr": "Hauts-de-France · Normandie · Bretagne · Pays de la Loire",
+        "en": "Hauts-de-France · Normandy · Brittany · Pays de la Loire"
+      },
+      "climate": {
+        "vi": "Gió biển Manche & Đại Tây Dương mát ẩm · Đồng cỏ xanh & vườn táo bạt ngàn",
+        "fr": "Brise océanique de la Manche et de l'Atlantique · Pâturages verts et vergers",
+        "en": "Cool Atlantic & Channel breezes · Lush dairy pastures and apple orchards"
+      },
+      "philosophy_note": {
+        "vi": "Vương quốc của Bơ lên men & Kem tươi Crème fraîche: gà hầm rượu táo Cidre, bò hầm bia Flandre, bánh Galette kiều mạch bơ muối và xốt Beurre Blanc Nantes.",
+        "fr": "Royaume du beurre de baratte, de la crème fraîche, du cidre, des bières du Nord, des galettes bretonnes et du beurre blanc.",
+        "en": "Kingdom of cultured butter, crème fraîche, dry cider, Flemish beer braises, buckwheat galettes, and silky Nantais beurre blanc."
+      },
+      "landmark_id": "nord-ouest"
+    },
+    {
+      "id": "est-centre",
+      "color": "#7F2232",
+      "map_pin": [214.0, 141.2],
+      "name": {
+        "vi": "Đông – Trung: Vang, Lyon & Alps",
+        "fr": "Est, Bourgogne & Alpes",
+        "en": "East, Burgundy, Lyon & Alps"
+      },
+      "phonetic": {
+        "ipa": "/ɛst buʁ.ɡɔɲ e alp/",
+        "vi_read": "Ét, Buốc-go-nhơ & An-pơ",
+        "search_ascii": "est centre grand est alsace lorraine bourgogne franche comte auvergne rhone alpes lyon"
+      },
+      "provinces": {
+        "vi": "Grand Est (Alsace–Lorraine) · Bourgogne-Franche-Comté · Auvergne-Rhône-Alpes (Lyon)",
+        "fr": "Grand Est (Alsace–Lorraine) · Bourgogne-Franche-Comté · Auvergne-Rhône-Alpes (Lyon)",
+        "en": "Grand Est (Alsace–Lorraine) · Burgundy-Franche-Comté · Auvergne-Rhône-Alpes (Lyon)"
+      },
+      "climate": {
+        "vi": "Đồi nho lục địa nắng ấm mùa thu & mùa đông tuyết lạnh trên dãy núi Alps",
+        "fr": "Coteaux viticoles continentaux et hivers enneigés des Alpes et du Jura",
+        "en": "Continental wine slopes and crisp snowy winters across the Alps and Jura"
+      },
+      "philosophy_note": {
+        "vi": "Đỉnh cao nghệ thuật nồi gang Cocotte hầm rượu vang (Bœuf Bourguignon, Coq au Vin), Bouchon Lyon, Quiche Lorraine và phô mai núi Alps (Comté, Reblochon).",
+        "fr": "Sommet du mijotage au vin en cocotte, des bouchons lyonnais, des quiches et des fromages fondants d'alpage.",
+        "en": "Pinnacle of cast-iron wine braising, Lyon bouchon traditions, Lorraine tarts, and comforting melted Alpine cheeses."
+      },
+      "landmark_id": "est-centre"
+    },
+    {
+      "id": "sud-ouest",
+      "color": "#9C4A2D",
+      "map_pin": [127.3, 204.5],
+      "name": {
+        "vi": "Tây Nam: Vịt, Nấm Cục & Bordeaux",
+        "fr": "Sud-Ouest Terroir & Canard",
+        "en": "Southwest: Duck & Bordeaux"
+      },
+      "phonetic": {
+        "ipa": "/syd wɛst/",
+        "vi_read": "Xuýt U-ét",
+        "search_ascii": "sud ouest nouvelle aquitaine bordeaux perigord pays basque confit canard canele"
+      },
+      "provinces": {
+        "vi": "Nouvelle-Aquitaine (Bordeaux · Périgord · Pays Basque · Charentes · Limousin)",
+        "fr": "Nouvelle-Aquitaine (Bordeaux · Périgord · Pays Basque · Charentes · Limousin)",
+        "en": "Nouvelle-Aquitaine (Bordeaux · Périgord · Basque Country · Cognac)"
+      },
+      "climate": {
+        "vi": "Ấm áp Đại Tây Dương hòa sườn núi Pyrénées · Đất sỏi vang đỏ & rừng sồi nấm cục",
+        "fr": "Douceur atlantique jusqu'aux Pyrénées · Graves viticoles et chênaies truffières",
+        "en": "Mild Atlantic warmth to the Pyrenees · Gravel wine estates and truffle oak woods"
+      },
+      "philosophy_note": {
+        "vi": "Đới Mỡ Vịt & Vang Đỏ Bordeaux: vịt nấu chậm Confit da giòn tan, khoai Sarladaise, gà hầm ớt Espelette xứ Basque và bánh Canelé hương rhum vani.",
+        "fr": "Terre de graisse de canard et de grands vins : confit croustillant, poulet basquaise au piment d'Espelette et canelés.",
+        "en": "Realm of golden duck fat and Bordeaux reds: crisp duck confit, Basque Espelette braises, and caramelized rum-vanilla canelés."
+      },
+      "landmark_id": "sud-ouest"
+    },
+    {
+      "id": "mediterranee",
+      "color": "#4A6B54",
+      "map_pin": [258.0, 243.3],
+      "name": {
+        "vi": "Nam Địa Trung Hải & Đảo Corse",
+        "fr": "Midi Méditerranéen & Corse",
+        "en": "Mediterranean South & Corsica"
+      },
+      "phonetic": {
+        "ipa": "/mi.di me.di.tɛ.ʁa.ne.ɛ̃ e kɔʁs/",
+        "vi_read": "Mi-đi & Coóc-xơ",
+        "search_ascii": "midi mediterranee provence paca occitanie toulouse corse corsica bouillabaisse ratatouille cassoulet"
+      },
+      "provinces": {
+        "vi": "Occitanie (Toulouse · Languedoc) · Provence-Alpes-Côte d'Azur · Đảo Corse",
+        "fr": "Occitanie (Toulouse · Languedoc) · Provence-Alpes-Côte d'Azur · Corse",
+        "en": "Occitanie (Toulouse · Languedoc) · Provence-Côte d'Azur · Corsica"
+      },
+      "climate": {
+        "vi": "Nắng Địa Trung Hải rực rỡ · Đồi ô-liu, thảo mộc khô thơm & vịnh đá hải sản",
+        "fr": "Soleil méditerranéen généreux · Oliveraies, garrigue odorante et côtes rocheuses",
+        "en": "Sun-drenched Mediterranean coasts · Olive groves, wild herb garrigue & rocky coves"
+      },
+      "philosophy_note": {
+        "vi": "Đới Dầu Olive & Thảo Mộc Nắng Vàng: Bouillabaisse nghệ tây, Ratatouille, Salade Niçoise, cầu nối Cassoulet Toulouse và bếp thảo mộc Brocciu đảo Corse.",
+        "fr": "Domaine de l'huile d'olive et des herbes du soleil : bouillabaisse, ratatouille, cassoulet occitan et cuisine corse.",
+        "en": "Land of olive oil and sunlit herbs: saffron bouillabaisse, ratatouille, Toulouse cassoulet, and Corsican island stews."
+      },
+      "landmark_id": "mediterranee"
+    }
+  ],
+  "volumes": [
+    {
+      "id": "vol-01",
+      "number": 1,
+      "status": "ready",
+      "data_root": "data/volumes/vol-01",
+      "assets_root": "assets/volumes/vol-01",
+      "pdf_prefix": "bep_phap_vol01",
+      "accent": "#7F2232",
+      "cover_img": "assets/volumes/vol-01/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 1 · BISTRO PARIS & 5 XỐT MẸ",
+        "fr": "TOME 1 · BISTRO PARIS & 5 SAUCES MÈRES",
+        "en": "VOL. 1 · PARIS BISTRO & 5 MOTHER SAUCES"
+      },
+      "title": {
+        "vi": "Tinh Hoa Bistro Paris, 5 Xốt Mẹ & Giao Thoa Việt–Pháp",
+        "fr": "Bistro Parisien, 5 Sauces Mères & Ponts Franco-Vietnamiens",
+        "en": "Parisian Bistro Classics, 5 Mother Sauces & Franco-Vietnamese Bridges"
+      },
+      "subtitle": {
+        "vi": "16 món kinh điển mở cánh cửa Bếp Pháp: Bœuf Bourguignon, Pot-au-Feu, Ratatouille, Quiche, Baguette, Croissant & Crème Brûlée",
+        "fr": "16 grands classiques incontournables : Bœuf Bourguignon, Pot-au-Feu, Ratatouille, Quiche, Baguette, Croissant & Crème Brûlée",
+        "en": "16 iconic French essentials from Beef Bourguignon and Pot-au-Feu to Quiche Lorraine, Baguette, Croissant & Crème Brûlée"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "est-centre", "mediterranee"]
+    },
+    {
+      "id": "vol-02",
+      "number": 2,
+      "status": "ready",
+      "data_root": "data/volumes/vol-02",
+      "assets_root": "assets/volumes/vol-02",
+      "pdf_prefix": "bep_phap_vol02",
+      "accent": "#233D5E",
+      "cover_img": "assets/volumes/vol-02/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 2 · 5 CỤM & 13 VÙNG PHÁP",
+        "fr": "TOME 2 · TOUR DE FRANCE DES 13 RÉGIONS",
+        "en": "VOL. 2 · GRAND TOUR OF 13 FRENCH REGIONS"
+      },
+      "title": {
+        "vi": "Hành Trình 5 Cụm & 13 Vùng Pháp: Biển Manche Đến Đảo Corse",
+        "fr": "Tour Gastronomique des 13 Régions : De la Manche à la Corse",
+        "en": "Culinary Tour of France's 13 Regions: Channel Coast to Corsica"
+      },
+      "subtitle": {
+        "vi": "16 đặc sản định danh phủ trọn 13/13 Régions: Confit de Canard, Bouillabaisse, Cassoulet, Tarte Tatin, Canelé & Fiadone Corse",
+        "fr": "16 spécialités couvrant les 13 Régions : Confit de Canard, Bouillabaisse, Cassoulet, Tarte Tatin, Canelé & Fiadone corse",
+        "en": "16 signature regional icons covering all 13 Régions: Duck Confit, Bouillabaisse, Cassoulet, Tarte Tatin, Canelé & Corsican Fiadone"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "nord-ouest", "est-centre", "sud-ouest", "mediterranee"]
+    },
+    {
+      "id": "vol-03",
+      "number": 3,
+      "status": "planned",
+      "data_root": "data/volumes/vol-03",
+      "assets_root": "assets/volumes/vol-03",
+      "pdf_prefix": "bep_phap_vol03",
+      "accent": "#B88626",
+      "cover_img": "assets/volumes/vol-03/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 3 · 5 XỐT MẸ & KỸ PHÁP FOND",
+        "fr": "TOME 3 · 5 SAUCES MÈRES & SAVOIR-FAIRE",
+        "en": "VOL. 3 · 5 MOTHER SAUCES & FOUNDATIONS"
+      },
+      "title": {
+        "vi": "Cẩm Nang 5 Xốt Mẹ, Nước Hầm Fond & Kỹ Pháp Nền Bếp Pháp",
+        "fr": "L'Art des 5 Sauces Mères, Fonds de Cuisine & Techniques de Base",
+        "en": "Masterclass in the 5 Mother Sauces, Classic Stocks & French Technique"
+      },
+      "subtitle": {
+        "vi": "16 công thức nền cốt lõi: Béchamel–Mornay, Velouté–Suprême, Espagnole–Bordelaise, Hollandaise, Fond trắng/nâu, Roux & Mirepoix",
+        "fr": "16 bases fondamentales : Béchamel, Velouté, Espagnole, Hollandaise, Sauce Tomate, fonds blancs et bruns, roux et beurre composé",
+        "en": "16 foundational sauces & techniques: Mother Sauces, Petites Sauces, white/brown stocks, roux, mirepoix & pan emulsions"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "nord-ouest", "est-centre", "sud-ouest", "mediterranee"]
+    },
+    {
+      "id": "vol-04",
+      "number": 4,
+      "status": "planned",
+      "data_root": "data/volumes/vol-04",
+      "assets_root": "assets/volumes/vol-04",
+      "pdf_prefix": "bep_phap_vol04",
+      "accent": "#9B4A2D",
+      "cover_img": "assets/volumes/vol-04/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 4 · BOULANGERIE & VIENNOISERIE",
+        "fr": "TOME 4 · BOULANGERIE & VIENNOISERIE",
+        "en": "VOL. 4 · BOULANGERIE & VIENNOISERIE"
+      },
+      "title": {
+        "vi": "Boulangerie & Viennoiserie: Bánh Mì Men Tự Nhiên & Ngàn Lớp",
+        "fr": "Boulangerie Artisanale, Pains au Levain & Viennoiseries au Beurre",
+        "en": "Artisan Boulangerie, Sourdough Breads & Laminated Butter Pastries"
+      },
+      "subtitle": {
+        "vi": "16 thức bánh lò nướng Pháp: Pain de Campagne, Brioche Nanterre, Pain au Chocolat, Kouign-Amann, Fougasse, Gougères & Galette",
+        "fr": "16 pains et viennoiseries : Pain de Campagne, Brioche, Pain au Chocolat, Kouign-Amann, Fougasse, Gougères & Pissaladière",
+        "en": "16 French bakery icons: Country Sourdough, Brioche, Pain au Chocolat, Kouign-Amann, Provence Fougasse & Burgundy Gougères"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "nord-ouest", "est-centre", "mediterranee"]
+    },
+    {
+      "id": "vol-05",
+      "number": 5,
+      "status": "planned",
+      "data_root": "data/volumes/vol-05",
+      "assets_root": "assets/volumes/vol-05",
+      "pdf_prefix": "bep_phap_vol05",
+      "accent": "#64587A",
+      "cover_img": "assets/volumes/vol-05/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 5 · PÂTISSERIE KINH ĐIỂN PARIS",
+        "fr": "TOME 5 · GRANDE PÂTISSERIE FRANÇAISE",
+        "en": "VOL. 5 · CLASSIC FRENCH PATISSERIE"
+      },
+      "title": {
+        "vi": "Pâtisserie Kinh Điển & Tiệm Bánh Ngọt Paris",
+        "fr": "Les Grands Classiques de la Pâtisserie Parisienne",
+        "en": "Classic French Patisserie & Parisian Dessert Salon"
+      },
+      "subtitle": {
+        "vi": "16 tuyệt phẩm bánh ngọt: Macaron, Tarte au Citron Meringuée, Paris-Brest, Éclair, Mille-Feuille, Crème Caramel & Madeleine",
+        "fr": "16 grands desserts : Macarons, Tarte au Citron, Paris-Brest, Éclairs, Mille-Feuille, Crème Caramel, Clafoutis & Madeleines",
+        "en": "16 beloved desserts: Macarons, Lemon Meringue Tart, Paris-Brest, Chocolate Éclairs, Mille-Feuille, Crème Caramel & Madeleines"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "nord-ouest", "est-centre", "sud-ouest", "mediterranee"]
+    },
+    {
+      "id": "vol-06",
+      "number": 6,
+      "status": "planned",
+      "data_root": "data/volumes/vol-06",
+      "assets_root": "assets/volumes/vol-06",
+      "pdf_prefix": "bep_phap_vol06",
+      "accent": "#2F5D7A",
+      "cover_img": "assets/volumes/vol-06/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 6 · BẮC & TÂY BẮC XỨ BƠ – TÁO",
+        "fr": "TOME 6 · NORD, NORMANDIE & BRETAGNE",
+        "en": "VOL. 6 · NORTH, NORMANDY & BRITTANY"
+      },
+      "title": {
+        "vi": "Bắc & Tây Bắc: Xứ Bơ, Rượu Táo & Biển Đại Tây Dương",
+        "fr": "Terroirs du Nord & de l'Ouest : Beurre, Cidre & Marées",
+        "en": "North & Atlantic Terroirs: Cultured Butter, Cider & Sea Breeze"
+      },
+      "subtitle": {
+        "vi": "16 đặc sản Normandie, Bretagne, Hauts-de-France & Loire: Sole Meunière, Teurgoule, Far Breton, Endives au Jambon, Rillettes Tours",
+        "fr": "16 recettes de Normandie, Bretagne, Nord & Loire : Sole Meunière, Far Breton, Teurgoule, Endives au Jambon & Rillettes de Tours",
+        "en": "16 regional dishes across Normandy, Brittany, Flanders & Loire: Sole Meunière, Far Breton, Endives Gratin & Tours Rillettes"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["nord-ouest", "paris-loire"]
+    },
+    {
+      "id": "vol-07",
+      "number": 7,
+      "status": "planned",
+      "data_root": "data/volumes/vol-07",
+      "assets_root": "assets/volumes/vol-07",
+      "pdf_prefix": "bep_phap_vol07",
+      "accent": "#7A283B",
+      "cover_img": "assets/volumes/vol-07/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 7 · ĐÔNG – TRUNG: LYON & ALPS",
+        "fr": "TOME 7 · BOURGOGNE, ALSACE, LYON & ALPES",
+        "en": "VOL. 7 · BURGUNDY, ALSACE, LYON & ALPS"
+      },
+      "title": {
+        "vi": "Đông – Trung Pháp: Bouchon Lyon, Vang Bourgogne & Núi Alps",
+        "fr": "Bouchons Lyonnais, Vins de Bourgogne, Alsace & Sommets Alpins",
+        "en": "Lyon Bouchons, Burgundy Vineyards, Alsace & Alpine Hearths"
+      },
+      "subtitle": {
+        "vi": "16 món đậm đà miền Đông–Trung: Choucroute Garnie, Fondue Savoyarde, Raclette, Œufs en Meurette, Salade Lyonnaise & Truffade",
+        "fr": "16 grands plats de l'Est et des Alpes : Choucroute, Fondue Savoyarde, Raclette, Œufs en Meurette, Salade Lyonnaise & Truffade",
+        "en": "16 hearty Eastern & Alpine classics: Alsace Choucroute, Cheese Fondue, Raclette, Œufs en Meurette & Lyonnaise Salad"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["est-centre"]
+    },
+    {
+      "id": "vol-08",
+      "number": 8,
+      "status": "planned",
+      "data_root": "data/volumes/vol-08",
+      "assets_root": "assets/volumes/vol-08",
+      "pdf_prefix": "bep_phap_vol08",
+      "accent": "#6D462F",
+      "cover_img": "assets/volumes/vol-08/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 8 · TÂY NAM: VỊT, BORDEAUX & BASQUE",
+        "fr": "TOME 8 · SUD-OUEST, BORDEAUX & BASQUE",
+        "en": "VOL. 8 · SOUTHWEST, BORDEAUX & BASQUE"
+      },
+      "title": {
+        "vi": "Tây Nam Trù Phú: Vịt Périgord, Bordeaux & Xứ Basque",
+        "fr": "Gastronomie du Sud-Ouest : Canard, Truffes, Bordeaux & Pays Basque",
+        "en": "Generous Southwest: Périgord Duck, Bordeaux & Basque Spice"
+      },
+      "subtitle": {
+        "vi": "16 tinh hoa Tây Nam: Magret de Canard, Entrecôte Bordelaise, Garbure, Piperade, Axoa de Veau, Gâteau Basque & Aligot Aubrac",
+        "fr": "16 spécialités du Sud-Ouest : Magret de Canard, Entrecôte Bordelaise, Garbure, Piperade, Axoa, Gâteau Basque & Aligot",
+        "en": "16 Southwest treasures: Seared Duck Magret, Entrecôte Bordelaise, Garbure, Basque Piperade, Gâteau Basque & Aubrac Aligot"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["sud-ouest", "mediterranee"]
+    },
+    {
+      "id": "vol-09",
+      "number": 9,
+      "status": "planned",
+      "data_root": "data/volumes/vol-09",
+      "assets_root": "assets/volumes/vol-09",
+      "pdf_prefix": "bep_phap_vol09",
+      "accent": "#4A6B54",
+      "cover_img": "assets/volumes/vol-09/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 9 · ĐỊA TRUNG HẢI & ĐẢO CORSE",
+        "fr": "TOME 9 · PROVENCE, MIDI & CORSE",
+        "en": "VOL. 9 · PROVENCE, MIDI & CORSICA"
+      },
+      "title": {
+        "vi": "Nam Địa Trung Hải & Đảo Corse: Dầu Olive & Thảo Mộc Nắng Vàng",
+        "fr": "Soleil du Midi & Île de Beauté : Provence, Languedoc & Corse",
+        "en": "Sunlit Mediterranean & Corsica: Olive Oil, Herbs & Island Tables"
+      },
+      "subtitle": {
+        "vi": "16 món miền nắng phương Nam: Daube Provençale, Tian, Socca de Nice, Pan Bagnat, Soupe au Pistou, Tielle Sétoise & Canistrelli",
+        "fr": "16 plats du soleil : Daube Provençale, Tian, Socca, Pan Bagnat, Soupe au Pistou, Tielle Sétoise & Canistrelli corses",
+        "en": "16 sunlit southern icons: Provence Daube, Roasted Tian, Nice Socca, Pan Bagnat, Pistou Soup, Sète Tielle & Corsican Canistrelli"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["mediterranee"]
+    },
+    {
+      "id": "vol-10",
+      "number": 10,
+      "status": "planned",
+      "data_root": "data/volumes/vol-10",
+      "assets_root": "assets/volumes/vol-10",
+      "pdf_prefix": "bep_phap_vol10",
+      "accent": "#9E5231",
+      "cover_img": "assets/volumes/vol-10/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 10 · BISTRO, CHARCUTERIE & VIỆT–PHÁP",
+        "fr": "TOME 10 · BRASSERIE, CHARCUTERIE & PONTS",
+        "en": "VOL. 10 · BRASSERIE, CHARCUTERIE & BRIDGES"
+      },
+      "title": {
+        "vi": "Bistro, Brasserie, Charcuterie & Giao Thoa Bếp Việt – Pháp",
+        "fr": "Grandes Brasseries, Charcuteries Maison & Échos Vietnam–France",
+        "en": "Paris Brasseries, Artisanal Charcuterie & Franco-Vietnamese Heritage"
+      },
+      "subtitle": {
+        "vi": "16 món Brasserie & giao thoa sâu sắc: Pâté de Campagne, Terrine gan, Steak au Poivre, Hachis Parmentier, Vol-au-Vent & Cordon Bleu",
+        "fr": "16 classiques de brasserie : Pâté de Campagne, Terrine, Steak au Poivre, Hachis Parmentier, Vol-au-Vent, Cordon Bleu & Jambon-Beurre",
+        "en": "16 brasserie & charcuterie icons: Country Pâté, Liver Terrine, Steak au Poivre, Hachis Parmentier, Vol-au-Vent & Cordon Bleu"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "est-centre", "nord-ouest"]
+    },
+    {
+      "id": "vol-11",
+      "number": 11,
+      "status": "planned",
+      "data_root": "data/volumes/vol-11",
+      "assets_root": "assets/volumes/vol-11",
+      "pdf_prefix": "bep_phap_vol11",
+      "accent": "#3C6B57",
+      "cover_img": "assets/volumes/vol-11/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 11 · RAU CỦ BỐN MÙA & POTAGE",
+        "fr": "TOME 11 · POTAGES & CUISINE DU POTAGER",
+        "en": "VOL. 11 · SEASONAL VEGETABLES & POTAGES"
+      },
+      "title": {
+        "vi": "Rau Củ Bốn Mùa, Súp Potage & Bếp Chay Thanh Nhã",
+        "fr": "Potages Veloutés, Légumes des Quatre Saisons & Table Végétale",
+        "en": "Four-Season Market Vegetables, Velvety Potages & Plant-Forward Tables"
+      },
+      "subtitle": {
+        "vi": "16 món rau củ thanh nhã kiểu Pháp: Súp Vichyssoise, Velouté bí đỏ, Tỏi tây Vinaigrette, Céleri Rémoulade, Đậu lăng Puy & Tartine dê",
+        "fr": "16 recettes du potager : Vichyssoise, Velouté de Potimarron, Poireaux Vinaigrette, Céleri Rémoulade & Lentilles du Puy",
+        "en": "16 refined garden dishes: Vichyssoise, Roasted Squash Velouté, Leeks Vinaigrette, Céleri Rémoulade & Puy Lentil Salad"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "est-centre", "mediterranee", "nord-ouest"]
+    },
+    {
+      "id": "vol-12",
+      "number": 12,
+      "status": "planned",
+      "data_root": "data/volumes/vol-12",
+      "assets_root": "assets/volumes/vol-12",
+      "pdf_prefix": "bep_phap_vol12",
+      "accent": "#A87D28",
+      "cover_img": "assets/volumes/vol-12/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 12 · LỄ HỘI NOËL, PHÔ MAI & VANG",
+        "fr": "TOME 12 · FÊTES DE NOËL, FROMAGES & VINS",
+        "en": "VOL. 12 · NOËL FEASTS, CHEESE & WINE"
+      },
+      "title": {
+        "vi": "Bàn Tiệc Lễ Hội Noël, Bản Đồ Phô Mai & Nghệ Thuật Rượu Vang",
+        "fr": "Tables de Fêtes de Noël, Plateau de Fromages & Accords Vins",
+        "en": "Festive Noël Banquets, French Cheese Boards & Culinary Wine Pairing"
+      },
+      "subtitle": {
+        "vi": "16 tuyệt phẩm lễ hội: Bánh khúc cây Bûche de Noël, Gà tây hạt dẻ, Bò bọc ngàn lớp, Khay Phô mai 8 họ, Galette des Rois & Vin Chaud",
+        "fr": "16 mets festifs : Bûche de Noël, Dinde aux Marrons, Filet en Croûte, Plateau de Fromages, Galette des Rois & Vin Chaud",
+        "en": "16 holiday showstoppers: Yule Log Bûche de Noël, Chestnut Roast, Beef en Croûte, Cheese Board, Galette des Rois & Mulled Wine"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "est-centre", "sud-ouest", "nord-ouest"]
+    },
+    {
+      "id": "vol-13",
+      "number": 13,
+      "status": "planned",
+      "data_root": "data/volumes/vol-13",
+      "assets_root": "assets/volumes/vol-13",
+      "pdf_prefix": "bep_phap_vol13",
+      "accent": "#245B6E",
+      "cover_img": "assets/volumes/vol-13/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 13 · HẢI SẢN HAI BỜ BIỂN PHÁP",
+        "fr": "TOME 13 · FRUITS DE MER & POISSONS",
+        "en": "VOL. 13 · ATLANTIC & MEDITERRANEAN SEAFOOD"
+      },
+      "title": {
+        "vi": "Hải Sản Bờ Biển Pháp: Hào, Vẹm, Tôm Hùm & Cá Hai Miền Biển",
+        "fr": "Poissons & Fruits de Mer : De l'Atlantique à la Méditerranée",
+        "en": "French Coastal Seafood: Oysters, Mussels, Lobster & Fine Fish"
+      },
+      "subtitle": {
+        "vi": "16 tinh hoa biển Pháp: Vẹm hấp vang trắng, Sò điệp Normande, Tôm hùm Thermidor, Cá vược nướng muối, Mực nhồi Sète & Quenelles",
+        "fr": "16 recettes marines : Moules Marinières, Saint-Jacques Normande, Homard Thermidor, Bar en Croûte de Sel & Encornets Sétois",
+        "en": "16 marine classics: Moules Marinières, Normandy Scallops, Lobster Thermidor, Salt-Crusted Sea Bass & Stuffed Squid"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["nord-ouest", "mediterranee", "sud-ouest", "est-centre"]
+    },
+    {
+      "id": "vol-14",
+      "number": 14,
+      "status": "planned",
+      "data_root": "data/volumes/vol-14",
+      "assets_root": "assets/volumes/vol-14",
+      "pdf_prefix": "bep_phap_vol14",
+      "accent": "#8C3446",
+      "cover_img": "assets/volumes/vol-14/cover/cover_hero_cutout.webp",
+      "badge": {
+        "vi": "TẬP 14 · SALON DE THÉ & GARDE-MANGER",
+        "fr": "TOME 14 · SALON DE THÉ & GARDE-MANGER",
+        "en": "VOL. 14 · SALON DE THÉ & GARDE-MANGER"
+      },
+      "title": {
+        "vi": "Salon de Thé, Mứt Quả, Đồ Muối Garde-Manger & Apéritif Pháp",
+        "fr": "Salon de Thé, Confitures, Conserves Garde-Manger & Apéritif",
+        "en": "Salon de Thé Pastries, Preserves, Garde-Manger & French Apéritif"
+      },
+      "subtitle": {
+        "vi": "16 món trà chiều & tủ bếp: Tarte Bourdaloue, Saint-Honoré, Fraisier, Sablés Bretons, Confit hành tây, Tapenade & Sô-cô-la nóng Paris",
+        "fr": "16 douceurs et conserves : Tarte Bourdaloue, Saint-Honoré, Fraisier, Sablés Bretons, Confit d'Oignons, Tapenade & Chocolat Chaud",
+        "en": "16 tea-salon & pantry treasures: Pear Bourdaloue, Saint-Honoré, Fraisier, Breton Sablés, Onion Confit, Tapenade & Hot Chocolate"
+      },
+      "pages_count": 50,
+      "recipe_count": 16,
+      "regions_covered": ["paris-loire", "nord-ouest", "mediterranee", "est-centre"]
+    }
+  ]
+}

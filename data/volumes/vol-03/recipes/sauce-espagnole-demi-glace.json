@@ -1,0 +1,210 @@
+{
+  "id": "sauce-espagnole-demi-glace",
+  "chapter_id": "02-white-brown-mother-sauces",
+  "region_code": "est-centre",
+  "region_ids": [
+    "ile-de-france",
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "braise_cocotte"
+  ],
+  "origin_place": {
+    "vi": "Bếp Cổ Điển Paris · Escoffier",
+    "fr": "Paris · Haute Cuisine",
+    "en": "Classical Paris · Escoffier"
+  },
+  "region": {
+    "vi": "Paris · Xốt Mẹ #3 Escoffier",
+    "fr": "Paris · Sauce Mère #3",
+    "en": "Paris · Mother Sauce #3"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông · Quanh năm",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Xốt Mẹ #3 Espagnole & Demi-Glace",
+    "fr": "Sauce Espagnole & Demi-Glace",
+    "en": "Mother Sauce #3 Espagnole & Demi-Glace"
+  },
+  "phonetic": {
+    "ipa": "/sos ɛs.pa.ɲɔl də.mi ɡlas/",
+    "vi_read": "Xốt Ét-xờ-pa-nhôn & Đơ-mi Gờ-lát",
+    "search_ascii": "sauce espagnole demi glace xot me 3 xot nau bo roux nau"
+  },
+  "time": "60'",
+  "servings": "6",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.9,
+      "label": {
+        "vi": "Nâu Bóng Gương & Sâu Đậm Đỉnh Cao",
+        "fr": "Brun Miroir & Profondeur Intense",
+        "en": "Mirror-Gloss Brown & Deep Savory"
+      },
+      "note": {
+        "vi": "Xốt Mẹ #3 Espagnole kết hợp Roux nâu, Mirepoix xào caramel, cà chua cô đặc và Fond bò; cô tiếp cùng 1 phần Fond bò nữa sẽ tạo Demi-Glace sánh như nhung.",
+        "fr": "Roux brun, mirepoix dorée, tomate et fond brun forment l'Espagnole ; réduite de moitié avec du fond, elle devient Demi-Glace.",
+        "en": "Brown roux, caramelized mirepoix, tomato, and beef stock build Espagnole; reduced with more stock it yields Demi-Glace."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Nước hầm bò nâu Fond Brun không muối",
+      "fr": "Fond brun de bœuf chaud non salé",
+      "en": "Hot unsalted brown beef stock",
+      "amount": "1 L"
+    },
+    {
+      "vi": "Bơ lạt & Bột mì T55 (làm Roux nâu)",
+      "fr": "Beurre doux et farine T55 (Roux brun)",
+      "en": "Butter & flour (Brown Roux)",
+      "amount": "35 g + 35 g"
+    },
+    {
+      "vi": "Hành tây, cà rốt, cần tây thái hạt lựu nhỏ",
+      "fr": "Mirepoix (oignon, carotte, céleri) en dés",
+      "en": "Finely diced mirepoix",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Cà chua cô đặc (Concentré de tomate)",
+      "fr": "Concentré de tomate",
+      "en": "Tomato paste",
+      "amount": "2 tbsp"
+    },
+    {
+      "vi": "Bó Bouquet Garni & 6 hạt tiêu đen",
+      "fr": "Bouquet garni et poivre en grains",
+      "en": "Bouquet garni & peppercorns",
+      "amount": "1 bó"
+    },
+    {
+      "vi": "Bơ lạnh đánh bóng cuối & Muối biển",
+      "fr": "Beurre froid et sel fin",
+      "en": "Cold butter & sea salt",
+      "amount": "15 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản nhanh 30 phút → Nấu 500 ml nước hầm bò đậm + 150 ml nước hầm gà + 1 tsp bột gelatin hòa tan để đạt độ bóng dẻo như hầm 6 tiếng.",
+      "fr": "Astuce express → Ajoutez 1 c.à.c de gélatine neutre réhydratée dans un bouillon du commerce pour l'effet miroir !",
+      "en": "Express home trick → Bloom 1 tsp unflavored gelatin in store-bought broth for authentic restaurant gloss!"
+    },
+    {
+      "vi": "Trữ đông quanh năm → Rót Demi-Glace vào khay đá (~30 ml/viên); khi áp chảo bít-tết chỉ cần thả 2 viên + chút vang là xong xốt 5 sao!",
+      "fr": "Cubes au congélateur → Congelez en glaçons de 30 ml pour monter une sauce de steak en 2 minutes !",
+      "en": "Freezer gold → Freeze Demi-Glace in 30 ml cubes; melt 2 cubes into any seared skillet for 2-minute fine dining!"
+    },
+    {
+      "vi": "Nấm hương khô tạo chiều sâu → Thả thêm 2 tai nấm hương khô rửa sạch vào nồi hầm xốt tăng tầng Umami cực tự nhiên.",
+      "fr": "Bonus umami → 2 cèpes ou shiitakés séchés dans le mijotage décuplent la richesse aromatique.",
+      "en": "Umami boost → Simmering 2 dried porcini or shiitake mushrooms inside adds earthy depth."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "cocotte",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Xào chậm Mirepoix (hành tây, cà rốt, cần tây) với 35 g bơ ở lửa vừa 7 phút đến khi rau mềm và xém nâu caramel thơm ngọt.",
+      "fr": "Faites bien dorer la mirepoix dans 35 g de beurre pendant 7 min jusqu'à belle caramélisation.",
+      "en": "Sauté diced mirepoix in 35 g butter 7 min until deeply golden and sweet."
+    },
+    {
+      "num": 2,
+      "icon": "spoon",
+      "badge": "6'",
+      "image": "steps/step_2.png",
+      "vi": "Cho 2 tbsp cà chua cô đặc đảo 2 phút (Pincer), rồi rắc 35 g bột mì đảo liên tục lửa nhỏ 4 phút tạo Roux nâu thơm mùi hạt dẻ.",
+      "fr": "Ajoutez le concentré 2 min, singez avec 35 g de farine et remuez 4 min à feu doux en roux brun.",
+      "en": "Cook tomato paste 2 min, dust with 35 g flour, and stir gently 4 min into nutty brown roux."
+    },
+    {
+      "num": 3,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Châm từ từ 700 ml nước hầm bò nâu nóng vào khuấy phới lồng tan đều, thả bó Bouquet Garni và hạt tiêu đen.",
+      "fr": "Mouillez progressivement avec 700 ml de fond brun chaud en fouettant ; ajoutez bouquet garni et poivre.",
+      "en": "Whisk in 700 ml hot brown beef stock smoothly and slip in bouquet garni and peppercorns."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "28'",
+      "image": "steps/step_4.png",
+      "vi": "Hầm lửa nhỏ không đậy nắp 25–30 phút, thi thoảng hớt sạch bọt và dầu nổi cho Xốt Mẹ #3 Espagnole sánh mượt nâu óng.",
+      "fr": "Laissez frémir doucement 25–30 min à découvert en écumant souvent : voici la Sauce Mère #3 Espagnole.",
+      "en": "Simmer uncovered 25–30 min, skimming often, until smooth mahogany Mother Sauce #3 Espagnole forms."
+    },
+    {
+      "num": 5,
+      "icon": "pot",
+      "badge": "18'",
+      "image": "steps/step_5.png",
+      "vi": "Chuyển sang Demi-Glace: lọc rây mịn lấy phần xốt trong, châm thêm 300 ml Fond bò nâu rồi cô nhỏ lửa đến khi còn phân nửa thể tích sánh đặc.",
+      "fr": "En Demi-Glace : filtrez, ajoutez 300 ml de fond brun et réduisez doucement de moitié jusqu'à texture nappante.",
+      "en": "For Demi-Glace: strain smooth, add 300 ml brown stock, and reduce gently by half until syrupy."
+    },
+    {
+      "num": 6,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Nêm muối biển vừa miệng, tắt bếp đánh tròn 15 g bơ lạnh cho mặt xốt bóng loáng như gương (hoặc để nguội chia khay đá cấp đông).",
+      "fr": "Salez au goût, montez au beurre froid hors du feu pour un brillant miroir ou congelez en portions.",
+      "en": "Season to taste and swirl in cold butter off-heat for a mirror gloss, or cool and freeze in cubes."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Demi-Glace là 'vàng lỏng' của gian bếp Pháp: từ 1 nồi này bạn biến thành Bordelaise (vang đỏ), Chasseur (nấm + rượu trắng), Robert (hành + mù tạt) chỉ trong 3 phút!",
+    "fr": "La Demi-Glace est l'or liquide du saucier : base instantanée des sauces Bordelaise, Chasseur ou Robert !",
+    "en": "Demi-Glace is liquid gold—turn it into Bordelaise, Chasseur, or Robert in 3 minutes flat!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Rưới nóng lên thăn bò áp chảo, sườn cừu nướng thảo mộc hoặc vịt quay da giòn.",
+      "fr": "Nappez directement entrecôte, carré d'agneau rôti ou magret de canard.",
+      "en": "Spoon warm over seared ribeye, roasted lamb chops, or crisp duck breast."
+    },
+    {
+      "vi": "Dùng làm cốt tạo độ bóng sâu cho các món bò hầm, gà hầm hoặc khoai tây nghiền bơ.",
+      "fr": "Une simple cuillère sublime un mijoté ou un puits de purée au beurre.",
+      "en": "A single spoonful transforms mashed potatoes or any braised meat."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

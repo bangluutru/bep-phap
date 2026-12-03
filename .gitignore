@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.wrangler/
+worker/community-api/node_modules/
+worker/community-api/.wrangler/
+.env*
+!.env.example
+tmp/
+output/
+.vault_sync_cache.json
+.vault-sync-cache.json
+assets/packs/

@@ -1,0 +1,225 @@
+{
+  "id": "madeleines-de-commercy",
+  "chapter_id": "ch04",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Con Sò Madeleine Commercy (Madeleines)",
+    "fr": "Madeleines de Commercy au Beurre & Citron",
+    "en": "Commercy Lemon-Butter Madeleines"
+  },
+  "phonetic": {
+    "ipa": "/mad.lɛn də kɔ.mɛʁ.si/",
+    "vi_read": "Ma-đơ-len đơ Côm-méc-xi",
+    "search_ascii": "madeleines de commercy lorraine shell cake proust brown butter"
+  },
+  "time": "31'",
+  "servings": "18",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.0,
+      "label": {
+        "vi": "Cú Sốc Nhiệt Tạo Gù Madeleine",
+        "fr": "Choc Thermique & Beurre Noisette",
+        "en": "Thermal Shock & Brown Butter"
+      },
+      "note": {
+        "vi": "Bột thật lạnh gặp lò nóng 220°C làm mép vỏ chín khóa nhanh, buộc tâm bột đẩy thẳng lên cao tạo chiếc gù kiêu hãnh.",
+        "fr": "La pâte glacée saisie à 220 °C fige les bords et pousse le cœur vers le haut en bosse parfaite.",
+        "en": "Ice-cold batter hitting 220°C heat sets the rim instantly, forcing the center upward into the classic hump."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Trứng gà tươi",
+      "fr": "Œufs frais",
+      "en": "Fresh eggs",
+      "amount": "3 quả"
+    },
+    {
+      "vi": "Đường cát trắng",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "115 g"
+    },
+    {
+      "vi": "Mật ong hoa nhãn/hoa rừng",
+      "fr": "Miel liquide doux",
+      "en": "Mild liquid honey",
+      "amount": "20 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55) + 5 g bột nở",
+      "fr": "Farine T55 + levure chimique",
+      "en": "Flour + 1 tsp baking powder",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Bơ lạt nấu bơ nâu (Beurre Noisette)",
+      "fr": "Beurre noisette tiédi",
+      "en": "Cooled brown butter",
+      "amount": "135 g"
+    },
+    {
+      "vi": "Vỏ chanh vàng bào + 25 ml sữa + muối",
+      "fr": "Zeste de citron, lait & sel",
+      "en": "Lemon zest, milk & salt",
+      "amount": "1 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết tạo 'gù bụng' cao vút (La Bosse) → Ủ bột trong tủ lạnh TỐI THIỂU 2 giờ (ngon nhất qua đêm) rồi đưa thẳng vào lò nóng 220°C…",
+      "fr": "Secret de la bosse → Repos minimum 2 h au froid puis choc thermique à 220 °C les 4 premières minutes.",
+      "en": "Guaranteed tall hump → Chill batter at least 2 h (best overnight), then shock in a 220°C oven."
+    },
+    {
+      "vi": "Khuôn kim loại vs khuôn silicon → Khuôn kim loại phết bơ rắc bột (cất ngăn đá 10 phút) cho mép bánh giòn rụm và gù cao đẹp hơn hẳn…",
+      "fr": "Moule métal → Un moule métallique beurré-fariné et glacé donne un bord croustillant inimitable.",
+      "en": "Metal pan wins → Chilled, buttered metal shell pans yield crisper edges and taller humps than silicone."
+    },
+    {
+      "vi": "Áo vỏ sô-cô-la bóng (Coque Chocolat) → Nhúng mặt vân sò bánh nguội vào sô-cô-la đen đun chảy rồi ấn lại vào khuôn lạnh 15 phút cực xịn!",
+      "fr": "Coque chocolat → Garnir le moule de chocolat fondu, reposer la madeleine et figer 15 min.",
+      "en": "Chocolate-shelled upgrade → Spoon melted chocolate into clean molds, press cooled cakes back in, chill 15 min."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu 135 g bơ trên lửa vừa đến khi nổi bọt thơm mùi hạt dẻ và chuyển màu hổ phách nhạt (Beurre Noisette); tắt bếp rót sang bát nguội còn 40°C.",
+      "fr": "Cuire 135 g de beurre jusqu'à teinte noisette parfumée ; transvaser et laisser tiédir à 40 °C.",
+      "en": "Brown 135 g butter over medium heat until nutty amber; transfer to a bowl and cool to 40°C."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh 3 trứng, 115 g đường, 20 g mật ong, muối và vỏ chanh vàng trong 3 phút đến khi bông sáng nhẹ.",
+      "fr": "Fouetter œufs, sucre, miel, sel et zeste de citron 3 min jusqu'à mélange blanchi.",
+      "en": "Whisk eggs, sugar, honey, salt, and grated lemon zest 3 minutes until pale and frothy."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Rây 140 g bột mì + 5 g bột nở trộn nhẹ vào trứng cùng 25 ml sữa, sau đó rót bơ nâu ấm vào gấp đều thành bột bóng mịn.",
+      "fr": "Incorporer farine et levure tamisées, le lait, puis le beurre noisette tiède en pâte lisse.",
+      "en": "Fold in sifted flour, baking powder, and milk, then gently fold in warm brown butter until glossy."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Bọc kín tô bột, ủ lạnh ít nhất 2 giờ (hoặc qua đêm) để bột nghỉ hoàn toàn và thật lạnh sâu.",
+      "fr": "Filmer la pâte et réfrigérer au moins 2 heures (idéalement toute une nuit).",
+      "en": "Cover batter and refrigerate at least 2 hours (overnight yields the proudest hump)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng lò 220°C. Phết bơ rắc bột khuôn sò (cất lạnh 10 phút), bắt bột đầy 3/4 từng ô sò (không dàn đầy tràn).",
+      "fr": "Préchauffer à 220 °C ; garnir les alvéoles beurrées-farinées aux trois quarts.",
+      "en": "Preheat oven to 220°C; pipe chilled batter 3/4 full into chilled, buttered-and-floured shell cavities."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 220°C đúng 4 phút cho bụng bánh bật gù cao, hạ ngay xuống 180°C nướng thêm 6–7 phút tới mép vàng giòn; gỡ ngay ra rack ăn ấm!",
+      "fr": "Cuire 4 min à 220 °C pour la bosse, puis 6–7 min à 180 °C ; démouler aussitôt.",
+      "en": "Bake 4 min at 220°C to pop the hump, then lower to 180°C for 6–7 min until golden-edged; unmold immediately."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Chỉ đổ bột đầy 3/4 khuôn sò — đổ đầy quá bánh sẽ tràn viền mất dáng vỏ sò xinh xắn!",
+    "fr": "Ne remplissez jamais les alvéoles à plus des trois quarts pour conserver le dessin net du coquillage.",
+    "en": "Fill shell molds only 3/4 full so the batter rises upward into a dome rather than spilling over."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt đỉnh nhất sau khi ra lò 10 phút — vỏ ngoài hơi giòn rụm, ruột xốp mềm, nhúng nhẹ vào tách trà đen hoặc trà hoa…",
+      "fr": "Irrésistibles tièdes 10 min après cuisson, trempées dans un thé parfumé comme chez Proust.",
+      "en": "Sublime 10 minutes out of the oven—crisp edges, tender crumb, dipped in hot tea à la Proust."
+    },
+    {
+      "vi": "Bọc kín ăn trong 2 ngày; hâm lại lò nướng 160°C đúng 3 phút trước khi ăn sẽ thơm giòn như vừa ra lò.",
+      "fr": "Réchauffer 3 min à 160 °C le lendemain pour retrouver le bord croustillant.",
+      "en": "Refresh day-two madeleines 3 minutes at 160°C to restore warm crisp edges."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Chiếc bánh vỏ sò vàng óng có chiếc 'gù bụng' (Bosse) phồng cao đặc trưng, thơm nức bơ nâu, mật ong và vỏ chanh vàng",
+    "fr": "Coquillages dorés à la célèbre bosse rebondie, parfumés au beurre noisette, miel et zeste de citron",
+    "en": "Golden scalloped shell cakes boasting the iconic tall hump, scented with brown butter, honey, and lemon zest"
+  },
+  "story": {
+    "vi": "Xuất xứ từ thị trấn Commercy vùng Lorraine (Grand Est) thế kỷ 18 và trở thành biểu tượng văn học toàn cầu qua kiệt tác 'Đi tìm thời gian đã mất' của nhà văn Marcel Proust.",
+    "fr": "Née à Commercy en Lorraine au XVIIIe siècle, elle est immortalisée par Marcel Proust dans À la recherche du temps perdu.",
+    "en": "Born in 18th-century Commercy (Lorraine) and immortalized in literature by Marcel Proust's childhood memory."
+  }
+}

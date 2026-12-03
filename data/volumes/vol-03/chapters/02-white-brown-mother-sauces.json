@@ -1,0 +1,111 @@
+{
+  "id": "02-white-brown-mother-sauces",
+  "number": 2,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 2 · Xốt Mẹ Trắng & Nâu (Béchamel · Velouté · Espagnole)",
+    "fr": "Chap. 2 · Béchamel, Velouté, Espagnole & Bordelaise",
+    "en": "Ch.2 · White & Brown Mother Sauces"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Béchamel–Mornay, Velouté–Suprême, Espagnole & Bordelaise",
+    "fr": "CH.2 · Béchamel–Mornay, Velouté–Suprême, Espagnole & Bordelaise",
+    "en": "CH.2 · Béchamel–Mornay, Velouté–Suprême, Espagnole & Bordelaise"
+  },
+  "pill_label": {
+    "vi": "Ch.2 Xốt Trắng–Nâu",
+    "fr": "Ch.2 Mères Roux",
+    "en": "Ch.2 Roux Sauces"
+  },
+  "region": {
+    "vi": "Paris · Lyon · Bordeaux",
+    "fr": "Paris · Lyon · Bordeaux",
+    "en": "Paris · Lyon · Bordeaux"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "sauce-bechamel-et-mornay",
+    "sauce-veloute-supreme",
+    "sauce-espagnole-demi-glace",
+    "sauce-bordelaise-vin-rouge"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bordeaux_perigord.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · BA XỐT MẸ DỰA TRÊN ROUX & XỐT PHÁI SINH",
+      "fr": "CHAPITRE 2 · TROIS SAUCES MÈRES AU ROUX",
+      "en": "CHAPTER 2 · THREE ROUX-BASED MOTHER SAUCES"
+    },
+    "title": {
+      "vi": "Từ Béchamel Trắng Mượt\nĐến Bordelaise Vang Đỏ",
+      "fr": "De la Béchamel Soyeuse\nà la Bordelaise Corsée",
+      "en": "From Silky Béchamel\nto Glossy Bordelaise"
+    },
+    "lead": {
+      "vi": "Mở khóa cây phả hệ xốt Pháp: Béchamel sinh ra Mornay; Velouté sinh ra Suprême; Espagnole cô thành Demi-Glace và xốt vang đỏ Bordelaise.",
+      "fr": "L'arbre généalogique des sauces : Béchamel → Mornay, Velouté → Suprême, Espagnole → Demi-Glace & Bordelaise.",
+      "en": "Unlock the French sauce family tree: Béchamel to Mornay, Velouté to Suprême, Espagnole to Demi-Glace and Bordelaise."
+    },
+    "landmark_name": {
+      "vi": "Vườn Nho Bordeaux & Hầm Vang Cổ Điển",
+      "fr": "Vignobles de Bordeaux",
+      "en": "Bordeaux Wine Estates"
+    },
+    "landmark_place": {
+      "vi": "Paris · Bordeaux · Lyon",
+      "fr": "Paris · Bordeaux · Lyon",
+      "en": "Paris · Bordeaux · Lyon"
+    },
+    "story": {
+      "vi": "Chỉ cần đổi thời gian đảo Roux thêm vài phút và thay sữa bằng nước hầm gà hay bò nâu, sắc màu và chiều sâu hương vị chuyển đổi kỳ diệu.",
+      "fr": "Quelques minutes de cuisson du roux changent tout : du blanc nacré à l'ambre profond des grands vins.",
+      "en": "A few extra minutes toasting roux plus swapping milk for stock shifts flavors from ivory silk to deep burgundy velvet."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Sữa tươi & Comté (Mornay)",
+        "Fond gà & Kem (Suprême)",
+        "Fond bò nâu & Vang đỏ Bordeaux"
+      ],
+      "fr": [
+        "Lait & Comté",
+        "Fond blanc & Crème",
+        "Fond brun & Bordeaux"
+      ],
+      "en": [
+        "Milk & Comté",
+        "Chicken Stock & Cream",
+        "Brown Stock & Bordeaux Red"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Đánh 1 viên bơ lạnh tắt bếp (Monter au Beurre) ở giây cuối!</b><span>Xốt nâu Demi-Glace hay Bordelaise sẽ lập tức bóng sáng như gương.</span>",
+      "fr": "<b>Montez au beurre froid hors du feu !</b><span>Votre sauce brune devient aussitôt brillante comme un miroir.</span>",
+      "en": "<b>Swirl cold butter off-heat at the finish!</b><span>Brown sauces instantly turn mirror-glossy and lush.</span>"
+    },
+    "card_descs": {
+      "sauce-bechamel-et-mornay": {
+        "vi": "Xốt Mẹ #1 Béchamel sữa thơm hành găm đinh hương và cách biến thành xốt phô mai Mornay.",
+        "fr": "Sauce Mère #1 Béchamel infusée et sa dérivée Mornay au fromage.",
+        "en": "Infused Mother Sauce #1 Béchamel plus cheesy Mornay gratin sauce."
+      },
+      "sauce-veloute-supreme": {
+        "vi": "Xốt Mẹ #2 Velouté nước hầm gà nâng cấp cùng nấm và kem thành xốt Suprême quý tộc.",
+        "fr": "Sauce Mère #2 Velouté enrichie en sauce Suprême à la crème.",
+        "en": "Mother Sauce #2 chicken Velouté elevated with cream into silky Sauce Suprême."
+      },
+      "sauce-espagnole-demi-glace": {
+        "vi": "Xốt Mẹ #3 Espagnole từ Roux nâu, cà chua và Fond bò cô sánh thành Demi-Glace.",
+        "fr": "Sauce Mère #3 Espagnole réduite en Demi-Glace nappante.",
+        "en": "Mother Sauce #3 brown Espagnole reduced into glossy restaurant Demi-Glace."
+      },
+      "sauce-bordelaise-vin-rouge": {
+        "vi": "Xốt con trứ danh xứ Bordeaux cô cạn vang đỏ, hành tím, xạ hương cùng Demi-Glace.",
+        "fr": "Grande sauce au vin rouge de Bordeaux, échalotes et demi-glace.",
+        "en": "Bordeaux's iconic red-wine, shallot, and thyme pan glaze for seared steaks."
+      }
+    }
+  }
+}

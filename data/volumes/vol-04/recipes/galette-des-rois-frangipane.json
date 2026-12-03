@@ -1,0 +1,208 @@
+{
+  "id": "galette-des-rois-frangipane",
+  "chapter_id": "04-savory-boulangerie",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "centre-val-de-loire",
+    "hauts-de-france"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Truyền Thống Tháng Giêng · Paris & Bắc Pháp",
+    "fr": "Épiphanie · Paris & Nord de la France",
+    "en": "Epiphany Tradition · Paris & Northern France"
+  },
+  "region": {
+    "vi": "Paris · Bánh Vua Hạnh Nhân Lễ Hội",
+    "fr": "Paris · Galette des Rois",
+    "en": "Paris · Epiphany Almond King Cake"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông · Tháng 1",
+    "fr": "Hiver · Janvier",
+    "en": "Winter · January"
+  },
+  "title": {
+    "vi": "Bánh Vua Hạnh Nhân Galette des Rois",
+    "fr": "Galette des Rois à la Frangipane",
+    "en": "Almond Frangipane Galette des Rois"
+  },
+  "phonetic": {
+    "ipa": "/ɡa.lɛt de ʁwa fʁɑ̃.ʒi.pan/",
+    "vi_read": "Ga-lét đê Roa Phờ-răng-gi-pan",
+    "search_ascii": "galette des rois frangipane banh vua hanh nhan thang gieng paris"
+  },
+  "time": "55' (+lạnh)",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 0,
+      "umami": 2,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Giòn Ngàn Lớp & Kem Hạnh Nhân Bùi Béo",
+        "fr": "Feuilletage Doré & Crème d'Amandes",
+        "en": "Golden Puff & Silky Almond Cream"
+      },
+      "note": {
+        "vi": "Chiếc bánh lễ hội được mong chờ nhất mỗi tháng Giêng tại Pháp: hai đĩa vỏ ngàn lớp bơ khứa vân nắng vàng kẹp nhân Frangipane (kem hạnh nhân hòa kem trứng vani).",
+        "fr": "Reine de janvier en France : deux disques de pâte feuilletée dorée renfermant une frangipane veloutée aux amandes.",
+        "en": "Queen of French January: twin golden puff-pastry disks hiding lush vanilla-almond Frangipane and a lucky charm."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "2 tấm vỏ bánh ngàn lớp bơ Pâte Feuilletée tròn 26 cm",
+      "fr": "2 pâtes feuilletées pur beurre rondes (26 cm)",
+      "en": "2 chilled 26 cm all-butter puff pastry disks",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Bột hạnh nhân mịn (Poudre d'amandes)",
+      "fr": "Poudre d'amandes fine",
+      "en": "Fine blanched almond flour",
+      "amount": "125 g"
+    },
+    {
+      "vi": "Bơ lạt lên men mềm & Đường cát mịn",
+      "fr": "Beurre doux pommade et sucre semoule",
+      "en": "Softened butter & fine sugar",
+      "amount": "100 g + 100 g"
+    },
+    {
+      "vi": "Trứng gà (2 quả vào nhân + 1 lòng đỏ quét mặt)",
+      "fr": "2 œufs + 1 jaune pour dorer",
+      "en": "2 eggs + 1 yolk for wash",
+      "amount": "3 cái"
+    },
+    {
+      "vi": "Kem trứng Crème Pâtissière nguội (bí kíp Frangipane)",
+      "fr": "Crème pâtissière froide (100 g)",
+      "en": "Cold vanilla pastry cream",
+      "amount": "100 g"
+    },
+    {
+      "vi": "1/2 tsp vani Bourbon, 1 hạt hạnh nhân nguyên (Fève)",
+      "fr": "Vanille Bourbon, 1 fève (ou amande entière)",
+      "en": "Vanilla, 1 whole almond (lucky fève)",
+      "amount": "1 bộ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Nhân Frangipane ẩm tan → Trộn 100 g kem trứng Crème Pâtissière (hoặc 2 tbsp kem tươi) vào kem hạnh nhân để nhân ẩm mềm, không bị khô.",
+      "fr": "Vraie Frangipane → Mélanger 100 g de crème pâtissière à la crème d'amandes garde le cœur fondant et jamais sec !",
+      "en": "True Frangipane → Folding 100 g cold vanilla pastry cream into almond cream keeps the center lush and silky!"
+    },
+    {
+      "vi": "Hạt may mắn (Fève) an toàn → Đặt 1 hạt hạnh nhân nguyên vào sát rìa nhân (tránh tâm để dao không trúng); nhớ dặn mọi người khi ăn!",
+      "fr": "La fève → Glissez une amande entière près du bord (pas au centre) pour couronner le roi ou la reine !",
+      "en": "The lucky fève → Tuck one whole blanched almond near the outer edge of the filling so a lucky slice wins the crown!"
+    },
+    {
+      "vi": "Hương thơm không cồn → Thay 1 tbsp rhum bằng 1/2 tsp tinh chất hạnh nhân (hoặc vỏ cam bào + vani Bourbon) thơm sang trọng cả nhà đều ăn.",
+      "fr": "Sans alcool → Remplacez le rhum par 1/2 c.à.c de vanille Bourbon et zeste d'orange fin.",
+      "en": "Alcohol-free → Skip dark rum and scent with Bourbon vanilla plus a touch of fresh orange zest."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "whisk",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Đánh mịn 100 g bơ mềm với 100 g đường cát bằng phới dẹt (không đánh bông khí kẻo nhân phồng vỡ vỏ khi nướng); thêm từng quả trong 2 quả trứng khuấy quyện.",
+      "fr": "Mélangez beurre pommade et sucre à la spatule sans trop aérer, puis incorporez les 2 œufs un par un.",
+      "en": "Cream soft butter and sugar gently with a spatula (avoid whipping air), then beat in 2 eggs one by one."
+    },
+    {
+      "num": 2,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn 125 g bột hạnh nhân mịn, 1/2 tsp vani và 100 g kem trứng Crème Pâtissière nguội thành khối nhân Frangipane vàng mịn; cho vào túi bắt kem.",
+      "fr": "Ajoutez poudre d'amandes, vanille et 100 g de crème pâtissière froide en frangipane lisse.",
+      "en": "Fold in almond flour, vanilla, and 100 g cold pastry cream until silky; transfer to a piping bag."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Trải đĩa vỏ ngàn lớp thứ 1 trên giấy nến, bắt nhân Frangipane thành vòng xoắn ốc chừa viền mép trống 2.5 cm; ấn nhẹ 1 hạt hạnh nhân nguyên (Fève) gần mép ngoài.",
+      "fr": "Pochez la frangipane en spirale sur le 1er disque en laissant 2,5 cm de bord libre ; cachez la fève près du bord.",
+      "en": "Pipe Frangipane in a spiral on pastry disk #1 leaving a 2.5 cm border; tuck the lucky whole almond near the edge."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Chấm nước lạnh quanh viền 2.5 cm, phủ đĩa vỏ thứ 2 lên, ép chặt viền rồi dùng sống dao khía lượn sóng mép (Chiqueter); cất tủ lạnh 20 phút.",
+      "fr": "Humidifiez le bord d'eau, posez le 2e disque, soudez bien sans presser les bords extérieurs ; réfrigérez 20 min.",
+      "en": "Brush border with water, lay disk #2 atop, press edges cleanly to seal, scallop rim lightly, and chill 20 min."
+    },
+    {
+      "num": 5,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Quét lòng đỏ pha sữa lần 1, cất lạnh 10 phút rồi quét lần 2; dùng mũi dao nhọn khía nông tia mặt trời (không rách xuống nhân) và chọc 1 lỗ nhỏ giữa tâm.",
+      "fr": "Dorez au jaune-lait, tracez délicatement des rosaces ou épis sans percer la pâte et piquez une petite cheminée.",
+      "en": "Brush with egg wash (avoiding outer cut rim), score delicate curving sun rays without piercing through, and poke a center vent."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "38'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò nóng sẵn 190°C khoảng 35–38 phút đến khi bánh phồng đều màu nâu vàng rực rỡ; quét nhẹ si-rô đường ấm ngay khi ra lò cho mặt bánh sáng gương!",
+      "fr": "Enfournez 35–38 min à 190°C jusqu'à belle dorure ; lustrez d'un peu de sirop de sucre chaud dès la sortie !",
+      "en": "Bake 35–38 min at 190°C until puffed radiant gold; brush hot with light sugar syrup for gleaming bakery shine!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Tuyệt đối đừng để lòng đỏ trứng chảy xuống mép viền cắt của hai đĩa vỏ ngàn lớp — chỉ cần một giọt trứng dính viền sẽ khóa các lớp bơ không cho bánh nở cao!",
+    "fr": "Ne laissez jamais la dorure couler sur la tranche extérieure des pâtes feuilletées pour une montée spectaculaire !",
+    "en": "Keep egg wash strictly off the outer cut rim of both puff-pastry disks so the edges soar into flaky layers!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt bánh khi còn hơi ấm (người nhỏ tuổi nhất trốn dưới bàn gọi tên ai nhận từng miếng — nghi thức vui của Pháp!).",
+      "fr": "Dégustez tiède en tirant les rois selon la tradition : le plus jeune désigne chaque part sous la table !",
+      "en": "Serve warm and play the classic French ritual—the youngest guest assigns each slice unseen to crown the King!"
+    },
+    {
+      "vi": "Uống kèm rượu táo Cidre mát lạnh, trà đen chiều hoặc một ly nước ép táo sủi tăm.",
+      "fr": "Accord parfait avec un cidre brut frais, un jus de pomme pétillant ou un thé noir.",
+      "en": "Pair with chilled dry cider, sparkling apple juice, or fragrant black tea."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

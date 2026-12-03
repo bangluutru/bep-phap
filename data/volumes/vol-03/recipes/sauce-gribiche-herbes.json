@@ -1,0 +1,210 @@
+{
+  "id": "sauce-gribiche-herbes",
+  "chapter_id": "04-vinaigrettes-pan-sauces",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "normandie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Bistro & Bouchon Cổ Điển · Paris–Lyon",
+    "fr": "Bistros de Paris & Lyon",
+    "en": "Paris & Lyon Bistros"
+  },
+  "region": {
+    "vi": "Paris · Xốt Trứng Luộc Thảo Mộc",
+    "fr": "Paris · Sauce Froide Bistro",
+    "en": "Paris · Bistro Cold Sauce"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "vi": "Xuân – Hè – Thu",
+    "fr": "Printemps – Automne",
+    "en": "Spring – Autumn"
+  },
+  "title": {
+    "vi": "Xốt Trứng Luộc Thảo Mộc Gribiche",
+    "fr": "Sauce Gribiche aux Fines Herbes",
+    "en": "Classic Herbed Sauce Gribiche"
+  },
+  "phonetic": {
+    "ipa": "/sos ɡʁi.biʃ/",
+    "vi_read": "Xốt Gờ-ri-bít-sơ",
+    "search_ascii": "sauce gribiche xot trung luoc thao moc cornichons nu bach hoa bistro"
+  },
+  "time": "15'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 4,
+      "umami": 3,
+      "herbal": 5,
+      "roasted": 0
+    },
+    "philosophy": {
+      "position": -0.7,
+      "label": {
+        "vi": "An Toàn Trứng Chín & Giòn Chua Thanh",
+        "fr": "Sans Œuf Cru, Croquant & Herbacé",
+        "en": "Cooked-Egg Safe, Tangy & Herby"
+      },
+      "note": {
+        "vi": "Bí quyết tuyệt vời cho người ngại trứng sống: Sauce Gribiche đánh nhũ hóa từ lòng đỏ trứng LUỘC CHÍN cùng mù tạt Dijon, dưa bao tử Cornichons và thảo mộc tươi!",
+        "fr": "L'alternative géniale sans œuf cru : émulsion de jaunes d'œufs durs, moutarde, cornichons, câpres et herbes.",
+        "en": "A brilliant cooked-egg cold emulsion: mashed hard-boiled yolks whisked with Dijon, cornichons, capers, and herbs!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Trứng gà tươi luộc chín (9 phút, tách riêng lòng)",
+      "fr": "Œufs durs (9 min, jaunes et blancs séparés)",
+      "en": "Hard-boiled eggs (9 min, separated)",
+      "amount": "2 quả"
+    },
+    {
+      "vi": "Mù tạt Dijon mịn & Giấm vang đỏ/trắng",
+      "fr": "Moutarde de Dijon et vinaigre de vin",
+      "en": "Smooth Dijon & wine vinegar",
+      "amount": "1 tbsp + 1.5 tbsp"
+    },
+    {
+      "vi": "Dầu hướng dương pha dầu olive dịu",
+      "fr": "Huile neutre ou olive douce",
+      "en": "Neutral or mild olive oil",
+      "amount": "120 ml"
+    },
+    {
+      "vi": "Dưa chuột bao tử Cornichons thái hạt lựu nhỏ",
+      "fr": "Cornichons finement hachés",
+      "en": "Finely diced French cornichons",
+      "amount": "3 tbsp"
+    },
+    {
+      "vi": "Nụ bạch hoa muối (Câpres) xả ráo băm nhỏ",
+      "fr": "Câpres égouttées et hachées",
+      "en": "Drained chopped capers",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "vi": "Mùi tây, hành tăm & ngải giấm tươi băm nhỏ",
+      "fr": "Persil plat, ciboulette et estragon",
+      "en": "Chopped parsley, chives & tarragon",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Dưa bao tử Cornichons → Mua hũ dưa chuột bao tử ngâm giấm (Gherkins/Cornichons) tại siêu thị Việt; nhớ vẩy ráo nước trước khi băm hạt lựu.",
+      "fr": "Cornichons → Choisissez des cornichons bien croquants au vinaigre, bien égouttés avant de hacher.",
+      "en": "Cornichons → Crisp tart French gherkins drained well give the signature bright crunch."
+    },
+    {
+      "vi": "Nụ bạch hoa (Câpres) → Mua lọ nhỏ tại Annam/AEON/Lotte (trữ tủ lạnh cả năm); nếu thiếu thay bằng ô-liu xanh băm nhỏ + vài giọt chanh.",
+      "fr": "Câpres → À défaut, remplacez par des olives vertes finement hachées avec un filet de citron.",
+      "en": "Capers → Swap with finely minced briny green olives and a splash of lemon if needed."
+    },
+    {
+      "vi": "Thay thế hoàn hảo cho người ngại trứng sống → 100% trứng đã luộc chín chín kỹ nhưng độ béo mịn và tươi mát lại thanh hơn cả Mayonnaise!",
+      "fr": "100% œufs cuits → Parfaite pour femmes enceintes, enfants ou pique-niques d'été sans risque d'œuf cru.",
+      "en": "100% cooked egg → Totally safe for kids, pregnancy, and summer picnics with brighter herb zing than mayo!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Luộc 2 quả trứng gà trong nước sôi vừa đúng 9 phút cho lòng đỏ chín dẻo vàng đẹp (không bị viền xanh xám), ngâm nước lạnh bóc vỏ.",
+      "fr": "Cuisez les œufs 9 min en eau frémissante (jaune vif sans cercle gris), rafraîchissez et écalez.",
+      "en": "Simmer eggs 9 min so yolks set bright yellow with no gray ring; chill in cold water and peel."
+    },
+    {
+      "num": 2,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Tách riêng lòng đỏ và lòng trắng trứng luộc; thái lòng trắng thành sợi nhỏ hạt lựu để trộn vào xốt bước cuối tạo kết cấu thú vị.",
+      "fr": "Séparez jaunes et blancs cuits ; taillez les blancs durs en fins bâtonnets ou brunoise.",
+      "en": "Separate cooked yolks from whites; finely dice the firm egg whites to fold in at the end."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Nghiền thật mịn 2 lòng đỏ trứng luộc trong tô bằng nĩa cùng 1 tbsp mù tạt Dijon, 1.5 tbsp giấm vang và chút muối tiêu thành bột mịn.",
+      "fr": "Écrasez finement les jaunes cuits à la fourchette avec Dijon, vinaigre, sel et poivre en pâte lisse.",
+      "en": "Mash cooked yolks completely smooth with Dijon mustard, wine vinegar, salt, and pepper."
+    },
+    {
+      "num": 4,
+      "icon": "whisk",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Rót từ từ 120 ml dầu thành dòng mảnh vừa rót vừa đánh phới lồng mạnh tay — hỗn hợp lòng đỏ chín sẽ kết nhũ sánh mịn màu vàng kem!",
+      "fr": "Versez les 120 ml d'huile en filet progressif en fouettant jusqu'à obtenir une émulsion crémeuse.",
+      "en": "Slowly stream in 120 ml oil while whisking briskly until the cooked-yolk base emulsifies creamy."
+    },
+    {
+      "num": 5,
+      "icon": "knife",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Băm nhỏ dưa chuột bao tử Cornichons, nụ bạch hoa Câpres, mùi tây, hành tăm và ngải giấm tươi.",
+      "fr": "Hachez finement cornichons, câpres, persil plat, ciboulette et estragon frais.",
+      "en": "Finely chop cornichons, capers, flat-leaf parsley, chives, and fresh tarragon."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Trộn nhẹ tất cả thảo mộc, dưa bao tử, nụ bạch hoa và lòng trắng trứng thái hạt lựu vào tô xốt; nếm lại độ chua thanh và dọn ngay.",
+      "fr": "Incorporez délicatement herbes, cornichons, câpres et blancs d'œufs hachés ; rectifiez et servez frais.",
+      "en": "Gently fold herbs, pickles, capers, and diced egg whites into the creamy sauce; taste and serve."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Đừng bỏ quên lòng trắng trứng luộc! Thái nhỏ trộn vào bước cuối vừa chống lãng phí vừa tạo nên nét chấm trắng xanh thanh lịch đặc trưng của Sauce Gribiche!",
+    "fr": "Les blancs cuits taillés en petits dés signent la texture unique et fraîche de la vraie Gribiche !",
+    "en": "Folding diced cooked egg whites back in at the end gives Gribiche its unmistakable lively bistro texture!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt phẩm khi ăn kèm măng tây hấp, cá hấp, gà luộc ta (cực hợp vị Việt!), hoặc thịt bò Pot-au-Feu nguội.",
+      "fr": "Sublime avec asperges tièdes, poissons pochés, volaille froide ou reste de pot-au-feu.",
+      "en": "Extraordinary with warm asparagus, poached fish, cold chicken, or leftover Pot-au-Feu beef."
+    },
+    {
+      "vi": "Phết làm nhân bánh mì kẹp cá ngừ, tôm luộc hay trứng cho bữa trưa văn phòng cực thanh mát.",
+      "fr": "Délicieuse aussi en garniture de sandwichs frais au thon ou aux légumes grillés.",
+      "en": "Doubles as a bright gourmet spread for tuna, shrimp, or roasted-vegetable sandwiches."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

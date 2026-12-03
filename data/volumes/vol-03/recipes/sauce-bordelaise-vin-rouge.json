@@ -1,0 +1,211 @@
+{
+  "id": "sauce-bordelaise-vin-rouge",
+  "chapter_id": "02-white-brown-mother-sauces",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "cheese_wine",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Thành phố Vang Bordeaux · Nouvelle-Aquitaine",
+    "fr": "Bordeaux · Nouvelle-Aquitaine",
+    "en": "Bordeaux · Nouvelle-Aquitaine"
+  },
+  "region": {
+    "vi": "Tây Nam · Nouvelle-Aquitaine (Bordeaux)",
+    "fr": "Sud-Ouest · Bordeaux",
+    "en": "Southwest · Bordeaux"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông · Tiệc",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Xốt Vang Đỏ Hành Tím Bordelaise",
+    "fr": "Sauce Bordelaise au Vin Rouge",
+    "en": "Classic Red-Wine Sauce Bordelaise"
+  },
+  "phonetic": {
+    "ipa": "/sos bɔʁ.də.lɛz/",
+    "vi_read": "Xốt Boóc-đơ-le",
+    "search_ascii": "sauce bordelaise vin rouge xot vang do hanh tim bordeaux bit tet"
+  },
+  "time": "25'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.8,
+      "label": {
+        "vi": "Ánh Tím Bordeaux & Mượt Bơ Lạnh",
+        "fr": "Robe Pourpre & Velours au Beurre",
+        "en": "Ruby Bordeaux Glaze & Velvet Finish"
+      },
+      "note": {
+        "vi": "Đứa con danh giá nhất của Xốt Mẹ #3 Espagnole / Demi-Glace: vang đỏ Bordeaux cô cạn cùng hành tím Échalote, cỏ xạ hương và chút tủy bò béo ngậy.",
+        "fr": "Fille royale de l'Espagnole : réduction de vin rouge de Bordeaux, échalotes, thym et demi-glace montée au beurre.",
+        "en": "Crowned daughter of Espagnole: dry Bordeaux wine reduced with shallots and thyme into Demi-Glace and cold butter."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Rượu vang đỏ khô Bordeaux / Merlot (hoặc 0% cồn)",
+      "fr": "Vin rouge sec de Bordeaux",
+      "en": "Dry Bordeaux red wine (or 0% swap)",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Nước xốt Demi-Glace (hoặc Fond bò cô đặc)",
+      "fr": "Demi-glace de bœuf (ou fond réduit)",
+      "en": "Beef Demi-Glace (or reduced stock)",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Hành tím Échalote băm thật mịn",
+      "fr": "Échalotes finement ciselées",
+      "en": "Finely minced shallots",
+      "amount": "2 củ lớn"
+    },
+    {
+      "vi": "Cỏ xạ hương tươi, 1 lá nguyệt quế & tiêu giã",
+      "fr": "Thym frais, laurier et poivre concassé",
+      "en": "Fresh thyme, bay & cracked pepper",
+      "amount": "3 nhánh"
+    },
+    {
+      "vi": "Bơ lạt thật lạnh cắt khối nhỏ",
+      "fr": "Beurre doux très froid en dés",
+      "en": "Ice-cold cubed unsalted butter",
+      "amount": "30 g"
+    },
+    {
+      "vi": "Tủy bò chần thái hạt lựu (tùy chọn chuẩn gốc)",
+      "fr": "Moelle de bœuf pochée (facultatif)",
+      "en": "Poached diced beef marrow (optional)",
+      "amount": "30 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng vang đỏ → Dùng 180 ml nước ép nho đỏ không đường + 60 ml trà đen đậm + 1 tbsp giấm vang đỏ cô cạn cùng hành tím, xạ hương.",
+      "fr": "Sans alcool → Réduisez 180 ml de jus de raisin rouge pur + 60 ml de thé noir + 1 c.à.s de vinaigre.",
+      "en": "Alcohol-free → Reduce 180 ml unsweetened red grape juice + 60 ml strong black tea + 1 tbsp red wine vinegar!"
+    },
+    {
+      "vi": "Không có Demi-Glace sẵn → Dùng 300 ml nước hầm bò hòa 1 tsp bột bắp (hoặc gelatin) đun sánh nhẹ rồi đánh bơ lạnh cho xốt cực bóng.",
+      "fr": "Sans demi-glace → Un fond de bœuf réduit lié à 1 c.à.c de gélatine neutre ou beurre manié fonctionne très bien.",
+      "en": "No Demi-Glace → Reduce 300 ml beef stock with 1 tsp bloomed gelatin or beurre manié for glossy body."
+    },
+    {
+      "vi": "Chế biến ngay trên chảo vừa áp bít-tết → Rất tuyệt khi làm thẳng trên chảo gang vừa rán bò xong để hòa trọn nước thịt đáy chảo!",
+      "fr": "Directement en poêle → Préparez la réduction dans la poêle du steak pour capter tous les sucs !",
+      "en": "Skillet shortcut → Build the reduction right in the steak pan after resting meat to capture every browned bit!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Băm thật mịn 2 củ hành tím Échalote (hoặc hành tím Lý Sơn giảm nhẹ 15%); giã vỡ 1/2 tsp hạt tiêu đen thơm.",
+      "fr": "Ciselez très finement les échalotes et concassez grossièrement le poivre noir en grains.",
+      "en": "Finely mince shallots and coarsely crack black peppercorns."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Cho hành tím, 250 ml vang đỏ, xạ hương, nguyệt quế và tiêu vỡ vào chảo đun sôi vừa cô cạn còn khoảng 1/4 lượng nước (sánh như si-rô thơm).",
+      "fr": "Réduisez vin rouge, échalotes, thym, laurier et poivre aux trois quarts jusqu'à consistance sirupeuse.",
+      "en": "Boil wine, shallots, thyme, bay, and pepper until reduced by three-quarters to a fragrant syrup."
+    },
+    {
+      "num": 3,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Đổ 250 ml Demi-Glace (hoặc Fond bò đậm) vào chảo, hạ lửa nhỏ đun lăn tăn 7–8 phút, hớt nhẹ bọt nổi cho mặt xốt trong bóng.",
+      "fr": "Ajoutez la demi-glace et laissez frémir 7–8 min en écumant jusqu'à texture nappante brillante.",
+      "en": "Pour in Demi-Glace and gently simmer 7–8 min, skimming foam until glossy and coating."
+    },
+    {
+      "num": 4,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_4.png",
+      "vi": "Lọc xốt qua rây mịn sang chảo sạch (ấn nhẹ xác hành lấy hết tinh chất đỏ tím đậm) và bỏ cành thảo mộc.",
+      "fr": "Passez la sauce au chinois fin en pressant bien les échalotes pour extraire toute la couleur pourpre.",
+      "en": "Strain through a fine sieve into a clean pan, pressing shallots gently to capture deep ruby essence."
+    },
+    {
+      "num": 5,
+      "icon": "whisk",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Nhấc chảo khỏi lửa, thả từng mẩu bơ thật lạnh xoay đều tay (Monter au Beurre) đến khi xốt ánh lên sắc nâu tím mượt như nhung.",
+      "fr": "Hors du feu, incorporez le beurre glacé en parcelles en faisant tourner la casserole pour glacer la sauce.",
+      "en": "Off heat, swirl in cold cubed butter bit by bit until the glaze turns velvet-smooth and mirror-bright."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Nếu dùng tủy bò chần, thả nhẹ hạt lựu tủy ấm vào đảo 1 vòng; nêm muối biển rồi rưới ngay lên miếng bò áp chảo.",
+      "fr": "Ajoutez les dés de moelle pochée si souhaité, rectifiez le sel et nappez votre entrecôte brûlante.",
+      "en": "Fold in optional warm poached marrow cubes, adjust sea salt, and spoon immediately over seared steak."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Chỉ nấu xốt Bordelaise bằng loại rượu vang đỏ khô mà bạn sẵn lòng rót uống trong bữa tối — vang chua gắt hay ngọt sẽ phá hỏng độ thanh lịch của chảo xốt!",
+    "fr": "Cuisinez toujours avec un bon vin rouge sec que vous aimeriez boire à table : la réduction concentre tout !",
+    "en": "Always cook with a dry red wine good enough to drink—reduction concentrates every nuance!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cặp đôi hoàn hảo kinh điển với thăn bò Entrecôte nướng than hoặc áp chảo chảo gang (Entrecôte à la Bordelaise).",
+      "fr": "Mariage légendaire avec une entrecôte grillée aux sarments ou poêlée à la fonte.",
+      "en": "Legendary pairing with seared ribeye steak (Entrecôte à la Bordelaise) or roast beef."
+    },
+    {
+      "vi": "Rưới lên nấm áp chảo hoặc khoai tây nghiền cũng tạo đĩa ăn sang trọng chuẩn nhà hàng Bordeaux.",
+      "fr": "Délicieuse aussi sur champignons poêlés et purée maison.",
+      "en": "Equally sublime over pan-seared mushrooms and creamy mashed potatoes."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

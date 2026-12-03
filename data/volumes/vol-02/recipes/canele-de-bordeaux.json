@@ -1,0 +1,215 @@
+{
+  "id": "canele-de-bordeaux",
+  "chapter_id": "03-southwest-terroir",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie"
+  ],
+  "origin_place": {
+    "vi": "Tu viện Annonciades · Bordeaux",
+    "fr": "Bordeaux · Nouvelle-Aquitaine",
+    "en": "Bordeaux · Nouvelle-Aquitaine"
+  },
+  "region": {
+    "vi": "Tây Nam · Nouvelle-Aquitaine (Bordeaux)",
+    "fr": "Sud-Ouest · Bordeaux",
+    "en": "Southwest · Bordeaux"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Canelé Vỏ Caramel Bordeaux",
+    "fr": "Canelé de Bordeaux Vanille & Rhum",
+    "en": "Bordeaux Caramelized Canelé"
+  },
+  "phonetic": {
+    "ipa": "/kan.le də bɔʁ.do/",
+    "vi_read": "Ca-nơ-lê đơ Boóc-đô",
+    "search_ascii": "canele de bordeaux banh vo caramel rhum vani nouvelle aquitaine"
+  },
+  "time": "65' (+ủ)",
+  "servings": "12",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 0,
+      "umami": 1,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Vỏ Nâu Đậm Giòn & Lõi Mềm Vani",
+        "fr": "Croûte Caramélisée & Cœur Tendre",
+        "en": "Dark Crisp Shell & Custardy Core"
+      },
+      "note": {
+        "vi": "Di sản ngọt ngào gắn liền với nghề vang Bordeaux: lòng trắng dùng để lọc trong rượu vang, còn lòng đỏ trứng hòa cùng vani Bourbon và rhum thành bánh Canelé!",
+        "fr": "Né du collage des vins de Bordeaux au blanc d'œuf : les jaunes restants devinrent ces joyaux caramélisés vanille-rhum.",
+        "en": "Born from Bordeaux winemakers clarifying wine with egg whites—the leftover yolks became rum-vanilla caramelized Canelés!"
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Sữa tươi nguyên kem không đường",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men (50 g cho bột + 25 g quét khuôn)",
+      "fr": "Beurre doux (pâte + moules)",
+      "en": "Unsalted butter (batter + molds)",
+      "amount": "75 g"
+    },
+    {
+      "vi": "Trứng gà (2 quả nguyên + 2 lòng đỏ)",
+      "fr": "2 œufs entiers + 2 jaunes",
+      "en": "2 whole eggs + 2 egg yolks",
+      "amount": "4 cái"
+    },
+    {
+      "vi": "Đường cát mịn & Bột mì đa dụng T55",
+      "fr": "Sucre semoule et farine T55",
+      "en": "Fine sugar & all-purpose flour",
+      "amount": "200 g + 125 g"
+    },
+    {
+      "vi": "Quả vani Bourbon rạch đôi (hoặc 2 tsp vani)",
+      "fr": "1 gousse de vanille Bourbon",
+      "en": "1 split Bourbon vanilla pod",
+      "amount": "1 quả"
+    },
+    {
+      "vi": "Rượu Rhum nâu (hoặc thay không cồn)",
+      "fr": "Rhum ambré (ou sans alcool)",
+      "en": "Dark amber rum (or 0% swap)",
+      "amount": "3 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng Rhum → Thay 3 tbsp rhum bằng 2 tbsp nước cam tươi + 1/2 tsp vỏ cam bào + thêm 1/2 tsp vani Bourbon thơm ấm!",
+      "fr": "Sans alcool → Remplacez le rhum par 2 c.à.s de jus d'orange, zeste d'orange fin et une pointe de vanille en plus.",
+      "en": "Alcohol-free → Replace dark rum with 2 tbsp fresh orange juice + fine orange zest + ½ tsp extra vanilla."
+    },
+    {
+      "vi": "Không có khuôn đồng → Dùng khuôn thép carbon/nhôm đúc chống dính quét dày bơ lạnh rồi cấp đông 10 phút là lên vỏ giòn!",
+      "fr": "Sans moules en cuivre → Des moules en métal épais bien beurrés et passés au congélateur donnent une belle croûte.",
+      "en": "No copper molds → Heavy carbon-steel or cast-aluminum molds brushed with butter and chilled crisp almost like copper."
+    },
+    {
+      "vi": "Bắt buộc ủ bột 12–24 giờ ngăn mát → Bọt khí lắng hết và bột nở đều giúp bánh không bị trào phồng thành núi lửa khi nướng!",
+      "fr": "Repos de la pâte → 12 à 24 h au réfrigérateur sont indispensables pour éviter que le canelé ne déborde au four.",
+      "en": "Mandatory rest → Chilling batter 12–24 hours eliminates air bubbles so Canelés bake flat-bottomed without volcanoing."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Đun sữa tươi, 50 g bơ và quả vani rạch cạo hạt đến vừa chớm sôi mép nồi; tắt bếp ủ 10 phút cho dậy hương vani.",
+      "fr": "Portez à frémissement lait, 50 g de beurre et vanille grattée ; laissez infuser 10 min hors du feu.",
+      "en": "Scald milk, 50 g butter, and scraped vanilla pod; remove from heat and steep 10 min."
+    },
+    {
+      "num": 2,
+      "icon": "whisk",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn đều bột mì và 200 g đường trong tô lớn; cho 2 trứng + 2 lòng đỏ vào khuấy vừa quyện (tránh đánh nổi bọt như bánh bông lan).",
+      "fr": "Mélangez farine et sucre, ajoutez œufs et jaunes en remuant doucement sans fouetter d'air.",
+      "en": "Whisk flour and sugar together; stir in whole eggs and yolks gently without whipping in air."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Vớt vỏ vani, rót từ từ sữa bơ ấm vào tô bột khuấy mịn như bột bánh kếp; chờ nguội hẳn rồi khuấy 3 tbsp rhum nâu (hoặc nước cam vỏ cam).",
+      "fr": "Versez le lait tiède progressivement en pâte à crêpes lisse ; ajoutez le rhum une fois refroidi.",
+      "en": "Slowly whisk warm vanilla milk into batter until crêpe-smooth; once cool, stir in rum (or orange swap)."
+    },
+    {
+      "num": 4,
+      "icon": "clock",
+      "badge": "12h",
+      "image": "steps/step_4.png",
+      "vi": "Bọc kín tô bột ủ trong ngăn mát tủ lạnh 12–24 giờ; trước khi nướng lấy ra khuấy nhẹ cho đồng nhất và để về nhiệt độ phòng.",
+      "fr": "Réfrigérez la pâte 12 à 24 h ; remuez doucement sans mousser avant de garnir les moules.",
+      "en": "Refrigerate batter 12–24 hrs; gently stir smooth and let come toward room temp before baking."
+    },
+    {
+      "num": 5,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Quét thật kỹ bơ lạnh lên 12 khuôn Canelé kim loại rồi cất ngăn đá 10 phút; rót bột cách miệng khuôn 5 mm (không đổ đầy miệng).",
+      "fr": "Beurrez soigneusement les 12 moules métalliques, placez 10 min au congélateur puis remplissez à 5 mm du bord.",
+      "en": "Brush 12 metal Canelé molds well with butter, freeze 10 min, and fill to 5 mm below the rims."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "58'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò nóng sẵn 240°C trong 12 phút tạo sốc caramel, rồi hạ 180°C nướng tiếp 45–48 phút cho vỏ nâu gụ đậm; gõ khuôn lấy bánh nóng!",
+      "fr": "Cuisez 12 min à 240°C puis 45–48 min à 180°C jusqu'à robe acajou foncé ; démoulez encore brûlants !",
+      "en": "Bake 12 min at 240°C for thermal caramelization, then 45–48 min at 180°C until deep mahogany; unmold hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Đừng sợ thấy mặt bánh màu nâu gỗ gụ đậm! Đó không phải bị cháy mà là lớp vỏ caramel đặc trưng — lấy bánh ra gõ ngay khỏi khuôn để vỏ nguội giòn rụm trong không khí.",
+    "fr": "La couleur acajou foncé est la signature du vrai Canelé : démoulez chaud sur grille pour que la croûte devienne croquante !",
+    "en": "Deep mahogany color is the badge of an authentic Canelé—unmold hot onto a rack so the shell cools glass-crisp!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon tuyệt đỉnh nhất trong vòng 4–6 giờ sau khi nướng khi vỏ ngoài giòn rụm đối lập ruột mềm dai thơm vani.",
+      "fr": "Idéal dégusté dans les 6 heures : croûte croquante au caramel et cœur tendre de flan parfumé.",
+      "en": "At its absolute peak within 6 hours of baking—crackling shell against warm custardy vanilla center."
+    },
+    {
+      "vi": "Hoàn hảo bên tách trà chiều Earl Grey hoặc ly cà phê phin/Espresso sáng.",
+      "fr": "Délicieux avec un café espresso ou un thé noir de l'après-midi.",
+      "en": "Peerless beside an afternoon Earl Grey tea or a bold morning espresso."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

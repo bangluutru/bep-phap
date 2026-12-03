@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 1 · Alsace & Lorraine: Nồi Gốm & Vang Trắng",
+    "fr": "Chap. 1 · Alsace & Lorraine : Terres de Riesling",
+    "en": "Ch.1 · Alsace & Lorraine: Riesling & Clay Pots"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Alsace & Lorraine: Nồi Gốm & Vang Trắng",
+    "fr": "CH.1 · Alsace & Lorraine : Terres de Riesling",
+    "en": "CH.1 · Alsace & Lorraine: Riesling & Clay Pots"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Alsace &…",
+    "fr": "Ch.1 · Alsace &…",
+    "en": "Ch.1 · Alsace &…"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "choucroute-garnie-alsacienne",
+    "baeckeoffe-trois-viandes",
+    "spaetzle-au-beurre-alsace",
+    "tarte-a-l-oignon-alsacienne"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · ĐÔNG – TRUNG · LYON & ALPS",
+      "fr": "CHAPITRE 1 · EST, BOURGOGNE & ALPES",
+      "en": "CHAPTER 1 · EAST, BURGUNDY, LYON & ALPS"
+    },
+    "title": {
+      "vi": "Alsace & Lorraine: Nồi Gốm & Vang Trắng",
+      "fr": "Alsace & Lorraine : Terres de Riesling",
+      "en": "Alsace & Lorraine: Riesling & Clay Pots"
+    },
+    "lead": {
+      "vi": "Choucroute Garnie bắp cải muối, nồi hầm Baeckeoffe, mì tươi Spätzle xào bơ và bánh tart hành tây ấm",
+      "fr": "Choucroute garnie, Baeckeoffe aux trois viandes, Spätzle au beurre et Tarte à l'oignon",
+      "en": "Classic Choucroute Garnie, three-meat Baeckeoffe, buttered Spätzle, and warm Alsace onion tart"
+    },
+    "landmark_name": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "landmark_place": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "story": {
+      "vi": "Cải muối lên men, quả bách xù (Genièvre), vang trắng Riesling và gốm đất nung tạo nên dấu ấn ấm áp của Grand Est.",
+      "fr": "Chou fermenté, baies de genièvre, Riesling sec et poteries de Soufflenheim signent l'Alsace.",
+      "en": "Tangy fermented cabbage, juniper berries, dry Riesling, and clay slow-cooking define Grand Est."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bắp cải muối chua (Sauerkraut / Choucroute)",
+        "Thịt bò bắp + Thịt nạc vai heo (400 g mỗi loại)",
+        "Bột mì đa dụng (T55)"
+      ],
+      "fr": [
+        "Choucroute crue ou au naturel",
+        "Bœuf à braiser + échine de porc",
+        "Farine T55"
+      ],
+      "en": [
+        "Raw or jarred sauerkraut",
+        "Braising beef + pork shoulder",
+        "All-purpose flour"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Cải muối lên men, quả bách xù (Genièvre), vang trắng Riesling và gốm đất nung tạo nên dấu ấn ấm áp của Grand Est.</span>",
+      "fr": "<b>Note chap. 1 :</b><span>Chou fermenté, baies de genièvre, Riesling sec et poteries de Soufflenheim signent l'Alsace.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Tangy fermented cabbage, juniper berries, dry Riesling, and clay slow-cooking define Grand Est.</span>"
+    },
+    "card_descs": {
+      "choucroute-garnie-alsacienne": {
+        "vi": "Núi bắp cải muối chua om thơm vang trắng Riesling và quả bách xù, phủ đầy xúc xích Strasbourg, ba chỉ xông…",
+        "fr": "Chou fermenté mijoté au Riesling et genièvre, couronné de saucisses de Strasbourg, lard fumé et pommes vapeur",
+        "en": "Riesling-and-juniper braised sauerkraut piled high with smoked bacon, Strasbourg sausages, pork, and steamed potatoes"
+      },
+      "baeckeoffe-trois-viandes": {
+        "vi": "Thịt bò, heo, cừu ướp vang trắng Alsace xếp tầng xen kẽ lát khoai tây, boa-rô hầm chậm 2.5 giờ thơm lừng cả…",
+        "fr": "Bœuf, porc et agneau marinés au vin blanc d'Alsace, mijotés en strates de pommes de terre et poireaux",
+        "en": "Beef, pork, and lamb marinated in Alsace white wine, slow-baked between layers of potatoes and sweet leeks"
+      },
+      "spaetzle-au-beurre-alsace": {
+        "vi": "Những sợi mì trứng tươi làm tay trong 15 phút mềm dai sật, áp chảo bơ nâu vàng giòn cạnh thơm hương nhục đậu…",
+        "fr": "Pâtes fraîches aux œufs façonnées minute, poêlées au beurre noisette avec une pointe de muscade",
+        "en": "Homemade 15-minute tender egg dumplings pan-crisped in nutty brown butter with freshly grated nutmeg"
+      },
+      "tarte-a-l-oignon-alsacienne": {
+        "vi": "Họ hàng đậm đà của Quiche Lorraine: thảm hành tây vàng om ngọt như mật quyện thịt xông khói và kem trứng…",
+        "fr": "Cousine alsacienne de la quiche : fondue d'oignons dorés, lardons fumés et migaine crémeuse sur pâte brisée",
+        "en": "Alsace cousin to Quiche Lorraine: sweet slow-melted golden onions, smoky bacon, and nutmeg custard in crisp pastry"
+      }
+    }
+  }
+}

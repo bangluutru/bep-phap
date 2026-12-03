@@ -1,0 +1,216 @@
+{
+  "id": "veau-aux-olives-corse",
+  "chapter_id": "04-mediterranean-corsica",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "corse"
+  ],
+  "regional_region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "regional",
+  "heritage_tags": [
+    "braise_cocotte",
+    "mother_sauce"
+  ],
+  "origin_place": {
+    "vi": "Ajaccio & Làng Núi Đảo Corse",
+    "fr": "Ajaccio & Villages Corses · Corse",
+    "en": "Ajaccio & Mountain Villages · Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Đảo Corse",
+    "fr": "Midi & Corse · Île de Beauté",
+    "en": "Mediterranean South · Corsica"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "vi": "Thu – Đông – Xuân",
+    "fr": "Automne – Printemps",
+    "en": "Autumn – Spring"
+  },
+  "title": {
+    "vi": "Thịt Bê/Bò Hầm Ô-Liu Đảo Corse",
+    "fr": "Sauté de Veau aux Olives Corse",
+    "en": "Corsican Olive & Herb Stew"
+  },
+  "phonetic": {
+    "ipa": "/vo o.z‿ɔ.liv kɔʁs/",
+    "vi_read": "Vô ô-dô-líp Coóc-xơ",
+    "search_ascii": "veau aux olives corse thit be bo ham o liu dao corse maquis"
+  },
+  "time": "85'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Hương Thảo Mộc Rừng Maquis & Ô-Liu",
+        "fr": "Parfums du Maquis & Olives Vertes",
+        "en": "Wild Maquis Herbs & Briny Olives"
+      },
+      "note": {
+        "vi": "Món hầm trứ danh của Đảo Ngọc Corse: thịt bê/bò mềm mọng quyện vị mặn thanh của ô-liu xanh, cà chua chín, vỏ cam và rừng thảo mộc Địa Trung Hải.",
+        "fr": "Grand classique familial corse : viande fondante, olives vertes dessalées, tomates, herbes du maquis et touche d'agrumes.",
+        "en": "Beloved Corsican Sunday stew: tender meat simmered with green olives, ripe tomatoes, wild herbs, and a whisper of orange zest."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt bê nạc vai (hoặc nạc vai bò/heo) cắt khối",
+      "fr": "Épaule de veau (ou bœuf tendre) en cubes",
+      "en": "Veal shoulder or tender beef cubes",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Ô-liu xanh nguyên hạt hoặc tách hạt",
+      "fr": "Olives vertes dénoyautées",
+      "en": "Pitted green olives",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Thịt heo muối Pancetta/Ba chỉ xông khói",
+      "fr": "Pancetta ou poitrine fumée en dés",
+      "en": "Diced pancetta or smoky bacon",
+      "amount": "80 g"
+    },
+    {
+      "vi": "Cà chua băm nhuyễn (hoặc hộp cà chua Ý)",
+      "fr": "Tomates concassées mûres",
+      "en": "Crushed ripe tomatoes",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Hành tây, 3 tép tỏi, vỏ cam tươi & Herbes",
+      "fr": "Oignon, ail, zeste d'orange et herbes",
+      "en": "Onion, garlic, orange peel & herbs",
+      "amount": "1 bộ"
+    },
+    {
+      "vi": "Vang trắng khô Corse (hoặc thay 0% cồn)",
+      "fr": "Vin blanc sec (ou bouillon citronné)",
+      "en": "Dry white wine (or 0% swap)",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Dầu olive EVOO, 1 tbsp bột mì & nước hầm",
+      "fr": "Huile d'olive, farine et bouillon",
+      "en": "Olive oil, 1 tbsp flour & stock",
+      "amount": "2 tbsp + 200 ml"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thịt bê (Veau) → Thay bằng bê non, bắp bò mềm (+25 phút hầm) hoặc nạc vai heo vân mỡ (hầm 55 phút) đều ngọt thịt tuyệt vời.",
+      "fr": "Veau → Remplacez par du paleron de bœuf tendre (+25 min) ou de l'échine de porc (55 min) avec un résultat fondant.",
+      "en": "Veal → Tender beef chuck (+25 min) or marbled pork shoulder (55 min) braises wonderfully in this Corsican sauce."
+    },
+    {
+      "vi": "Chần ô-liu giảm mặn → Mẹo đảo Corse: luộc sơ ô-liu nước sôi 3 phút rồi vớt ráo trước khi thả vào nồi để xốt không mặn gắt!",
+      "fr": "Blanchir les olives → Faites bouillir les olives 3 min à l'eau claire puis égouttez pour ôter l'excès de saumure !",
+      "en": "Blanch olives → Simmer green olives 3 min in plain water and drain first so the stew stays balanced, never overly salty!"
+    },
+    {
+      "vi": "Không dùng vang trắng → Thay bằng 150 ml nước hầm gà + 1 tsp giấm táo + 1 dải vỏ cam vàng tươi giữ trọn hương đảo Corse.",
+      "fr": "Sans alcool → Utilisez 150 ml de bouillon clair + 1 c.à.c de vinaigre de cidre + un zeste d'orange frais.",
+      "en": "Alcohol-free → Swap wine for 150 ml light stock + 1 tsp cider vinegar + a fresh strip of orange zest."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Đun sôi nồi nước nhỏ chần 150 g ô-liu xanh trong 3 phút để xả bớt nước muối ngâm, vớt ra để ráo.",
+      "fr": "Blanchissez les olives vertes 3 min dans l'eau bouillante pour les dessaler, puis égouttez.",
+      "en": "Blanch green olives in boiling water 3 min to tame excess brine, then drain well."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Áp chảo thịt heo muối/ba chỉ xông khói trong 2 tbsp dầu olive 3 phút, vớt ra; cho các khối thịt bê/bò lau khô vào đảo lửa lớn 5 phút cho vàng cạnh.",
+      "fr": "Faites revenir la pancetta 3 min, réservez ; saisissez les cubes de viande bien secs 5 min jusqu'à dorure.",
+      "en": "Brown diced bacon 3 min and set aside; sear dried meat cubes 5 min over high heat until golden."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Hạ lửa vừa xào hành tây và tỏi băm 3 phút; rắc 1 tbsp bột mì đảo 1 phút rồi rưới 150 ml vang trắng khô tẩy sạch lớp cháy đáy nồi.",
+      "fr": "Suez oignon et ail 3 min, singez d'une cuillère de farine puis déglacez au vin blanc sec.",
+      "en": "Sweat onion and garlic 3 min, dust with flour 1 min, then deglaze with dry white wine."
+    },
+    {
+      "num": 4,
+      "icon": "cocotte",
+      "badge": "55'",
+      "image": "steps/step_4.png",
+      "vi": "Cho thịt, thịt xông khói, cà chua băm, 200 ml nước hầm, cỏ xạ hương, lá hương thảo và 1 dải vỏ cam vào nồi; đậy vung hầm nhỏ lửa 50–55 phút.",
+      "fr": "Ajoutez viande, tomates, bouillon, thym, romarin et zeste d'orange ; couvrez et mijotez 50–55 min.",
+      "en": "Add meat, bacon, crushed tomatoes, stock, thyme, rosemary, and orange strip; cover and simmer 50–55 min."
+    },
+    {
+      "num": 5,
+      "icon": "cocotte",
+      "badge": "15'",
+      "image": "steps/step_5.png",
+      "vi": "Thả 150 g ô-liu xanh đã chần vào nồi hầm tiếp 15 phút (mở hé vung nếu xốt còn loãng) cho vị ô-liu hòa quyện với cà chua thảo mộc.",
+      "fr": "Ajoutez les olives blanchies et poursuivez la cuisson 15 min à demi-couvert pour napper la viande.",
+      "en": "Stir in blanched green olives and simmer 15 min partially covered so olives infuse the tomato sauce."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Vớt bỏ vỏ cam và cành thảo mộc, nêm lại tiêu đen mới xay (chỉ thêm muối nếu cần) và rắc mùi tây tươi trước khi dọn nóng.",
+      "fr": "Retirez zeste et branches d'herbes, poivrez généreusement et parsemez de persil frais.",
+      "en": "Discard orange strip and herb stems, season with cracked black pepper, scatter fresh parsley, and serve hot."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Một dải vỏ cam nhỏ (cắt mỏng không dính phần cùi trắng đắng) là bí mật đảo Corse làm cả nồi thịt hầm bừng lên hương nắng Địa Trung Hải!",
+    "fr": "Un simple ruban de zeste d'orange sans blanc parfume tout le ragoût d'une touche solaire typiquement corse !",
+    "en": "One thin strip of orange peel (no bitter white pith) lifts the entire Corsican braise with sunlit aroma!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dọn nóng cùng cơm trắng, mì ống bản dẹt (Tagliatelle) hoặc bột ngô nấu kem Polenta kiểu đảo Corse.",
+      "fr": "Servez traditionnellement avec une polenta crémeuse, des pâtes fraîches ou du riz blanc.",
+      "en": "Traditionally served over creamy polenta, fresh pasta, or fluffy steamed white rice."
+    },
+    {
+      "vi": "Nếm vị mặn bùi của trái ô-liu xanh quyện miếng thịt mềm rục và xốt cà chua thảo mộc vô cùng đưa cơm.",
+      "fr": "Le contraste entre la viande fondante et les olives parfumées aux herbes est irrésistible.",
+      "en": "Every spoonful balances tender meat, briny green olives, and fragrant herb-tomato sauce."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

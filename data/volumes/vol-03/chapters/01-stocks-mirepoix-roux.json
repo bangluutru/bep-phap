@@ -1,0 +1,111 @@
+{
+  "id": "01-stocks-mirepoix-roux",
+  "number": 1,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 1 · Nước Hầm Fond, Mirepoix & 3 Cấp Roux",
+    "fr": "Chap. 1 · Fonds de Cuisine, Mirepoix & Roux",
+    "en": "Ch.1 · Stocks, Mirepoix & 3-Stage Roux"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Fond Gà, Fond Bò Nâu, Fumet Cá & Court-Bouillon/Roux",
+    "fr": "CH.1 · Fond Blanc, Fond Brun, Fumet & Roux",
+    "en": "CH.1 · Chicken Stock, Brown Stock, Fumet & Roux"
+  },
+  "pill_label": {
+    "vi": "Ch.1 Fond & Roux",
+    "fr": "Ch.1 Fonds",
+    "en": "Ch.1 Stocks"
+  },
+  "region": {
+    "vi": "Nền Móng Bếp Pháp · Paris",
+    "fr": "Bases Françaises · Paris",
+    "en": "French Foundations · Paris"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "fond-blanc-de-volaille",
+    "fond-brun-de-boeuf",
+    "fumet-de-poisson",
+    "court-bouillon-et-roux"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · NỀN MÓNG HƯƠNG VỊ BẾP PHÁP",
+      "fr": "CHAPITRE 1 · LES FONDATIONS DU GOÛT",
+      "en": "CHAPTER 1 · FOUNDATIONS OF FLAVOR"
+    },
+    "title": {
+      "vi": "Nước Hầm Fond Trong Veo\n& Ba Cấp Độ Roux",
+      "fr": "Fonds Limpides\n& Les Trois Roux",
+      "en": "Crystal-Clear Stocks\n& Three Stages of Roux"
+    },
+    "lead": {
+      "vi": "Bốn nền móng vạn năng biến mọi món hầm, súp và xốt tại nhà đạt đẳng cấp nhà hàng mà không cần hạt nêm công nghiệp.",
+      "fr": "Quatre bases polyvalentes pour réussir soupes, mijotés et sauces sans aucun bouillon industriel.",
+      "en": "Four versatile kitchen foundations that elevate home soups, braises, and sauces without packaged cubes."
+    },
+    "landmark_name": {
+      "vi": "Bếp Chảo Đồng Cổ Điển Paris",
+      "fr": "Cuisines de Paris & Cuivres",
+      "en": "Classic Parisian Copper Kitchens"
+    },
+    "landmark_place": {
+      "vi": "Paris · Île-de-France",
+      "fr": "Paris · Île-de-France",
+      "en": "Paris · Île-de-France"
+    },
+    "story": {
+      "vi": "Chỉ cần xương gà, xương bò, xương cá và tỷ lệ vàng Mirepoix 2:1:1 ninh liu riu, căn bếp của bạn đã sở hữu nguồn Umami tự nhiên nhất thế giới.",
+      "fr": "Avec os, mirepoix 2:1:1 et cuisson douce, votre cuisine dispose du plus pur umami naturel.",
+      "en": "With bones, 2:1:1 mirepoix, and gentle heat, your kitchen commands nature's purest savory depth."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Mirepoix 2 Hành : 1 Cà rốt : 1 Cần",
+        "Bouquet Garni buộc dây",
+        "Xương gà, bò, cá & Bơ–Bột"
+      ],
+      "fr": [
+        "Mirepoix 2:1:1",
+        "Bouquet Garni",
+        "Os & Beurre-Farine"
+      ],
+      "en": [
+        "2:1:1 Mirepoix",
+        "Bouquet Garni",
+        "Bones & 1:1 Butter-Flour"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Đừng bao giờ đun sôi sùng sục nồi Fond!</b><span>Nước chỉ lăn tăn nhẹ giúp collagen tiết ra mà nước vẫn trong veo như hổ phách.</span>",
+      "fr": "<b>Frémissement doux uniquement !</b><span>Un bouillon calme reste limpide et riche en collagène.</span>",
+      "en": "<b>Never boil a stock hard!</b><span>A gentle shiver extracts velvety gelatin while keeping the broth crystal clear.</span>"
+    },
+    "card_descs": {
+      "fond-blanc-de-volaille": {
+        "vi": "Nước hầm xương gà trong veo không muối, nền của Velouté và mọi món súp trắng.",
+        "fr": "Bouillon de volaille clair non salé, base des veloutés et soupes.",
+        "en": "Crystal-clear unsalted chicken stock anchoring Velouté and white braises."
+      },
+      "fond-brun-de-boeuf": {
+        "vi": "Xương bò và Mirepoix nướng vàng nâu hầm chậm tạo cốt nâu đậm giàu collagen.",
+        "fr": "Os de bœuf et mirepoix rôtis longuement mijotés en fond brun corsé.",
+        "en": "Roasted beef bones and mirepoix simmered into dark gelatin-rich brown stock."
+      },
+      "fumet-de-poisson": {
+        "vi": "Nước hầm xương cá trắng nấu nhanh 25 phút thơm vang trắng và hành boa-rô.",
+        "fr": "Bouillon express de poissons blancs (25 min) au vin blanc et poireau.",
+        "en": "Delicate 25-minute white-fish stock scented with leek and dry white wine."
+      },
+      "court-bouillon-et-roux": {
+        "vi": "Nước chần hải sản chua thanh & hướng dẫn chuẩn 3 cấp độ Roux trắng – vàng – nâu.",
+        "fr": "Court-bouillon aromatique pour poissons et maîtrise des 3 stades du roux.",
+        "en": "Aromatic poaching liquid for seafood plus masterclass in white, blond, and brown roux."
+      }
+    }
+  }
+}

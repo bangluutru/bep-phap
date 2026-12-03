@@ -1,0 +1,216 @@
+{
+  "id": "ratatouille-provencale",
+  "chapter_id": "03-family-table",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic",
+    "braise_cocotte"
+  ],
+  "origin_place": {
+    "vi": "Thành phố biển Nice · Provence",
+    "fr": "Nice · Provence-Alpes-Côte d'Azur",
+    "en": "Nice · Provence-Côte d'Azur"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Provence-PACA",
+    "fr": "Midi Méditerranéen · Provence",
+    "en": "Mediterranean South · Provence"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "vi": "Hè – Đầu Thu",
+    "fr": "Été – Début Automne",
+    "en": "Summer – Early Autumn"
+  },
+  "title": {
+    "vi": "Rau Củ Hầm Thảo Mộc Ratatouille",
+    "fr": "Ratatouille Niçoise & Provençale",
+    "en": "Provençal Ratatouille"
+  },
+  "phonetic": {
+    "ipa": "/ʁa.ta.tuj pʁɔ.vɑ̃.sal/",
+    "vi_read": "Ra-ta-tui Pờ-rô-văng-xan",
+    "search_ascii": "ratatouille provencale sauce tomate xot me 5 rau cu ham provence nice"
+  },
+  "time": "50'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 3,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": -0.6,
+      "label": {
+        "vi": "Nắng Hè Provence · Xốt Mẹ #5",
+        "fr": "Soleil du Midi · Sauce Mère #5",
+        "en": "Provence Sun · Mother Sauce #5"
+      },
+      "note": {
+        "vi": "Bí quyết của bà nội vùng Nice: xào riêng từng loại rau củ bằng dầu olive cho ngọt cạnh rồi mới om chung trong Xốt Mẹ #5 Cà chua thảo mộc.",
+        "fr": "Le secret niçois : cuire chaque légume séparément à l'huile d'olive avant de les marier dans la Sauce Mère #5 Tomate.",
+        "en": "The Nice secret: sauté each summer vegetable separately in olive oil before melding them in Mother Sauce #5 tomato."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cà tím trái dài cắt khối 2.5 cm",
+      "fr": "Aubergines coupées en dés",
+      "en": "Eggplant cut into 2.5 cm cubes",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Bí ngòi xanh (hoặc xanh + vàng) cắt khối",
+      "fr": "Courgettes fermes en dés",
+      "en": "Firm zucchini cut into cubes",
+      "amount": "300 g"
+    },
+    {
+      "vi": "Ớt chuông đỏ và vàng bỏ hạt cắt vuông",
+      "fr": "Poivrons rouge et jaune en dés",
+      "en": "Red and yellow bell peppers",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Cà chua chín đỏ bóc vỏ thái hạt lựu",
+      "fr": "Tomates mûres pelées et concassées",
+      "en": "Ripe peeled diced tomatoes",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Hành tây thái múi & 3 tép tỏi băm",
+      "fr": "Oignon émincé et 3 gousses d'ail",
+      "en": "Sliced onion & 3 cloves garlic",
+      "amount": "1 củ + 3 tép"
+    },
+    {
+      "vi": "Dầu olive nguyên chất EVOO",
+      "fr": "Huile d'olive vierge extra",
+      "en": "Extra-virgin olive oil",
+      "amount": "5 tbsp"
+    },
+    {
+      "vi": "Herbes de Provence, húng quế & muối biển",
+      "fr": "Herbes de Provence, basilic, sel",
+      "en": "Herbes de Provence, basil & salt",
+      "amount": "1.5 tsp + ít lá"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Herbes de Provence → Tự phối 1/2 tsp cỏ xạ hương khô + 1/2 tsp lá hương thảo + 1/2 tsp oregano (mua dễ ở siêu thị hoặc cửa hàng làm bánh).",
+      "fr": "Herbes de Provence → Assemblez thym, romarin, sarriette et origan séchés en parts égales.",
+      "en": "Herbes de Provence → Mix dried thyme, rosemary, savory, and oregano in equal parts."
+    },
+    {
+      "vi": "Cà chua chín đỏ → Nếu mùa mưa cà chua Việt ít ngọt, dùng 1 hộp cà chua nguyên quả đóng hộp Ý/Pháp (400 g) cho xốt sánh đỏ tự nhiên.",
+      "fr": "Tomates hors saison → Remplacez par une boîte de 400 g de tomates pelées concassées de qualité.",
+      "en": "Out-of-season tomatoes → A 400 g tin of good peeled plum tomatoes gives sweet, deep color."
+    },
+    {
+      "vi": "Cà tím → Rắc nhẹ 1/2 tsp muối biển để nghỉ 10 phút rồi thấm khô trước khi xào giúp cà tím không hút nhiều dầu và giữ miếng chắc ngọt.",
+      "fr": "Aubergines → Faites dégorger 10 min avec une pincée de sel puis épongez pour éviter qu'elles boivent l'huile.",
+      "en": "Eggplant → Lightly salt cubes for 10 min and pat dry so they brown sweetly without soaking oil."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Cắt đều tay cà tím, bí ngòi và ớt chuông cỡ 2.5 cm; chần nhanh cà chua 30 giây trong nước sôi để bóc sạch vỏ và băm nhỏ.",
+      "fr": "Taillez aubergines, courgettes et poivrons en dés réguliers ; mondez et concassez les tomates.",
+      "en": "Dice eggplant, zucchini, and bell peppers evenly; blanch tomatoes 30 sec to slip skins, then chop."
+    },
+    {
+      "num": 2,
+      "icon": "flame",
+      "badge": "7'",
+      "image": "steps/step_2.png",
+      "vi": "Xào riêng cà tím với 2 tbsp dầu olive lửa vừa-lớn 6 phút cho cạnh xém vàng thơm mềm rồi trút ra đĩa.",
+      "fr": "Saisissez les aubergines seules dans 2 c.à.s d'huile d'olive 6 min jusqu'à belle dorure ; réservez.",
+      "en": "Sauté eggplant alone in 2 tbsp olive oil over medium-high heat 6 min until golden; set aside."
+    },
+    {
+      "num": 3,
+      "icon": "flame",
+      "badge": "6'",
+      "image": "steps/step_3.png",
+      "vi": "Xào riêng bí ngòi với 1 tbsp dầu olive 4 phút cho vừa chín tới còn giòn nhẹ, trút ra đĩa chung với cà tím.",
+      "fr": "Faites sauter les courgettes 4 min à feu vif pour qu'elles restent légèrement fermes ; réservez.",
+      "en": "Sear zucchini separately in 1 tbsp olive oil 4 min until lightly browned yet tender-crisp; set aside."
+    },
+    {
+      "num": 4,
+      "icon": "flame",
+      "badge": "7'",
+      "image": "steps/step_4.png",
+      "vi": "Xào hành tây và ớt chuông với 2 tbsp dầu olive 6 phút cho mềm ngọt, thêm tỏi băm đảo thơm 30 giây.",
+      "fr": "Faites fondre oignon et poivrons 6 min dans le reste d'huile, puis ajoutez l'ail 30 secondes.",
+      "en": "Cook onion and bell peppers in remaining 2 tbsp oil 6 min until sweet, adding garlic for 30 sec."
+    },
+    {
+      "num": 5,
+      "icon": "cocotte",
+      "badge": "15'",
+      "image": "steps/step_5.png",
+      "vi": "Cho cà chua băm, Herbes de Provence và 1 lá nguyệt quế đun sệt 8 phút thành Xốt Mẹ #5 Cà chua; trút cà tím, bí ngòi vào om nhẹ 10 phút.",
+      "fr": "Mijotez tomates et herbes 8 min en sauce tomate provençale, puis réunissez tous les légumes 10 min.",
+      "en": "Simmer tomatoes and herbs 8 min into Provençal tomato sauce, then fold in eggplant and zucchini 10 min."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Tắt bếp, nêm lại muối tiêu, rưới thêm 1 thìa dầu olive sống và rắc lá húng quế tươi xé tay; dùng nóng, ấm hay nguội đều ngon.",
+      "fr": "Hors du feu, rectifiez l'assaisonnement, ajoutez un filet d'huile crue et du basilic frais déchiré.",
+      "en": "Season off-heat, drizzle fresh olive oil, and tear sweet basil over top; delicious hot, warm, or chilled."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Đừng đổ tất cả rau củ vào nồi một lúc vì bí ngòi và cà chua sẽ tiết nước làm món thành súp luộc! Xào riêng từng mẻ chính là bí quyết nhà hàng Nice.",
+    "fr": "Ne jetez jamais tous les légumes ensemble au départ : les saisir séparément préserve leur parfum et évite l'eau !",
+    "en": "Never dump all vegetables in at once or they steam into watery mush—browning each batch separately is the Nice magic!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn nóng kèm trứng ốp la lòng đào, bánh mì Baguette nướng giòn hoặc làm món phụ kèm gà quay, cá áp chảo.",
+      "fr": "Délicieuse chaude avec un œuf au plat, du pain grillé, ou en garniture de volaille et poisson.",
+      "en": "Serve warm with a runny fried egg and crusty bread, or alongside roast chicken and seared fish."
+    },
+    {
+      "vi": "Để lạnh qua đêm ăn kiểu khai vị mát lịm giữa ngày hè nhiệt đới Việt Nam cực kỳ bắt vị!",
+      "fr": "Savoureuse aussi fraîche le lendemain en entrée d'été sur des tartines grillées.",
+      "en": "Chilled overnight on toasted bread, it makes a refreshing tropical-summer starter!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

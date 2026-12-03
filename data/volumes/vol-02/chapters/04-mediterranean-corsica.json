@@ -1,0 +1,111 @@
+{
+  "id": "04-mediterranean-corsica",
+  "number": 4,
+  "color": "#4A6B54",
+  "title": {
+    "vi": "Chương 4 · Nam Địa Trung Hải: Provence & Đảo Corse",
+    "fr": "Chap. 4 · Midi Méditerranéen : Provence & Corse",
+    "en": "Ch.4 · Mediterranean South: Provence & Corsica"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Bouillabaisse, Salade Niçoise, Bò Ô-Liu & Fiadone Corse",
+    "fr": "CH.4 · Bouillabaisse, Salade Niçoise, Veau aux Olives & Fiadone",
+    "en": "CH.4 · Bouillabaisse, Salade Niçoise, Corsican Veal & Fiadone"
+  },
+  "pill_label": {
+    "vi": "Ch.4 Provence–Corse",
+    "fr": "Ch.4 Midi–Corse",
+    "en": "Ch.4 South–Corsica"
+  },
+  "region": {
+    "vi": "Provence-Alpes-Côte d'Azur · Đảo Corse",
+    "fr": "Provence-Alpes-Côte d'Azur · Corse",
+    "en": "Provence-Côte d'Azur · Corsica"
+  },
+  "mentor_id": "mamie_solange_provence",
+  "recipes": [
+    "bouillabaisse-de-marseille",
+    "salade-nicoise",
+    "veau-aux-olives-corse",
+    "fiadone-corse"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_provence_corse.png",
+    "mentor_id": "mamie_solange_provence",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · NẮNG DẦU OLIVE, NGHỆ TÂY & ĐẢO XANH CORSE",
+      "fr": "CHAPITRE 4 · SOLEIL, SAFRAN ET ÎLE DE BEAUTÉ",
+      "en": "CHAPTER 4 · SUNLIT OLIVE OIL, SAFFRON & CORSICA"
+    },
+    "title": {
+      "vi": "Bờ Biển Provence\n& Đảo Ngọc Corse",
+      "fr": "Rivages de Provence\n& Île de Beauté Corse",
+      "en": "Provence Coast\n& Island of Corsica"
+    },
+    "lead": {
+      "vi": "Đới Dầu Olive rực rỡ nắng gió Địa Trung Hải: nồi súp cá nghệ tây Bouillabaisse Marseille, Salade Niçoise tươi mát cùng hai tinh hoa đảo Corse hiếm thấy.",
+      "fr": "Le Midi de l'huile d'olive : bouillabaisse safranée de Marseille, salade niçoise et deux trésors authentiques de Corse.",
+      "en": "The sunlit Olive Oil Belt: Marseille's saffron Bouillabaisse, vibrant Salade Niçoise, and two beloved treasures of Corsica."
+    },
+    "landmark_name": {
+      "vi": "Cảng Cổ Marseille, Oải Hương & Vịnh Đá Corse",
+      "fr": "Vieux-Port de Marseille & Calanques Corses",
+      "en": "Marseille Old Port & Corsican Coves"
+    },
+    "landmark_place": {
+      "vi": "Provence-Alpes-Côte d'Azur & Corse",
+      "fr": "Provence-Alpes-Côte d'Azur & Corse",
+      "en": "Provence-Côte d'Azur & Corsica"
+    },
+    "story": {
+      "vi": "Hương thì là tây Fennel, vỏ cam khô, nhụy nghệ tây và thảo mộc rừng Maquis đảo Corse thổi làn gió biển trong lành vào gian bếp gia đình.",
+      "fr": "Fenouil sauvage, zeste d'orange, safran et herbes du maquis corse apportent toute la lumière méditerranéenne à table.",
+      "en": "Wild fennel, orange peel, saffron threads, and Corsican maquis herbs bring Mediterranean sunshine right to your table."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Dầu Olive EVOO & Nhụy Nghệ Tây",
+        "Củ thì là tây Fennel & Ô-liu",
+        "Phô mai tươi & Chanh vàng Corse"
+      ],
+      "fr": [
+        "Huile d'olive & Safran",
+        "Fenouil & Olives vertes",
+        "Brocciu frais & Citron corse"
+      ],
+      "en": [
+        "EVOO & Saffron Threads",
+        "Fennel Bulb & Olives",
+        "Fresh Brocciu/Ricotta & Lemon"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Thả cá thịt chắc trước, cá mềm và tôm nghêu sau cùng!</b><span>Nước súp Bouillabaisse thơm nồng nghệ tây mà thịt cá vẫn săn ngọt hoàn hảo.</span>",
+      "fr": "<b>Pochez les poissons fermes d'abord, les délicats à la fin !</b><span>Chaque morceau garde sa juste tenue dans le bouillon safrané.</span>",
+      "en": "<b>Simmer firm fish first and delicate fillets last!</b><span>Every piece stays tender and sweet inside saffron Bouillabaisse.</span>"
+    },
+    "card_descs": {
+      "bouillabaisse-de-marseille": {
+        "vi": "Súp hải sản cá biển nấu nghệ tây, củ thì là tây, vỏ cam ăn cùng bánh mì phết xốt tỏi ớt Rouille (Marseille).",
+        "fr": "Soupe de poissons de roche au safran, fenouil et zeste d'orange servie avec sa rouille.",
+        "en": "Marseille's saffron-fennel-orange fish stew served with garlicky Rouille toast."
+      },
+      "salade-nicoise": {
+        "vi": "Salad mùa hè Nice gồm cá ngừ, trứng luộc lòng đào, đậu que giòn, ô-liu đen và dầu olive (Provence).",
+        "fr": "Salade d'été niçoise au thon, œufs mollets, haricots verts, tomates et olives noires.",
+        "en": "Vibrant summer Niçoise salad with tuna, jammy eggs, crisp green beans, and black olives."
+      },
+      "veau-aux-olives-corse": {
+        "vi": "Thịt bê/bò hầm ô-liu xanh, cà chua, thảo mộc rừng Maquis và vang trắng (Đảo Corse).",
+        "fr": "Sauté de veau corse mijoté aux olives vertes, tomates, thym-romarin et vin blanc.",
+        "en": "Corsican stew of tender veal or beef simmered with green olives, tomatoes, and maquis herbs."
+      },
+      "fiadone-corse": {
+        "vi": "Bánh phô mai tươi không bột mì nướng vàng thơm vỏ chanh vàng thanh mát (Đảo Corse).",
+        "fr": "Gâteau corse sans farine au brocciu frais et zeste de citron, léger et doré.",
+        "en": "Flourless golden Corsican cheesecake scented with bright fresh lemon zest."
+      }
+    }
+  }
+}

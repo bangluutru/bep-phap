@@ -1,0 +1,216 @@
+{
+  "id": "fondant-au-chocolat-coeur-coulant",
+  "chapter_id": "ch04",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "occitanie"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải & Corse",
+    "fr": "Midi Méditerranéen & Corse",
+    "en": "Mediterranean South & Corsica"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Bánh Sô-cô-la Tan Chảy (Coulant)",
+    "fr": "Fondant & Coulant au Chocolat Noir",
+    "en": "French Molten Chocolate Lava Cake"
+  },
+  "phonetic": {
+    "ipa": "/ku.lɑ̃ o ʃɔ.kɔ.la/",
+    "vi_read": "Cu-lăng ô Sô-cô-la",
+    "search_ascii": "fondant coulant moelleux au chocolat michel bras lava cake"
+  },
+  "time": "25'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.7,
+      "label": {
+        "vi": "Kỷ Luật Đếm Từng Phút Nướng",
+        "fr": "Cuisson Minute au Cœur Coulant",
+        "en": "Precision Minute-Count Baking"
+      },
+      "note": {
+        "vi": "Chỉ chênh 2 phút là từ suối tan chảy (Coulant) hóa bánh bông (Moelleux) — hãy thử nướng trước 1 khuôn để khớp lò nhà mình.",
+        "fr": "Deux minutes font toute la différence entre coulant et moelleux : testez un ramequin pour caler votre four.",
+        "en": "Two minutes separates molten lava from soft cake—test one ramekin first to calibrate your oven."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Sô-cô-la đen 70% chất lượng cao",
+      "fr": "Chocolat noir 70 %",
+      "en": "70% dark chocolate",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Bơ lạt (thêm 15 g phết khuôn)",
+      "fr": "Beurre doux",
+      "en": "Unsalted butter",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Trứng gà tươi (2 quả + 2 lòng đỏ)",
+      "fr": "Œufs + jaunes",
+      "en": "2 eggs + 2 yolks",
+      "amount": "4 phần"
+    },
+    {
+      "vi": "Đường cát trắng",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "65 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55)",
+      "fr": "Farine T55",
+      "en": "All-purpose flour",
+      "amount": "35 g"
+    },
+    {
+      "vi": "Bột ca cao (áo khuôn) & hoa muối biển",
+      "fr": "Cacao & fleur de sel",
+      "en": "Cocoa & flaky sea salt",
+      "amount": "1 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bí quyết 100% chảy nhân kiểu Michel Bras → Nhét 1 viên ganache (hoặc 1 ô sô-cô-la đen) đã cấp đông vào giữa khuôn bột — không bao giờ…",
+      "fr": "Cœur coulant garanti → Glisser un carré de chocolat ou une bille de ganache congelée au centre.",
+      "en": "Foolproof molten core → Tuck a frozen truffle or dark chocolate square into the center before baking."
+    },
+    {
+      "vi": "Áo khuôn bằng bột ca cao thay bột mì → Giúp lớp vỏ ngoài khi úp ngược có màu nâu sậm quyến rũ thay vì đốm bột trắng.",
+      "fr": "Chemiser au cacao → Évite les traces blanches de farine au démoulage pour un noir profond.",
+      "en": "Dust pans with cocoa → Coat buttered ramekins in cocoa powder instead of flour for sleek dark exteriors."
+    },
+    {
+      "vi": "Thêm 1 nhúm muối biển hoặc 1/2 tsp cà phê hòa tan → Tăng chiều sâu hương vị ca cao rõ rệt mà không cảm nhận mùi cà phê hay vị mặn.",
+      "fr": "Exhausteur de goût → Une pincée de fleur de sel ou de café instantané révèle tout le cacao.",
+      "en": "Flavor amplifier → A pinch of espresso powder or sea salt deepens dark chocolate dramatically."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Phết thật kỹ bơ mềm vào 4 khuôn ramekin (8 cm), rắc bột ca cao lắc đều phủ kín thành rồi cất khuôn vào tủ lạnh 10 phút.",
+      "fr": "Beurrer 4 ramequins, les chemiser de cacao en poudre et placer 10 min au frais.",
+      "en": "Butter 4 ramekins thoroughly, coat with cocoa powder, tap out excess, and chill 10 minutes."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Đun cách thủy 140 g sô-cô-la đen băm cùng 100 g bơ lạt đến khi tan chảy bóng mượt; nhấc xuống để ấm 45°C.",
+      "fr": "Faire fondre chocolat et beurre au bain-marie jusqu'à mélange lisse ; tiédir à 45 °C.",
+      "en": "Melt 140 g chopped dark chocolate and 100 g butter gently over simmering water; cool slightly to 45°C."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh 2 quả trứng, 2 lòng đỏ, 65 g đường và 1 nhúm muối khoảng 2 phút đến khi đặc sáng nhẹ.",
+      "fr": "Fouetter 2 œufs, 2 jaunes, 65 g de sucre et le sel 2 min jusqu'à consistance mousseuse.",
+      "en": "Whisk 2 whole eggs, 2 yolks, 65 g sugar, and a pinch of salt 2 minutes until pale and thick."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Rót sô-cô-la bơ ấm vào hỗn hợp trứng gấp nhẹ bằng phới dẹt, rồi rây 35 g bột mì trộn vừa đủ hết vết bột trắng.",
+      "fr": "Incorporer le chocolat tiède à la maryse puis la farine tamisée sans trop travailler.",
+      "en": "Fold warm chocolate-butter gently into eggs, then fold in sifted 35 g flour just until blended."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Rót bột đầy 3/4 vào 4 khuôn lạnh (có thể ấn thêm 1 ô sô-cô-la vào tâm); cất lạnh 20 phút cho bột định hình sẵn chờ nướng.",
+      "fr": "Remplir les ramequins aux trois quarts et réfrigérer 20 min avant d'enfourner.",
+      "en": "Divide batter 3/4 full into chilled ramekins (optional chocolate square in center); chill 20 min."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng ở lò nóng sẵn 205°C đúng 9–11 phút (mép bánh chín phồng nhưng tâm còn mềm rung); nghỉ đúng 1 phút rồi úp ngược ra đĩa ăn ngay!",
+      "fr": "Cuire 9–11 min à 205 °C (bords pris, centre souple) ; attendre 1 min, démouler et servir brûlant.",
+      "en": "Bake 9–11 min at 205°C until edges set while centers jiggle; rest 1 min, invert, and serve piping hot!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Bạn có thể trộn sẵn khuôn cất tủ lạnh từ chiều; khi khách vừa ăn xong món chính mới thả vào lò 10 phút là chuẩn nhà hàng sao Michelin!",
+    "fr": "Préparez les ramequins l'après-midi au frais et enfournez-les au moment de débarrasser le plat principal.",
+    "en": "Prep ramekins hours ahead in the fridge, then pop into the oven as you clear the main course!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn ngay giây phút vừa úp khuôn, đặt bên cạnh 1 viên kem vani lạnh và vài quả dâu hoặc mâm xôi cắt nhỏ.",
+      "fr": "Servir immédiatement avec une boule de glace vanille et quelques fruits rouges acidulés.",
+      "en": "Serve at once alongside cold vanilla ice cream and tart red berries."
+    },
+    {
+      "vi": "Dùng kèm xốt quả mâm xôi chua nhẹ (Coulis de framboise) hoặc lát cam tươi để giải béo hoàn hảo.",
+      "fr": "Magnifié par un coulis de framboises acidulé ou quelques suprêmes d'orange.",
+      "en": "Tangy raspberry coulis or fresh orange segments cut the molten chocolate beautifully."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lớp vỏ mỏng nóng hổi vừa chạm muỗng đã vỡ òa dòng suối sô-cô-la đen 70% sóng sánh đậm đặc thơm bơ",
+    "fr": "Une croûte fine qui cède sous la cuillère pour libérer un cœur brûlant de chocolat noir fluide",
+    "en": "Delicate warm chocolate crust yielding at the touch of a spoon to a rich flowing river of 70% dark chocolate"
+  },
+  "story": {
+    "vi": "Được siêu đầu bếp Michel Bras sáng tạo năm 1981 tại Laguiole (Occitanie) sau hai năm thử nghiệm lấy cảm hứng từ ly sô-cô-la nóng sau buổi trượt tuyết gia đình, trở thành món tráng miệng được sao chép khắp thế giới.",
+    "fr": "Inventé en 1981 par Michel Bras à Laguiole (Occitanie) en souvenir d'un chocolat chaud d'après-ski, devenu un classique mondial.",
+    "en": "Invented in 1981 by Chef Michel Bras in Laguiole (Occitanie), inspired by hot chocolate after family skiing—copied worldwide ever since."
+  }
+}

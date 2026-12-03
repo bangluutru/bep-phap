@@ -1,0 +1,225 @@
+{
+  "id": "paris-brest-praline",
+  "chapter_id": "ch02",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Vòng Kem Hạt Phỉ (Paris-Brest)",
+    "fr": "Paris-Brest à la Crème Mousseline Praliné",
+    "en": "Paris-Brest Hazelnut Praline Wheel"
+  },
+  "phonetic": {
+    "ipa": "/pa.ʁi bʁɛst/",
+    "vi_read": "Pa-ri Bơ-rét",
+    "search_ascii": "paris brest praline hazelnut choux wheel pastry cream"
+  },
+  "time": "80'",
+  "servings": "8",
+  "difficulty_level": 4,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Kem Mousseline & Hạt Rang Caramen",
+        "fr": "Crème Mousseline & Praliné Doré",
+        "en": "Mousseline & Roasted Praline"
+      },
+      "note": {
+        "vi": "Vị béo nhẹ của kem bơ đánh bông nâng hương hạt phỉ rang caramen lên tầng thơm bùi sâu lắng khó quên.",
+        "fr": "La légèreté de la mousseline révèle toute la profondeur torréfiée du praliné noisette.",
+        "en": "Whipped butter-enriched pastry cream elevates toasted caramelized hazelnuts into sheer Parisian luxury."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột Choux (nước/sữa 130 ml, bơ 60 g, bột 75 g…",
+      "fr": "Pâte à choux (1 fournée)",
+      "en": "Choux pastry batch",
+      "amount": "1 mẻ"
+    },
+    {
+      "vi": "Hạnh nhân lát + đường bột rắc mặt",
+      "fr": "Amandes effilées & sucre glace",
+      "en": "Sliced almonds & icing sugar",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Sữa tươi + 3 lòng đỏ + 50 g đường + 30 g bột bắp",
+      "fr": "Base crème pâtissière",
+      "en": "Pastry cream base",
+      "amount": "300 ml sữa"
+    },
+    {
+      "vi": "Xốt hạt phỉ caramen (Praliné Noisette)",
+      "fr": "Pâte de praliné noisette",
+      "en": "Hazelnut praline paste",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Bơ lạt mềm đánh bông (Mousseline)",
+      "fr": "Beurre doux pommade",
+      "en": "Softened unsalted butter",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Hạt phỉ (hoặc hạt điều/đậu phộng) rang",
+      "fr": "Noisettes torréfiées",
+      "en": "Roasted hazelnuts",
+      "amount": "30 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Tự làm Praliné cực thơm tại nhà → Thắng 70 g đường caramen bọc 70 g hạt phỉ (hoặc hạt điều/hạnh nhân rang), để nguội rồi xay nhuyễn…",
+      "fr": "Praliné maison → Caraméliser 70 g de noisettes avec 70 g de sucre puis mixer jusqu'à pâte fluide.",
+      "en": "DIY Praline → Caramelize 70 g toasted hazelnuts or cashews with 70 g sugar, cool, and blend into paste."
+    },
+    {
+      "vi": "Kem Mousseline không bị tách bơ → Luôn để kem trứng và bơ mềm CÙNG nhiệt độ phòng (~21°C) trước khi đánh hòa quyện.",
+      "fr": "Mousseline sans grain → Crème pâtissière et beurre doivent être exactement à 21 °C avant de fouetter.",
+      "en": "Silky mousseline → Both pastry cream and butter must be the exact same room temp (~21°C) before whipping."
+    },
+    {
+      "vi": "Phiên bản bánh vòng mini cá nhân → Bắt 8 vòng nhỏ đường kính 8 cm nướng giảm còn 25 phút cực dễ chia phần khi đãi khách!",
+      "fr": "Format individuel → Pocher 8 couronnes de 8 cm et cuire 25 min pour un dressage chic.",
+      "en": "Individual wheels → Pipe eight 8 cm mini rings and bake 25 min for effortless plating."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "13'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu 300 ml kem trứng Crème Pâtissière, tắt bếp trộn 110 g Praliné và 40 g bơ cho mịn bóng; bọc sát mặt để nguội về 21°C.",
+      "fr": "Cuire la crème pâtissière, incorporer 110 g de praliné et 40 g de beurre ; refroidir à 21 °C.",
+      "en": "Cook pastry cream, stir in 110 g praline paste and 40 g butter; cover directly and cool to 21°C."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_2.png",
+      "vi": "Làm 1 mẻ bột Choux đạt độ sệt chữ V. Vẽ vòng tròn đường kính 20 cm mặt sau giấy nến để làm chuẩn bắt bánh.",
+      "fr": "Préparer la pâte à choux au ruban en V ; tracer un cercle de 20 cm sous le papier cuisson.",
+      "en": "Make glossy V-ribbon choux dough; trace a 20 cm circle on the underside of baking parchment."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "13'",
+      "image": "steps/step_3.png",
+      "vi": "Bắt 2 vòng bột Choux sát nhau rồi chồng 1 vòng thứ 3 lên rãnh giữa (tạo dáng bánh xe dày đẹp); quét trứng rắc kín hạnh nhân lát.",
+      "fr": "Pocher deux cercles accolés puis un troisième dessus ; dorer à l'œuf et parsemer d'amandes effilées.",
+      "en": "Pipe two concentric rings side by side plus a third ring atop the seam; egg-wash and blanket with sliced almonds."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_4.png",
+      "vi": "Nướng 180°C trong 35–40 phút đến khi vòng bánh nở căng vàng sậm giòn rụm (không mở lò sớm); để nguội hoàn toàn trên rack.",
+      "fr": "Cuire 35–40 min à 180 °C jusqu'à croûte bien dorée et sèche ; refroidir sur grille.",
+      "en": "Bake 35–40 min at 180°C until deeply golden and crisp (keep door closed); cool completely on rack."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "13'",
+      "image": "steps/step_5.png",
+      "vi": "Đánh bông 100 g bơ mềm còn lại, rồi đánh lần lượt từng muỗng kem Praliné (21°C) vào tới khi kem Mousseline nhẹ xốp như mây.",
+      "fr": "Fouetter 100 g de beurre pommade puis ajouter la crème praliné cuillerée par cuillerée jusqu'à mousse aérienne.",
+      "en": "Whip remaining 100 g soft butter, then beat in 21°C praline pastry cream spoonful by spoonful until airy."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "13'",
+      "image": "steps/step_6.png",
+      "vi": "Xẻ ngang vòng bánh làm đôi, dùng đui sao bắt những bông hồng kem Mousseline cao đầy đặn, úp nắp bánh lên và rắc đường bột tuyết.",
+      "fr": "Couper la couronne en deux, pocher de généreuses rosaces de mousseline, reposer le chapeau et poudrer.",
+      "en": "Halve the wheel horizontally, pipe lavish rosettes of praline mousseline, replace almond lid, and dust with icing sugar."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Nhớ nướng vòng Choux đủ sậm màu vàng nâu — bánh còn trắng sẽ dễ bị ỉu và xẹp sau khi cắt!",
+    "fr": "N'ayez pas peur d'une belle couleur dorée foncée : une couronne pâle ramollit vite.",
+    "en": "Bake until deeply golden-brown—a pale choux wheel softens and sags the moment it cools."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt bằng dao răng cưa khi kem đã se mát 30 phút; tuyệt phẩm cùng trà đen Earl Grey hoặc cà phê sữa nóng.",
+      "fr": "Trancher au couteau-scie après 30 min au frais, idéal avec un thé Earl Grey ou un café.",
+      "en": "Slice with a serrated knife after 30 minutes chilled; sublime with Earl Grey tea or espresso."
+    },
+    {
+      "vi": "Lấy bánh khỏi tủ lạnh 15 phút trước khi cắt để kem Mousseline bơ mềm mịn tan ngay trên lưỡi.",
+      "fr": "Tempérer 15 min avant service pour que la mousseline praliné retrouve tout son fondant.",
+      "en": "Temper 15 minutes before slicing so butter-rich praline mousseline turns cloud-soft."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Vòng bánh Choux hình bánh xe đạp rắc hạnh nhân lát giòn, kẹp kem bơ hạt phỉ Praliné béo thơm ngất ngây",
+    "fr": "Couronne de pâte à choux aux amandes effilées, garnie d'une crème mousseline au praliné noisette",
+    "en": "Almond-crusted choux pastry wheel piped tall with velvety toasted-hazelnut praline mousseline cream"
+  },
+  "story": {
+    "vi": "Năm 1910, nghệ nhân Louis Durand tạo hình chiếc bánh tròn như bánh xe đạp để vinh danh giải đua xe đạp huyền thoại từ Paris đến thành phố cảng Brest (Bretagne) dài 1.200 km.",
+    "fr": "Créé en 1910 par Louis Durand en forme de roue de vélo pour célébrer la célèbre course cycliste Paris–Brest–Paris.",
+    "en": "Created in 1910 by pastry chef Louis Durand shaped like a bicycle wheel to honor the famed 1,200 km Paris–Brest race."
+  }
+}

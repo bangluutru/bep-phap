@@ -1,0 +1,216 @@
+{
+  "id": "tarte-a-l-oignon-alsacienne",
+  "chapter_id": "ch01",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Tart Hành Tây Kem Xông Khói (Tarte Oignon)",
+    "fr": "Tarte à l'Oignon Alsacienne (Zewelwai)",
+    "en": "Alsace Caramelized Onion & Bacon Tart"
+  },
+  "phonetic": {
+    "ipa": "/taʁt a lɔ.ɲɔ̃/",
+    "vi_read": "Tác-tơ a Lô-nhông",
+    "search_ascii": "tarte a l oignon alsacienne zewelwai quiche onion bacon cream"
+  },
+  "time": "80'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.3,
+      "label": {
+        "vi": "Om Hành Ngọt Dịu Không Cháy Khét",
+        "fr": "Fondue d'Oignons Blonds d'Alsace",
+        "en": "Slow Blond Onion Melting"
+      },
+      "note": {
+        "vi": "Đậy vung om 20 phút biến vị hăng của 750 g hành tây thành vị ngọt tự nhiên tinh tế hòa cùng kem trứng.",
+        "fr": "Vingt minutes à couvert transforment la force des oignons en douceur veloutée incomparable.",
+        "en": "Twenty gentle covered minutes convert sharp raw onions into natural caramelized sweetness."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đế bánh Pâte Brisée bơ (khuôn tart 24 cm)",
+      "fr": "Pâte brisée pur beurre (24 cm)",
+      "en": "All-butter shortcrust (24 cm)",
+      "amount": "1 tấm"
+    },
+    {
+      "vi": "Hành tây vàng (hoặc hành trắng ngọt) thái mỏng",
+      "fr": "Oignons jaunes finement émincés",
+      "en": "Thinly sliced yellow onions",
+      "amount": "750 g"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói cắt que nhỏ (Lardons)",
+      "fr": "Lardons fumés",
+      "en": "Smoked bacon lardons",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Trứng gà tươi + 180 ml kem Crème fraîche",
+      "fr": "3 œufs + crème fraîche entière",
+      "en": "3 eggs + crème fraîche",
+      "amount": "3 quả + 180 ml"
+    },
+    {
+      "vi": "Bơ lạt + 50 ml vang trắng khô (hoặc sữa)",
+      "fr": "Beurre + vin blanc sec (ou lait)",
+      "en": "Butter + white wine/milk",
+      "amount": "30 g + 50 ml"
+    },
+    {
+      "vi": "Hạt thì là Ba Tư (Caraway) hoặc nhục đậu khấu",
+      "fr": "Muscade (ou cumin des prés)",
+      "en": "Nutmeg or caraway seeds",
+      "amount": "1/4 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản Chay thanh tao → Bỏ thịt xông khói, tăng hành tây lên 900 g và rắc thêm 60 g phô mai Gruyère bào lên mặt trước khi nướng!",
+      "fr": "Version végétarienne → Supprimer les lardons et parsemer de 60 g de Gruyère ou Comté râpé.",
+      "en": "Vegetarian version → Skip bacon, increase onions to 900 g, and scatter 60 g grated Comté on top."
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Bỏ 50 ml vang trắng, thay bằng 50 ml sữa tươi hòa vào kem trứng Migaine càng béo mịn!",
+      "fr": "Sans alcool → Remplacer les 50 ml de vin blanc par du lait entier dans la migaine.",
+      "en": "0% alcohol swap → Swap white wine for 50 ml whole milk in the savory egg custard."
+    },
+    {
+      "vi": "Đế bánh không bị ướt mềm → Luôn nướng mù đế Pâte Brisée 10 phút trước ở 190°C và để hành xào nguội bớt trước khi đổ hỗn hợp trứng.",
+      "fr": "Fond croustillant → Précuire la pâte à blanc 10 min à 190 °C avant de garnir.",
+      "en": "Crisp crust rule → Always blind-bake the shortcrust 10 min first and cool sautéed onions slightly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "13'",
+      "image": "steps/step_1.png",
+      "vi": "Lót vỏ Pâte Brisée vào khuôn tart 24 cm, châm đáy bằng nĩa, cất lạnh 15 phút rồi nướng mù có lót giấy + đậu nén ở 190°C trong 10 phút.",
+      "fr": "Foncer un moule de 24 cm en pâte brisée, piquer et cuire à blanc lestée 10 min à 190 °C.",
+      "en": "Line a 24 cm tart pan with shortcrust, dock, chill 15 min, and blind-bake weighted 10 min at 190°C."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_2.png",
+      "vi": "Đảo giòn nhẹ 120 g thịt ba chỉ xông khói trên chảo rộng rồi vớt ra đĩa để riêng, giữ lại phần mỡ thơm trong chảo.",
+      "fr": "Faire rissoler les lardons fumés 3 min à sec puis réserver en gardant le gras dans la poêle.",
+      "en": "Crisp 120 g smoked bacon lardons 3 min in a wide skillet; remove bacon leaving savory drippings behind."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "13'",
+      "image": "steps/step_3.png",
+      "vi": "Thêm 30 g bơ vào chảo, xào 750 g hành tây thái lát mỏng với 1/2 tsp muối trên lửa nhỏ đậy vung 20 phút tới khi hành trong veo mềm ngọt như mứt (không cháy…",
+      "fr": "Faire fondre les oignons émincés 20 min à feu doux à couvert dans le beurre jusqu'à fondant blond.",
+      "en": "Cook 750 g sliced onions covered on low heat 20 min with butter and salt until translucent and jam-sweet."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "13'",
+      "image": "steps/step_4.png",
+      "vi": "Mở vung rưới 50 ml vang trắng (nếu dùng) đảo khô nước 3 phút cho dậy mùi, trộn lại thịt xông khói rồi để nguội ấm 5 phút.",
+      "fr": "Déglacer au vin blanc 3 min à sec, mélanger aux lardons et laisser tiédir 5 min.",
+      "en": "Uncover, add wine (if using) and cook dry 3 min; fold back bacon and cool 5 minutes."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "13'",
+      "image": "steps/step_5.png",
+      "vi": "Đánh đều 3 quả trứng, 180 ml kem Crème fraîche, 1/4 tsp nhục đậu khấu, muối và tiêu đen (hỗn hợp Migaine), trộn đều với hành xào rồi đổ kín vào vỏ tart.",
+      "fr": "Fouetter œufs, crème fraîche, muscade, sel et poivre ; mélanger aux oignons et garnir le fond de tarte.",
+      "en": "Whisk eggs, crème fraîche, nutmeg, salt, and pepper; combine with warm onions and pour into tart shell."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "13'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng 185°C trong 30–35 phút đến khi mặt bánh phồng vàng ruộm lốm đốm cháy thơm; nghỉ 10 phút trước khi cắt miếng ấm.",
+      "fr": "Cuire 30–35 min à 185 °C jusqu'à belle dorure soufflée ; reposer 10 min avant de trancher.",
+      "en": "Bake 30–35 min at 185°C until puffed and spotty golden-brown; rest 10 min before slicing."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Thấy 750 g hành tây ban đầu đầy ú ụ chảo đừng lo — sau 20 phút om sẽ teo gọn lại đúng bằng một khuôn tart ngọt lịm!",
+    "fr": "Ne soyez pas effrayé par le volume d'oignons crus : ils réduisent de moitié à la cuisson douce.",
+    "en": "Don't worry about the huge mountain of raw onions—gentle sweating shrinks them down to exact tart size."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon nhất khi ăn ấm nóng kèm một tô lớn salad rau diếp giòn trộn giấm mù tạt chua sắc.",
+      "fr": "Servir tiède avec une salade verte croquante à la vinaigrette moutardée.",
+      "en": "Serve warm alongside a big crisp green salad dressed in tangy Dijon vinaigrette."
+    },
+    {
+      "vi": "Cắt miếng nhỏ làm món khai vị Apéritif cực kỳ được ưa chuộng hoặc gói mang đi dã ngoại.",
+      "fr": "Parfaite aussi en carrés tièdes pour l'apéritif ou un pique-nique d'automne.",
+      "en": "Equally great sliced into warm squares for apéritif nibbles or autumn picnics."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Họ hàng đậm đà của Quiche Lorraine: thảm hành tây vàng om ngọt như mật quyện thịt xông khói và kem trứng trên đế giòn",
+    "fr": "Cousine alsacienne de la quiche : fondue d'oignons dorés, lardons fumés et migaine crémeuse sur pâte brisée",
+    "en": "Alsace cousin to Quiche Lorraine: sweet slow-melted golden onions, smoky bacon, and nutmeg custard in crisp pastry"
+  },
+  "story": {
+    "vi": "Gọi là 'Zewelwai' trong tiếng địa phương Alsace, bánh nướng mùa thu này theo truyền thống được ăn cùng rượu nho non vừa ép (Vin Nouveau) trong các lễ hội thu hoạch tháng 9–10.",
+    "fr": "Appelée Zewelwai en Alsace, elle accompagne traditionnellement le vin nouveau lors des vendanges d'automne.",
+    "en": "Known locally as Zewelwai, this autumn harvest tart is traditionally enjoyed alongside freshly pressed young Alsace wine."
+  }
+}

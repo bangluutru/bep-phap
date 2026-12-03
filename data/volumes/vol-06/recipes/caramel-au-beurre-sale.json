@@ -1,0 +1,219 @@
+{
+  "id": "caramel-au-beurre-sale",
+  "chapter_id": "ch03",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Xốt Caramen Bơ Muối (Caramel Beurre Salé)",
+    "fr": "Crème de Caramel au Beurre Salé",
+    "en": "Breton Salted-Butter Caramel Sauce"
+  },
+  "phonetic": {
+    "ipa": "/ka.ʁa.mɛl o bœʁ sa.le/",
+    "vi_read": "Ca-ra-men ô Bơ Xa-lê",
+    "search_ascii": "caramel au beurre sale bretagne guérande fleur de sel sauce"
+  },
+  "time": "17'",
+  "servings": "12",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Cân Bằng Đắng Caramen & Hoa Muối",
+        "fr": "Juste Amertume & Fleur de Sel",
+        "en": "Amber Bitterness & Sea Salt"
+      },
+      "note": {
+        "vi": "Đừng dừng ở màu vàng nhạt quá sớm — nấu tới màu hổ phách đậm mới có hậu vị đắng thanh giúp caramen bơ muối sâu vị không gắt đường.",
+        "fr": "Un caramel bien ambré apporte la touche d'amertume qui sublime la fleur de sel sans écœurer.",
+        "en": "Pushing caramel to deep amber creates subtle toasted bitterness that keeps salted caramel sublime, never cloying."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đường cát trắng mịn",
+      "fr": "Sucre semoule fin",
+      "en": "Fine granulated sugar",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream 35%) đun nóng",
+      "fr": "Crème liquide entière chaude",
+      "en": "Hot heavy cream (35%)",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Bơ mặn nhẹ Bretagne (hoặc bơ lạt + muối)",
+      "fr": "Beurre demi-sel en dés",
+      "en": "Salted butter, diced",
+      "amount": "80 g"
+    },
+    {
+      "vi": "Hoa muối biển (Fleur de sel)",
+      "fr": "Fleur de sel de Guérande",
+      "en": "Flaky sea salt",
+      "amount": "3/4 tsp"
+    },
+    {
+      "vi": "Tinh chất vani Bourbon (tùy chọn)",
+      "fr": "Extrait de vanille (facultatif)",
+      "en": "Vanilla extract (optional)",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Thắng đường khô (Caramel à sec) chống kết tinh → Rải 1/3 đường lên đáy nồi nóng trước, tan rồi mới rắc tiếp 1/3 nữa — 100% không bị…",
+      "fr": "Caramel à sec sans cristaux → Fondre le sucre en 3 ajouts successifs sans eau : inratable !",
+      "en": "No-crystallize dry method → Melt sugar in 3 thin batches with zero water—foolproof smooth caramel!"
+    },
+    {
+      "vi": "Luôn ĐUN NÓNG kem tươi trước khi rót → Kem lạnh gặp đường 175°C sẽ bắn mạnh và đóng cục cứng; kem nóng giúp hòa quyện êm mượt ngay!",
+      "fr": "Crème brûlante obligatoire → Une crème froide provoque des éclaboussures et fige le caramel.",
+      "en": "Always heat cream first → Cold cream triggers violent spatter and hard lumps; hot cream blends smoothly."
+    },
+    {
+      "vi": "Làm kẹo mềm (Caramels mous) → Giảm kem tươi xuống 100 ml và đun thêm đến 118°C rồi đổ khuôn nguội cắt viên gói giấy cực xinh làm quà!",
+      "fr": "Version bonbons mous → Réduire la crème à 100 ml et cuire à 118 °C avant de couler en cadre.",
+      "en": "Soft candy version → Halve cream to 100 ml and cook to 118°C before pouring into a lined square pan."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "3'",
+      "image": "steps/step_1.png",
+      "vi": "Cân sẵn 80 g bơ cắt khối nhỏ và đun sôi lăn tăn 200 ml kem tươi trong ca nhỏ để sẵn ngay cạnh bếp (an toàn tuyệt đối!).",
+      "fr": "Couper le beurre en dés et porter les 200 ml de crème à frémissement à portée de main.",
+      "en": "Dice 80 g butter and heat 200 ml heavy cream to a simmer right beside the stove."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_2.png",
+      "vi": "Đặt nồi đáy dày thành cao lửa vừa, rắc 1/3 trong 200 g đường thành lớp mỏng; khi bắt đầu tan vàng mới rắc tiếp từng đợt đường còn lại (chỉ lắc nồi, không…",
+      "fr": "Faire fondre les 200 g de sucre à sec en trois fois dans une casserole haute sans remuer.",
+      "en": "Melt 200 g sugar dry in 3 additions inside a tall heavy saucepan, swirling gently without stirring."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Đun đến khi toàn bộ đường tan hết thành màu hổ phách đậm thơm nhẹ mùi kẹo cháy (170–175°C), tắt bếp ngay lập tức.",
+      "fr": "Porter jusqu'à belle teinte ambrée profonde (170–175 °C) puis retirer immédiatement du feu.",
+      "en": "Cook until completely melted and deep reddish-amber (170–175°C), then remove immediately from heat."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "3'",
+      "image": "steps/step_4.png",
+      "vi": "Đứng tránh hơi nóng, rót TỪ TỪ 200 ml kem tươi nóng vào nồi (hỗn hợp sẽ sủi bọt dâng cao!), dùng phới gỗ dài khuấy đều tay tới mịn.",
+      "fr": "Verser la crème chaude en filet loin du visage (attention vapeur !) en remuant au fouet long.",
+      "en": "Standing back from steam, stream hot cream slowly into caramel (it bubbles high!), whisking smooth."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Cho 80 g bơ cắt khối và 3/4 tsp hoa muối biển + vani vào đánh tan mượt bóng; nếu còn lợn cợn đường nhỏ, bật lửa nhỏ nhất khuấy 1 phút cho tan hết.",
+      "fr": "Incorporer le beurre en dés, la fleur de sel et la vanille ; lisser 1 min sur feu doux si besoin.",
+      "en": "Whisk in diced butter, flaky sea salt, and vanilla until glossy; warm 1 min on low if any bits remain."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "3'",
+      "image": "steps/step_6.png",
+      "vi": "Rót vào hũ thủy tinh sạch để nguội hoàn toàn (xốt sẽ sánh đặc như mật ong khi nguội), cất tủ lạnh dùng dần suốt 3 tuần!",
+      "fr": "Mettre en pot en verre propre ; la crème épaissit en refroidissant et se garde 3 semaines au frais.",
+      "en": "Pour into a clean glass jar; it thickens into luscious spreadable velvet as it cools (keeps 3 weeks chilled)."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Luôn dùng nồi THÀNH CAO gấp 3 lần lượng đường — lúc rót kem nóng caramen sủi bọt dâng mạnh, nồi cao giúp an toàn 100%!",
+    "fr": "Utilisez toujours une casserole bien haute : le mélange monte fortement lors du déglaçage à la crème.",
+    "en": "Always choose a deep saucepan—when hot cream hits molten sugar it foams up dramatically!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Phết lên bánh Crêpe nóng, bánh mì Brioche nướng, Tarte Tatin, kem vani hay khuấy vào ly cà phê sữa nóng!",
+      "fr": "Sur crêpes, brioche, pommes rôties, glace vanille ou tout simplement à la petite cuillère !",
+      "en": "Spoon over warm crêpes, toasted brioche, apple tarts, vanilla ice cream, or swirl into morning coffee!"
+    },
+    {
+      "vi": "Khi lấy từ tủ lạnh, đặt hũ vào bát nước nóng 3 phút để xốt mềm chảy óng ánh trở lại.",
+      "fr": "Tiédir le pot 3 min au bain-marie pour le rendre nappant à volonté.",
+      "en": "Set the chilled jar in warm water 3 minutes whenever you want a pourable drizzle."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Hũ vàng lỏng của xứ Bretagne: đường thắng hổ phách quyện kem tươi nóng, bơ lên men và tinh thể hoa muối Guérande",
+    "fr": "Or liquide breton : caramel ambré déglacé à la crème chaude, beurre demi-sel et fleur de sel de Guérande",
+    "en": "Brittany's liquid gold: deep amber caramel whisked with warm cream, cultured butter, and flaky Guérande salt"
+  },
+  "story": {
+    "vi": "Bậc thầy sô-cô-la Henri Le Roux tại Quiberon (Bretagne) năm 1977 đã kết hợp bơ muối đặc sản địa phương với caramen, khai sinh cơn sốt hương vị ngọt–mặn lan tỏa khắp toàn cầu.",
+    "fr": "Inventé en 1977 par Henri Le Roux à Quiberon, le mariage caramel et beurre demi-sel a conquis le monde entier.",
+    "en": "Created in 1977 by chocolatier Henri Le Roux in Quiberon (Brittany), launching the global salted-caramel phenomenon."
+  }
+}

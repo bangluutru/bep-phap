@@ -1,0 +1,580 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 5",
+      "fr": "Sommaire Tome 5",
+      "en": "Volume 5 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "creme-caramel-flan-paris",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Kem Caramen Pháp (Bánh Flan Cổ Điển)",
+        "fr": "Crème Caramel (Crème Renversée)",
+        "en": "Classic French Crème Caramel"
+      }
+    },
+    {
+      "id": "ile-flottante-creme-anglaise",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Đảo Bồng Bềnh Kem Anh (Île Flottante)",
+        "fr": "Île Flottante à la Crème Anglaise",
+        "en": "Floating Island with Crème Anglaise"
+      }
+    },
+    {
+      "id": "flan-patissier-parisien",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Flan Nướng Paris (Flan Pâtissier)",
+        "fr": "Flan Pâtissier Parisien à la Vanille",
+        "en": "Parisian Bakery Vanilla Custard Tart"
+      }
+    },
+    {
+      "id": "clafoutis-aux-cerises-limousin",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "sud-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "season": {
+        "vi": "Mùa Hè",
+        "fr": "Été",
+        "en": "Summer"
+      },
+      "title": {
+        "vi": "Bánh Nướng Anh Đào Limousin (Clafoutis)",
+        "fr": "Clafoutis aux Cerises du Limousin",
+        "en": "Limousin Cherry Clafoutis"
+      }
+    },
+    {
+      "id": "eclair-au-chocolat-paris",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Su Dài Sô-cô-la (Éclair Chocolat)",
+        "fr": "Éclair au Chocolat Parisien",
+        "en": "Parisian Chocolate Éclair"
+      }
+    },
+    {
+      "id": "paris-brest-praline",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Vòng Kem Hạt Phỉ (Paris-Brest)",
+        "fr": "Paris-Brest à la Crème Mousseline Praliné",
+        "en": "Paris-Brest Hazelnut Praline Wheel"
+      }
+    },
+    {
+      "id": "profiteroles-sauce-chocolat",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Su Kem Xốt Sô-cô-la (Profiteroles)",
+        "fr": "Profiteroles Glacées Sauce Chocolat Chaud",
+        "en": "Profiteroles with Hot Chocolate Sauce"
+      }
+    },
+    {
+      "id": "mille-feuille-vanille",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Ngàn Lớp Kem Vani (Mille-Feuille)",
+        "fr": "Mille-Feuille Classique à la Vanille",
+        "en": "Classic Vanilla Mille-Feuille (Napoleon)"
+      }
+    },
+    {
+      "id": "macaron-parisien-ganache",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Macaron Paris (Macaron Parisien)",
+        "fr": "Macarons Parisiens à la Ganache Chocolat",
+        "en": "Parisian Macarons with Dark Ganache"
+      }
+    },
+    {
+      "id": "tarte-au-citron-meringuee",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Tart Chanh Vàng Meringue (Tarte Citron)",
+        "fr": "Tarte au Citron Meringuée",
+        "en": "French Lemon Meringue Tart"
+      }
+    },
+    {
+      "id": "tarte-aux-fraises-creme",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Bánh Tart Dâu Tây Vani (Tarte Fraises)",
+        "fr": "Tarte aux Fraises & Crème Diplomate",
+        "en": "French Strawberry & Vanilla Cream Tart"
+      }
+    },
+    {
+      "id": "tarte-au-chocolat-ganache",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Tart Sô-cô-la Bóng Gương (Tarte Chocolat)",
+        "fr": "Tarte au Chocolat Noir & Fleur de Sel",
+        "en": "Glossy Dark Chocolate Ganache Tart"
+      }
+    },
+    {
+      "id": "madeleines-de-commercy",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Con Sò Madeleine Commercy (Madeleines)",
+        "fr": "Madeleines de Commercy au Beurre & Citron",
+        "en": "Commercy Lemon-Butter Madeleines"
+      }
+    },
+    {
+      "id": "financiers-beurre-noisette",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Hạnh Nhân Bơ Nâu (Financiers)",
+        "fr": "Financiers au Beurre Noisette & Amandes",
+        "en": "Brown-Butter Almond Financiers"
+      }
+    },
+    {
+      "id": "fondant-au-chocolat-coeur-coulant",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Sô-cô-la Tan Chảy (Coulant)",
+        "fr": "Fondant & Coulant au Chocolat Noir",
+        "en": "French Molten Chocolate Lava Cake"
+      }
+    },
+    {
+      "id": "gateau-opera-cafe-chocolat",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Opéra Cà Phê & Sô-cô-la (Gâteau Opéra)",
+        "fr": "Gâteau Opéra Café & Chocolat Noir",
+        "en": "Parisian Opéra Coffee & Chocolate Torte"
+      }
+    }
+  ]
+}

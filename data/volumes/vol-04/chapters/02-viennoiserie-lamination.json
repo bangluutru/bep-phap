@@ -1,0 +1,111 @@
+{
+  "id": "02-viennoiserie-lamination",
+  "number": 2,
+  "color": "#C99936",
+  "title": {
+    "vi": "Chương 2 · Viennoiserie Ngàn Lớp & Kouign-Amann",
+    "fr": "Chap. 2 · Viennoiseries Feuilletées & Kouign-Amann",
+    "en": "Ch.2 · Laminated Viennoiserie & Kouign-Amann"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Pain au Chocolat, Pain aux Raisins, Chausson Táo & Kouign-Amann",
+    "fr": "CH.2 · Pain au Chocolat, Pain aux Raisins, Chausson & Kouign-Amann",
+    "en": "CH.2 · Pain au Chocolat, Raisin Swirl, Apple Turnover & Kouign-Amann"
+  },
+  "pill_label": {
+    "vi": "Ch.2 Ngàn Lớp",
+    "fr": "Ch.2 Feuilletés",
+    "en": "Ch.2 Viennoiserie"
+  },
+  "region": {
+    "vi": "Paris · Bretagne · Normandie",
+    "fr": "Paris · Bretagne · Normandie",
+    "en": "Paris · Brittany · Normandy"
+  },
+  "mentor_id": "madame_claire_normandie",
+  "recipes": [
+    "pain-au-chocolat-beurre",
+    "pain-aux-raisins-creme",
+    "chausson-aux-pommes",
+    "kouign-amann-breton"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_normandie_bretagne.png",
+    "mentor_id": "madame_claire_normandie",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · BỘ TỨ BÁNH NGÀN LỚP BƠ TỎA HƯƠNG BUỔI SÁNG",
+      "fr": "CHAPITRE 2 · LE QUATUOR DES VIENNOISERIES",
+      "en": "CHAPTER 2 · MORNING BUTTER VIENNOISERIE"
+    },
+    "title": {
+      "vi": "Bốn Tuyệt Phẩm Ngàn Lớp\nTừ Paris Đến Bretagne",
+      "fr": "Quatre Feuilletés Dorés\nde Paris à la Bretagne",
+      "en": "Four Flaky Icons\nFrom Paris to Brittany"
+    },
+    "lead": {
+      "vi": "Từ cùng nghệ thuật cán bơ lạnh: Pain au Chocolat hai thanh ca cao, bánh cuộn nho kem trứng, Chausson táo hầm và chiếc bánh bơ đường Kouign-Amann nức tiếng Bretagne.",
+      "fr": "Pain au Chocolat, Pain aux Raisins à la crème pâtissière, Chausson aux pommes et Kouign-Amann caramélisé.",
+      "en": "Four glorious butter pastries: Pain au Chocolat, custard-raisin spirals, caramelized apple turnovers, and Brittany Kouign-Amann."
+    },
+    "landmark_name": {
+      "vi": "Bờ Biển Bretagne & Vườn Táo Normandie",
+      "fr": "Bretagne & Normandie",
+      "en": "Brittany & Normandy"
+    },
+    "landmark_place": {
+      "vi": "Paris · Bretagne · Normandie",
+      "fr": "Paris · Bretagne · Normandie",
+      "en": "Paris · Brittany · Normandy"
+    },
+    "story": {
+      "vi": "Trong tiếng Breton, 'Kouign' là bánh, 'Amann' là bơ — chiếc bánh cán gập cả bơ muối lẫn đường tạo vỏ caramel giòn rụm khiến cả thế giới mê mẩn.",
+      "fr": "En breton, Kouign-Amann signifie littéralement « gâteau au beurre » : un feuilletage au beurre demi-sel et sucre caramélisé.",
+      "en": "In Breton, Kouign-Amann literally means 'butter cake'—salted butter and sugar laminated into caramelized crunch."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bơ khô 84% & Bơ muối Bretagne",
+        "Sô-cô-la đen thanh 70%",
+        "Kem trứng Crème Pâtissière & Táo"
+      ],
+      "fr": [
+        "Beurre de tourage & Demi-sel",
+        "Bâtons de chocolat noir",
+        "Crème pâtissière & Pommes"
+      ],
+      "en": [
+        "84% & Salted Butter",
+        "Dark Chocolate Batons",
+        "Pastry Cream & Apples"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Có thể dùng tấm Puff Pastry bơ sẵn cho Chausson táo để làm gọn trong 35 phút!</b><span>Mứt táo sên bơ vani tự nấu mới chính là linh hồn quyết định độ ngon.</span>",
+      "fr": "<b>La compote de pommes maison fait toute la magie du Chausson !</b><span>Mijotée au beurre et vanille, elle parfume chaque bouchée.</span>",
+      "en": "<b>Homemade vanilla-butter apple compote makes every Chausson unforgettable!</b><span>Even with store-bought all-butter puff pastry, it tastes pure Paris.</span>"
+    },
+    "card_descs": {
+      "pain-au-chocolat-beurre": {
+        "vi": "Bánh ngàn lớp bơ lạnh cuộn 2 thanh sô-cô-la đen tan chảy (miền Tây Nam gọi Chocolatine).",
+        "fr": "Feuilleté pur beurre roulé autour de deux barres de chocolat noir fondant.",
+        "en": "Flaky laminated butter pastry rolled around two melting dark chocolate batons."
+      },
+      "pain-aux-raisins-creme": {
+        "vi": "Bánh xoắn ốc ngàn lớp nhân kem trứng vani Crème Pâtissière và nho khô ngâm thơm.",
+        "fr": "Escargot feuilleté garni de crème pâtissière vanillée et raisins macérés.",
+        "en": "Swirled bakery pastry layered with silky vanilla pastry cream and plump raisins."
+      },
+      "chausson-aux-pommes": {
+        "vi": "Bánh gấp hình chiếc dép vỏ ngàn lớp phồng rộp, nhân táo hầm bơ quế vani mềm ngọt.",
+        "fr": "Chausson doré en pâte feuilletée garni de compote de pommes vanillée.",
+        "en": "Puffed golden French apple turnover filled with buttery vanilla apple compote."
+      },
+      "kouign-amann-breton": {
+        "vi": "Đặc sản vùng Bretagne cán gập bơ muối và đường cát tạo lớp caramel giòn tan khó quên.",
+        "fr": "Spécialité bretonne feuilletée au beurre demi-sel et sucre caramélisé croquant.",
+        "en": "Brittany's caramelized salted-butter pastry with crackling edges and tender flaky heart."
+      }
+    }
+  }
+}

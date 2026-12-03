@@ -1,0 +1,216 @@
+{
+  "id": "poires-tapees-vin-rouge",
+  "chapter_id": "ch04",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "vi": "Mùa Thu",
+    "fr": "Automne",
+    "en": "Autumn"
+  },
+  "title": {
+    "vi": "Lê Rim Vang Đỏ & Gia Vị (Poires au Vin)",
+    "fr": "Poires Pochées au Vin Rouge & Épices",
+    "en": "Loire Spiced Red-Wine Poached Pears"
+  },
+  "phonetic": {
+    "ipa": "/pwaʁ o vɛ̃ ʁuʒ/",
+    "vi_read": "Poa ô Văng Ru-dơ",
+    "search_ascii": "poires au vin rouge belle dijonnaise loire bourgogne poached pears"
+  },
+  "time": "50'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 5,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.4,
+      "label": {
+        "vi": "Rim Dịu Cartouche & Cô Xirô Ruby",
+        "fr": "Pochage Doux & Réduction Rubis",
+        "en": "Gentle Poaching & Ruby Reduction"
+      },
+      "note": {
+        "vi": "Dùng tờ giấy nến đậy sát mặt nước (Cartouche) giữ quả lê chìm đều thấm sắc đỏ ruby mà không mất hương thơm tinh dầu.",
+        "fr": "La cartouche de papier maintient les poires immergées pour une coloration rubis parfaitement uniforme.",
+        "en": "A floating parchment cartouche keeps pears evenly submerged so they blush uniform ruby all over."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Lê chín vừa thịt chắc (giữ nguyên cuống)",
+      "fr": "Poires fermes avec queue",
+      "en": "Firm ripe pears, stems on",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Rượu vang đỏ dịu (Pinot Noir / Cabernet Franc)",
+      "fr": "Vin rouge fruité (Loire/Bourgogne)",
+      "en": "Fruity red wine",
+      "amount": "650 ml"
+    },
+    {
+      "vi": "Đường cát (hoặc mật ong hoa rừng)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "110 g"
+    },
+    {
+      "vi": "Vỏ 1/2 quả cam vàng & 1/2 quả chanh",
+      "fr": "Zestes d'orange et de citron",
+      "en": "Orange & lemon peel strips",
+      "amount": "4 dải"
+    },
+    {
+      "vi": "1 thanh quế, 1 hoa hồi, 3 nụ đinh hương & vani",
+      "fr": "Cannelle, badiane, clous & vanille",
+      "en": "Cinnamon, star anise & vanilla",
+      "amount": "1 phần"
+    },
+    {
+      "vi": "Hạt tiêu đen nguyên (3 hạt tạo hậu vị ấm)",
+      "fr": "Grains de poivre noir",
+      "en": "Whole black peppercorns",
+      "amount": "3 hạt"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn màu ruby đẹp mê hồn → Thay 650 ml vang đỏ bằng 400 ml nước ép nho đỏ không đường + 250 ml trà hoa bụp giấm…",
+      "fr": "Version 0 % alcool → Remplacer le vin par 400 ml de jus de raisin rouge + 250 ml d'infusion d'hibiscus.",
+      "en": "0% alcohol ruby swap → Replace red wine with 400 ml unsweetened red grape juice + 250 ml strong hibiscus tea!"
+    },
+    {
+      "vi": "Chọn lê tại Việt Nam → Lê Nam Phi (Corella/Forelle) hoặc lê xanh/lê nâu quả thon nhỏ thịt giòn chắc giữ nguyên dáng không bị nát khi…",
+      "fr": "Variétés de poires → Choisir Conférence, Comice ou Williams encore légèrement fermes.",
+      "en": "Best pears → Choose firm-fleshed Conference, Bosc, or Corella pears so they stay shapely while poaching."
+    },
+    {
+      "vi": "Tận dụng xirô vang đỏ dư → Đổ xirô đặc vào chai cất tủ lạnh rưới lên kem vani, sữa chua Hy Lạp hoặc bánh Crêpe siêu sang!",
+      "fr": "Zéro gaspi → Conserver le sirop épicé au frais pour napper yaourts, glaces ou pancakes.",
+      "en": "Save the spiced syrup → Chill leftover ruby syrup to drizzle over vanilla ice cream or yogurt."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ thật mượt 4 quả lê (GIỮ nguyên cuống đẹp), cắt phẳng nhẹ 3 mm dưới đáy quả để lê đứng vững thanh lịch trên đĩa.",
+      "fr": "Peler délicatement les poires en gardant la queue ; égaliser la base pour qu'elles tiennent debout.",
+      "en": "Peel 4 pears cleanly leaving stems intact; slice a tiny flat base off the bottom so each pear stands upright."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Cho 650 ml vang đỏ (hoặc nước nho + trà atiso đỏ), 110 g đường, vỏ cam chanh, quế, hoa hồi, đinh hương, vani và 3 hạt tiêu vào nồi sâu hẹp miệng đun tan…",
+      "fr": "Porter à frémissement vin rouge, sucre, zestes et toutes les épices dans une casserole étroite.",
+      "en": "Bring wine (or grape-hibiscus blend), sugar, citrus strips, and spices to a gentle simmer in a narrow pot."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Xếp đứng 4 quả lê vào nồi (nước ngập tối thiểu 3/4 quả), đậy tờ giấy nến khoét lỗ nhỏ (Cartouche) lên mặt và rim lửa nhỏ 25–30 phút tới khi xiên mũi dao qua…",
+      "fr": "Poser les poires debout, couvrir d'un papier cuisson percé et pocher 25–30 min à feu très doux.",
+      "en": "Stand pears in the pot, top with a vented parchment circle, and poach gently 25–30 min until knife-tender."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Nhẹ nhàng gắp 4 quả lê ra bát giữ ấm (nếu muốn màu đỏ ruby sâu rực rỡ, ngâm lê trong nồi nước vang nguội qua đêm trong tủ lạnh!).",
+      "fr": "Retirer délicatement les poires (ou laisser infuser toute une nuit au frais pour un rubis profond).",
+      "en": "Lift tender pears out gently (or chill them overnight inside the spiced wine for jewel-deep color!)."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Lọc bỏ xác gia vị rồi đun sôi phần nước rim trên lửa vừa lớn 10–12 phút cho cô lại còn 1/3 thành dòng xirô đỏ ruby sánh bóng.",
+      "fr": "Filtrer le jus de cuisson et le faire réduire à feu vif 10–12 min en sirop rubis nappant.",
+      "en": "Strain out spices and boil poaching liquid briskly 10–12 min until reduced by two-thirds into glossy syrup."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Dựng đứng quả lê trên đĩa sâu, rưới đều xirô ruby óng ánh lên thân lê; dọn kèm 1 viên kem vani hoặc quenelle kem Crème fraîche lạnh.",
+      "fr": "Dresser les poires debout, napper de sirop rubis brillant et accompagner de glace vanille.",
+      "en": "Stand pears on plates, spoon ruby syrup over top, and serve with vanilla ice cream or cold crème fraîche."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Muốn quả lê có màu đỏ rượu vang đậm như đá quý? Hãy làm trước 1 ngày và ngâm quả lê trong nồi nước vang qua đêm tủ lạnh!",
+    "fr": "Préparez-les la veille : une nuit dans le vin épicé leur donne une teinte rubis absolument magique.",
+    "en": "Make these a day ahead—steeping overnight in spiced wine turns the pears a breathtaking ruby red."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon xuất sắc cả khi ăn ấm đêm đông lẫn ướp lạnh thanh mát ngày hè — rắc thêm chút hạt dẻ cười xanh nổi bật trên nền…",
+      "fr": "Sublimes tièdes en hiver comme bien fraîches en été, parsemées de quelques éclats de pistache.",
+      "en": "Stunning warm in winter or deeply chilled in summer, accented with bright green crushed pistachios."
+    },
+    {
+      "vi": "Dùng kèm 1 chiếc bánh quy bơ Sablé hoặc bánh hạnh nhân Financier để tăng độ giòn thơm.",
+      "fr": "Accompagner d'un financier ou d'un sablé breton croustillant.",
+      "en": "Serve alongside a crisp Breton sablé or brown-butter financier for textural contrast."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Trái lê nguyên cuống nhuộm sắc hồng ngọc ruby lộng lẫy, mềm ngọt thanh tao trong xirô vang đỏ quế hồi và vỏ cam",
+    "fr": "Poires entières parées d'une robe rubis, pochées dans un sirop de vin rouge à la cannelle, vanille et agrumes",
+    "en": "Whole stemmed pears stained jewel-ruby, poached tender in spiced red-wine syrup with cinnamon, vanilla, and orange"
+  },
+  "story": {
+    "vi": "Di sản tráng miệng thanh nhã gắn liền với cả Thung lũng Loire (Chinon, Bourgueil) lẫn vùng Bourgogne (Poires Belle Dijonnaise) — không bơ, không kem nặng mà đẹp như tác phẩm hội họa.",
+    "fr": "Dessert élégant partagé entre le Val de Loire (Chinon) et la Bourgogne : léger, parfumé et d'un rubis saisissant.",
+    "en": "A jewel-like orchard classic shared between the Loire Valley and Burgundy—naturally light yet visually stunning."
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "id": "boeuf-bourguignon",
+  "chapter_id": "02-classic-braises",
+  "region_code": "est-centre",
+  "region_ids": [
+    "bourgogne-franche-comte"
+  ],
+  "regional_region_ids": [
+    "ile-de-france",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "braise_cocotte",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Vùng Đồi Nho Bourgogne (Dijon · Beaune)",
+    "fr": "Bourgogne (Dijon · Beaune)",
+    "en": "Burgundy (Dijon · Beaune)"
+  },
+  "region": {
+    "vi": "Đông – Trung · Bourgogne-Franche-Comté",
+    "fr": "Est & Centre · Bourgogne-Franche-Comté",
+    "en": "East-Central · Burgundy-Franche-Comté"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Bò Hầm Vang Đỏ Bœuf Bourguignon",
+    "fr": "Bœuf Bourguignon en Cocotte",
+    "en": "Burgundy Bœuf Bourguignon"
+  },
+  "phonetic": {
+    "ipa": "/bœf buʁ.ɡi.ɲɔ̃/",
+    "vi_read": "Bớp Buốc-ghi-nhông",
+    "search_ascii": "boeuf bourguignon bo ham ruou vang do bourgogne bo sot vang espagnole"
+  },
+  "viet_bridge": {
+    "vi": "Người anh em trực hệ truyền cảm hứng cho món Bò Sốt Vang Hà Nội: bản Pháp tôn vinh độ sâu vang đỏ Pinot Noir + Bouquet Garni (xạ hương, nguyệt quế), còn bản Việt hòa thêm quế, hồi và thảo quả.",
+    "fr": "Cousin direct du Bò Sốt Vang de Hanoï : la version bourguignonne mise sur le Pinot Noir et le bouquet garni, tandis que le Vietnam y marie cannelle et badiane.",
+    "en": "Direct culinary ancestor of Hanoi's Bò Sốt Vang: Burgundy centers on Pinot Noir and thyme-bay bouquet garni, whereas Vietnam adds cinnamon and star anise."
+  },
+  "time": "150'",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 3,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.9,
+      "label": {
+        "vi": "Nồng Đượm · Nền Xốt Mẹ #3",
+        "fr": "Riche & Mijoté · Base Espagnole",
+        "en": "Deep Braise · Espagnole Roots"
+      },
+      "note": {
+        "vi": "Kiệt tác nồi gang Cocotte của vùng Bourgogne: rượu vang đỏ cô đặc cùng Roux nâu và collagen gân bò tạo lớp xốt tím bóng mượt chuẩn Xốt Mẹ #3.",
+        "fr": "Chef-d'œuvre bourguignon : vin rouge réduit, roux brun et gélatine de bœuf forment une sauce brillante digne d'une Espagnole.",
+        "en": "Burgundy's crown jewel: reduced red wine, browned flour, and beef collagen unite in a mirror-gloss Espagnole-style glaze."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Thịt nạc vai hoặc bắp bò cắt khối 4 cm",
+      "fr": "Paleron ou macreuse en gros cubes",
+      "en": "Beef chuck cut in 4 cm cubes",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Rượu vang đỏ khô (Pinot Noir / Merlot)",
+      "fr": "Vin rouge sec de Bourgogne",
+      "en": "Dry red wine (Pinot Noir)",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Nước hầm bò nâu & Cà chua cô đặc",
+      "fr": "Fond de bœuf et concentré de tomate",
+      "en": "Beef stock & tomato paste",
+      "amount": "300 ml + 1 tbsp"
+    },
+    {
+      "vi": "Ba chỉ xông khói cắt hạt lựu (Lardons)",
+      "fr": "Lardons fumés en bâtonnets",
+      "en": "Thick-cut smoky bacon lardons",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Cà rốt, hành tây, tỏi & hành bi nhỏ",
+      "fr": "Carottes, oignon, ail et petits oignons",
+      "en": "Carrots, onion, garlic & pearl onions",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Nấm mỡ trắng/nâu cắt đôi",
+      "fr": "Champignons de Paris en moitiés",
+      "en": "Halved cremini or button mushrooms",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Bơ lạt, bột mì T55 & bó Bouquet Garni",
+      "fr": "Beurre, farine et bouquet garni",
+      "en": "Butter, flour & bouquet garni",
+      "amount": "30 g + 2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không dùng vang đỏ → Thay bằng 350 ml nước ép nho đỏ không đường + 120 ml trà đen đậm + 1.5 tbsp giấm vang đỏ.",
+      "fr": "Sans alcool → Remplacez le vin par 350 ml de jus de raisin rouge pur + 120 ml de thé noir corsé + 1,5 c.à.s de vinaigre.",
+      "en": "Alcohol-free → Replace wine with 350 ml unsweetened red grape juice + 120 ml strong black tea + 1.5 tbsp red wine vinegar."
+    },
+    {
+      "vi": "Hành bi (Oignons grelots) → Dùng 12 củ hành tím tròn lớn Lý Sơn hoặc hành củ trắng nhỏ bóc vỏ để nguyên củ xào bơ vàng cực ngọt.",
+      "fr": "Petits oignons → Les échalotes rondes entières glacées au beurre remplacent parfaitement les oignons grelots.",
+      "en": "Pearl onions → Whole peeled round shallots glazed in butter make a sweet, tender substitute."
+    },
+    {
+      "vi": "Bò nạc vai → Chọn bắp hoa hoặc gầu bò có xen gân mỏng ở chợ Việt để khi hầm 2 tiếng thịt tan mềm mà không bị xơ khô.",
+      "fr": "Morceau de bœuf → Choisissez un morceau gélatineux (paleron, joue ou gîte) qui fond sans sécher.",
+      "en": "Beef cut → Use marbled chuck, shin, or beef cheeks so collagen melts into a lush sauce."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "10'",
+      "image": "steps/step_1.png",
+      "vi": "Lau thật khô từng khối thịt bò, ướp muối tiêu; cắt ba chỉ xông khói thành thanh nhỏ, thái cà rốt khoanh dày 2 cm.",
+      "fr": "Séchez soigneusement les cubes de bœuf, salez, poivrez ; coupez lardons et carottes en rondelles épaisses.",
+      "en": "Pat beef cubes completely dry, season well; slice bacon into lardons and carrots into thick chunks."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Áp chảo ba chỉ xông khói trong nồi gang Cocotte cho ra mỡ vàng, vớt ra; chia thịt bò làm 2 mẻ áp chảo lửa lớn đến khi nâu cạnh rồi vớt riêng.",
+      "fr": "Faites dorer les lardons en cocotte, réservez ; saisissez le bœuf en deux fois à feu vif jusqu'à belle croûte brune.",
+      "en": "Crisp bacon in the cocotte and set aside; brown beef in two uncrowded batches over high heat."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Hạ lửa vừa xào cà rốt, hành tây, tỏi băm và 1 tbsp cà chua cô đặc 3 phút; rắc 2 tbsp bột mì đảo thêm 2 phút tạo nền xốt nâu.",
+      "fr": "Faites suer carottes, oignon, ail et concentré 3 min ; singez avec la farine et remuez 2 min.",
+      "en": "Cook carrots, onion, garlic, and tomato paste 3 min; dust with flour and stir 2 min to toast."
+    },
+    {
+      "num": 4,
+      "icon": "cocotte",
+      "badge": "110'",
+      "image": "steps/step_4.png",
+      "vi": "Trút thịt bò, ba chỉ vào nồi; đổ vang đỏ, nước hầm bò xâm xấp và thả bó Bouquet Garni. Đậy vung hầm nhỏ lửa (hoặc lò 155°C) khoảng 1 giờ 50 phút.",
+      "fr": "Remettez viande et lardons, mouillez de vin rouge et fond avec bouquet garni ; mijotez à couvert 1h50 à feu très doux.",
+      "en": "Return beef and bacon, pour in wine and stock with bouquet garni; cover and braise gently 1 hr 50 min."
+    },
+    {
+      "num": 5,
+      "icon": "flame",
+      "badge": "10'",
+      "image": "steps/step_5.png",
+      "vi": "Trong lúc chờ, xào riêng nấm mỡ và hành bi trên chảo bơ nóng 8 phút cho vàng thơm cạnh rồi mới thả vào nồi hầm ở 15 phút cuối.",
+      "fr": "À part, faites dorer champignons et petits oignons au beurre 8 min avant de les joindre les 15 dernières minutes.",
+      "en": "Separately sauté mushrooms and pearl onions in butter 8 min until golden, adding them for the final 15 min."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Vớt bó thảo mộc; nếu xốt còn loãng, mở vung đun sánh 5 phút rồi đánh 10 g bơ lạnh cho xốt óng bóng, rắc mùi tây dùng nóng.",
+      "fr": "Retirez le bouquet garni, réduisez la sauce si besoin, montez avec une noix de beurre froid et parsemez de persil.",
+      "en": "Discard herbs, simmer uncovered if needed to glaze, swirl in a knob of cold butter, and top with parsley."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Hầm xong để nguội cất tủ lạnh qua đêm rồi hâm nóng lại hôm sau — hương vang đỏ, thảo mộc và vị ngọt bò thấm sâu ngon hơn gấp bội!",
+    "fr": "Préparez-le la veille ! Reposé une nuit au frais puis réchauffé doucement, le Bourguignon atteint la perfection.",
+    "en": "Make Bourguignon a day ahead! Resting overnight lets wine, herbs, and collagen meld into deep perfection."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn kèm khoai tây nghiền bơ mịn, mì trứng Tagliatelle bơ hoặc bánh mì Baguette giòn chấm ngập xốt vang.",
+      "fr": "Servez avec purée au beurre, tagliatelles fraîches ou baguette croustillante pour saucer.",
+      "en": "Serve over buttered mashed potatoes, egg noodles, or with crusty baguette to mop up the glaze."
+    },
+    {
+      "vi": "Rắc chút mùi tây băm tươi ngay lúc dọn nóng để làm sáng sắc tím đậm của nồi hầm.",
+      "fr": "Un peu de persil plat frais au service éclaire la robe sombre de la sauce.",
+      "en": "Scatter fresh flat-leaf parsley over the dark glossy stew right before serving."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": "pain-aux-raisins-creme",
+  "chapter_id": "02-viennoiserie-lamination",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "normandie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Tiệm Bánh Paris (còn gọi Escargot)",
+    "fr": "Paris & Alsace (Escargot)",
+    "en": "Paris & Alsace Bakeries"
+  },
+  "region": {
+    "vi": "Paris · Bánh Xoắn Ốc Kem Trứng",
+    "fr": "Paris · Viennoiserie",
+    "en": "Paris · Swirl Viennoiserie"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Cuộn Nho Khô Kem Trứng Pháp",
+    "fr": "Pain aux Raisins · Escargot",
+    "en": "French Custard & Raisin Swirl"
+  },
+  "phonetic": {
+    "ipa": "/pɛ̃ o ʁɛ.zɛ̃/",
+    "vi_read": "Panh ô Re-danh",
+    "search_ascii": "pain aux raisins escargot banh cuon nho kho kem trung creme patissiere"
+  },
+  "time": "55' (+ủ)",
+  "servings": "10",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 2,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.35,
+      "label": {
+        "vi": "Xoắn Ốc Vàng Óng & Kem Vani Mềm",
+        "fr": "Spirale Dorée & Crème Vanillée",
+        "en": "Golden Swirls & Vanilla Custard"
+      },
+      "note": {
+        "vi": "Một trong bộ tứ kinh điển trên khay sáng mọi tiệm bánh Pháp: từng vòng bột ngàn lớp quấn chặt nhân kem trứng Crème Pâtissière và nho khô mọng nước.",
+        "fr": "Grand classique du matin : spirales feuilletées garnies de crème pâtissière à la vanille et raisins moelleux.",
+        "en": "A morning French bakery staple: flaky laminated spirals hugging Bourbon vanilla pastry cream and plump raisins."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "1 nửa mẻ bột ngàn lớp Croissant (PLF) đã cán lạnh",
+      "fr": "1/2 pâte levée feuilletée froide (450 g)",
+      "en": "Chilled croissant dough (450 g)",
+      "amount": "450 g"
+    },
+    {
+      "vi": "Sữa tươi, 2 lòng đỏ, 40 g đường, 20 g bột bắp",
+      "fr": "Lait, 2 jaunes, sucre, maïzena (crème)",
+      "en": "Milk, 2 yolks, sugar, cornstarch",
+      "amount": "250 ml + bộ"
+    },
+    {
+      "vi": "Vani Bourbon (1/2 quả hoặc 1 tsp paste)",
+      "fr": "Vanille Bourbon",
+      "en": "Bourbon vanilla pod or paste",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "Nho khô vàng (Sultanas) ngâm nước trà nóng",
+      "fr": "Raisins secs blonds réhydratés",
+      "en": "Plump golden raisins, soaked",
+      "amount": "110 g"
+    },
+    {
+      "vi": "1 quả trứng quét mặt & 2 tbsp nước đường bóng",
+      "fr": "Dorure à l'œuf et sirop de brillance",
+      "en": "Egg wash & light sugar glaze",
+      "amount": "1 bộ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Ngâm nho không cồn → Ngâm nho khô trong trà Earl Grey hoặc nước cam nóng 15 phút rồi vẩy thật ráo — mọng ngọt không cần Rhum.",
+      "fr": "Sans alcool → Faites gonfler les raisins 15 min dans un thé Earl Grey chaud ou jus d'orange au lieu du rhum !",
+      "en": "Alcohol-free soak → Plump raisins 15 min in hot Earl Grey tea or warm orange juice instead of rum!"
+    },
+    {
+      "vi": "Cắt khoanh không bẹp → Cuộn tròn thanh bột xong cho ngăn đá 20 phút, dùng chỉ nha khoa (hoặc dao răng cưa) cắt lát 2 cm sắc nét!",
+      "fr": "Coupe nette → Passez le rouleau 20 min au congélateur avant de trancher des escargots parfaits de 2 cm !",
+      "en": "Clean spiral cuts → Chill the rolled log 20 min in the freezer, then slice crisp 2 cm spirals with dental floss or a serrated knife!"
+    },
+    {
+      "vi": "Nướng nhanh với Puff Pastry → Khi bận, phết kem trứng và nho khô lên 1 tấm Puff Pastry bơ sẵn, cuộn cắt nướng 195°C trong 20 phút.",
+      "fr": "Version rapide → Une pâte feuilletée pur beurre garnie de crème pâtissière maison réussit en 30 min.",
+      "en": "Quick option → Roll homemade vanilla pastry cream and raisins inside ready all-butter puff pastry!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Nấu Crème Pâtissière: đun sôi 250 ml sữa và vani; đánh tan 2 lòng đỏ, 40 g đường, 20 g bột bắp, đổ sữa nóng vào rồi đun khuấy đặc sệt 2 phút.",
+      "fr": "Crème pâtissière : portez lait et vanille à ébullition, fouettez jaunes-sucre-maïzena puis épaississez 2 min sur feu doux.",
+      "en": "Make pastry cream: scald milk and vanilla, whisk into yolks, sugar, and cornstarch, then cook stirring 2 min until thick."
+    },
+    {
+      "num": 2,
+      "icon": "clock",
+      "badge": "30'",
+      "image": "steps/step_2.png",
+      "vi": "Trải kem trứng ra đĩa rộng, áp sát màng bọc lên mặt kem để nguội lạnh hẳn trong tủ lạnh; ngâm nho khô trong nước trà nóng 15 phút rồi thấm khô.",
+      "fr": "Filmez la crème au contact et refroidissez complètement ; réhydratez les raisins puis égouttez bien.",
+      "en": "Chill pastry cream completely with wrap touching surface; soak raisins 15 min and blot completely dry."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Cán tấm bột ngàn lớp lạnh thành hình chữ nhật 35×25 cm (dày 4 mm); đánh mịn lại kem trứng lạnh rồi phết đều mặt bột, chừa mép trên 2 cm.",
+      "fr": "Étalez la pâte en rectangle 35×25 cm, tartinez de crème pâtissière lissée en laissant 2 cm libres en haut.",
+      "en": "Roll chilled dough into a 35×25 cm rectangle; spread smooth pastry cream leaving a 2 cm top strip."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Rải đều nho khô lên lớp kem, phết chút nước lên mép bột trống rồi cuộn tròn chắc tay theo chiều ngang thành cuộn dài; làm lạnh ngăn đá 20 phút.",
+      "fr": "Parsemez de raisins, humidifiez le bord libre et roulez en boudin serré ; raffermissez 20 min au congélateur.",
+      "en": "Scatter raisins over cream, moisten bare edge, roll tightly into a log, and firm 20 min in the freezer."
+    },
+    {
+      "num": 5,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Cắt cuộn bột thành 10 khoanh dày ~2.5 cm, xếp cách xa nhau trên khay lót giấy nến (gài gọn đuôi mép xuống dưới để bánh không bung); ủ nở 90 phút ở 26°C.",
+      "fr": "Coupez 10 tranches de 2,5 cm, espacez sur plaque (rentrez la pointe dessous) et poussez 1h30 à 26°C.",
+      "en": "Slice into 10 spirals (2.5 cm), tuck tail underneath on parchment, and proof 90 min at 26°C."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "18'",
+      "image": "steps/step_6.png",
+      "vi": "Quét trứng sữa quanh viền bột, nướng 190°C trong 16–18 phút cho vàng rộm; vừa ra lò quét nhẹ nước đường bóng (hoặc mứt mơ ấm) cho bánh sáng lung linh.",
+      "fr": "Dorez les bords, enfournez 16–18 min à 190°C puis lustrez dès la sortie d'un sirop léger ou gelée d'abricot.",
+      "en": "Brush edges with egg wash, bake 16–18 min at 190°C, and glaze hot with warm apricot jam or syrup."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Mẹo giữ hình ốc xoắn đẹp không bị bật đuôi: luôn nhét đầu mép cuối của mỗi khoanh bánh gọn xuống bên dưới đáy bánh trước khi ủ nở!",
+    "fr": "Glissez toujours l'extrémité de la spirale sous le pain aux raisins avant la pousse pour garder une forme ronde parfaite !",
+    "en": "Always tuck the loose tail end right underneath each spiral before proofing so they bake perfectly round!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Thưởng thức khi còn hơi ấm với lớp ngoài giòn bơ, lõi trong mềm thơm vani và nho ngọt mọng.",
+      "fr": "Dégustez tiède avec un café au lait ou un thé noir du matin.",
+      "en": "Best enjoyed slightly warm alongside morning Café au Lait or black tea."
+    },
+    {
+      "vi": "Có thể thay nho khô bằng vụn sô-cô-la đen (Pain Suisse / Escargot Chocolat) cực được trẻ nhỏ yêu thích!",
+      "fr": "Remplacez les raisins par des pépites de chocolat pour une variante irrésistible !",
+      "en": "Swap raisins for dark chocolate chips for an irresistible kid-friendly bakery riff!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

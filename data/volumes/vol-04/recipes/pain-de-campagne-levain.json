@@ -1,0 +1,210 @@
+{
+  "id": "pain-de-campagne-levain",
+  "chapter_id": "01-rustic-sourdough-breads",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france",
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "normandie"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie"
+  ],
+  "origin_place": {
+    "vi": "Lò Bánh Đồng Quê Khắp Nước Pháp",
+    "fr": "Fournils de Campagne · France",
+    "en": "French Country Bakeries"
+  },
+  "region": {
+    "vi": "Paris & Toàn Quốc · Bánh Mì Lò Củi",
+    "fr": "France · Pain de Campagne",
+    "en": "All France · Hearth Bread"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Mì Đồng Quê Pain de Campagne",
+    "fr": "Pain de Campagne en Cocotte",
+    "en": "Rustic French Country Bread"
+  },
+  "phonetic": {
+    "ipa": "/pɛ̃ də kɑ̃.paɲ/",
+    "vi_read": "Panh đơ Căng-pa-nhơ",
+    "search_ascii": "pain de campagne levain banh mi dong que noi gang cocotte"
+  },
+  "time": "55' (+ủ)",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 3,
+      "umami": 3,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Vỏ Nổ Giòn & Vị Chua Dịu Lúa Mì",
+        "fr": "Croûte Épaisse & Arôme de Levain",
+        "en": "Crackling Crust & Subtle Tang"
+      },
+      "note": {
+        "vi": "Pha trộn bột mì trắng với 15% bột nguyên cám/lúa mạch đen và ủ lạnh qua đêm tạo ổ bánh tròn thơm ngọt đặc trưng bàn ăn thôn quê Pháp.",
+        "fr": "Un peu de farine complète ou seigle et une pousse lente au frais donnent toute l'âme du pain de campagne.",
+        "en": "Blending white flour with 15% whole-wheat or rye and cold-fermenting overnight creates authentic hearth aroma."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì làm bánh mì số 13 / T65",
+      "fr": "Farine de blé T65",
+      "en": "French T65 or bread flour",
+      "amount": "425 g"
+    },
+    {
+      "vi": "Bột mì nguyên cám (hoặc lúa mạch đen)",
+      "fr": "Farine complète ou de seigle",
+      "en": "Whole-wheat or rye flour",
+      "amount": "75 g"
+    },
+    {
+      "vi": "Nước lọc mát (20°C)",
+      "fr": "Eau fraîche (20°C)",
+      "en": "Cool filtered water (20°C)",
+      "amount": "365 ml"
+    },
+    {
+      "vi": "Men khô nở nhanh (hoặc 80 g men tự nhiên)",
+      "fr": "Levure sèche (ou 80 g levain)",
+      "en": "Instant yeast (or 80 g starter)",
+      "amount": "2 g (1/2 tsp)"
+    },
+    {
+      "vi": "Muối biển hạt mịn",
+      "fr": "Sel fin de mer",
+      "en": "Fine sea salt",
+      "amount": "10 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bột nguyên cám / lúa mạch đen → Mua bột Whole Wheat hoặc Rye Flour tại Baker's Mart, Annam, Shopee; tăng thêm mùi thơm thảo nguyên rất rõ.",
+      "fr": "Farine complète → 15% de farine complète T110 ou seigle parfume la mie sans l'alourdir.",
+      "en": "Whole-grain blend → Just 15% whole-wheat or rye deepens aroma without making the loaf dense."
+    },
+    {
+      "vi": "Không có nồi gang Cocotte → Nướng trên khay dày đặt ngược ở 240°C cùng khay nước sôi dưới đáy lò 20 phút đầu để tạo vỏ giòn nổ đẹp.",
+      "fr": "Sans cocotte → Cuisez sur plaque chaude avec lèchefrite d'eau bouillante au fond du four pendant 20 min.",
+      "en": "No Dutch oven → Bake on a preheated baking sheet with a tray of boiling water underneath for 20 min."
+    },
+    {
+      "vi": "Dùng men tự nhiên Sourdough → Nếu có sẵn men cái Levain hoạt động khỏe, dùng 90 g Levain và bỏ men khô, ủ lạnh 14–18 giờ cực kỳ ngon!",
+      "fr": "Version 100% levain → Remplacez la levure par 90 g de levain actif et pointez 14–18 h au frigo.",
+      "en": "100% Sourdough → Swap instant yeast for 90 g active starter and cold-proof 14–18 hrs for pure depth!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn đều hai loại bột và 365 ml nước cho hết bột khô (Autolyse); đậy khăn nghỉ 30 phút cho hạt bột ngậm nước căng mềm.",
+      "fr": "Mélangez les farines et l'eau ; laissez reposer 30 min à couvert (autolyse) pour détendre le gluten.",
+      "en": "Stir flours and water until no dry spots remain; rest covered 30 min (autolyse)."
+    },
+    {
+      "num": 2,
+      "icon": "shape",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Rắc muối và men khô, bóp nhẹ quyện đều; trong 2 giờ tới thực hiện 3 lần kéo-gập (Stretch & Fold) cách nhau 30 phút không cần máy nhồi.",
+      "fr": "Incorporez sel et levure puis faites 3 séries de rabats espacées de 30 min sans pétrissage mécanique.",
+      "en": "Work in salt and yeast, then do 3 stretch-and-fold sets 30 min apart—zero mixer required."
+    },
+    {
+      "num": 3,
+      "icon": "clock",
+      "badge": "12h",
+      "image": "steps/step_3.png",
+      "vi": "Đậy kín tô bột ủ lạnh ngăn mát 12–16 giờ cho bột lên men chậm phát triển hương chua nhẹ và bọt khí tổ ong đều.",
+      "fr": "Couvrez et laissez fermenter lentement 12–16 h au réfrigérateur pour développer les arômes.",
+      "en": "Cover and cold-ferment 12–16 hrs in the fridge for open crumb and complex wheat aroma."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Đổ bột ra mặt bàn rắc bột áo, gấp mép vào tâm tạo khối tròn căng mặt (Boule), đặt vào rổ lót khăn rắc bột ủ nở 60 phút.",
+      "fr": "Façonnez en boule bien tendue et laissez apprêter 60 min dans un banneton ou saladier fariné.",
+      "en": "Shape into a taut round boule and proof 60 min in a flour-dusted basket or lined bowl."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "20'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng sẵn nồi gang Cocotte có nắp ở 245°C trong 30 phút; úp bột lên giấy nến, rạch 1 đường cong sâu 1 cm, thả vào nồi đậy nắp nướng 20 phút.",
+      "fr": "Préchauffez la cocotte à 245°C ; grignez la boule sur papier cuisson et cuisez 20 min à couvert.",
+      "en": "Preheat covered cocotte at 245°C; score loaf on parchment, lower inside, and bake covered 20 min."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "22'",
+      "image": "steps/step_6.png",
+      "vi": "Mở nắp nồi gang, hạ nhiệt xuống 225°C nướng tiếp 20–22 phút cho vỏ nâu vàng rộm giòn tan; để nguội hẳn 1 giờ trên vỉ trước khi cắt!",
+      "fr": "Retirez le couvercle, baissez à 225°C et dorez 20–22 min ; laissez refroidir 1 h sur grille avant de trancher.",
+      "en": "Uncover, lower to 225°C, and bake 20–22 min until mahogany crisp; cool 1 hr on rack before slicing."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Tuyệt đối đừng cắt ổ Pain de Campagne khi vừa ra lò nóng bỏng! Hơi nước bên trong cần 1 giờ để hoàn tất quá trình chín ruột — cắt sớm ruột sẽ bị dính ướt.",
+    "fr": "Patientez 1 heure avant de couper votre miche : la mie finit de se stabiliser en refroidissant !",
+    "en": "Resist slicing hot from the oven! Cooling 1 full hour finishes setting the crumb so it stays airy, never gummy."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt lát dày phết bơ muối Bretagne, ăn cùng súp hành tây, Bœuf Bourguignon hoặc patê đồng quê.",
+      "fr": "Parfait en tartines au beurre demi-sel, avec pâté de campagne ou pour saucer les mijotés.",
+      "en": "Slice thick for salted butter toast, country pâté, soups, or mopping up rich braises."
+    },
+    {
+      "vi": "Bọc khăn vải bảo quản được 3–4 ngày; nướng lại lát bánh trong lò 3 phút thơm giòn như mới!",
+      "fr": "Se garde 3–4 jours dans un torchon et retrouve tout son croquant en 3 min au grille-pain.",
+      "en": "Keeps 3–4 days wrapped in linen; toasts crisp and fragrant in 3 minutes."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

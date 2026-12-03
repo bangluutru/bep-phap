@@ -1,0 +1,598 @@
+{
+  "schema_version": 1,
+  "count": 13,
+  "standard": "INSEE 2016 — 13 Régions Métropolitaines (5 Cụm Ẩm Thực Pháp + Đảo Corse)",
+  "macro_regions": [
+    {
+      "id": "paris-loire",
+      "vi": "Paris & Thung Lũng Hoàng Gia (2 vùng)",
+      "fr": "Paris & Val de Loire (2 Régions)",
+      "en": "Paris & Royal Loire Valley (2 Regions)"
+    },
+    {
+      "id": "nord-ouest",
+      "vi": "Bắc & Tây Bắc Bơ – Táo – Biển (4 vùng)",
+      "fr": "Nord & Ouest Beurre–Cidre (4 Régions)",
+      "en": "North & Atlantic Butter–Cider Coast (4 Regions)"
+    },
+    {
+      "id": "est-centre",
+      "vi": "Đông – Trung: Vang, Lyon & Alps (3 vùng)",
+      "fr": "Est, Bourgogne & Alpes (3 Régions)",
+      "en": "East, Burgundy, Lyon & Alps (3 Regions)"
+    },
+    {
+      "id": "sud-ouest",
+      "vi": "Tây Nam: Vịt, Nấm Cục & Bordeaux (1 vùng lớn)",
+      "fr": "Sud-Ouest Terroir & Canard (1 Grande Région)",
+      "en": "Southwest: Duck, Truffles & Bordeaux (1 Region)"
+    },
+    {
+      "id": "mediterranee",
+      "vi": "Nam Địa Trung Hải & Đảo Corse (3 vùng)",
+      "fr": "Midi Méditerranéen & Corse (3 Régions)",
+      "en": "Mediterranean South & Corsica (3 Regions)"
+    }
+  ],
+  "provinces": [
+    {
+      "id": "ile-de-france",
+      "insee_code": "11",
+      "region_id": "paris-loire",
+      "macro_region": "paris-loire",
+      "north_south_order": 2,
+      "is_city": false,
+      "name": {
+        "vi": "Île-de-France (Paris)",
+        "fr": "Île-de-France",
+        "en": "Île-de-France (Paris)"
+      },
+      "phonetic": {
+        "ipa": "/il də fʁɑ̃s/",
+        "vi_read": "In đơ Phơ-răng-xơ",
+        "search_ascii": "ile de france paris bistro brie meaux baguette croissant"
+      },
+      "tagline": {
+        "vi": "Kinh đô Bistro, 5 Xốt Mẹ Escoffier, Baguette & Pâtisserie tinh hoa",
+        "fr": "Bistros parisiens, 5 Sauces Mères, boulangerie & haute pâtisserie",
+        "en": "Parisian bistros, 5 Mother Sauces, artisan baguettes & classic patisserie"
+      },
+      "ingredients": {
+        "vi": "Bơ lên men, phô mai Brie de Meaux, nấm mỡ Paris, tỏi tây, hành tây",
+        "fr": "Beurre fin, Brie de Meaux, champignons de Paris, poireaux, oignons",
+        "en": "Cultured butter, Brie de Meaux, button mushrooms, leeks, yellow onions"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ lên men & Kem tươi · Vang trắng/đỏ khử chảo Bistro",
+        "fr": "Beurre de baratte & crème · Déglaçage au vin de bistro",
+        "en": "Cultured butter & cream · Classic bistro wine reductions"
+      },
+      "editorial_label": {
+        "vi": "Kinh Đô Bistro",
+        "fr": "Cœur de Paris",
+        "en": "Parisian Bistro"
+      },
+      "editorial_sub": {
+        "vi": "Île-de-France · Paris",
+        "fr": "Île-de-France",
+        "en": "Île-de-France"
+      }
+    },
+    {
+      "id": "centre-val-de-loire",
+      "insee_code": "24",
+      "region_id": "paris-loire",
+      "macro_region": "paris-loire",
+      "north_south_order": 6,
+      "is_city": false,
+      "name": {
+        "vi": "Centre-Val de Loire",
+        "fr": "Centre-Val de Loire",
+        "en": "Centre-Val de Loire"
+      },
+      "phonetic": {
+        "ipa": "/sɑ̃tʁ val də lwaʁ/",
+        "vi_read": "Xăng-tơ Van đơ Loa",
+        "search_ascii": "centre val de loire tours orleans sologne tarte tatin rillettes chevre"
+      },
+      "tagline": {
+        "vi": "Vườn hoa nước Pháp: bánh táo Tarte Tatin, Rillettes Tours & phô mai dê",
+        "fr": "Jardin de la France : Tarte Tatin de Sologne, rillettes de Tours & chèvres",
+        "en": "Garden of France: Sologne Tarte Tatin, Tours rillettes & goat cheeses"
+      },
+      "ingredients": {
+        "vi": "Táo Sologne, phô mai dê Crottin de Chavignol, vang trắng Sancerre, nấm rừng",
+        "fr": "Pommes de Sologne, Crottin de Chavignol, Sancerre, champignons des bois",
+        "en": "Sologne apples, Crottin goat cheese, Sancerre white wine, forest mushrooms"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ & Mỡ heo Rillettes · Vang trắng Sancerre & Vouvray",
+        "fr": "Beurre & rillettes · Vins blancs de Sancerre et Vouvray",
+        "en": "Butter & slow pork rillettes · Crisp Loire Valley whites"
+      },
+      "editorial_label": {
+        "vi": "Vườn Hoàng Gia",
+        "fr": "Jardin de la Loire",
+        "en": "Royal Loire Garden"
+      },
+      "editorial_sub": {
+        "vi": "Centre-Val de Loire",
+        "fr": "Tours · Sologne",
+        "en": "Centre-Val de Loire"
+      }
+    },
+    {
+      "id": "hauts-de-france",
+      "insee_code": "32",
+      "region_id": "nord-ouest",
+      "macro_region": "nord-ouest",
+      "north_south_order": 1,
+      "is_city": false,
+      "name": {
+        "vi": "Hauts-de-France",
+        "fr": "Hauts-de-France",
+        "en": "Hauts-de-France"
+      },
+      "phonetic": {
+        "ipa": "/o də fʁɑ̃s/",
+        "vi_read": "Ô đơ Phơ-răng-xơ",
+        "search_ascii": "hauts de france lille flandre carbonnade flamande moules frites maroilles endives"
+      },
+      "tagline": {
+        "vi": "Hầm bò bia nâu Carbonnade, vẹm khoai chiên & phô mai Maroilles miền Bắc",
+        "fr": "Carbonnade flamande à la bière, moules-frites, chicons & Maroilles",
+        "en": "Flemish beer-braised beef, mussels & fries, endives & Maroilles cheese"
+      },
+      "ingredients": {
+        "vi": "Bia nâu thủ công, cải diếp Endive, phô mai Maroilles, đường nâu Vergeoise",
+        "fr": "Bière brune artisanale, endives, Maroilles, cassonade vergeoise",
+        "en": "Dark abbey beer, Belgian endives, Maroilles cheese, dark brown sugar"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ miền Bắc · Bia nâu & đường nâu Vergeoise nấu hầm",
+        "fr": "Beurre du Nord · Bière brune de garde & vergeoise",
+        "en": "Northern butter · Abbey dark beer & caramelized brown sugar"
+      },
+      "editorial_label": {
+        "vi": "Hầm Bia Biển Bắc",
+        "fr": "Saveurs du Nord",
+        "en": "Northern Beer Hearth"
+      },
+      "editorial_sub": {
+        "vi": "Hauts-de-France · Lille",
+        "fr": "Lille · Flandre",
+        "en": "Hauts-de-France"
+      }
+    },
+    {
+      "id": "normandie",
+      "insee_code": "28",
+      "region_id": "nord-ouest",
+      "macro_region": "nord-ouest",
+      "north_south_order": 3,
+      "is_city": false,
+      "name": {
+        "vi": "Normandie",
+        "fr": "Normandie",
+        "en": "Normandy"
+      },
+      "phonetic": {
+        "ipa": "/nɔʁ.mɑ̃.di/",
+        "vi_read": "Noóc-măng-đi",
+        "search_ascii": "normandie normandy rouen caen mont saint michel cidre calvados camembert creme fraiche"
+      },
+      "tagline": {
+        "vi": "Xứ sở Bơ Isigny, Crème fraîche, rượu táo Cidre, Calvados & Camembert",
+        "fr": "Terre de beurre d'Isigny, crème fraîche, cidre, Calvados & Camembert",
+        "en": "Land of Isigny butter, crème fraîche, apple cider, Calvados & Camembert"
+      },
+      "ingredients": {
+        "vi": "Bơ Isigny, kem Crème fraîche, táo vườn, rượu Cidre, Camembert, sò điệp",
+        "fr": "Beurre d'Isigny, crème fraîche, pommes, cidre, Camembert, Saint-Jacques",
+        "en": "Isigny butter, crème fraîche, orchard apples, cider, Camembert, scallops"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ & Kem tươi Crème fraîche · Rượu táo Cidre & Calvados",
+        "fr": "Beurre & crème fraîche · Cidre brut et Calvados",
+        "en": "Rich dairy butter & cream · Dry apple cider & Calvados"
+      },
+      "editorial_label": {
+        "vi": "Xứ Bơ & Táo",
+        "fr": "Beurre & Cidre",
+        "en": "Butter & Orchards"
+      },
+      "editorial_sub": {
+        "vi": "Normandie",
+        "fr": "Rouen · Caen",
+        "en": "Normandy"
+      }
+    },
+    {
+      "id": "bretagne",
+      "insee_code": "53",
+      "region_id": "nord-ouest",
+      "macro_region": "nord-ouest",
+      "north_south_order": 4,
+      "is_city": false,
+      "name": {
+        "vi": "Bretagne",
+        "fr": "Bretagne",
+        "en": "Brittany"
+      },
+      "phonetic": {
+        "ipa": "/bʁə.taɲ/",
+        "vi_read": "Bờ-rơ-ta-nhơ",
+        "search_ascii": "bretagne brittany rennes saint malo galette crepe sarrasin kouign amann beurre demi sel"
+      },
+      "tagline": {
+        "vi": "Bơ muối Demi-Sel, bánh kếp kiều mạch Galette, Kouign-Amann & hải sản",
+        "fr": "Beurre demi-sel, galettes de sarrasin, kouign-amann & fruits de mer",
+        "en": "Salted butter, buckwheat galettes, caramelized kouign-amann & shellfish"
+      },
+      "ingredients": {
+        "vi": "Bơ muối Bretagne, bột kiều mạch Sarrasin, caramel bơ muối, hàu, tôm hùm",
+        "fr": "Beurre demi-sel, farine de sarrasin, caramel salé, huîtres, homard",
+        "en": "Salted butter, buckwheat flour, salted butter caramel, oysters, lobster"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ muối Demi-Sel · Rượu táo Cidre Bretagne & hải sản lạnh",
+        "fr": "Beurre demi-sel · Cidre breton & embruns marins",
+        "en": "Salted butter · Crisp Breton cider & Atlantic shellfish"
+      },
+      "editorial_label": {
+        "vi": "Bơ Muối Đại Tây Dương",
+        "fr": "Terre de Sarrasin",
+        "en": "Salted Butter Coast"
+      },
+      "editorial_sub": {
+        "vi": "Bretagne",
+        "fr": "Rennes · Saint-Malo",
+        "en": "Brittany"
+      }
+    },
+    {
+      "id": "pays-de-la-loire",
+      "insee_code": "52",
+      "region_id": "nord-ouest",
+      "macro_region": "nord-ouest",
+      "north_south_order": 5,
+      "is_city": false,
+      "name": {
+        "vi": "Pays de la Loire",
+        "fr": "Pays de la Loire",
+        "en": "Pays de la Loire"
+      },
+      "phonetic": {
+        "ipa": "/pe.i də la lwaʁ/",
+        "vi_read": "Pê-i đơ la Loa",
+        "search_ascii": "pays de la loire nantes angers guerande beurre blanc muscadet rillettes mans"
+      },
+      "tagline": {
+        "vi": "Cội nguồn xốt bơ trắng Beurre Blanc Nantes, hoa muối Guérande & Muscadet",
+        "fr": "Berceau du beurre blanc nantais, fleur de sel de Guérande & Muscadet",
+        "en": "Birthplace of Nantais beurre blanc, Guérande fleur de sel & Muscadet"
+      },
+      "ingredients": {
+        "vi": "Hoa muối Guérande, hành tím Échalote, vang trắng Muscadet, cá sông & biển",
+        "fr": "Fleur de sel de Guérande, échalotes, Muscadet, poissons de Loire",
+        "en": "Guérande sea salt, shallots, Muscadet wine, river & coastal fish"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ nhũ hóa Beurre Blanc · Vang trắng khô Muscadet & hoa muối",
+        "fr": "Beurre émulsionné · Muscadet sec & fleur de sel",
+        "en": "Emulsified butter sauces · Dry Muscadet & sea salt"
+      },
+      "editorial_label": {
+        "vi": "Xốt Bơ Trắng",
+        "fr": "Beurre Blanc & Sel",
+        "en": "Beurre Blanc Coast"
+      },
+      "editorial_sub": {
+        "vi": "Pays de la Loire · Nantes",
+        "fr": "Nantes · Guérande",
+        "en": "Pays de la Loire"
+      }
+    },
+    {
+      "id": "grand-est",
+      "insee_code": "44",
+      "region_id": "est-centre",
+      "macro_region": "est-centre",
+      "north_south_order": 7,
+      "is_city": false,
+      "name": {
+        "vi": "Grand Est (Alsace–Lorraine)",
+        "fr": "Grand Est",
+        "en": "Grand Est (Alsace–Lorraine)"
+      },
+      "phonetic": {
+        "ipa": "/ɡʁɑ̃t‿ɛst/",
+        "vi_read": "Gờ-răng-tét",
+        "search_ascii": "grand est alsace lorraine champagne strasbourg reims quiche flammekueche choucroute"
+      },
+      "tagline": {
+        "vi": "Quiche Lorraine, bánh nướng giòn Flammekueche, Choucroute & Champagne",
+        "fr": "Quiche lorraine, flammekueche, choucroute garnie, kougelhopf & Champagne",
+        "en": "Quiche Lorraine, crispy flammekueche, Alsace choucroute & Champagne"
+      },
+      "ingredients": {
+        "vi": "Thịt xông khói Lardons, kem chua, bắp cải muối, vang Riesling, quả mirabelle",
+        "fr": "Lardons fumés, fromage blanc, choucroute, Riesling, mirabelles",
+        "en": "Smoked lardons, fromage blanc, sauerkraut, Riesling wine, mirabelle plums"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ & Mỡ xông khói · Vang trắng thơm Riesling & Champagne",
+        "fr": "Beurre & lard fumé · Riesling d'Alsace & Champagne",
+        "en": "Butter & smoked pork · Aromatic Alsace whites & Champagne"
+      },
+      "editorial_label": {
+        "vi": "Alsace & Lorraine",
+        "fr": "Alsace & Lorraine",
+        "en": "Alsace & Lorraine"
+      },
+      "editorial_sub": {
+        "vi": "Grand Est · Strasbourg",
+        "fr": "Strasbourg · Reims",
+        "en": "Grand Est"
+      }
+    },
+    {
+      "id": "bourgogne-franche-comte",
+      "insee_code": "27",
+      "region_id": "est-centre",
+      "macro_region": "est-centre",
+      "north_south_order": 8,
+      "is_city": false,
+      "name": {
+        "vi": "Bourgogne-Franche-Comté",
+        "fr": "Bourgogne-Franche-Comté",
+        "en": "Burgundy-Franche-Comté"
+      },
+      "phonetic": {
+        "ipa": "/buʁ.ɡɔɲ fʁɑ̃ʃ kɔ̃.te/",
+        "vi_read": "Buốc-go-nhơ",
+        "search_ascii": "bourgogne franche comte burgundy dijon beaune boeuf bourguignon coq au vin escargots comte"
+      },
+      "tagline": {
+        "vi": "Bœuf Bourguignon, Coq au Vin, ốc bơ tỏi, mù tạt Dijon & phô mai Comté",
+        "fr": "Bœuf bourguignon, coq au vin, escargots, moutarde de Dijon & Comté",
+        "en": "Beef bourguignon, coq au vin, garlic snails, Dijon mustard & Comté"
+      },
+      "ingredients": {
+        "vi": "Vang đỏ Pinot Noir, vang trắng Chablis, mù tạt Dijon, phô mai Comté, nấm morille",
+        "fr": "Pinot Noir, Chablis, moutarde de Dijon, Comté affiné, morilles",
+        "en": "Pinot Noir, Chablis, Dijon mustard, aged Comté, morel mushrooms"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ tỏi mùi tây & Kem · Vang đỏ Pinot Noir & vang vàng Jura",
+        "fr": "Beurre persillé & crème · Pinot Noir & Vin Jaune du Jura",
+        "en": "Garlic herb butter & cream · Burgundy Pinot Noir & Jura wine"
+      },
+      "editorial_label": {
+        "vi": "Vang Đỏ & Mù Tạt",
+        "fr": "Vins & Moutarde",
+        "en": "Burgundy & Comté"
+      },
+      "editorial_sub": {
+        "vi": "Bourgogne · Dijon",
+        "fr": "Dijon · Beaune",
+        "en": "Burgundy-Franche-Comté"
+      }
+    },
+    {
+      "id": "auvergne-rhone-alpes",
+      "insee_code": "84",
+      "region_id": "est-centre",
+      "macro_region": "est-centre",
+      "north_south_order": 9,
+      "is_city": false,
+      "name": {
+        "vi": "Auvergne-Rhône-Alpes (Lyon)",
+        "fr": "Auvergne-Rhône-Alpes",
+        "en": "Auvergne-Rhône-Alpes (Lyon)"
+      },
+      "phonetic": {
+        "ipa": "/o.vɛʁɲ ʁon alp/",
+        "vi_read": "Ô-ve-nhơ Rôn An-pơ",
+        "search_ascii": "auvergne rhone alpes lyon savoie grenoble gratin dauphinois tartiflette fondue quenelles"
+      },
+      "tagline": {
+        "vi": "Kinh đô ẩm thực Lyon, Gratin Dauphinois, Tartiflette & Fondue núi Alps",
+        "fr": "Capitale gastronomique de Lyon, gratin dauphinois, tartiflette & fondue",
+        "en": "Gastronomic capital Lyon, gratin dauphinois, Alpine tartiflette & fondue"
+      },
+      "ingredients": {
+        "vi": "Phô mai Reblochon, Beaufort, kem tươi, gà Bresse, đậu lăng xanh Puy, hạt dẻ",
+        "fr": "Reblochon, Beaufort, volaille de Bresse, lentilles du Puy, châtaignes",
+        "en": "Reblochon, Beaufort cheese, Bresse poultry, Puy green lentils, chestnuts"
+      },
+      "fat_wine_profile": {
+        "vi": "Bơ & Kem núi Alps · Phô mai tan chảy & vang Savoie – Beaujolais",
+        "fr": "Beurre, crème & fromages alpins · Vins de Savoie & Côtes-du-Rhône",
+        "en": "Alpine cream & melted cheeses · Savoie & Rhône wines"
+      },
+      "editorial_label": {
+        "vi": "Kinh Đô Bouchon",
+        "fr": "Lyon & Alpes",
+        "en": "Lyon & The Alps"
+      },
+      "editorial_sub": {
+        "vi": "Lyon · Savoie · Alps",
+        "fr": "Lyon · Annecy",
+        "en": "Auvergne-Rhône-Alpes"
+      }
+    },
+    {
+      "id": "nouvelle-aquitaine",
+      "insee_code": "75",
+      "region_id": "sud-ouest",
+      "macro_region": "sud-ouest",
+      "north_south_order": 10,
+      "is_city": false,
+      "name": {
+        "vi": "Nouvelle-Aquitaine (Bordeaux)",
+        "fr": "Nouvelle-Aquitaine",
+        "en": "Nouvelle-Aquitaine (Bordeaux)"
+      },
+      "phonetic": {
+        "ipa": "/nu.vɛl a.ki.tɛn/",
+        "vi_read": "Nu-ven A-ki-ten",
+        "search_ascii": "nouvelle aquitaine bordeaux perigord pays basque confit canard magret canele espelette"
+      },
+      "tagline": {
+        "vi": "Vịt Confit Périgord, nấm cục đen, vang Bordeaux, bánh Canelé & xứ Basque",
+        "fr": "Confit de canard du Périgord, truffes, Bordeaux, canelés & Pays Basque",
+        "en": "Périgord duck confit, black truffles, Bordeaux wines, canelés & Basque spice"
+      },
+      "ingredients": {
+        "vi": "Mỡ vịt, vịt Magret, nấm cục đen, ớt Espelette, vang đỏ Bordeaux, Cognac",
+        "fr": "Graisse de canard, magret, truffe noire, piment d'Espelette, Bordeaux",
+        "en": "Duck fat, duck breast, black truffle, Espelette pepper, Bordeaux wine"
+      },
+      "fat_wine_profile": {
+        "vi": "Mỡ vịt & Mỡ ngỗng · Vang đỏ Bordeaux đậm tannin & Cognac",
+        "fr": "Graisse de canard · Grands vins de Bordeaux & Cognac",
+        "en": "Golden duck fat · Full-bodied Bordeaux reds & Cognac"
+      },
+      "editorial_label": {
+        "vi": "Xứ Vịt & Vang Đỏ",
+        "fr": "Bordeaux & Périgord",
+        "en": "Duck, Truffle & Wine"
+      },
+      "editorial_sub": {
+        "vi": "Bordeaux · Périgord · Basque",
+        "fr": "Bordeaux · Biarritz",
+        "en": "Nouvelle-Aquitaine"
+      }
+    },
+    {
+      "id": "occitanie",
+      "insee_code": "76",
+      "region_id": "mediterranee",
+      "macro_region": "mediterranee",
+      "north_south_order": 11,
+      "is_city": false,
+      "name": {
+        "vi": "Occitanie (Toulouse–Midi)",
+        "fr": "Occitanie",
+        "en": "Occitanie (Toulouse–Midi)"
+      },
+      "phonetic": {
+        "ipa": "/ɔk.si.ta.ni/",
+        "vi_read": "Óc-xi-ta-ni",
+        "search_ascii": "occitanie toulouse montpellier carcassonne cassoulet aligot roquefort brandade sete"
+      },
+      "tagline": {
+        "vi": "Đậu hầm Cassoulet Toulouse, Aligot kéo sợi, phô mai Roquefort & biển Sète",
+        "fr": "Cassoulet de Toulouse, aligot de l'Aubrac, Roquefort & cuisine languedocienne",
+        "en": "Toulouse cassoulet, stretchy Aubrac aligot, Roquefort & Languedoc coast"
+      },
+      "ingredients": {
+        "vi": "Đậu trắng Tarbais, xúc xích Toulouse, phô mai Roquefort, dầu olive & tỏi hồng",
+        "fr": "Haricots tarbais, saucisse de Toulouse, Roquefort, ail rose de Lautrec",
+        "en": "Tarbais white beans, Toulouse sausage, Roquefort blue, pink garlic"
+      },
+      "fat_wine_profile": {
+        "vi": "Cầu nối Mỡ vịt (Toulouse) ↔ Dầu olive (Languedoc) · Vang đỏ Languedoc",
+        "fr": "Pont graisse de canard ↔ huile d'olive · Vins du Languedoc",
+        "en": "Bridge of duck fat (west) & olive oil (east) · Languedoc wines"
+      },
+      "editorial_label": {
+        "vi": "Nồi Đậu & Nắng Nam",
+        "fr": "Toulouse & Languedoc",
+        "en": "Cassoulet & Midi"
+      },
+      "editorial_sub": {
+        "vi": "Occitanie · Toulouse",
+        "fr": "Toulouse · Montpellier",
+        "en": "Occitanie"
+      }
+    },
+    {
+      "id": "provence-alpes-cote-d-azur",
+      "insee_code": "93",
+      "region_id": "mediterranee",
+      "macro_region": "mediterranee",
+      "north_south_order": 12,
+      "is_city": false,
+      "name": {
+        "vi": "Provence-Alpes-Côte d'Azur",
+        "fr": "Provence-Alpes-Côte d'Azur",
+        "en": "Provence-Alpes-Côte d'Azur"
+      },
+      "phonetic": {
+        "ipa": "/pʁɔ.vɑ̃s alp kot da.zyʁ/",
+        "vi_read": "Pờ-rô-văng-xơ",
+        "search_ascii": "provence alpes cote d azur paca marseille nice aix bouillabaisse ratatouille nicoise socca"
+      },
+      "tagline": {
+        "vi": "Súp hải sản Bouillabaisse, Ratatouille, Salade Niçoise, dầu olive & thảo mộc",
+        "fr": "Bouillabaisse marseillaise, ratatouille, salade niçoise, huile d'olive & herbes",
+        "en": "Marseille bouillabaisse, ratatouille, Niçoise salad, olive oil & herbs"
+      },
+      "ingredients": {
+        "vi": "Dầu olive Provence, Herbes de Provence, nghệ tây, cá biển, cà tím, bí ngòi, ô-liu",
+        "fr": "Huile d'olive, herbes de Provence, safran, poissons de roche, olives niçoises",
+        "en": "Provence olive oil, herbes de Provence, saffron, rockfish, Niçoise olives"
+      },
+      "fat_wine_profile": {
+        "vi": "Dầu olive nguyên chất · Vang hồng Rosé Provence & rượu hồi Pastis",
+        "fr": "Huile d'olive vierge · Rosé de Provence & Pastis",
+        "en": "Extra-virgin olive oil · Dry Provence rosé & fennel Pastis"
+      },
+      "editorial_label": {
+        "vi": "Nắng Vàng & Thảo Mộc",
+        "fr": "Soleil de Provence",
+        "en": "Sunlit Provence"
+      },
+      "editorial_sub": {
+        "vi": "Marseille · Nice · Provence",
+        "fr": "Marseille · Nice",
+        "en": "Provence-Côte d'Azur"
+      }
+    },
+    {
+      "id": "corse",
+      "insee_code": "94",
+      "region_id": "mediterranee",
+      "macro_region": "mediterranee",
+      "north_south_order": 13,
+      "is_city": false,
+      "name": {
+        "vi": "Đảo Corse",
+        "fr": "Corse",
+        "en": "Corsica"
+      },
+      "phonetic": {
+        "ipa": "/kɔʁs/",
+        "vi_read": "Coóc-xơ",
+        "search_ascii": "corse corsica ajaccio bastia brocciu fiadone veau olives chataigne canistrelli"
+      },
+      "tagline": {
+        "vi": "Thịt bê hầm ô-liu, bánh phô mai tươi Fiadone, bột hạt dẻ & thảo mộc đảo",
+        "fr": "Veau aux olives, fiadone au brocciu, farine de châtaigne & herbes du maquis",
+        "en": "Corsican olive veal stew, lemon brocciu fiadone, chestnut flour & maquis herbs"
+      },
+      "ingredients": {
+        "vi": "Phô mai tươi Brocciu, ô-liu xanh, bột hạt dẻ Châtaigne, lá nguyệt quế, chanh vàng",
+        "fr": "Brocciu frais, olives vertes, farine de châtaigne, myrte, citrons",
+        "en": "Fresh Brocciu cheese, green olives, chestnut flour, myrtle herbs, lemons"
+      },
+      "fat_wine_profile": {
+        "vi": "Dầu olive đảo Corse · Vang trắng/đỏ bản địa & rượu thơm chanh",
+        "fr": "Huile d'olive corse · Vins insulaires & liqueur de myrte",
+        "en": "Corsican olive oil · Island wines & aromatic citrus zest"
+      },
+      "editorial_label": {
+        "vi": "Đảo Ngọc Thảo Mộc",
+        "fr": "Île de Beauté",
+        "en": "Island of Corsica"
+      },
+      "editorial_sub": {
+        "vi": "Đảo Corse",
+        "fr": "Ajaccio · Bastia",
+        "en": "Corsica"
+      }
+    }
+  ]
+}

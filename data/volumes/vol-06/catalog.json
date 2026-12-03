@@ -1,0 +1,499 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Triết Lý & Cố Vấn",
+      "fr": "Terroir & Mentors",
+      "en": "Philosophy & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 6",
+      "fr": "Sommaire Tome 6",
+      "en": "Volume 6 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "5 Nốt & 4 Chương",
+      "fr": "5 Notes & 4 Chapitres",
+      "en": "5 Notes & 4 Pillars"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "endives-au-jambon-gratin",
+      "chapter": "ch01",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Rau Diếp Cuộn Giăm Bông Nướng Phô Mai",
+        "fr": "Endives au Jambon Gratinées",
+        "en": "Gratinated Ham-Wrapped Endives"
+      }
+    },
+    {
+      "id": "welsh-rarebit-lillois",
+      "chapter": "ch01",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Mì Phô Mai Bia Flandre (Welsh)",
+        "fr": "Welsh Complet Lillois au Cheddar & Bière",
+        "en": "Lille Beer-Cheddar Welsh Rarebit"
+      }
+    },
+    {
+      "id": "waterzoi-de-volaille",
+      "chapter": "ch01",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Gà Hầm Kem Rau Củ Flandre (Waterzoï)",
+        "fr": "Waterzoï de Volaille à la Crème",
+        "en": "Flemish Creamy Chicken & Leek Waterzoï"
+      }
+    },
+    {
+      "id": "ficelle-picarde-crepe",
+      "chapter": "ch01",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Crêpe Cuộn Nấm Giăm Bông (Ficelle Picarde)",
+        "fr": "Ficelle Picarde aux Champignons & Crème",
+        "en": "Picardy Baked Mushroom-Ham Crêpes"
+      }
+    },
+    {
+      "id": "sole-meuniere-beurre-noisette",
+      "chapter": "ch02",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        3,
+        4,
+        5
+      ],
+      "season": {
+        "vi": "Mùa Xuân",
+        "fr": "Printemps",
+        "en": "Spring"
+      },
+      "title": {
+        "vi": "Cá Bơn Áp Chảo Bơ Nâu (Sole Meunière)",
+        "fr": "Sole Meunière au Beurre Noisette",
+        "en": "Classic Sole Meunière in Brown Butter"
+      }
+    },
+    {
+      "id": "escalope-de-veau-normande",
+      "chapter": "ch02",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Thịt Bê Áp Chảo Kem Nấm (Escalope Normande)",
+        "fr": "Escalope de Veau à la Normande",
+        "en": "Normandy Veal Escalope in Cider-Cream"
+      }
+    },
+    {
+      "id": "camembert-roti-au-miel",
+      "chapter": "ch02",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Camembert Nướng Mật Ong & Hương Thảo",
+        "fr": "Camembert Rôti au Miel, Thym & Noix",
+        "en": "Baked Camembert with Honey & Thyme"
+      }
+    },
+    {
+      "id": "teurgoule-riz-cannelle",
+      "chapter": "ch02",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Chè Gạo Sữa Nướng Niêu (Teurgoule)",
+        "fr": "Teurgoule Normande à la Cannelle",
+        "en": "Normandy Baked Cinnamon Rice Pudding"
+      }
+    },
+    {
+      "id": "crepes-suzette-orange",
+      "chapter": "ch03",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Bánh Crêpe Xốt Bơ Cam (Crêpes Suzette)",
+        "fr": "Crêpes Suzette au Beurre d'Orange",
+        "en": "Classic Orange-Butter Crêpes Suzette"
+      }
+    },
+    {
+      "id": "far-breton-aux-pruneaux",
+      "chapter": "ch03",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Bánh Flan Nướng Mận Khô (Far Breton)",
+        "fr": "Far Breton aux Pruneaux d'Agen",
+        "en": "Breton Prune Custard Cake (Far Breton)"
+      }
+    },
+    {
+      "id": "cotriade-bretonne-poisson",
+      "chapter": "ch03",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Nồi Súp Cá Biển Bretagne (Cotriade)",
+        "fr": "Cotriade Bretonne de Poissons au Beurre",
+        "en": "Breton Coastal Fish & Potato Stew"
+      }
+    },
+    {
+      "id": "caramel-au-beurre-sale",
+      "chapter": "ch03",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Xốt Caramen Bơ Muối (Caramel Beurre Salé)",
+        "fr": "Crème de Caramel au Beurre Salé",
+        "en": "Breton Salted-Butter Caramel Sauce"
+      }
+    },
+    {
+      "id": "rillettes-de-tours-porc",
+      "chapter": "ch04",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông",
+        "fr": "Hiver",
+        "en": "Winter"
+      },
+      "title": {
+        "vi": "Thịt Heo Nấu Chậm Xé Sợi (Rillettes Tours)",
+        "fr": "Rillettes de Tours Fondantes au Vin Blanc",
+        "en": "Slow-Confited Tours Pork Rillettes"
+      }
+    },
+    {
+      "id": "gateau-nantais-rhum-amande",
+      "chapter": "ch04",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Hạnh Nhân Nantes (Gâteau Nantais)",
+        "fr": "Gâteau Nantais aux Amandes & Glaçage",
+        "en": "Nantes Almond Butter Cake with Citrus Glaze"
+      }
+    },
+    {
+      "id": "fouees-angevines-rillettes",
+      "chapter": "ch04",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mì Túi Phồng Loire (Fouées Angevines)",
+        "fr": "Fouées Angevines Chaudes aux Rillettes",
+        "en": "Puffed Loire Pocket Breads (Fouées)"
+      }
+    },
+    {
+      "id": "poires-tapees-vin-rouge",
+      "chapter": "ch04",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "season": {
+        "vi": "Mùa Thu",
+        "fr": "Automne",
+        "en": "Autumn"
+      },
+      "title": {
+        "vi": "Lê Rim Vang Đỏ & Gia Vị (Poires au Vin)",
+        "fr": "Poires Pochées au Vin Rouge & Épices",
+        "en": "Loire Spiced Red-Wine Poached Pears"
+      }
+    }
+  ]
+}

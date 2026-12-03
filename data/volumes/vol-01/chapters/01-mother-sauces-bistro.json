@@ -1,0 +1,111 @@
+{
+  "id": "01-mother-sauces-bistro",
+  "number": 1,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 1 · 5 Xốt Mẹ & Khai Vị Bistro Paris",
+    "fr": "Chap. 1 · 5 Sauces Mères & Bistro Parisien",
+    "en": "Ch.1 · Mother Sauces & Paris Bistro"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Súp Hành Tây, Croque-Monsieur, Steak Béarnaise & Cá Velouté",
+    "fr": "CH.1 · Soupe à l'Oignon, Croque-Monsieur, Béarnaise & Velouté",
+    "en": "CH.1 · Onion Soup, Croque-Monsieur, Béarnaise & Velouté"
+  },
+  "pill_label": {
+    "vi": "Ch.1 Bistro & Xốt",
+    "fr": "Ch.1 Bistro",
+    "en": "Ch.1 Bistro"
+  },
+  "region": {
+    "vi": "Paris · Île-de-France & Val de Loire",
+    "fr": "Paris · Île-de-France & Val de Loire",
+    "en": "Paris · Île-de-France & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "soupe-a-l-oignon-gratinee",
+    "croque-monsieur-bechamel",
+    "steak-frites-sauce-bearnaise",
+    "saumon-poche-sauce-veloute"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · BISTRO PARIS & 5 XỐT MẸ ESCOFFIER",
+      "fr": "CHAPITRE 1 · BISTRO PARISIEN & SAUCES MÈRES",
+      "en": "CHAPTER 1 · PARIS BISTRO & MOTHER SAUCES"
+    },
+    "title": {
+      "vi": "Nghệ Thuật Bistro Paris\n& Cốt Lõi 5 Xốt Mẹ",
+      "fr": "L'Art du Bistro Parisien\net des Sauces Mères",
+      "en": "Art of the Paris Bistro\n& Classic Mother Sauces"
+    },
+    "lead": {
+      "vi": "Từ bát súp hành tây caramel phô mai đút lò đến Béchamel, Béarnaise và Velouté — 4 món mở đầu giúp bạn nắm trọn nền tảng xốt Pháp.",
+      "fr": "De la soupe à l'oignon gratinée aux sauces Béchamel, Béarnaise et Velouté : quatre piliers du bistro parisien.",
+      "en": "From blistered French onion soup to Béchamel, Béarnaise, and herb Velouté — four cornerstones of Paris bistro craft."
+    },
+    "landmark_name": {
+      "vi": "Sông Seine & Góc Tiệm Bistro Cổ Điển Paris",
+      "fr": "Bords de Seine & Bistro Parisien",
+      "en": "Seine River & Classic Paris Bistro"
+    },
+    "landmark_place": {
+      "vi": "Paris · Île-de-France",
+      "fr": "Paris · Île-de-France",
+      "en": "Paris · Île-de-France"
+    },
+    "story": {
+      "vi": "Ở Paris, một đầu bếp giỏi được đo bằng chảo xốt bóng mượt: hành tây xào chậm không cháy, roux chín thơm mùi hạt dẻ và trứng đánh cách thủy vừa nhiệt.",
+      "fr": "À Paris, on reconnaît le cuisinier à ses sauces : oignons fondants, roux sans grumeaux et émulsion tiède parfaitement maîtrisée.",
+      "en": "In Paris, a cook is measured by glossy sauces: patiently caramelized onions, nutty roux, and silken warm emulsions."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Bơ lên men 82%",
+        "Phô mai Comté / Gruyère",
+        "Ngải giấm & Nhục đậu khấu"
+      ],
+      "fr": [
+        "Beurre de baratte",
+        "Comté / Gruyère",
+        "Estragon & Muscade"
+      ],
+      "en": [
+        "Cultured Butter",
+        "Comté / Gruyère",
+        "Tarragon & Nutmeg"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Đừng vội lửa lớn khi xào hành và đánh xốt!</b><span>Kiên nhẫn 5 phút lửa nhỏ cho hành ngọt sâu và xốt mịn như nhung.</span>",
+      "fr": "<b>Patience et feu doux !</b><span>Cinq minutes de douceur transforment l'oignon et stabilisent chaque émulsion.</span>",
+      "en": "<b>Respect gentle heat!</b><span>Five patient minutes on low heat turn onions sweet and keep emulsions silky.</span>"
+    },
+    "card_descs": {
+      "soupe-a-l-oignon-gratinee": {
+        "vi": "Hành tây xào caramel 35 phút, nước hầm bò thơm vang, bánh mì phủ Comté đút lò.",
+        "fr": "Oignons longuement caramélisés, bouillon parfumé et croûton gratiné au Comté.",
+        "en": "Deeply caramelized onions in rich beef broth under a bubbling Comté crouton."
+      },
+      "croque-monsieur-bechamel": {
+        "vi": "Bánh mì kẹp giăm bông, phô mai Gruyère và lớp Xốt Mẹ #1 Béchamel béo mịn nướng vàng.",
+        "fr": "Pain doré, jambon, Gruyère et Sauce Mère #1 Béchamel gratinée.",
+        "en": "Toasted ham-and-Gruyère bistro sandwich crowned with Mother Sauce #1 Béchamel."
+      },
+      "steak-frites-sauce-bearnaise": {
+        "vi": "Bít-tết áp chảo gang bơ tỏi xạ hương cùng Xốt Béarnaise (nhánh Xốt Mẹ #4 Hollandaise).",
+        "fr": "Steak poêlé au beurre-thym servi avec sa sauce Béarnaise à l'estragon.",
+        "en": "Cast-iron butter-basted steak paired with tarragon Béarnaise (Hollandaise family)."
+      },
+      "saumon-poche-sauce-veloute": {
+        "vi": "Cá hồi áp chảo da giòn quyện Xốt Mẹ #2 Velouté nước hầm cá, vang trắng và thì là.",
+        "fr": "Pavé de saumon nacré nappé de Sauce Mère #2 Velouté aux herbes.",
+        "en": "Tender seared salmon draped in white-wine Mother Sauce #2 herb Velouté."
+      }
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "id": "chausson-aux-pommes",
+  "chapter_id": "02-viennoiserie-lamination",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "centre-val-de-loire",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "patisserie",
+  "heritage_tags": [
+    "patisserie",
+    "boulangerie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Tiệm Bánh Normandie & Paris",
+    "fr": "Normandie & Paris",
+    "en": "Normandy & Paris Bakeries"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Bánh Gấp Táo",
+    "fr": "Nord & Ouest · Chausson",
+    "en": "North-West · Apple Turnover"
+  },
+  "season": {
+    "code": "autumn",
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Bánh Gấp Táo Ngàn Lớp Chausson",
+    "fr": "Chausson aux Pommes Maison",
+    "en": "French Flaky Apple Turnover"
+  },
+  "phonetic": {
+    "ipa": "/ʃo.sɔ̃ o pɔm/",
+    "vi_read": "Sô-xông ô Pom",
+    "search_ascii": "chausson aux pommes banh gap tao ngan lop normandie paris"
+  },
+  "time": "45'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 1,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Phồng Rộp Ngàn Lớp & Nhân Táo Vani",
+        "fr": "Feuilletage Aérien & Compote Vanillée",
+        "en": "Sky-High Puff & Vanilla Apple Heart"
+      },
+      "note": {
+        "vi": "Món bánh chiều mùa thu thanh tao của tiệm bánh Pháp: vỏ ngàn lớp không men (Pâte Feuilletée) ôm nhân táo tươi sên bơ vani thơm lừng, khía vân lá và phủ đường bóng.",
+        "fr": "Le goûter d'automne par excellence : pâte feuilletée croustillante garnie de compote de pommes fondantes au beurre et vanille.",
+        "en": "France's favorite autumn afternoon pastry: crisp yeast-free puff pastry hugging silky butter-vanilla apple compote."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Táo giòn ngọt chua (Fuji / Golden / Pink Lady)",
+      "fr": "Pommes Golden ou Pink Lady pelées",
+      "en": "Peeled Golden or Pink Lady apples",
+      "amount": "5 quả (750 g)"
+    },
+    {
+      "vi": "Bơ lạt lên men & Đường nâu nhẹ",
+      "fr": "Beurre doux et cassonade",
+      "en": "Cultured butter & light brown sugar",
+      "amount": "25 g + 35 g"
+    },
+    {
+      "vi": "Vani Bourbon, 1/4 tsp bột quế & chút chanh",
+      "fr": "Vanille, pincée de cannelle et citron",
+      "en": "Vanilla, pinch cinnamon & lemon",
+      "amount": "1 bộ"
+    },
+    {
+      "vi": "Vỏ bánh ngàn lớp bơ Pâte Feuilletée lạnh",
+      "fr": "Pâte feuilletée pur beurre bien froide",
+      "en": "Chilled all-butter puff pastry",
+      "amount": "500 g"
+    },
+    {
+      "vi": "1 lòng đỏ trứng + 1 tbsp sữa & Đường bột",
+      "fr": "Dorure (jaune + lait) et sucre glace",
+      "en": "Egg wash & powdered sugar",
+      "amount": "1 bộ"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Vỏ ngàn lớp bơ → Mua sẵn Puff Pastry bơ nguyên chất (tránh shortening) tại Annam, AEON, Baker's Mart để làm 6 chiếc chỉ trong 45 phút.",
+      "fr": "Pâte feuilletée → Une bonne pâte feuilletée pur beurre prête à l'emploi garantit un feuilletage superbe en 45 min.",
+      "en": "All-butter puff pastry → Quality store-bought all-butter puff pastry delivers bakery-grade shatter in 45 min."
+    },
+    {
+      "vi": "Nhân táo sên thật ráo → Nấu táo cho bay bớt nước thừa và để nguội hẳn trước khi gói — nhân ướt nóng sẽ làm đáy bánh ỉu không nở lớp!",
+      "fr": "Compote bien froide → Faites réduire le jus des pommes et refroidissez totalement avant de garnir.",
+      "en": "Dry cold filling → Cook off excess apple liquid and chill completely so the crust puffs crisp, never soggy!"
+    },
+    {
+      "vi": "Bí quyết vỏ bóng kính → 5 phút cuối khi nướng, rắc đường bột mịn lên mặt bánh rồi nướng tiếp 210°C cho đường tan thành men bóng đẹp.",
+      "fr": "Glaçage boulanger → Saupoudrez de sucre glace 5 min avant la fin pour une croûte brillante et caramélisée !",
+      "en": "Bakery sheen → Dust tops with powdered sugar 5 min before finishing so it melts into a glossy caramelized glaze!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "6'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ, bỏ lõi và thái hạt lựu vừa 5 quả táo; xóc nhanh với 1 tsp nước cốt chanh cho táo không thâm.",
+      "fr": "Pelez, évidez et coupez les pommes en dés réguliers ; arrosez d'un filet de jus de citron.",
+      "en": "Peel, core, and dice 5 apples evenly; toss with a splash of lemon juice."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "18'",
+      "image": "steps/step_2.png",
+      "vi": "Sên táo với 25 g bơ, 35 g đường nâu, vani và chút quế lửa vừa 15–18 phút đến khi 2/3 táo mềm nhuyễn quyện miếng táo còn hình, cạn ráo nước; để nguội hẳn.",
+      "fr": "Compotez les pommes 15–18 min avec beurre, cassonade, vanille et cannelle jusqu'à texture épaisse ; refroidissez.",
+      "en": "Cook apples with butter, brown sugar, vanilla, and cinnamon 15–18 min until thick and chunky; cool completely."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Cán tấm vỏ ngàn lớp lạnh dày 3 mm, cắt 6 hình bầu dục ~15×12 cm (hoặc hình tròn 14 cm rồi cán kéo nhẹ cho hơi dài kiểu chiếc dép Chausson).",
+      "fr": "Abaissez la pâte froide à 3 mm et découpez 6 ovales de 15×12 cm (ou disques étirés en ovale).",
+      "en": "Roll chilled puff pastry 3 mm thick and cut 6 ovals (~15×12 cm)."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Múc 2 tbsp nhân táo nguội vào giữa từng miếng, chấm nước lọc quanh nửa viền mép (tránh dính bơ), gấp đôi lại ấn khít mép rồi lật úp mặt đáy lên trên.",
+      "fr": "Déposez 2 c.à.s de compote froide, humidifiez le bord, repliez en chausson en soudant bien les bords.",
+      "en": "Spoon 2 tbsp cold compote onto one side, moisten rim with water, fold closed, and seal firmly."
+    },
+    {
+      "num": 5,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Quét lớp lòng đỏ sữa (tránh quét lên viền mép cắt), ủ lạnh 15 phút rồi dùng sống dao khía hoa văn gân lá nhẹ tay và chọc 2 lỗ thoát hơi nhỏ.",
+      "fr": "Dorez le dessus (sans toucher la tranche), réfrigérez 15 min puis rayez en feuille au dos d'un couteau.",
+      "en": "Brush tops with egg wash (avoiding cut edges), chill 15 min, score leaf veins gently, and prick 2 steam vents."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "25'",
+      "image": "steps/step_6.png",
+      "vi": "Nướng lò nóng sẵn 200°C khoảng 20 phút cho bánh phồng cao vàng rộm; rắc đường bột mỏng lên mặt nướng tiếp 4–5 phút cho bóng kính đẹp mắt!",
+      "fr": "Enfournez 20 min à 200°C, saupoudrez légèrement de sucre glace et terminez 4–5 min jusqu'à belle brillance.",
+      "en": "Bake at 200°C for 20 min until puffed golden; dust lightly with icing sugar and bake 4–5 min until glossy!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Lật úp mặt dưới của chiếc bánh lên trên trước khi quét trứng và khía vân lá — mặt tiếp xúc mặt bàn luôn phẳng mịn nhất nên khi nướng lên dáng hoàn mỹ!",
+    "fr": "Retournez le chausson soudé avant de dorer et rayer : la face du dessous est parfaitement lisse au four !",
+    "en": "Flip each sealed turnover upside down before egg-washing and scoring—the smooth bottom bakes into a flawless dome!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ăn ấm sau khi ra lò 15 phút để thưởng thức tiếng vỏ vỡ giòn rụm và nhân táo nóng thơm vani.",
+      "fr": "Savourez tiède 15 min après le four avec une tasse de thé ou un cidre doux.",
+      "en": "Enjoy warm 15 min out of the oven beside hot tea or chilled apple cider."
+    },
+    {
+      "vi": "Rất hợp làm món ăn chiều cuối tuần cùng một viên kem vani lạnh đặt bên cạnh.",
+      "fr": "Délicieux en dessert réchauffé 4 min avec une boule de glace vanille.",
+      "en": "Makes an effortless weekend dessert paired with cold vanilla ice cream."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

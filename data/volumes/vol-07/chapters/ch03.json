@@ -1,0 +1,111 @@
+{
+  "id": "ch03",
+  "number": 3,
+  "color": "#9C4A2D",
+  "title": {
+    "vi": "Chương 3 · Bouchon Lyon: Kinh Đô Ẩm Thực Nước Pháp",
+    "fr": "Chap. 3 · Bouchons Lyonnais : Capitale des Mères",
+    "en": "Ch.3 · Lyon Bouchons: Capital of Gastronomy"
+  },
+  "toc_title": {
+    "vi": "CH.3 · Bouchon Lyon: Kinh Đô Ẩm Thực Nước Pháp",
+    "fr": "CH.3 · Bouchons Lyonnais : Capitale des Mères",
+    "en": "CH.3 · Lyon Bouchons: Capital of Gastronomy"
+  },
+  "pill_label": {
+    "vi": "Ch.3 · Bouchon Lyon…",
+    "fr": "Ch.3 · Bouchons…",
+    "en": "Ch.3 · Lyon Bouchons…"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "salade-lyonnaise-lardon",
+    "quenelles-de-brochet-nantua",
+    "poulet-au-vinaigre-lyon",
+    "tarte-aux-pralines-roses"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 3 · ĐÔNG – TRUNG · LYON & ALPS",
+      "fr": "CHAPITRE 3 · EST, BOURGOGNE & ALPES",
+      "en": "CHAPTER 3 · EAST, BURGUNDY, LYON & ALPS"
+    },
+    "title": {
+      "vi": "Bouchon Lyon: Kinh Đô Ẩm Thực Nước Pháp",
+      "fr": "Bouchons Lyonnais : Capitale des Mères",
+      "en": "Lyon Bouchons: Capital of Gastronomy"
+    },
+    "lead": {
+      "vi": "Salade Lyonnaise trứng chần, chả cá Quenelles xốt Nantua, gà om giấm vang và tart hạnh nhân hồng Lyon",
+      "fr": "Salade Lyonnaise, Quenelles sauce Nantua, Poulet au vinaigre et Tarte aux pralines roses",
+      "en": "Warm bacon Salade Lyonnaise, souffléed fish Quenelles, tangy vinegar chicken, and pink praline tart"
+    },
+    "landmark_name": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "landmark_place": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "story": {
+      "vi": "Các 'Mères Lyonnaises' đã xây dựng nền ẩm thực Lyon hào sảng, cân vị chua giấm với độ béo bơ đầy mê hoặc.",
+      "fr": "Les Mères lyonnaises ont élevé la cuisine bourgeoise au rang d'art mondial.",
+      "en": "Lyon's historic women chefs ('Les Mères') turned generous home cooking into world-class gastronomy."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Xà lách diếp xoăn Frisée (hoặc xà lách Carol giòn)",
+        "Phi-lê cá trắng nạc không da (cá lóc/cá…",
+        "Đùi & má đùi gà ta (hoặc gà nguyên con chặt 8)"
+      ],
+      "fr": [
+        "Salade frisée (cœur blond)",
+        "Filets de brochet ou cabillaud/bar",
+        "Poulet fermier découpé en 8"
+      ],
+      "en": [
+        "Crisp frisée or curly endive",
+        "Skinless white fish fillets",
+        "Bone-in chicken pieces"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 3:</b><span>Các 'Mères Lyonnaises' đã xây dựng nền ẩm thực Lyon hào sảng, cân vị chua giấm với độ béo bơ đầy mê hoặc.</span>",
+      "fr": "<b>Note chap. 3 :</b><span>Les Mères lyonnaises ont élevé la cuisine bourgeoise au rang d'art mondial.</span>",
+      "en": "<b>Chapter 3 tip:</b><span>Lyon's historic women chefs ('Les Mères') turned generous home cooking into world-class gastronomy.</span>"
+    },
+    "card_descs": {
+      "salade-lyonnaise-lardon": {
+        "vi": "Xà lách diếp xoăn giòn rụm trộn xốt giấm hành tím nóng từ mỡ ba chỉ xông khói, bánh mì tỏi giòn và trứng…",
+        "fr": "Salade frisée croquante, vinaigrette chaude aux lardons fumés, croûtons dorés à l'ail et œuf poché coulant",
+        "en": "Crisp frisée greens tossed in warm smoky bacon-shallot vinaigrette with garlic croutons and a runny poached egg"
+      },
+      "quenelles-de-brochet-nantua": {
+        "vi": "Những chiếc bánh cá bầu dục mềm xốp như mây soufflé nở phồng trong lò, tắm trong xốt tôm hồng san hô Sauce…",
+        "fr": "Quenelles aériennes de poisson blanc soufflées au four dans une sauce Nantua veloutée aux crustacés",
+        "en": "Cloud-light poached fish dumplings puffed golden in the oven inside velvety coral-pink shellfish Nantua sauce"
+      },
+      "poulet-au-vinaigre-lyon": {
+        "vi": "Món gà huyền thoại của Paul Bocuse và các quán Bouchon: gà rán vàng om trong giấm vang đỏ cô dịu, cà chua…",
+        "fr": "Volaille dorée braisée au vinaigre de vin rouge adouci, tomates fraîches, ail confit, estragon et beurre",
+        "en": "Golden chicken braised in mellowed red-wine vinegar, crushed tomatoes, sweet whole garlic cloves, tarragon & butter"
+      },
+      "tarte-aux-pralines-roses": {
+        "vi": "Biểu tượng sắc hồng rực rỡ tủ kính thành phố Lyon: vỏ tart bơ giòn ôm lớp kem caramen hạnh nhân rang dẻo…",
+        "fr": "Icône gourmande de Lyon : pâte sucrée croquante garnie d'un caramel crémeux aux pralines roses d'amandes",
+        "en": "Lyon's unmistakable ruby-pink bakery icon: crisp butter pastry brimming with glossy roasted-almond praline cream"
+      }
+    }
+  }
+}

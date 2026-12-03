@@ -1,0 +1,111 @@
+{
+  "id": "ch01",
+  "number": 1,
+  "color": "#64587A",
+  "title": {
+    "vi": "Chương 1 · Kem Trứng, Flan & Tráng Miệng Lạnh Kinh Điển",
+    "fr": "Chap. 1 · Crèmes aux Œufs, Flans & Desserts Frais",
+    "en": "Ch.1 · Classic Egg Custards, Flans & Chilled Desserts"
+  },
+  "toc_title": {
+    "vi": "CH.1 · Kem Trứng, Flan & Tráng Miệng Lạnh Kinh Điển",
+    "fr": "CH.1 · Crèmes aux Œufs, Flans & Desserts Frais",
+    "en": "CH.1 · Classic Egg Custards, Flans & Chilled Desserts"
+  },
+  "pill_label": {
+    "vi": "Ch.1 · Kem Trứng, Flan…",
+    "fr": "Ch.1 · Crèmes aux Œufs…",
+    "en": "Ch.1 · Classic Egg…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "creme-caramel-flan-paris",
+    "ile-flottante-creme-anglaise",
+    "flan-patissier-parisien",
+    "clafoutis-aux-cerises-limousin"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 1 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 1 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 1 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Kem Trứng, Flan & Tráng Miệng Lạnh Kinh Điển",
+      "fr": "Crèmes aux Œufs, Flans & Desserts Frais",
+      "en": "Classic Egg Custards, Flans & Chilled Desserts"
+    },
+    "lead": {
+      "vi": "Bốn tráng miệng mềm tan từ trứng sữa, vani Bourbon và đường thắng hổ phách — cầu nối ngọt ngào tới bánh flan Việt Nam",
+      "fr": "Quatre grands classiques d'œufs, de lait, de vanille Bourbon et de caramel ambré",
+      "en": "Four silky classics built from eggs, milk, Bourbon vanilla, and amber caramel"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Khóa kỹ thuật nướng cách thủy (Bain-Marie) và nấu kem Anh 83°C (À la nappe) giúp mọi món kem trứng mịn như nhung không rỗ mặt.",
+      "fr": "La cuisson au bain-marie et la crème anglaise à 83 °C garantissent une texture veloutée sans jamais trancher.",
+      "en": "Gentle water-bath baking and 83°C custard control deliver velvety smoothness with zero curdling."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Sữa tươi nguyên kem không đường",
+        "Trứng gà tươi (tách riêng 4 đỏ, 4 trắng)",
+        "Đế vỏ ngàn lớp bơ (hoặc vỏ Pâte Brisée)"
+      ],
+      "fr": [
+        "Lait entier",
+        "Œufs frais séparés",
+        "Pâte feuilletée ou brisée"
+      ],
+      "en": [
+        "Whole milk",
+        "Fresh eggs, separated",
+        "Butter puff or shortcrust"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 1:</b><span>Khóa kỹ thuật nướng cách thủy (Bain-Marie) và nấu kem Anh 83°C (À la nappe) giúp mọi món kem trứng mịn như nhung…</span>",
+      "fr": "<b>Note chap. 1 :</b><span>La cuisson au bain-marie et la crème anglaise à 83 °C garantissent une texture veloutée sans jamais trancher.</span>",
+      "en": "<b>Chapter 1 tip:</b><span>Gentle water-bath baking and 83°C custard control deliver velvety smoothness with zero curdling.</span>"
+    },
+    "card_descs": {
+      "creme-caramel-flan-paris": {
+        "vi": "Mặt kem mịn mượt như lụa, úp ngược tắm trong làn caramen hổ phách đắng nhẹ — cội nguồn bánh flan Việt Nam",
+        "fr": "Une crème aux œufs soyeuse démoulée sous un voile de caramel ambré légèrement amer",
+        "en": "Silky baked vanilla custard inverted under a glistening amber caramel glaze"
+      },
+      "ile-flottante-creme-anglaise": {
+        "vi": "Đám mây lòng trắng trứng bông xốp nổi bồng bềnh trên hồ kem vani mát lạnh, kéo chỉ caramen giòn tan",
+        "fr": "Nuages de blancs en neige pochés sur une crème anglaise vanillée, nappés de caramel filé",
+        "en": "Pillowy poached meringue clouds floating on chilled vanilla crème anglaise with spun caramel"
+      },
+      "flan-patissier-parisien": {
+        "vi": "Lát bánh cao 5 cm mặt cháy xém đốm hổ phách, nhân kem trứng vani đặc mịn rung rinh trên vỏ giòn thơm bơ",
+        "fr": "Haute tranche dorée et tigrée de crème vanille fondante sur pâte feuilletée ou brisée croustillante",
+        "en": "Tall caramelized-top vanilla custard slice trembling inside a crisp golden butter pastry shell"
+      },
+      "clafoutis-aux-cerises-limousin": {
+        "vi": "Lớp bột trứng sữa mềm mại như bánh flan pha crêpe, ôm trọn trái anh đào mọng nước rắc đường bột tuyết",
+        "fr": "Un flan tendre entre crêpe et clafoutis, gorgé de cerises noires juteuses et poudré de sucre",
+        "en": "Tender custard-crêpe batter baked golden around juicy dark cherries and dusted with sugar"
+      }
+    }
+  }
+}

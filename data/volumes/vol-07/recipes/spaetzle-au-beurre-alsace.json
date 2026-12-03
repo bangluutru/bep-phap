@@ -1,0 +1,225 @@
+{
+  "id": "spaetzle-au-beurre-alsace",
+  "chapter_id": "ch01",
+  "region_code": "est-centre",
+  "region_ids": [
+    "grand-est"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "auvergne-rhone-alpes"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Mì Tươi Giọt Nước Xào Bơ (Spätzle)",
+    "fr": "Spätzle d'Alsace Poêlés au Beurre",
+    "en": "Alsace Butter-Seared Egg Noodles (Spätzle)"
+  },
+  "phonetic": {
+    "ipa": "/ʃpɛts.lə/",
+    "vi_read": "Sờ-pét-lơ",
+    "search_ascii": "spaetzle spatzle alsace egg noodles butter nutmeg side"
+  },
+  "time": "27'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.2,
+      "label": {
+        "vi": "Nhồi Mạnh Tạo Mạng Gluten Dẻo Dai",
+        "fr": "Battage Vif & Poêlage au Beurre",
+        "en": "Brisk Beating & Brown-Butter Sear"
+      },
+      "note": {
+        "vi": "Đánh mạnh bột lỏng 3 phút kích hoạt gluten tự nhiên giúp sợi Spätzle dai sật không bở, áp chảo bơ nâu giòn thơm khó cưỡng.",
+        "fr": "Battre la pâte développe le gluten pour une mâche tendre qui dore à merveille au beurre.",
+        "en": "Beating the thick batter builds bouncy chew that turns irresistibly crisp-edged in sizzling butter."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng (T55)",
+      "fr": "Farine T55",
+      "en": "All-purpose flour",
+      "amount": "250 g"
+    },
+    {
+      "vi": "Trứng gà tươi",
+      "fr": "Œufs frais",
+      "en": "Fresh eggs",
+      "amount": "3 quả"
+    },
+    {
+      "vi": "Sữa tươi (hoặc nước có ga lạnh giúp xốp)",
+      "fr": "Lait (ou eau pétillante)",
+      "en": "Milk or sparkling water",
+      "amount": "110 ml"
+    },
+    {
+      "vi": "Bơ lên men (xào áp chảo vàng cạnh)",
+      "fr": "Beurre doux (pour poêler)",
+      "en": "Unsalted butter (for pan)",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, muối biển & tiêu trắng",
+      "fr": "Muscade, sel & poivre blanc",
+      "en": "Nutmeg, salt & white pepper",
+      "amount": "1/2 tsp"
+    },
+    {
+      "vi": "Hành tăm / ngò tây băm nhỏ (tùy chọn phô mai)",
+      "fr": "Ciboulette ou persil ciselé",
+      "en": "Chives or parsley",
+      "amount": "2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có dụng cụ bào Spätzle → Dùng chiếc rổ inox lỗ to (lỗ 5–7 mm) đặt trên miệng nồi nước sôi rồi dùng phới ép bột chảy thành giọt…",
+      "fr": "Sans râpe à spätzle → Passer la pâte au travers d'une passoire à gros trous au-dessus de l'eau bouillante.",
+      "en": "No Spätzle press → Press batter through a large-hole metal colander right over boiling water!"
+    },
+    {
+      "vi": "Phiên bản Käsespätzle phô mai kéo sợi → Xào xong trộn thêm 100 g phô mai Emmental/Comté bào và hành tây phi vàng giòn thành bữa tối…",
+      "fr": "Käsespätzle → Gratinés au Comté/Emmental avec oignons frits dorés pour un plat unique complet.",
+      "en": "Cheesy main dish → Toss hot buttered Spätzle with 100 g grated Comté and crispy caramelized onions."
+    },
+    {
+      "vi": "Chống dính hoàn hảo khi luộc → Vớt mì vừa nổi thả thẳng vào bát nước lạnh 10 giây rồi để ráo trước khi xào bơ cho sợi mì săn dai!",
+      "fr": "Anti-collage → Refroidir 10 s dans l'eau fraîche à la sortie avant de poêler au beurre noisette.",
+      "en": "Bouncy texture → Plunge boiled noodles into cold water 10 sec and drain before pan-searing in butter."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Đánh đều 250 g bột mì, 3 quả trứng, 110 ml sữa (hoặc nước lọc), 1/2 tsp muối và 1/4 tsp nhục đậu khấu bằng thìa gỗ mạnh tay 3 phút đến khi bột dẻo mịn có…",
+      "fr": "Battre vigoureusement farine, œufs, lait, sel et muscade 3 min jusqu'à pâte élastique et bulleuse.",
+      "en": "Beat flour, eggs, milk, salt, and nutmeg briskly 3 min until thick, elastic, and faintly bubbly."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Để khối bột nghỉ 15 phút cho bột nở ngậm nước đều. Đun sôi một nồi nước lớn có pha 1 tbsp muối.",
+      "fr": "Laisser reposer la pâte 15 min ; porter une grande marmite d'eau salée à ébullition.",
+      "en": "Rest batter 15 minutes; bring a large pot of generously salted water to a steady boil."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đặt rổ inox lỗ to (hoặc đồ bào Spätzle) lên miệng nồi nước sôi, múc từng nửa mẻ bột dùng phới dẹt miết mạnh để những giọt bột rơi thẳng xuống nồi.",
+      "fr": "Presser la pâte en deux fournées à travers une passoire à gros trous au-dessus de l'eau bouillante.",
+      "en": "Press batter in 2 batches through a wide-hole colander so plump dough droplets fall directly into boiling water."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Luộc khoảng 2 phút đến khi toàn bộ sợi mì nổi phồng trắng đẹp lên mặt nước; vớt ra vợt thả nhanh vào bát nước mát rồi để thật ráo.",
+      "fr": "Cuire 2 min jusqu'à ce qu'ils remontent tous à la surface ; rafraîchir brièvement et égoutter.",
+      "en": "Boil ~2 min until all dumplings float to the surface; shock briefly in cool water and drain dry."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Đun chảy 45 g bơ trong chảo rộng đến khi sủi bọt thơm mùi hạt dẻ; đổ toàn bộ Spätzle vào áp chảo lửa vừa lớn 4–5 phút tới vàng giòn nhẹ cạnh!",
+      "fr": "Faire mousser 45 g de beurre en grande poêle et dorer les spätzle 4–5 min jusqu'à bords croustillants.",
+      "en": "Foam 45 g butter in a wide skillet; sauté drained Spätzle 4–5 min until edges turn golden and crisp."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Rắc tiêu trắng mới xay và 2 tbsp hành tăm/ngò tây thái nhỏ đảo nhanh rồi dọn nóng ngay lập tức.",
+      "fr": "Poivrer, parsemer de ciboulette ou persil ciselé et servir brûlant.",
+      "en": "Finish with cracked white pepper and snipped chives or parsley, serving immediately."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Thử độ đặc bột: nhấc thìa gỗ thấy bột chảy chậm từng giọt dày chứ không lỏng tuột — lỏng quá thì thêm 1 tbsp bột mì!",
+    "fr": "La pâte doit tomber en lourdes gouttes lentes : ajoutez 1 c. à s. de farine si elle coule trop vite.",
+    "en": "Batter should drop in slow, heavy ribbons—if it pours too fast, stir in 1 tbsp more flour."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt phẩm ăn kèm các món hầm xốt nhiều như Gà hầm nấm, Coq au Vin, Bœuf Bourguignon hoặc thịt áp chảo Normande.",
+      "fr": "Accompagnement parfait de tout plat en sauce (coq au vin, civet, escalope à la crème).",
+      "en": "Unbeatable side for any saucy braise like Coq au Vin, Beef Bourguignon, or mushroom cream chicken."
+    },
+    {
+      "vi": "Ăn riêng với phô mai bào, trứng ốp-la lòng đào và salad xanh cho bữa tối 15 phút siêu ấm bụng.",
+      "fr": "Délicieux seuls avec du Comté râpé et une salade verte pour un dîner express.",
+      "en": "Enjoy solo topped with grated Comté and a green salad for a 15-minute weeknight favorite."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những sợi mì trứng tươi làm tay trong 15 phút mềm dai sật, áp chảo bơ nâu vàng giòn cạnh thơm hương nhục đậu khấu",
+    "fr": "Pâtes fraîches aux œufs façonnées minute, poêlées au beurre noisette avec une pointe de muscade",
+    "en": "Homemade 15-minute tender egg dumplings pan-crisped in nutty brown butter with freshly grated nutmeg"
+  },
+  "story": {
+    "vi": "Nghĩa là 'chú chim sẻ nhỏ' trong tiếng Alsace cổ, Spätzle là món tinh bột tươi yêu thích nhất tại các quán Winstub ở Strasbourg và Colmar để thấm xốt các món thịt hầm đậm đà.",
+    "fr": "Littéralement « petits moineaux » en alsacien, accompagnement roi des winstubs de Strasbourg et Colmar.",
+    "en": "Meaning 'little sparrows' in Alsatian, these rustic egg noodles anchor every cozy Winstub table in Strasbourg."
+  }
+}

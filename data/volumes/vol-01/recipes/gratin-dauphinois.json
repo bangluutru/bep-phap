@@ -1,0 +1,209 @@
+{
+  "id": "gratin-dauphinois",
+  "chapter_id": "03-family-table",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "provence-alpes-cote-d-azur"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "cheese_wine"
+  ],
+  "origin_place": {
+    "vi": "Vùng Dauphiné (Grenoble) · Alps",
+    "fr": "Dauphiné (Grenoble) · Alpes",
+    "en": "Dauphiné (Grenoble) · French Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Auvergne-Rhône-Alpes",
+    "fr": "Est & Centre · Auvergne-Rhône-Alpes",
+    "en": "East-Central · Auvergne-Rhône-Alpes"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "vi": "Thu – Đông",
+    "fr": "Automne – Hiver",
+    "en": "Autumn – Winter"
+  },
+  "title": {
+    "vi": "Khoai Tây Đút Lò Kem Tỏi Dauphinois",
+    "fr": "Gratin Dauphinois Traditionnel",
+    "en": "Classic Gratin Dauphinois"
+  },
+  "phonetic": {
+    "ipa": "/ɡʁa.tɛ̃ do.fi.nwa/",
+    "vi_read": "Gờ-ra-tanh Đô-phi-noa",
+    "search_ascii": "gratin dauphinois khoai tay dut lo kem toi nhuc dau khau alps"
+  },
+  "time": "70'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Béo Bùi Tinh Bột & Hương Tỏi Dịu",
+        "fr": "Fondant & Parfumé à l'Ail",
+        "en": "Creamy Starch & Gentle Garlic"
+      },
+      "note": {
+        "vi": "Gratin Dauphinois chuẩn vùng Dauphiné TUYỆT ĐỐI không cần phô mai hay trứng — chính tinh bột khoai tây tự nhiên biến kem sữa thành lớp kem tan chảy!",
+        "fr": "Le vrai Gratin Dauphinois ne contient ni fromage ni œuf : l'amidon des pommes de terre lie la crème en velours.",
+        "en": "Authentic Dauphinois uses zero cheese and zero eggs—natural potato starch alone transforms cream into velvet."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Khoai tây ruột vàng (Đà Lạt) thái lát 2 mm",
+      "fr": "Pommes de terre à chair fondante (2 mm)",
+      "en": "Waxy-starchy yellow potatoes (2 mm)",
+      "amount": "900 g"
+    },
+    {
+      "vi": "Kem tươi Whipping cream 35%",
+      "fr": "Crème liquide entière 35%",
+      "en": "Heavy whipping cream (35%)",
+      "amount": "300 ml"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem không đường",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Tỏi tươi (1 tép chà khuôn + 2 tép đập dập)",
+      "fr": "Ail (1 gousse pour frotter + 2 écrasées)",
+      "en": "Garlic (1 to rub dish + 2 crushed)",
+      "amount": "3 tép"
+    },
+    {
+      "vi": "Bơ lạt lên men (phết khuôn & chấm mặt)",
+      "fr": "Beurre doux (pour le plat)",
+      "en": "Cultured butter (for dish & top)",
+      "amount": "25 g"
+    },
+    {
+      "vi": "Nhục đậu khấu bào, muối biển & tiêu trắng",
+      "fr": "Noix de muscade, sel et poivre blanc",
+      "en": "Grated nutmeg, salt & white pepper",
+      "amount": "1 nhúm + 1.5 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Khoai tây → Chọn khoai tây vàng Đà Lạt tươi ruột bở dẻo, thái thật đều tay bằng dao bào Mandoline 2 mm để chín mềm đồng loạt.",
+      "fr": "Pommes de terre → Utilisez une variété fondante (Monalisa, Bintje) tranchée finement à 2 mm à la mandoline.",
+      "en": "Potatoes → Choose Yukon Gold or buttery yellow potatoes sliced evenly to 2 mm on a mandoline."
+    },
+    {
+      "vi": "Nhục đậu khấu (Muscade) → Mua hạt hoặc bột tại tiệm làm bánh/siêu thị; chỉ cần một nhúm rất nhỏ tạo hương cổ điển sang trọng của bếp Pháp.",
+      "fr": "Muscade → Une simple pincée fraîchement râpée suffit à signer l'arôme authentique du Dauphiné.",
+      "en": "Nutmeg → Just a tiny freshly grated pinch delivers unmistakable classic French warmth."
+    },
+    {
+      "vi": "Bản Savoyard (nếu thích phô mai) → Rắc 70 g phô mai Gruyère lên mặt ở 10 phút cuối để chuyển thành Gratin Savoyard thơm béo.",
+      "fr": "Variante savoyarde → Ajoutez 70 g de Gruyère râpé les 10 dernières minutes si vous aimez le fromage gratiné.",
+      "en": "Cheesy variation → Scatter 70 g grated Gruyère in the final 10 min for a Savoyard-style finish."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Gọt vỏ khoai tây, rửa nguyên củ cho sạch rồi MỚI thái lát mỏng 2 mm — tuyệt đối KHÔNG rửa lại sau khi thái để giữ nguyên lớp tinh bột.",
+      "fr": "Pelez et lavez les pommes de terre entières, puis tranchez-les à 2 mm sans jamais les rincer ensuite.",
+      "en": "Peel and rinse potatoes whole, then slice 2 mm thin—never rinse after slicing so starch stays intact."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "10'",
+      "image": "steps/step_2.png",
+      "vi": "Đun ấm sữa, kem tươi, 2 tép tỏi đập dập, muối, tiêu trắng và nhục đậu khấu; thả lát khoai tây vào đun lăn tăn nhẹ 7 phút cho kem hơi sánh.",
+      "fr": "Chauffez lait, crème, ail écrasé, sel, poivre et muscade ; précuisez les rondelles 7 min à frémissement doux.",
+      "en": "Warm milk, cream, crushed garlic, salt, pepper, and nutmeg; gently simmer potato slices 7 min until slightly thickened."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Bổ đôi 1 tép tỏi sống chà kỹ khắp lòng khuôn nướng sứ nông, sau đó phết đều một lớp bơ lạt mềm phủ kín đáy và thành khuôn.",
+      "fr": "Frottez un plat à gratin peu profond avec la gousse d'ail coupée puis beurrez-le généreusement.",
+      "en": "Rub a shallow baking dish all over with cut raw garlic, then coat generously with butter."
+    },
+    {
+      "num": 4,
+      "icon": "bowl",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Vớt bỏ tép tỏi đập dập; xếp từng lớp lát khoai tây đều đẹp vào khuôn sứ rồi chan toàn bộ phần kem sữa sệt lên ngập sát mặt khoai.",
+      "fr": "Retirez l'ail, rangez les rondelles en couches régulières et versez toute la crème épaissie à hauteur.",
+      "en": "Discard garlic cloves, layer potato slices neatly in the dish, and pour thickened cream flush over top."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "45'",
+      "image": "steps/step_5.png",
+      "vi": "Chấm vài mẩu bơ nhỏ lên mặt, đút lò ở 165°C trong 45 phút đến khi mặt khoai xém vàng nâu quyến rũ và xiên mũi dao qua mềm như bơ.",
+      "fr": "Parsemez de noisettes de beurre et enfournez 45 min à 165°C jusqu'à croûte dorée et cœur fondant au couteau.",
+      "en": "Dot with small butter bits and bake at 165°C for 45 min until deeply golden and knife-tender."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "10'",
+      "image": "steps/step_6.png",
+      "vi": "Lấy khay ra để nghỉ 10 phút giúp các tầng khoai và kem định hình gọn gàng khi xắn miếng dọn lên đĩa.",
+      "fr": "Laissez reposer 10 min hors du four pour que les couches se tiennent parfaitement au service.",
+      "en": "Rest 10 min out of the oven so creamy layers set cleanly for neat squares."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Đun sơ lát khoai trong kem sữa 7 phút trên bếp trước khi đút lò giúp khoai không bao giờ bị sượng sống ở giữa và rút ngắn thời gian nướng!",
+    "fr": "Précuire 7 min les pommes dans la crème garantit un fondant uniforme sans aucune rondelle croquante au centre !",
+    "en": "Par-simmering slices 7 min in the cream prevents undercooked centers and builds velvety cohesion right away!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Món ăn kèm tuyệt đỉnh cho Gà quay chủ nhật, Bít-tết chảo gang hoặc vịt áp chảo.",
+      "fr": "Accompagnement rêvé du poulet rôti, d'une entrecôte poêlée ou d'un magret de canard.",
+      "en": "Dream side dish for Sunday roast chicken, seared steak, or roasted duck."
+    },
+    {
+      "vi": "Cũng có thể làm món chính bữa tối ấm áp khi ăn kèm xà lách xanh trộn dầu giấm chua nhẹ.",
+      "fr": "Fait aussi un dîner réconfortant servi avec une salade verte bien vinaigrée.",
+      "en": "Also shines as a comforting vegetarian main beside a sharp green salad."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "financiers-beurre-noisette",
+  "chapter_id": "ch04",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "grand-est",
+    "nouvelle-aquitaine"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Hạnh Nhân Bơ Nâu (Financiers)",
+    "fr": "Financiers au Beurre Noisette & Amandes",
+    "en": "Brown-Butter Almond Financiers"
+  },
+  "phonetic": {
+    "ipa": "/fi.nɑ̃.sje/",
+    "vi_read": "Phi-năng-xi-ê",
+    "search_ascii": "financiers beurre noisette almond gold bar cake paris bourse"
+  },
+  "time": "29'",
+  "servings": "12",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.2,
+      "label": {
+        "vi": "Phép Màu Maillard Của Bơ Nâu",
+        "fr": "Magie Maillard du Beurre Noisette",
+        "en": "Brown-Butter Maillard Magic"
+      },
+      "note": {
+        "vi": "Nấu bơ bốc hơi nước giúp phần đạm sữa caramen hóa thành hương hạt dẻ nướng, làm bánh giòn mép không cần bột nở.",
+        "fr": "Évaporer l'eau du beurre caramélise ses protéines en arôme de noisette et rend les bords croquants.",
+        "en": "Cooking off water browns milk proteins into hazelnut perfume and yields naturally crisp edges."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bơ lạt nấu bơ nâu (Beurre Noisette)",
+      "fr": "Beurre doux (pour noisette)",
+      "en": "Unsalted butter (to brown)",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Lòng trắng trứng tươi (KHÔNG đánh bông)",
+      "fr": "Blancs d'œufs non montés",
+      "en": "Egg whites (unwhipped)",
+      "amount": "110 g (~3–4 quả)"
+    },
+    {
+      "vi": "Bột hạnh nhân mịn (rang sơ 3 phút càng thơm)",
+      "fr": "Poudre d'amande torréfiée",
+      "en": "Toasted almond flour",
+      "amount": "75 g"
+    },
+    {
+      "vi": "Đường bột (Sucre glace)",
+      "fr": "Sucre glace",
+      "en": "Powdered sugar",
+      "amount": "125 g"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55)",
+      "fr": "Farine T55",
+      "en": "All-purpose flour",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Vani Bourbon & 1 nhúm hoa muối biển",
+      "fr": "Vanille & fleur de sel",
+      "en": "Vanilla & flaky salt",
+      "amount": "1 tsp + 1 nhúm"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có khuôn thỏi vàng Financier → Dùng khay Mini Muffin hoặc khuôn bánh chữ nhật nhỏ, chỉ đổ bột dày 1.5 cm để giữ trọn độ giòn mép!",
+      "fr": "Sans moule lingot → Un moule à mini-muffins rempli sur 1,5 cm donne exactement le même croquant.",
+      "en": "No ingot pan → Use a mini-muffin tin filled 1.5 cm deep to preserve the crisp caramelized rim."
+    },
+    {
+      "vi": "Biến tấu 3 vị tiệm trà Paris → Đặt lên mặt mỗi thỏi 2 quả phúc bồn tử tươi, ít vụn hạt dẻ cười hoặc vài giọt trà xanh matcha cực kỳ…",
+      "fr": "Variations salon de thé → Ajouter 2 framboises, des pistaches ou 1 c. à c. de matcha avant cuisson.",
+      "en": "Tea-salon twists → Press fresh raspberries, crushed pistachios, or whisk 1 tsp matcha into the batter."
+    },
+    {
+      "vi": "Thay bột hạnh nhân bằng bột hạt phỉ hoặc hạt điều rang → Tạo Financier hạt phỉ / hạt điều Việt Nam thơm nồng quyến rũ không kém!",
+      "fr": "Variante noisette → Remplacer la poudre d'amande par de la poudre de noisette torréfiée.",
+      "en": "Nut variations → Swap almond meal for toasted hazelnut or Vietnamese cashew flour."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Rang sơ 75 g bột hạnh nhân trên chảo khô lửa nhỏ 2–3 phút cho dậy mùi thơm ấm (không để cháy khét), đổ ra đĩa cho nguội.",
+      "fr": "Torréfier légèrement la poudre d'amande à sec 2–3 min pour intensifier son arôme ; refroidir.",
+      "en": "Lightly toast almond flour in a dry skillet 2–3 min until fragrant (never dark); cool on a plate."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Nấu 120 g bơ trên lửa vừa đến khi tiếng nổ lách tách dịu lại, cặn sữa hóa nâu hạt dẻ thơm lừng; lọc qua rây giữ bơ vàng trong để nguội 45°C.",
+      "fr": "Cuire le beurre en beurre noisette ambré, filtrer au chinois et laisser tiédir à 45 °C.",
+      "en": "Brown 120 g butter until crackling slows and milk solids turn toasted hazelnut; strain and cool to 45°C."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn đều 125 g đường bột, 75 g bột hạnh nhân, 45 g bột mì và 1 nhúm hoa muối biển trong tô lớn.",
+      "fr": "Mélanger sucre glace, poudre d'amande, farine et fleur de sel dans un saladier.",
+      "en": "Whisk powdered sugar, toasted almond flour, flour, and flaky sea salt together in a bowl."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "5'",
+      "image": "steps/step_4.png",
+      "vi": "Cho 110 g lòng trắng trứng (KHÔNG cần đánh bông!) và vani vào khuấy quyện bằng phới lồng vừa đủ mịn.",
+      "fr": "Ajouter les blancs d'œufs liquides (non montés) et la vanille ; mélanger juste assez pour lisser.",
+      "en": "Stir in liquid unwhipped egg whites and vanilla just until smoothly combined."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "5'",
+      "image": "steps/step_5.png",
+      "vi": "Rót bơ nâu ấm 45°C vào trộn đều thành hỗn hợp óng mượt; nghỉ mát 30 phút cho bột hơi sánh.",
+      "fr": "Incorporer le beurre noisette tiède ; laisser reposer 30 min au frais.",
+      "en": "Fold in warm 45°C brown butter until glossy; rest chilled 30 minutes."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "5'",
+      "image": "steps/step_6.png",
+      "vi": "Làm nóng lò 190°C; đổ bột đầy 3/4 khuôn chữ nhật đã phết bơ, nướng 13–15 phút tới viền nâu vàng giòn rụm và tâm phồng nhẹ; gỡ ra rack ăn ấm.",
+      "fr": "Garnir les moules beurrés aux trois quarts et cuire 13–15 min à 190 °C jusqu'à bords bien dorés.",
+      "en": "Fill buttered ingot molds 3/4 full; bake 13–15 min at 190°C until edges turn deeply golden and crisp."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Tuyệt vời để tận dụng lòng trắng trứng dư sau khi làm Crème Brûlée hay Crème Anglaise — 0 lãng phí trong bếp Pháp!",
+    "fr": "Parfait pour utiliser les blancs d'œufs restants après une crème brûlée : zéro gaspillage !",
+    "en": "The ultimate way to use leftover egg whites from Crème Brûlée or pastry cream—zero waste!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Món bánh trà chiều hoàn hảo nhất của Pháp — ngon cả khi còn ấm lẫn để hộp kín qua hôm sau bên tách cà phê đen.",
+      "fr": "Compagnon idéal du café ou du thé, délicieux tiède comme le lendemain en boîte hermétique.",
+      "en": "France's quintessential coffee companion—irresistible warm or stored airtight into the next day."
+    },
+    {
+      "vi": "Đóng gói làm quà tặng cực sang vì bánh giữ độ ẩm mềm tự nhiên suốt 3–4 ngày ở nhiệt độ phòng.",
+      "fr": "Idéal en cadeau gourmand : il reste moelleux 3 à 4 jours en boîte métallique.",
+      "en": "Ideal edible gift—stays naturally moist and tender for 3–4 days in a tin."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những thỏi vàng nhỏ giòn mép, ẩm bùi bên trong với hương bơ nâu hạt dẻ hòa bột hạnh nhân rang say đắm",
+    "fr": "Petits lingots dorés aux bords croquants et cœur fondant, parfumés au beurre noisette et à l'amande",
+    "en": "Crisp-edged golden ingot cakes bursting with nutty brown butter and toasted almond tenderness"
+  },
+  "story": {
+    "vi": "Cuối thế kỷ 19, thợ bánh Lasne gần Sở Giao Dịch Chứng Khoán Paris (Bourse) nướng loại bánh chữ nhật hình thỏi vàng để giới tài chính dễ cầm ăn bằng một tay không dính bẩn găng tay.",
+    "fr": "Au XIXe siècle près de la Bourse de Paris, le pâtissier Lasne moula ces gâteaux en lingots d'or faciles à manger d'une main.",
+    "en": "Baked in 1890s Paris near the Stock Exchange shaped like gold bars so bankers could eat them neatly without dirtying gloves."
+  }
+}

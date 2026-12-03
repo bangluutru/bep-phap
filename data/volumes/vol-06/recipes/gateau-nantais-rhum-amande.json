@@ -1,0 +1,225 @@
+{
+  "id": "gateau-nantais-rhum-amande",
+  "chapter_id": "ch04",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "pays-de-la-loire"
+  ],
+  "regional_region_ids": [
+    "bretagne",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc Bơ–Táo",
+    "fr": "Nord & Ouest Beurre–Cidre",
+    "en": "North & Atlantic Butter Coast"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Hạnh Nhân Nantes (Gâteau Nantais)",
+    "fr": "Gâteau Nantais aux Amandes & Glaçage",
+    "en": "Nantes Almond Butter Cake with Citrus Glaze"
+  },
+  "phonetic": {
+    "ipa": "/ɡa.to nɑ̃.tɛ/",
+    "vi_read": "Ga-tô Năng-te",
+    "search_ascii": "gateau nantais almond butter cake rhum glaze nantes loire"
+  },
+  "time": "55'",
+  "servings": "8",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.25,
+      "label": {
+        "vi": "Ít Bột Mì, Giàu Hạnh Nhân & Bơ Muối",
+        "fr": "Cœur d'Amande & Beurre Demi-Sel",
+        "en": "Almond-Rich Salted-Butter Crumb"
+      },
+      "note": {
+        "vi": "Tỷ lệ bột hạnh nhân gần gấp 3 lần bột mì tạo kết cấu ẩm mịn tự nhiên không cần bột nở, nổi bật với lớp men trắng giòn mỏng.",
+        "fr": "Trois fois plus d'amande que de farine : un moelleux dense sans levure chimique sous un glaçage fin.",
+        "en": "Nearly triple the almond meal to flour creates a lush, baking-powder-free crumb beneath crackly glaze."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bơ mặn nhẹ (hoặc bơ lạt + 1/4 tsp muối) mềm",
+      "fr": "Beurre demi-sel pommade",
+      "en": "Softened salted butter",
+      "amount": "125 g"
+    },
+    {
+      "vi": "Đường cát trắng (cho cốt bánh)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Bột hạnh nhân mịn",
+      "fr": "Poudre d'amande fine",
+      "en": "Fine almond flour",
+      "amount": "125 g"
+    },
+    {
+      "vi": "Trứng gà tươi (nhiệt độ phòng)",
+      "fr": "Œufs tempérés",
+      "en": "Room-temp eggs",
+      "amount": "3 quả"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55)",
+      "fr": "Farine T55",
+      "en": "All-purpose flour",
+      "amount": "45 g"
+    },
+    {
+      "vi": "Đường bột (80 g) + nước cốt cam/chanh (hoặc rhum)",
+      "fr": "Sucre glace + citron ou rhum",
+      "en": "Icing sugar + citrus or rum",
+      "amount": "80 g + 2 tbsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Phiên bản 0% cồn chuẩn ngon 100% → Thay rượu Rhum trong cốt bánh và men phủ bằng nước cốt chanh vàng + 1 tsp vỏ cam bào và vani — thơm…",
+      "fr": "Version 0 % alcool → Remplacer le rhum par jus de citron frais, zeste d'orange et vanille Bourbon.",
+      "en": "0% alcohol swap → Replace rum in both cake and icing with fresh lemon-orange juice and vanilla."
+    },
+    {
+      "vi": "Ủ qua đêm bánh ngon gấp đôi → Bọc kín để ở nhiệt độ phòng 24 giờ trước khi cắt — bánh hạnh nhân rút ẩm trở nên dẻo mượt như kẹo…",
+      "fr": "Meilleur le lendemain → Attendre 24 h avant dégustation : la mie aux amandes devient divinement fondante.",
+      "en": "Day-two magic → Wait 24 hours before slicing so the almond crumb turns astonishingly lush and dense."
+    },
+    {
+      "vi": "Phiên bản không gluten → Thay 45 g bột mì bằng 45 g bột gạo mịn (hoặc bột bắp) vẫn giữ cấu trúc mềm ẩm hoàn hảo.",
+      "fr": "Sans gluten → Remplacer les 45 g de farine par de la fécule de maïs ou farine de riz.",
+      "en": "Gluten-free swap → Replace the 45 g flour with cornstarch or fine rice flour with zero texture loss."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "9'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 170°C. Phết bơ rắc bột khuôn tròn đường kính 20 cm (lót giấy nến đáy để úp bánh dễ dàng).",
+      "fr": "Préchauffer à 170 °C ; beurrer, fariner et chemiser le fond d'un moule rond de 20 cm.",
+      "en": "Preheat oven to 170°C; butter, flour, and parchment-line a 20 cm round cake pan."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_2.png",
+      "vi": "Đánh mịn 125 g bơ mặn mềm với 140 g đường cát và 1 tsp vỏ cam/chanh bào tới khi nhạt màu xốp nhẹ.",
+      "fr": "Crémer le beurre demi-sel pommade avec le sucre et le zeste jusqu'à texture pâle et souple.",
+      "en": "Cream softened salted butter, 140 g sugar, and citrus zest until pale and fluffy."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "9'",
+      "image": "steps/step_3.png",
+      "vi": "Trộn 125 g bột hạnh nhân vào trước, sau đó đập từng quả trong 3 quả trứng đánh quyện hoàn toàn rồi mới thêm quả tiếp theo.",
+      "fr": "Incorporer la poudre d'amande puis les 3 œufs un par un en mélangeant bien entre chaque ajout.",
+      "en": "Blend in almond flour, then beat in 3 eggs one at a time until smooth."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "9'",
+      "image": "steps/step_4.png",
+      "vi": "Rây 45 g bột mì trộn nhẹ vừa đủ tan cùng 1 tbsp nước cam/chanh (hoặc rượu Rhum hổ phách nếu dùng).",
+      "fr": "Incorporer délicatement les 45 g de farine tamisée et 1 c. à s. de jus d'agrume (ou rhum ambré).",
+      "en": "Fold in sifted 45 g flour and 1 tbsp citrus juice (or dark rum if using) just until combined."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "9'",
+      "image": "steps/step_5.png",
+      "vi": "Đổ bột vào khuôn, dàn phẳng mặt; nướng 170°C trong 33–38 phút tới vàng óng, xiên tăm rút ra sạch; nghỉ 10 phút rồi úp ngược ra rack cho phẳng mặt.",
+      "fr": "Cuire 33–38 min à 170 °C ; attendre 10 min puis démouler à l'envers sur grille pour un dessus bien plat.",
+      "en": "Bake 33–38 min at 170°C until golden and toothpick comes out clean; cool 10 min, then invert onto rack."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "9'",
+      "image": "steps/step_6.png",
+      "vi": "Khi bánh nguội hoàn toàn, khuấy 80 g đường bột với 1.5–2 tbsp nước cốt chanh (hoặc rhum) thành men trắng sánh trét kín mặt bánh, để khô se 30 phút!",
+      "fr": "Sur le gâteau froid, étaler le glaçage (sucre glace + jus de citron ou rhum) et laisser sécher 30 min.",
+      "en": "Once cool, whisk 80 g icing sugar with 1.5–2 tbsp lemon juice (or rum), spread across top, and let set 30 min."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Úp ngược mặt đáy bánh lên trên trước khi trét men đường trắng — mặt bánh sẽ phẳng tắp mịn đẹp như tiệm bánh ở Nantes!",
+    "fr": "Retournez le gâteau avant de glacer pour obtenir une surface blanche parfaitement plane.",
+    "en": "Always flip the cake upside down before glazing so the snowy icing sits dead-flat like a bakery showcase."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt lát mảnh thưởng thức cùng tách trà đen, trà xanh hoặc cà phê đen không đường vào buổi trà chiều.",
+      "fr": "Couper en fines parts avec un thé noir, un café ou un verre de Muscadet doux.",
+      "en": "Slice slim wedges for afternoon tea or alongside bitter black coffee."
+    },
+    {
+      "vi": "Bảo quản hộp kín ở nhiệt độ phòng tới 5 ngày — càng sang ngày thứ 2–3 càng ẩm mịn thơm ngon!",
+      "fr": "Se conserve 5 jours sous cloche à température ambiante et gagne encore en moelleux !",
+      "en": "Keeps 5 days covered at room temp—actually improves in richness on days two and three!"
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Ổ bánh bơ mặn hạnh nhân ẩm mượt phủ lớp men đường trắng đục thơm hương chanh vàng (hoặc rhum cảng Nantes) giòn nhẹ",
+    "fr": "Gâteau moelleux au beurre demi-sel et poudre d'amande, nappé d'un glaçage blanc parfumé au citron ou rhum",
+    "en": "Moist salted-butter almond cake topped with a snowy crackled glaze perfumed with bright lemon or Nantes rum"
+  },
+  "story": {
+    "vi": "Khai sinh năm 1820 tại thành phố cảng Nantes (Pays de la Loire), nơi các tàu buôn mang đường mía, vani và rhum từ vùng Caribe hòa cùng bơ mặn và hạnh nhân nước Pháp.",
+    "fr": "Créé vers 1820 dans le grand port de Nantes grâce aux échanges maritimes de sucre de canne, vanille et rhum.",
+    "en": "Born around 1820 in the historic port of Nantes, blending Caribbean cane sugar and spice with French salted butter and almonds."
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": "sauce-veloute-supreme",
+  "chapter_id": "02-white-brown-mother-sauces",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france",
+    "centre-val-de-loire"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "bourgogne-franche-comte"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Bếp Haute Cuisine · Paris",
+    "fr": "Haute Cuisine · Paris",
+    "en": "Classical Haute Cuisine · Paris"
+  },
+  "region": {
+    "vi": "Paris · Xốt Mẹ #2 Escoffier",
+    "fr": "Paris · Sauce Mère #2",
+    "en": "Paris · Mother Sauce #2"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Xốt Mẹ #2 Velouté & Xốt Suprême",
+    "fr": "Sauce Velouté & Sauce Suprême",
+    "en": "Mother Sauce #2 Velouté & Suprême"
+  },
+  "phonetic": {
+    "ipa": "/sos və.lu.te sy.pʁɛm/",
+    "vi_read": "Xốt Vơ-lu-tê & Xuy-pờ-rem",
+    "search_ascii": "sauce veloute supreme xot me 2 nuoc ham ga kem tuoi nam"
+  },
+  "time": "25'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 3,
+      "roasted": 1
+    },
+    "philosophy": {
+      "position": 0.2,
+      "label": {
+        "vi": "Nhung Mượt & Thanh Lịch Quý Tộc",
+        "fr": "Velouté, Fin & Aristocratique",
+        "en": "Silky Velvet & Refined Umami"
+      },
+      "note": {
+        "vi": "Nấu từ Roux vàng nhạt cùng nước hầm gà Fond Blanc tạo Xốt Mẹ #2 Velouté; thêm nấm xào bơ, kem tươi và giọt chanh sẽ hóa thành Xốt Suprême trứ danh.",
+        "fr": "Roux blond et fond blanc créent le Velouté ; champignons, crème fraîche et citron le subliment en Sauce Suprême.",
+        "en": "Blond roux plus chicken stock forms Mother Sauce #2 Velouté; mushrooms, cream, and lemon elevate it to Sauce Suprême."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Nước hầm gà trong Fond Blanc (hoặc Fumet cá)",
+      "fr": "Fond blanc de volaille chaud",
+      "en": "Hot unsalted chicken stock",
+      "amount": "500 ml"
+    },
+    {
+      "vi": "Bơ lạt lên men & Bột mì T55 (Roux vàng nhạt)",
+      "fr": "Beurre doux et farine T55 (Roux blond)",
+      "en": "Butter & flour (Blond Roux)",
+      "amount": "35 g + 35 g"
+    },
+    {
+      "vi": "Nấm mỡ trắng thái mỏng (cho Xốt Suprême)",
+      "fr": "Champignons de Paris émincés",
+      "en": "Thinly sliced white mushrooms",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Kem tươi Crème fraîche / Whipping cream",
+      "fr": "Crème fraîche épaisse ou liquide",
+      "en": "Crème fraîche or heavy cream",
+      "amount": "80 ml"
+    },
+    {
+      "vi": "Nước cốt chanh vàng, bơ lạnh & tiêu trắng",
+      "fr": "Jus de citron, beurre froid, poivre",
+      "en": "Lemon juice, cold butter & pepper",
+      "amount": "1 tsp + 15 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Biến sang Xốt Bercy cho hải sản → Thay Fond gà bằng Fumet cá, thêm hành tím băm, 50 ml vang trắng khô và mùi tây băm tươi!",
+      "fr": "Passer en Sauce Bercy → Utilisez du fumet de poisson avec échalotes, vin blanc sec et persil plat !",
+      "en": "Make Sauce Bercy → Use fish fumet instead of chicken stock, finishing with shallots, white wine, and parsley!"
+    },
+    {
+      "vi": "Nước hầm nhanh tại nhà → Nếu chưa kịp hầm Fond, đun 500 ml nước hầm gà ít muối với 2 nhánh xạ hương và lát nấm 10 phút trước khi pha.",
+      "fr": "Version rapide → Infusez un bouillon de volaille peu salé avec thym et parures de champignons 10 min.",
+      "en": "Quick stock → Simmer low-sodium chicken broth 10 min with fresh thyme and mushroom stems first."
+    },
+    {
+      "vi": "Giảm béo nhẹ nhàng → Nếu chỉ dừng ở bước 4 (chưa cho kem tươi), Xốt Mẹ Velouté nguyên bản rất thanh nhẹ, hợp cho cá hấp và rau củ.",
+      "fr": "Version légère → Arrêtez-vous à l'étape 4 pour un Velouté pur sans crème, idéal sur poissons vapeur.",
+      "en": "Lighter option → Stop at step 4 before cream for pure, feather-light Mother Sauce Velouté."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Đun chảy 35 g bơ ở lửa vừa-nhỏ, cho 35 g bột mì đảo đều tay 3–4 phút cho Roux chuyển màu vàng rơm nhạt thơm dịu.",
+      "fr": "Fondez 35 g de beurre, ajoutez 35 g de farine et cuisez 3–4 min jusqu'à roux blond pâle parfumé.",
+      "en": "Melt 35 g butter, stir in 35 g flour, and cook 3–4 min into a fragrant pale blond roux."
+    },
+    {
+      "num": 2,
+      "icon": "whisk",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Đổ từ từ 500 ml nước hầm gà ấm vào nồi Roux từng đợt, đánh phới lồng liên tục đến khi tan hoàn toàn không còn lợn cợn.",
+      "fr": "Versez progressivement 500 ml de fond de volaille chaud en fouettant pour lisser parfaitement.",
+      "en": "Gradually whisk in 500 ml hot chicken stock until silky and completely lump-free."
+    },
+    {
+      "num": 3,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Hạ lửa nhỏ nhất ninh liu riu 12 phút (hớt nhẹ lớp bọt nổi) cho Xốt Mẹ #2 Velouté sánh mượt bóng nhẹ và mất hẳn vị bột.",
+      "fr": "Laissez frémir tout doucement 12 min en écumant légèrement jusqu'à obtenir un Velouté soyeux.",
+      "en": "Simmer barely bubbling for 12 min, skimming gently, until velvety and clean-tasting."
+    },
+    {
+      "num": 4,
+      "icon": "flame",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Nâng cấp thành Xốt Suprême: xào thơm nấm mỡ với 1 thìa bơ rồi cho vào nồi Velouté cùng 80 ml kem tươi đun sánh nhẹ 3 phút.",
+      "fr": "Pour la Sauce Suprême : ajoutez champignons sautés et 80 ml de crème, laissez réduire doucement 3 min.",
+      "en": "To turn into Sauce Suprême: add sautéed mushrooms and 80 ml cream, simmering softly 3 min."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_5.png",
+      "vi": "Lọc xốt qua rây mịn (hoặc giữ nguyên lát nấm nếu ăn kiểu gia đình); tắt bếp thả 15 g bơ lạnh xoay tròn chảo cho bóng mượt.",
+      "fr": "Passez au chinois (ou gardez les champignons) ; hors du feu, montez avec 15 g de beurre froid.",
+      "en": "Strain fine (or keep rustic mushroom slices); swirl 15 g cold butter off-heat for sheen."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Nêm muối biển, tiêu trắng và 1 tsp nước cốt chanh vàng để hương vị bừng sáng thanh tao; rưới ngay lên ức gà áp chảo.",
+      "fr": "Rectifiez sel, poivre blanc et filet de citron frais ; nappez immédiatement volaille pochée ou poêlée.",
+      "en": "Season with sea salt, white pepper, and fresh lemon juice; spoon over seared or poached chicken."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Giọt nước cốt chanh cuối cùng không làm xốt bị chua mà đóng vai trò như 'ánh đèn sân khấu' đánh thức vị ngọt tinh tế của nước hầm gà và kem!",
+    "fr": "Un simple filet de citron en finale n'acidifie pas la sauce : il révèle toute la finesse du fond et de la crème !",
+    "en": "A final whisper of lemon never tastes sour—it acts like a spotlight waking up stock and cream!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Tuyệt phẩm khi rưới lên ức gà áp chảo (Suprême de Volaille), gà luộc ta hay bánh Vol-au-Vent ngàn lớp.",
+      "fr": "Sublime sur un suprême de volaille poêlé, du poulet poché ou des bouchées à la reine.",
+      "en": "Classic over pan-seared chicken breast, poached poultry, or puff-pastry Vol-au-Vent."
+    },
+    {
+      "vi": "Dùng trộn mì Tagliatelle tươi kèm nấm áp chảo và mùi tây cũng vô cùng sang trọng.",
+      "fr": "Délicieuse aussi pour napper des tagliatelles fraîches aux champignons.",
+      "en": "Equally luscious tossed with fresh egg pasta and sautéed mushrooms."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

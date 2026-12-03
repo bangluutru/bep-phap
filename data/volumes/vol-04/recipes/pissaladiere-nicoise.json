@@ -1,0 +1,204 @@
+{
+  "id": "pissaladiere-nicoise",
+  "chapter_id": "04-savory-boulangerie",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "folk",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie"
+  ],
+  "origin_place": {
+    "vi": "Phố Cổ Nice · Côte d'Azur (Provence)",
+    "fr": "Vieux-Nice · Provence-Côte d'Azur",
+    "en": "Old Town Nice · French Riviera"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Provence-PACA",
+    "fr": "Midi · Nice & Provence",
+    "en": "Mediterranean South · Nice"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "vi": "Xuân – Hè – Thu",
+    "fr": "Printemps – Automne",
+    "en": "Spring – Autumn"
+  },
+  "title": {
+    "vi": "Bánh Hành Tây Ô-Liu Pissaladière",
+    "fr": "Pissaladière Niçoise aux Oignons",
+    "en": "Nice Caramelized Onion Pissaladière"
+  },
+  "phonetic": {
+    "ipa": "/pi.sa.la.djɛʁ ni.swaz/",
+    "vi_read": "Pi-xa-la-đi-e Ni-xoa-dơ",
+    "search_ascii": "pissaladiere nicoise banh hanh tay o liu ca com nice provence"
+  },
+  "time": "60' (+ủ)",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 2,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.05,
+      "label": {
+        "vi": "Ngọt Sâu Hành Tây & Mặn Thanh Biển",
+        "fr": "Oignons Confits, Anchois & Olives",
+        "en": "Sweet Jammy Onions & Savory Brine"
+      },
+      "note": {
+        "vi": "Người anh em Địa Trung Hải của Pizza nhưng không hề có cà chua hay phô mai: đế bánh mì dầu olive phủ thảm hành tây om 35 phút ngọt như mứt, xếp lưới cá cơm và ô-liu đen.",
+        "fr": "Ni tomate ni fromage : une pâte à pain à l'huile d'olive garnie d'une compotée d'oignons fondants, anchois et olives noires.",
+        "en": "Neither tomato nor cheese: olive-oil bread crowned with jammy 35-minute onions, anchovy lattice, and black olives."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột mì đa dụng T55, nước ấm, men khô & EVOO",
+      "fr": "Farine T55, eau tiède, levure et huile d'olive",
+      "en": "Flour, warm water, yeast & EVOO",
+      "amount": "250 g + 150 ml"
+    },
+    {
+      "vi": "Hành tây vàng thái lát thật mỏng",
+      "fr": "Oignons jaunes émincés très fins",
+      "en": "Very thinly sliced yellow onions",
+      "amount": "900 g"
+    },
+    {
+      "vi": "Dầu olive EVOO, 2 tép tỏi, cỏ xạ hương & nguyệt quế",
+      "fr": "Huile d'olive, ail, thym et laurier",
+      "en": "Olive oil, garlic, thyme & bay",
+      "amount": "4 tbsp + 3 nhánh"
+    },
+    {
+      "vi": "Phi-lê cá cơm ngâm dầu (Anchovies, tùy chọn)",
+      "fr": "Filets d'anchois à l'huile (facultatif)",
+      "en": "Oil-packed anchovy fillets (opt.)",
+      "amount": "10–12 lát"
+    },
+    {
+      "vi": "Ô-liu đen Niçoise / Kalamata nguyên hạt hoặc bỏ hạt",
+      "fr": "Olives noires de Nice ou Kalamata",
+      "en": "Black Niçoise or Kalamata olives",
+      "amount": "16 quả"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bản không cá cơm / Chay → Bỏ cá cơm, thêm 1 tbsp ô-liu đen băm nhỏ + 1 tsp nụ bạch hoa vào hành tây om tạo vị mặn umami thanh tao.",
+      "fr": "Version végétarienne → Omettez les anchois et ajoutez 1 c.à.s de câpres ou tapenade d'olives noires !",
+      "en": "Vegetarian / no-anchovy → Omit anchovies and dot the sweet onions with black olives and capers!"
+    },
+    {
+      "vi": "Đế bánh siêu nhanh → Dùng sẵn 1 tấm đế Pizza tươi hoặc vỏ ngàn lớp (Pâte Feuilletée) để làm Pissaladière phiên bản giòn trong 40 phút.",
+      "fr": "Version express → Une pâte feuilletée pur beurre ou pâte à pizza prête à dérouler dépanne admirablement.",
+      "en": "Express base → Ready pizza dough or all-butter puff pastry turns this into a crisp 40-minute tart!"
+    },
+    {
+      "vi": "Hành tây om không cháy → Đậy vung 15 phút đầu trên lửa thật nhỏ để hành tự tiết nước ngọt chín trong suốt, rồi mở vung cô vàng nhẹ.",
+      "fr": "Oignons fondants → Couvrez les 15 premières minutes à feu très doux pour les confire sans les brûler.",
+      "en": "Sweet jammy onions → Cover the first 15 min over low heat so onions steam-melt sweet before lightly coloring."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "bowl",
+      "badge": "7'",
+      "image": "steps/step_1.png",
+      "vi": "Nhồi 250 g bột mì, 150 ml nước ấm, 4 g men khô, 2 tbsp dầu olive và 1/2 tsp muối 6 phút thành khối mềm mịn; đậy kín ủ 60 phút.",
+      "fr": "Pétrissez farine, eau tiède, levure, 2 c.à.s d'huile d'olive et sel 6 min ; laissez lever 60 min.",
+      "en": "Knead 250 g flour, warm water, yeast, 2 tbsp olive oil, and salt 6 min; cover and rise 60 min."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "35'",
+      "image": "steps/step_2.png",
+      "vi": "Trong lúc ủ bột, xào 900 g hành tây thái lát với 2 tbsp dầu olive, xạ hương, nguyệt quế và 1/2 tsp muối lửa nhỏ 35 phút (đậy nắp 15 phút đầu) tới mềm như mứt.",
+      "fr": "Faites confire 900 g d'oignons à feu très doux 35 min avec huile d'olive, thym et laurier jusqu'à compotée douce.",
+      "en": "Slow-cook 900 g sliced onions in olive oil with thyme and bay leaf 35 min (covered first 15 min) until jammy."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Vớt lá nguyệt quế, cho tỏi băm (và 2 lát cá cơm băm nhỏ nếu thích vị truyền thống) đảo tan vào hành tây rồi để nguội bớt.",
+      "fr": "Retirez le laurier, ajoutez l'ail (et 2 anchois fondus si souhaité) puis laissez tiédir les oignons.",
+      "en": "Discard bay leaf, stir in garlic (and 2 minced anchovies if desired), and cool slightly."
+    },
+    {
+      "num": 4,
+      "icon": "shape",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Cán dàn khối bột lên khay chữ nhật 25×35 cm đã thoa dầu olive (dày khoảng 6 mm); ấn nhẹ ngón tay tạo viền nông.",
+      "fr": "Étalez la pâte en rectangle de 25×35 cm sur une plaque huilée à l'olive (6 mm d'épaisseur).",
+      "en": "Press dough onto an olive-oiled 25×35 cm baking sheet about 6 mm thick."
+    },
+    {
+      "num": 5,
+      "icon": "shape",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Trải đều lớp thảm hành tây ngọt kín mặt bánh; xếp các sợi cá cơm đan chéo thành hình ô trám cổ điển Nice và đặt 1 quả ô-liu đen vào tâm mỗi ô.",
+      "fr": "Étalez la compotée d'oignons, disposez les anchois en croisillons losanges et posez une olive noire dans chaque losange.",
+      "en": "Spread jammy onions edge-to-edge; lattice anchovy fillets in diamonds and place a black olive in each center."
+    },
+    {
+      "num": 6,
+      "icon": "oven",
+      "badge": "22'",
+      "image": "steps/step_6.png",
+      "vi": "Rưới chút dầu olive và lá xạ hương tươi, nướng lò 210°C khoảng 20–22 phút cho đế bánh chín vàng giòn cạnh; cắt ô vuông ăn ấm hay nguội đều ngon!",
+      "fr": "Arrosez d'huile d'olive et enfournez 20–22 min à 210°C jusqu'à croûte dorée ; tranchez en carrés !",
+      "en": "Drizzle olive oil and thyme; bake 20–22 min at 210°C until crisp-golden; slice into squares warm or room temp!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Đừng sợ lượng 900 g hành tây trông đầy ú ụ chảo ban đầu — sau 35 phút om nhỏ lửa, hành sẽ co lại còn 1/3 và trở thành lớp mứt hành vàng óng ngọt lịm không cần 1 hạt đường!",
+    "fr": "Ne réduisez jamais les 900 g d'oignons : ils fondent des deux tiers en une confiture dorée naturellement sucrée !",
+    "en": "Never skimp on the 900 g of onions—they cook down by two-thirds into pure naturally sweet Riviera gold!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt miếng vuông nhỏ làm món khai vị Apéritif mùa hè hoặc mang đi dã ngoại (ăn nguội vẫn cực ngon!).",
+      "fr": "Parfaite en carrés d'apéritif, en pique-nique ou pour un déjeuner léger avec salade verte.",
+      "en": "Slice into squares for summer apéritif, beach picnics, or light lunch beside green salad."
+    },
+    {
+      "vi": "Hợp tuyệt đối với nước ép nho hồng mát lạnh hoặc một ly vang hồng Rosé de Provence.",
+      "fr": "Accord solaire avec un Rosé de Provence bien frais ou une limonade au romarin.",
+      "en": "A sunlit match for chilled Provence Rosé or rosemary sparkling lemonade."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

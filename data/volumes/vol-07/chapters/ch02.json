@@ -1,0 +1,111 @@
+{
+  "id": "ch02",
+  "number": 2,
+  "color": "#7A283B",
+  "title": {
+    "vi": "Chương 2 · Bourgogne & Jura: Vang Đỏ, Nấm Rừng & Mật Ong",
+    "fr": "Chap. 2 · Bourgogne & Jura : Grands Vins & Forêts",
+    "en": "Ch.2 · Burgundy & Jura: Red Wine, Morels & Spice"
+  },
+  "toc_title": {
+    "vi": "CH.2 · Bourgogne & Jura: Vang Đỏ, Nấm Rừng & Mật Ong",
+    "fr": "CH.2 · Bourgogne & Jura : Grands Vins & Forêts",
+    "en": "CH.2 · Burgundy & Jura: Red Wine, Morels & Spice"
+  },
+  "pill_label": {
+    "vi": "Ch.2 · Bourgogne &…",
+    "fr": "Ch.2 · Bourgogne & Jura…",
+    "en": "Ch.2 · Burgundy & Jura…"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "oeufs-en-meurette-bourgogne",
+    "poulet-au-vin-jaune-morilles",
+    "jambon-persille-bourgogne",
+    "pains-d-epices-de-dijon"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 2 · ĐÔNG – TRUNG · LYON & ALPS",
+      "fr": "CHAPITRE 2 · EST, BOURGOGNE & ALPES",
+      "en": "CHAPTER 2 · EAST, BURGUNDY, LYON & ALPS"
+    },
+    "title": {
+      "vi": "Bourgogne & Jura: Vang Đỏ, Nấm Rừng & Mật Ong",
+      "fr": "Bourgogne & Jura : Grands Vins & Forêts",
+      "en": "Burgundy & Jura: Red Wine, Morels & Spice"
+    },
+    "lead": {
+      "vi": "Trứng chần vang đỏ Œufs en Meurette, gà hầm nấm Jura, giăm bông thạch ngò tây và bánh mật ong Dijon",
+      "fr": "Œufs en Meurette, Poulet au Vin Jaune & morilles, Jambon persillé et Pain d'épices de Dijon",
+      "en": "Burgundy wine-poached eggs, Jura creamy morel chicken, parsleyed ham terrine, and Dijon spice cake"
+    },
+    "landmark_name": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "landmark_place": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "story": {
+      "vi": "Bourgogne–Franche-Comté biến rượu vang thành thứ nước xốt sánh bóng thấm đẫm hương thơm đất rừng.",
+      "fr": "En Bourgogne et dans le Jura, le vin devient la plus noble des sauces de terroir.",
+      "en": "Across Burgundy and the Jura, great regional wine becomes the ultimate aromatic braising sauce."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Trứng gà thật tươi (lòng trắng gom gọn khi chần)",
+        "Đùi & má đùi gà ta (có xương, da)",
+        "Thịt chân giò heo muối hoặc thịt bắp giò tươi"
+      ],
+      "fr": [
+        "Œufs extra-frais",
+        "Cuisses & hauts de cuisse fermiers",
+        "Jarret ou épaule de porc demi-sel"
+      ],
+      "en": [
+        "Extra-fresh eggs",
+        "Bone-in skin-on chicken pieces",
+        "Cured or fresh pork hock/shoulder"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 2:</b><span>Bourgogne–Franche-Comté biến rượu vang thành thứ nước xốt sánh bóng thấm đẫm hương thơm đất rừng.</span>",
+      "fr": "<b>Note chap. 2 :</b><span>En Bourgogne et dans le Jura, le vin devient la plus noble des sauces de terroir.</span>",
+      "en": "<b>Chapter 2 tip:</b><span>Across Burgundy and the Jura, great regional wine becomes the ultimate aromatic braising sauce.</span>"
+    },
+    "card_descs": {
+      "oeufs-en-meurette-bourgogne": {
+        "vi": "Trứng gà lòng đào chần mềm đặt trên bánh mì nướng chà tỏi, tắm đẫm xốt vang đỏ Bourgogne, thịt xông khói và…",
+        "fr": "Œufs pochés au jaune coulant sur croûton aillé, nappés de sauce au vin rouge, lardons et champignons",
+        "en": "Runny poached eggs perched on garlic croutons drenched in glossy Burgundy red-wine, bacon, and mushroom sauce"
+      },
+      "poulet-au-vin-jaune-morilles": {
+        "vi": "Gà ta hầm mềm trong hương rượu vang vàng hạt óc chó xứ Jura, nấm bụng dê (hoặc nấm hương rừng) và kem tươi…",
+        "fr": "Volaille fermière mijotée au vin jaune du Jura, morilles parfumées et crème fraîche épaisse",
+        "en": "Free-range chicken braised in nutty Jura wine, earthy wild morel mushrooms, and velvety crème fraîche"
+      },
+      "jambon-persille-bourgogne": {
+        "vi": "Khối thịt chân giò hồng mềm lấp lánh trong thạch vang trắng Aligoté trong veo điểm đẫm lá ngò tây xanh ngọc…",
+        "fr": "Dés de jambon fondant pris dans une gelée cristalline au vin blanc, vinaigre, ail et persil plat abondant",
+        "en": "Tender rosy ham chunks suspended in crystal-clear white-wine garlic jelly studded generously with emerald parsley"
+      },
+      "pains-d-epices-de-dijon": {
+        "vi": "Ổ bánh nâu bóng ẩm dẻo từ mật ong hoa rừng, bột lúa mạch đen, vỏ cam bào và hương quế hồi đinh hương ấm áp",
+        "fr": "Gâteau moelleux au miel parfumé, farine de seigle, zeste d'orange, cannelle, anis étoilé et gingembre",
+        "en": "Moist, fragrant honey-and-rye spice loaf scented with orange zest, cinnamon, star anise, nutmeg, and ginger"
+      }
+    }
+  }
+}

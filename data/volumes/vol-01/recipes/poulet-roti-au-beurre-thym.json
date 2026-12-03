@@ -1,0 +1,222 @@
+{
+  "id": "poulet-roti-au-beurre-thym",
+  "chapter_id": "03-family-table",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "normandie",
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "pays-de-la-loire",
+    "centre-val-de-loire"
+  ],
+  "province_scope": "national",
+  "heritage_tier": "folk",
+  "heritage_tags": [
+    "confit_roast",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Bữa Cơm Chủ Nhật Khắp Nước Pháp",
+    "fr": "Le Dimanche en France",
+    "en": "French Sunday Table"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Normandie & Pháp",
+    "fr": "Nord & Ouest · Normandie & France",
+    "en": "North-West · Normandy & France"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Gà Quay Chủ Nhật Bơ Húng Tây",
+    "fr": "Poulet Rôti du Dimanche au Thym",
+    "en": "Sunday Herb-Butter Roast Chicken"
+  },
+  "phonetic": {
+    "ipa": "/pu.lɛ ʁo.ti o bœʁ e tɛ̃/",
+    "vi_read": "Pu-lê Rô-ti ô Bơ ê Tanh",
+    "search_ascii": "poulet roti au beurre thym ga quay chu nhat bo hung tay phap"
+  },
+  "time": "75'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 4,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.4,
+      "label": {
+        "vi": "Da Giòn Vàng & Thịt Ngọt Nước",
+        "fr": "Peau Dorée & Jus Parfumé",
+        "en": "Crackling Skin & Pan Jus"
+      },
+      "note": {
+        "vi": "Món biểu tượng gắn kết gia đình Pháp mỗi Chủ nhật: chỉ gà ngon, bơ lên men, chanh, tỏi nguyên củ và kỹ thuật rưới nước thịt (Arroser) trong lò.",
+        "fr": "Rituel dominical français : un beau poulet fermier, beurre de baratte, ail en chemise et arrosages réguliers au jus.",
+        "en": "France's beloved Sunday ritual: quality chicken, cultured butter, whole garlic, and attentive pan-jus basting."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Gà nguyên con thả vườn (1.4–1.6 kg)",
+      "fr": "Poulet fermier entier (1,5 kg)",
+      "en": "Whole free-range chicken (1.5 kg)",
+      "amount": "1 con"
+    },
+    {
+      "vi": "Bơ lạt lên men mềm (nhiệt độ phòng)",
+      "fr": "Beurre doux pommade",
+      "en": "Softened cultured butter",
+      "amount": "60 g"
+    },
+    {
+      "vi": "Cỏ xạ hương tươi & Lá hương thảo",
+      "fr": "Thym frais et brin de romarin",
+      "en": "Fresh thyme & rosemary sprigs",
+      "amount": "1 nắm nhỏ"
+    },
+    {
+      "vi": "Chanh vàng cắt đôi & 1 củ tỏi cắt ngang",
+      "fr": "Citron coupé en deux et tête d'ail",
+      "en": "Halved lemon & whole garlic head",
+      "amount": "1 quả + 1 củ"
+    },
+    {
+      "vi": "Khoai tây bi cắt đôi xếp quanh khay",
+      "fr": "Pommes de terre grenaille coupées",
+      "en": "Halved baby potatoes for tray",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Nước hầm gà trong (rưới tạo xốt Jus)",
+      "fr": "Bouillon de volaille clair",
+      "en": "Light chicken stock for pan jus",
+      "amount": "150 ml"
+    },
+    {
+      "vi": "Muối biển hạt nhỏ & Tiêu đen mới xay",
+      "fr": "Fleur de sel et poivre noir",
+      "en": "Fine sea salt & black pepper",
+      "amount": "2 tsp + 1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Gà thả vườn VN → Chọn gà mái tơ ~1.4 kg; lau thật khô da và để ngăn mát mở nắp 4 tiếng trước khi quay cho da nổ giòn.",
+      "fr": "Poulet → Séchez la peau à l'air frais du réfrigérateur 4 heures avant cuisson pour une peau ultra-croustillante.",
+      "en": "Air-dry tip → Pat chicken dry and chill uncovered 4 hours before roasting for glass-crisp skin."
+    },
+    {
+      "vi": "Cỏ xạ hương (Thym) → Dễ mua tươi ở siêu thị/Đà Lạt; nếu không có, dùng 1.5 tsp thyme khô trộn đều vào bơ mềm trước khi xoa lên gà.",
+      "fr": "Thym → Remplacez le thym frais par 1,5 c.à.c de thym séché bien mélangé au beurre pommade.",
+      "en": "Thyme → Mash 1.5 tsp dried thyme directly into softened butter if fresh sprigs are unavailable."
+    },
+    {
+      "vi": "Nồi chiên không dầu cỡ lớn → Nếu không có lò nướng, quay gà 180°C trong 30 phút (úp ức xuống trước) rồi lật ngửa quay 20 phút ở 195°C.",
+      "fr": "Sans four → Cuisez en grande friteuse à air : 30 min poitrine dessous à 180°C, puis 20 min dessus à 195°C.",
+      "en": "Air-fryer option → Roast breast-down 30 min at 180°C, then flip breast-up 20 min at 195°C."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Để gà ra ngoài nhiệt độ phòng 30 phút; thấm khô tuyệt đối cả trong lẫn ngoài bụng gà để hơi ẩm không làm da bị mềm.",
+      "fr": "Sortez le poulet 30 min avant ; épongez parfaitement peau et cavité au papier absorbant.",
+      "en": "Bring chicken to room temperature 30 min; blot skin and cavity completely dry."
+    },
+    {
+      "num": 2,
+      "icon": "spoon",
+      "badge": "5'",
+      "image": "steps/step_2.png",
+      "vi": "Trộn bơ mềm với lá xạ hương băm, muối tiêu; nhẹ tay lách phết nửa chỗ bơ dưới lớp da ức gà, phần còn lại xoa đều toàn bộ ngoài da.",
+      "fr": "Mélangez beurre mou, thym, sel et poivre ; glissez la moitié sous la peau des filets et massez le reste dessus.",
+      "en": "Mix soft butter, thyme, salt, and pepper; tuck half under the breast skin and rub the rest over the outside."
+    },
+    {
+      "num": 3,
+      "icon": "shape",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Nhét chanh vàng cắt đôi, nửa củ tỏi và nhánh thảo mộc vào bụng gà; buộc gọn 2 đùi gà bằng dây nấu ăn cho thịt chín đều.",
+      "fr": "Garnissez la cavité de citron, demi-tête d'ail et herbes ; bridez les cuisses pour une cuisson homogène.",
+      "en": "Stuff cavity with lemon, half the garlic, and herbs; tie legs neatly so chicken roasts evenly."
+    },
+    {
+      "num": 4,
+      "icon": "oven",
+      "badge": "35'",
+      "image": "steps/step_4.png",
+      "vi": "Xếp khoai tây bi và nửa củ tỏi còn lại quanh khay nướng; đặt gà vào lò 210°C nướng 20 phút đầu cho lên màu vàng rồi hạ xuống 190°C.",
+      "fr": "Disposez pommes grenaille et ail autour ; enfournez 20 min à 210°C puis baissez à 190°C.",
+      "en": "Scatter baby potatoes and remaining garlic around chicken; roast 20 min at 210°C, then lower to 190°C."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "25'",
+      "image": "steps/step_5.png",
+      "vi": "Rót nước hầm gà xuống đáy khay, cứ mỗi 15 phút mở lò dùng thìa múc bơ mỡ rưới đều lên thân gà thêm 25–30 phút tới khi đùi chín (75°C).",
+      "fr": "Versez le bouillon au fond et arrosez le poulet de son jus toutes les 15 min pendant 25–30 min.",
+      "en": "Pour stock into pan and baste bird with savory pan juices every 15 min for 25–30 min until cooked through."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Bọc hờ giấy bạc cho gà nghỉ 12 phút để nước thịt rút đều; hớt bớt mỡ trên khay lấy phần nước cốt Jus vàng đậm rưới lên thịt khi chặt.",
+      "fr": "Laissez reposer le poulet 12 min sous alu lâche ; dégraissez légèrement le jus de cuisson avant de servir.",
+      "en": "Rest chicken loosely tented 12 min so juices redistribute; spoon skimmed golden pan jus over carved slices."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "12 phút nghỉ thịt sau khi ra lò là 'phép màu thầm lặng' — cắt ngay nước thịt sẽ chảy hết ra thớt, chờ 12 phút từng thớ ức gà sẽ mọng ngọt!",
+    "fr": "Ne sautez jamais les 12 minutes de repos : les sucs se répartissent et les blancs restent tendres et juteux !",
+    "en": "Never skip the 12-minute rest—slicing immediately drains the meat, while resting keeps every breast slice juicy!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Bóp tép tỏi nướng mềm như kem phết thẳng lên lát bánh mì giòn hoặc khoai tây bi thấm mỡ gà.",
+      "fr": "Écrasez l'ail confit comme une crème sur le pain ou les pommes de terre rôties.",
+      "en": "Squeeze sweet roasted garlic cloves like butter onto crusty bread and pan-roasted potatoes."
+    },
+    {
+      "vi": "Rưới nước cốt Jus mặn ngọt đáy khay lên miếng ức gà cùng salad xanh trộn giấm.",
+      "fr": "Arrosez les tranches de jus rôti et accompagnez d'une salade verte croquante.",
+      "en": "Spoon savory pan jus over carved chicken beside a crisp green salad."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

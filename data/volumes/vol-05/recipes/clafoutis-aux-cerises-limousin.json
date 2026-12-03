@@ -1,0 +1,216 @@
+{
+  "id": "clafoutis-aux-cerises-limousin",
+  "chapter_id": "ch01",
+  "region_code": "sud-ouest",
+  "region_ids": [
+    "nouvelle-aquitaine"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "occitanie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "region": {
+    "vi": "Tây Nam · Bordeaux & Basque",
+    "fr": "Sud-Ouest · Bordeaux & Basque",
+    "en": "Southwest · Bordeaux & Basque"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "vi": "Mùa Hè",
+    "fr": "Été",
+    "en": "Summer"
+  },
+  "title": {
+    "vi": "Bánh Nướng Anh Đào Limousin (Clafoutis)",
+    "fr": "Clafoutis aux Cerises du Limousin",
+    "en": "Limousin Cherry Clafoutis"
+  },
+  "phonetic": {
+    "ipa": "/kla.fu.ti o sə.ʁiz/",
+    "vi_read": "Cờ-la-phu-ti ô xơ-ri-dơ",
+    "search_ascii": "clafoutis aux cerises limousin cherry custard flognarde"
+  },
+  "time": "50'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 3,
+      "umami": 2,
+      "herbal": 1,
+      "roasted": 3
+    },
+    "philosophy": {
+      "position": -0.25,
+      "label": {
+        "vi": "Thanh Mộc Đồng Quê Limousin",
+        "fr": "Simplicité Paysanne du Limousin",
+        "en": "Rustic Limousin Simplicity"
+      },
+      "note": {
+        "vi": "Chỉ mất 10 phút trộn bột bằng một chiếc tô, Clafoutis tôn vinh vị chua ngọt tự nhiên của trái cây đúng mùa.",
+        "fr": "Un seul bol et dix minutes suffisent pour sublimer les fruits gorgés de soleil.",
+        "en": "One bowl and ten minutes turn ripe seasonal fruit into France's most comforting warm dessert."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Anh đào chín (Cherry) hoặc mận/lê/xoài",
+      "fr": "Cerises noires (ou prunes/poires)",
+      "en": "Dark cherries (or plums)",
+      "amount": "500 g"
+    },
+    {
+      "vi": "Trứng gà tươi",
+      "fr": "Œufs frais",
+      "en": "Fresh eggs",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "250 ml"
+    },
+    {
+      "vi": "Bột mì đa dụng (T55)",
+      "fr": "Farine T55",
+      "en": "All-purpose flour",
+      "amount": "100 g"
+    },
+    {
+      "vi": "Đường cát (80 g bột + 15 g rắc khuôn)",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "95 g"
+    },
+    {
+      "vi": "Bơ lạt đun chảy & vani + muối",
+      "fr": "Beurre fondu, vanille & sel",
+      "en": "Melted butter, vanilla & salt",
+      "amount": "40 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Trái cây Việt Nam cực hợp (Flognarde) → Thay anh đào bằng mận hậu Sơn La, đào giòn, lê, vải thiều hoặc xoài chín cắt miếng — ngon xuất…",
+      "fr": "Fruits de saison (Flognarde) → Délicieux aussi aux poires, pêches, prunes ou abricots.",
+      "en": "Seasonal fruit swap → Pears, plums, peaches, or ripe mango make an irresistible Flognarde."
+    },
+    {
+      "vi": "Tách hạt an toàn cho trẻ nhỏ → Bỏ hạt cherry rồi thêm 2 giọt tinh chất hạnh nhân (hoặc 1 tbsp bột hạnh nhân) vẫn trọn vị cổ điển…",
+      "fr": "Sans noyaux → Dénoyauter pour les enfants et ajouter 1 c. à s. de poudre d'amande.",
+      "en": "Pit-free safety → Pit cherries for kids and stir in 1 tbsp almond meal for the classic aroma."
+    },
+    {
+      "vi": "Chống tanh trứng trong bánh nướng → Thêm 1 tbsp rượu hoa quả (Kirsch/Rhum) hoặc 1/2 tsp vỏ cam bào giúp bánh thơm dịu nhẹ.",
+      "fr": "Note parfumée → Une touche de zeste d'orange ou de vanille parfume délicatement la pâte.",
+      "en": "Aromatic lift → Add 1/2 tsp orange zest or pure vanilla to perfume the warm batter."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "8'",
+      "image": "steps/step_1.png",
+      "vi": "Làm nóng lò 180°C. Phết thật dày bơ mềm vào đĩa gốm nướng đường kính 24–26 cm rồi rắc đều 15 g đường cát áo thành khuôn.",
+      "fr": "Préchauffer à 180 °C ; beurrer généreusement un plat de 24–26 cm et le chemiser de 15 g de sucre.",
+      "en": "Preheat oven to 180°C; generously butter a 24–26 cm ceramic baking dish and coat with 15 g sugar."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Rửa sạch, thấm thật khô 500 g anh đào (bỏ cuống, giữ hoặc tách hạt tùy thích) rồi dàn kín một lớp dưới đáy khuôn.",
+      "fr": "Laver et sécher les cerises (équeutées) puis les répartir en couche serrée au fond du plat.",
+      "en": "Wash, dry, and stem 500 g cherries (pitted or whole), arranging them snugly across the dish."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "8'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh tan 4 quả trứng với 80 g đường, 1 nhúm muối và vani trong tô lớn cho quyện mượt.",
+      "fr": "Fouetter 4 œufs, 80 g de sucre, le sel et la vanille jusqu'à mélange homogène.",
+      "en": "Whisk 4 eggs, 80 g sugar, a pinch of salt, and vanilla until smoothly blended."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "8'",
+      "image": "steps/step_4.png",
+      "vi": "Rây 100 g bột mì vào đánh đều không vón, sau đó rót từ từ 250 ml sữa tươi và 40 g bơ đun chảy nguội khuấy thành bột lỏng như bột bánh crêpe.",
+      "fr": "Incorporer la farine tamisée, puis le lait et le beurre fondu tiède en pâte fluide type crêpes.",
+      "en": "Whisk in sifted flour until smooth, then stream in milk and cooled melted butter like crêpe batter."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "8'",
+      "image": "steps/step_5.png",
+      "vi": "Rót nhẹ bột phủ lên lớp trái cây (để mặt quả hơi lấp ló đẹp mắt); nướng 35–38 phút đến khi phồng vàng mép, xiên tăm rút ra sạch.",
+      "fr": "Verser la pâte sur les cerises et cuire 35–38 min jusqu'à bords dorés et soufflés.",
+      "en": "Pour batter gently over cherries and bake 35–38 min until puffed, golden-edged, and set in center."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "8'",
+      "image": "steps/step_6.png",
+      "vi": "Để nguội ấm 15 phút (bánh sẽ hơi hạ xuống thành kết cấu dẻo mềm chuẩn mực), rắc đường bột tuyết và múc ăn ấm.",
+      "fr": "Laisser tiédir 15 min (il retombe légèrement), poudrer de sucre glace et servir tiède.",
+      "en": "Cool 15 minutes (it settles into tender custard), dust with powdered sugar, and serve warm."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "tante_margaux_bordeaux",
+    "vi": "Nhớ thấm thật khô trái cây trước khi xếp khuôn — nước thừa sẽ làm đáy bánh bị ướt nhão.",
+    "fr": "Séchez bien les fruits avant de les disposer : l'eau résiduelle empêcherait la pâte de bien prendre.",
+    "en": "Pat fruit completely dry before baking so excess moisture never dilutes the tender custard."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Ngon nhất khi ăn còn hơi ấm kèm một thìa kem Crème fraîche lạnh hoặc viên kem vani tan chảy.",
+      "fr": "Déguster tiède, accompagné d'une cuillerée de crème fraîche ou d'une boule de glace vanille.",
+      "en": "Best served warm with cold crème fraîche or a melting scoop of vanilla ice cream."
+    },
+    {
+      "vi": "Có thể ăn nguội mát như bánh flan trái cây vào chiều hè nắng nóng rất dễ chịu.",
+      "fr": "Aussi délicieux bien frais le lendemain pour un goûter d'été.",
+      "en": "Equally lovely served chilled the next afternoon as a cool summer fruit custard."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lớp bột trứng sữa mềm mại như bánh flan pha crêpe, ôm trọn trái anh đào mọng nước rắc đường bột tuyết",
+    "fr": "Un flan tendre entre crêpe et clafoutis, gorgé de cerises noires juteuses et poudré de sucre",
+    "en": "Tender custard-crêpe batter baked golden around juicy dark cherries and dusted with sugar"
+  },
+  "story": {
+    "vi": "Ra đời tại vùng Limousin (Nouvelle-Aquitaine) thế kỷ 19, tên gọi xuất phát từ tiếng Occitan 'clafir' (nhồi đầy). Người dân bản địa nướng nguyên hạt anh đào để tỏa hương hạnh nhân kín đáo.",
+    "fr": "Né en Limousin au XIXe siècle (de l'occitan clafir, remplir), il se cuit traditionnellement avec les noyaux pour leur note d'amande.",
+    "en": "Born in 19th-century Limousin from the Occitan word 'clafir' (to fill), traditionally baked with cherry pits for subtle almond perfume."
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "galette-bretonne-complete",
+  "chapter_id": "01-north-northwest-butter",
+  "region_code": "nord-ouest",
+  "region_ids": [
+    "bretagne"
+  ],
+  "regional_region_ids": [
+    "normandie",
+    "pays-de-la-loire"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "folk",
+  "heritage_tags": [
+    "boulangerie",
+    "patisserie",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Vùng Bretagne (Rennes · Saint-Malo)",
+    "fr": "Bretagne (Rennes · Saint-Malo)",
+    "en": "Brittany (Rennes · Saint-Malo)"
+  },
+  "region": {
+    "vi": "Bắc & Tây Bắc · Bretagne",
+    "fr": "Nord & Ouest · Bretagne",
+    "en": "North-West · Brittany"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Kếp Kiều Mạch Galette Bretagne",
+    "fr": "Galette Bretonne Complète",
+    "en": "Brittany Buckwheat Galette"
+  },
+  "phonetic": {
+    "ipa": "/ɡa.lɛt bʁə.tɔn kɔ̃.plɛt/",
+    "vi_read": "Ga-lét Bờ-rơ-ton Công-pờ-lét",
+    "search_ascii": "galette bretonne complete banh kep kieu mach bretagne bo muoi"
+  },
+  "time": "25' (+ủ)",
+  "servings": "4",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 4,
+      "sour": 1,
+      "umami": 4,
+      "herbal": 1,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Rìa Giòn Bùi Kiều Mạch & Bơ Muối",
+        "fr": "Dentelle de Sarrasin & Beurre Salé",
+        "en": "Lacy Buckwheat & Salted Butter"
+      },
+      "note": {
+        "vi": "Khác Crêpe ngọt bằng bột mì trắng, Galette Bretagne làm hoàn toàn từ bột kiều mạch không gluten, nước lạnh và muối biển Guérande rang thơm bơ muối.",
+        "fr": "Contrairement à la crêpe sucrée, la vraie galette bretonne ne contient que sarrasin, eau froide et sel marin.",
+        "en": "Unlike sweet wheat crêpes, authentic Brittany galettes use pure gluten-free buckwheat flour, cold water, and sea salt."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bột kiều mạch đen (Farine de sarrasin)",
+      "fr": "Farine de sarrasin (blé noir)",
+      "en": "Dark buckwheat flour",
+      "amount": "200 g"
+    },
+    {
+      "vi": "Nước lọc mát (đánh mịn theo 2 đợt)",
+      "fr": "Eau froide (en deux temps)",
+      "en": "Cold filtered water",
+      "amount": "480 ml"
+    },
+    {
+      "vi": "Muối biển hạt mịn (Fleur de sel)",
+      "fr": "Gros sel gris ou sel fin",
+      "en": "Fine sea salt",
+      "amount": "1 tsp"
+    },
+    {
+      "vi": "Trứng gà tươi (ốp la trực tiếp trên bánh)",
+      "fr": "Œufs frais (1 par galette)",
+      "en": "Fresh eggs (1 per galette)",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Giăm bông nấu Paris cắt miếng vừa",
+      "fr": "Tranches de jambon blanc",
+      "en": "Cooked Parisian ham slices",
+      "amount": "4 lát"
+    },
+    {
+      "vi": "Phô mai Emmental hoặc Comté bào sợi",
+      "fr": "Emmental ou Comté râpé",
+      "en": "Grated Emmental or Comté",
+      "amount": "120 g"
+    },
+    {
+      "vi": "Bơ muối Bretagne (Beurre demi-sel)",
+      "fr": "Beurre demi-sel breton",
+      "en": "Salted Brittany butter",
+      "amount": "40 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Bột kiều mạch → Mua tại Annam/Shopee; mới tập tráng hãy pha 80% kiều mạch + 20% bột mì đa dụng để bánh dẻo dễ lật.",
+      "fr": "Farine de sarrasin → Pour débuter à la poêle, 80% sarrasin + 20% farine T55 facilite le retournement.",
+      "en": "Buckwheat flour → Beginners can blend 80% buckwheat + 20% all-purpose flour for effortless flipping."
+    },
+    {
+      "vi": "Bơ muối Bretagne → Trộn 40 g bơ lạt với 1/3 tsp hoa muối biển hạt nhỏ — lạo xạo tinh thể muối rất đúng chất Bretagne!",
+      "fr": "Beurre demi-sel → Ajoutez 1/3 c.à.c de fleur de sel à du beurre doux pour retrouver le croquant breton.",
+      "en": "Salted butter → Fold 1/3 tsp flaky sea salt into unsalted butter for Brittany's signature sparkle."
+    },
+    {
+      "vi": "Chảo gang phẳng (Bilig) → Dùng chảo chống dính đáy phẳng rộng 26–28 cm thoa bơ mỏng đều bằng giấy ăn gấp gọn là tráng đẹp ngay.",
+      "fr": "Sans bilig → Une grande poêle antiadhésive de 26–28 cm bien chaude et légèrement beurrée réussit très bien.",
+      "en": "No crepe griddle → A well-heated 26–28 cm flat nonstick skillet wiped lightly with butter works cleanly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "whisk",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Trộn bột kiều mạch với muối biển, rót 2/3 lượng nước lạnh đánh mạnh tay 3 phút cho bột dẻo mịn tạo bọt nhẹ; thêm nốt phần nước còn lại.",
+      "fr": "Fouettez farine de sarrasin, sel et deux tiers de l'eau 3 min pour aérer la pâte, puis diluez avec le reste.",
+      "en": "Whisk buckwheat flour, salt, and two-thirds of water 3 min to aerate, then stir in remaining water."
+    },
+    {
+      "num": 2,
+      "icon": "clock",
+      "badge": "60'",
+      "image": "steps/step_2.png",
+      "vi": "Đậy kín tô bột ủ mát tối thiểu 1 giờ (tốt nhất 4 giờ) để tinh bột kiều mạch nở hoàn toàn — bánh tráng ra mới có lỗ ren giòn không rách.",
+      "fr": "Laissez reposer la pâte au frais 1 h minimum (idéalement 4 h) pour obtenir une belle dentelle croustillante.",
+      "en": "Chill batter at least 1 hour (ideally 4 hrs) so buckwheat hydrates fully for crisp lacy edges."
+    },
+    {
+      "num": 3,
+      "icon": "flame",
+      "badge": "3'",
+      "image": "steps/step_3.png",
+      "vi": "Làm nóng chảo 26 cm lửa vừa-lớn, phết chút bơ muối; múc 1 muôi bột xoay nhanh tráng lớp mỏng đều mặt chảo, rán 2 phút đến khi mép bánh tự bong.",
+      "fr": "Chauffez la poêle beurrée, versez une louche fine et cuisez 2 min jusqu'à ce que les bords se décollent.",
+      "en": "Heat buttered skillet, swirl in a thin ladle of batter, and cook 2 min until edges lift crisply."
+    },
+    {
+      "num": 4,
+      "icon": "flame",
+      "badge": "1'",
+      "image": "steps/step_4.png",
+      "vi": "Lật mặt bánh sang mặt thứ 2, rắc ngay phô mai Emmental bào tạo vòng tròn ở giữa và đặt lát giăm bông lên trên.",
+      "fr": "Retournez la galette, déposez Emmental râpé et jambon au centre immédiatement.",
+      "en": "Flip galette over, immediately scatter grated Emmental in the center, and lay ham atop."
+    },
+    {
+      "num": 5,
+      "icon": "flame",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Đập 1 quả trứng gà vào chính giữa vòng phô mai (giữ nguyên lòng đỏ tròn đẹp), rắc chút tiêu đen và đậy vung 2 phút cho lòng trắng vừa chín trong.",
+      "fr": "Cassez un œuf au centre, poivrez et couvrez 2 min pour cuire le blanc en gardant le jaune coulant.",
+      "en": "Crack an egg in the center, add black pepper, and cover 2 min until white sets while yolk stays runny."
+    },
+    {
+      "num": 6,
+      "icon": "shape",
+      "badge": "1'",
+      "image": "steps/step_6.png",
+      "vi": "Gấp 4 mép bánh vuông vắn để lộ lòng đỏ trứng óng vàng ở giữa; quét thêm một vệt bơ muối lên viền bánh giòn và dùng nóng ngay!",
+      "fr": "Repliez les 4 bords en carré autour du jaune brillant, badigeonnez de beurre demi-sel et servez aussitôt.",
+      "en": "Fold all four edges into a neat square framing the glossy yolk; brush edges with salted butter and serve hot."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "madame_claire_normandie",
+    "vi": "Bột kiều mạch hút nước mạnh khi nghỉ trong tủ lạnh — trước khi tráng bánh, nếu thấy bột hơi đặc hãy pha thêm 2–3 thìa nước lạnh cho sánh như kem lỏng!",
+    "fr": "La pâte épaissit au repos : ajoutez 2 ou 3 cuillères d'eau froide juste avant cuisson si nécessaire !",
+    "en": "Buckwheat batter thickens while resting—thin with 2–3 tbsp cold water before cooking so it flows like light cream!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng dao nĩa xắn vỡ lòng đỏ trứng lòng đào để hòa quyện với phô mai tan chảy và viền bánh kiều mạch giòn rụm.",
+      "fr": "Percez le jaune coulant à la fourchette pour enrober jambon, fromage et sarrasin croustillant.",
+      "en": "Break the runny yolk with your fork so it glosses melted Emmental and crisp buckwheat edges."
+    },
+    {
+      "vi": "Chuẩn xứ Bretagne là uống kèm một bát gốm rượu táo Cidre mát lạnh (hoặc nước táo ép có ga không cồn).",
+      "fr": "À savourer avec une bolée de cidre brut bien frais ou du jus de pomme pétillant.",
+      "en": "Traditionally served with a ceramic bowl of cold dry cider or sparkling apple juice."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

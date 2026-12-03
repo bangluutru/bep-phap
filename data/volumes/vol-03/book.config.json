@@ -1,0 +1,431 @@
+{
+  "title": {
+    "vi": "Bếp Pháp Tập 3 — 5 Xốt Mẹ, Fond & Kỹ Pháp Nền",
+    "fr": "Bếp Pháp Vol. 3 — 5 Sauces Mères & Fonds",
+    "en": "Bếp Pháp Vol. 3 — 5 Mother Sauces & Stocks"
+  },
+  "subtitle": {
+    "vi": "16 công thức nền tảng: Nước hầm Fond, Roux, 5 Xốt Mẹ Escoffier, xốt con và bơ thảo mộc",
+    "fr": "16 bases essentielles : fonds, roux, 5 Sauces Mères d'Escoffier, petites sauces et émulsions",
+    "en": "16 culinary foundations: stocks, roux, Escoffier's 5 Mother Sauces, derivative sauces & emulsions"
+  },
+  "languages": [
+    "vi",
+    "fr",
+    "en"
+  ],
+  "format": {
+    "page_size": "A5",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "spread_mm": [
+      296,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 7
+  },
+  "chapters_order": [
+    "01-stocks-mirepoix-roux",
+    "02-white-brown-mother-sauces",
+    "03-emulsions-butter-sauces",
+    "04-vinaigrettes-pan-sauces"
+  ],
+  "calendar_auto": true,
+  "cover": {
+    "theme_class": "theme-butter",
+    "image": "cover/cover_hero_cutout.png",
+    "ring_color": "#B88626",
+    "ring_dash_color": "#7F2232",
+    "ring_sub": "Bếp Pháp · Tập 3 · 5 Xốt Mẹ, Fond & Kỹ Pháp Nền",
+    "badge": {
+      "vi": "TẬP 3 · 5 XỐT MẸ & FOND",
+      "fr": "VOLUME 3 · SAUCES MÈRES",
+      "en": "VOLUME 3 · MOTHER SAUCES"
+    },
+    "title_top": {
+      "vi": "Bếp Pháp · Tập 3",
+      "fr": "Bếp Pháp · Volume 3",
+      "en": "Bếp Pháp · Volume 3"
+    },
+    "title_sub": {
+      "vi": "5 Xốt Mẹ & Kỹ Pháp Nền",
+      "fr": "5 Sauces Mères & Fonds",
+      "en": "5 Mother Sauces & Stocks"
+    },
+    "subtitle": {
+      "vi": "Cẩm nang dựng nền hương vị kiểu trường bếp Pháp: từ Fond trong, Roux 3 cấp đến trọn bộ 5 Xốt Mẹ và xốt nguội",
+      "fr": "Le manuel des bases : fonds blancs et bruns, roux, les 5 Sauces Mères d'Escoffier et sauces froides",
+      "en": "Your culinary school playbook: clear stocks, 3-stage roux, all 5 Mother Sauces, and classic cold emulsions"
+    },
+    "footer": {
+      "vi": "ESCOFFIER × SAVOIR-FAIRE · 16 BÍ QUYẾT NỀN",
+      "fr": "ESCOFFIER × SAVOIR-FAIRE · 16 BASES",
+      "en": "ESCOFFIER × SAVOIR-FAIRE · 16 FOUNDATIONS"
+    },
+    "hello": {
+      "vi": "<b>À vos fouets!</b> Làm chủ chảo xốt là làm chủ cả Bếp Pháp!",
+      "fr": "<b>À vos fouets !</b> Maîtriser les sauces, c'est maîtriser la cuisine française !",
+      "en": "<b>Whisks ready!</b> Master the sauces and you unlock all of French cuisine!"
+    },
+    "colophon": {
+      "vi": "sổ tay bếp pháp · tập 3 · ấn bản minh họa",
+      "fr": "bếp pháp carnet culinaire · volume 3",
+      "en": "bếp pháp culinary handbook · volume 3"
+    }
+  },
+  "intro_override": {
+    "mentor_ids": [
+      "chef_henri_paris",
+      "monsieur_paul_lyon",
+      "mamie_solange_provence"
+    ],
+    "mentor_colors": [
+      "#B88626",
+      "#7F2232",
+      "#4A6B54"
+    ],
+    "banner_left_color": "#B88626",
+    "banner_right_color": "#233D5E",
+    "vi": {
+      "b_left": "TẬP 3 · CẨM NANG 5 XỐT MẸ & NƯỚC HẦM FOND",
+      "q": "Nước hầm Fond là nền móng — 5 Xốt Mẹ là ngôn ngữ của Bếp Pháp",
+      "story": "Tập 3 hệ thống hóa trọn vẹn <b>Kỹ Pháp Nền (Savoir-Faire)</b>: cách ninh Fond trắng/nâu trong veo, điều khiển Roux trắng–vàng–nâu và tự tin biến hóa từ 5 Xốt Mẹ sang hàng chục xốt nhà hàng.",
+      "mentors_head": "3 CỐ VẤN TRUYỀN NGHỀ XỐT TẬP 3",
+      "mentors": [
+        [
+          "Bếp Trưởng Henri · Paris",
+          "Truyền bí quyết Escoffier cho Béchamel, Velouté, Espagnole, Hollandaise và Mayonnaise chuẩn mịn."
+        ],
+        [
+          "Ông Paul · Lyon & Bourgogne",
+          "Hướng dẫn nướng xương hầm Fond Brun, cô Demi-Glace bóng gương và xốt vang đỏ Bordelaise."
+        ],
+        [
+          "Bà Nội Solange · Provence",
+          "Chia sẻ Xốt Mẹ #5 Cà chua thảo mộc, Aïoli tỏi dầu olive và Vinaigrette cân vị bốn mùa."
+        ]
+      ],
+      "b_right": "SƠ ĐỒ TƯ DUY 5 XỐT MẸ → XỐT CON",
+      "w_title": "1. Từ 1 Công Thức Mẹ Ra Trăm Biến Tấu",
+      "w_rules_title": "3 Nguyên tắc vàng của người đứng chảo xốt",
+      "w_r1": [
+        "Không nêm muối vào nước hầm Fond",
+        "Khi cô đặc làm xốt, nước hầm không muối giúp bạn kiểm soát vị mặn tuyệt đối ở bước cuối"
+      ],
+      "w_r2": [
+        "Nước nóng gặp Roux nguội (hoặc ngược lại)",
+        "Chênh lệch nhiệt nhẹ giúp Roux tan mượt tức thì, vĩnh biệt cảnh xốt vón cục"
+      ],
+      "w_r3": [
+        "Cấp đông thành viên nhỏ (Glaçons)",
+        "Đổ Fond/Demi-Glace vào khay đá cấp đông dùng dần trong 3 tháng cho bữa ăn 15 phút"
+      ],
+      "an_tip": "<b>Mẹo bếp nhà:</b> Nấu 1 nồi Fond cuối tuần chia khay đá là cả tuần nấu xốt Pháp nhanh như chớp!"
+    },
+    "fr": {
+      "b_left": "VOL. 3 · LES 5 SAUCES MÈRES & FONDS DE CUISINE",
+      "q": "Les fonds bâtissent l'âme, les 5 Sauces Mères signent le plat",
+      "story": "Le Volume 3 rassemble les piliers du <b>Savoir-Faire</b> : fonds blancs et bruns, fumet, roux, les 5 Sauces Mères d'Escoffier et émulsions froides.",
+      "mentors_head": "LES 3 MENTORS DU VOLUME 3",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Béchamel, Velouté, Espagnole, Hollandaise et Mayonnaise au fouet sans jamais trancher."
+        ],
+        [
+          "Monsieur Paul · Lyon",
+          "Fonds bruns rôtis, Demi-Glace miroir et sauce Bordelaise au vin rouge."
+        ],
+        [
+          "Mamie Solange · Provence",
+          "Sauce Tomate provençale, Aïoli au mortier et Vinaigrette de Dijon."
+        ]
+      ],
+      "b_right": "ARCHITECTURE DES 5 SAUCES MÈRES",
+      "w_title": "1. D'une Sauce Mère naissent dix Petites Sauces",
+      "w_rules_title": "3 Règles d'Or du Saucier",
+      "w_r1": [
+        "Ne jamais saler un Fond",
+        "Le fond sera réduit : on sale uniquement au moment de finir la sauce"
+      ],
+      "w_r2": [
+        "Contraste thermique sur le Roux",
+        "Liquide froid sur roux chaud (ou inversement) garantit zéro grumeau"
+      ],
+      "w_r3": [
+        "Congeler en glaçons pratiques",
+        "Vos fonds et demi-glace prêts en portions pour des dîners express"
+      ],
+      "an_tip": "<b>Astuce gain de temps :</b> Congelez vos fonds maison en bacs à glaçons !"
+    },
+    "en": {
+      "b_left": "VOL. 3 · 5 MOTHER SAUCES & CLASSICAL STOCKS",
+      "q": "Stocks are the foundation; the 5 Mother Sauces are the grammar",
+      "story": "Volume 3 codifies classic French <b>Savoir-Faire</b>: crystal stocks, three stages of roux, all five Escoffier Mother Sauces, and essential cold emulsions.",
+      "mentors_head": "YOUR VOLUME 3 SAUCIER MENTORS",
+      "mentors": [
+        [
+          "Chef Henri · Paris",
+          "Teaches foolproof Béchamel, Velouté, Espagnole, Hollandaise, and hand-whisked Mayonnaise."
+        ],
+        [
+          "Monsieur Paul · Lyon",
+          "Guides roasted brown beef stock, mirror-gloss Demi-Glace, and red-wine Bordelaise."
+        ],
+        [
+          "Mamie Solange · Provence",
+          "Shares Provençal Sauce Tomate, golden garlic Aïoli, and sharp Dijon Vinaigrette."
+        ]
+      ],
+      "b_right": "BLUEPRINT OF THE 5 MOTHER SAUCES",
+      "w_title": "1. Five Mothers Unlock Dozens of Bistro Sauces",
+      "w_rules_title": "Three Golden Saucier Rules",
+      "w_r1": [
+        "Never Salt a Stock",
+        "Stocks reduce heavily—leaving them unsalted gives total seasoning control later"
+      ],
+      "w_r2": [
+        "Contrast Temp with Roux",
+        "Pour cool liquid onto hot roux (or hot onto cool) for lump-free velvet"
+      ],
+      "w_r3": [
+        "Freeze in Ice-Cube Trays",
+        "Keep homemade Fond and Demi-Glace frozen in cubes for 15-minute weeknight sauces"
+      ],
+      "an_tip": "<b>Home Kitchen Hack:</b> One Sunday batch of stock frozen in cubes powers a month of French cooking!"
+    }
+  },
+  "toc_override": {
+    "vi": {
+      "front": "Bìa <b>p.1–2</b> · Saucier <b>p.3–4</b> · Lịch Mùa <b>p.7–8</b> · Bản Đồ 5 Xốt Mẹ <b>p.9–10</b>"
+    },
+    "fr": {
+      "front": "Couverture <b>p.1–2</b> · Saucier <b>p.3–4</b> · Saisons <b>p.7–8</b> · 5 Sauces Mères <b>p.9–10</b>"
+    },
+    "en": {
+      "front": "Cover <b>p.1–2</b> · Saucier <b>p.3–4</b> · Seasons <b>p.7–8</b> · 5 Mother Sauces <b>p.9–10</b>"
+    }
+  },
+  "calendar_override": {
+    "vi": {
+      "hl": "XỐT THANH XUÂN – HẠ",
+      "sl": "Fumet cá, Hollandaise, Sauce Tomate, Vinaigrette, Aïoli & Gribiche",
+      "hr": "XỐT ĐẬM THU – ĐÔNG",
+      "sr": "Fond nâu bò, Espagnole, Demi-Glace, Bordelaise, Xốt tiêu & Mornay"
+    },
+    "fr": {
+      "hl": "SAUCES FRAÎCHES PRINTEMPS–ÉTÉ",
+      "sl": "Fumet, Hollandaise, Sauce Tomate, Vinaigrette, Aïoli & Gribiche",
+      "hr": "SAUCES CORSÉES AUTOMNE–HIVER",
+      "sr": "Fond brun, Espagnole, Demi-Glace, Bordelaise, Poivre & Mornay"
+    },
+    "en": {
+      "hl": "BRIGHT SPRING–SUMMER SAUCES",
+      "sl": "Fish Fumet, Hollandaise, Sauce Tomate, Vinaigrette, Aïoli & Gribiche",
+      "hr": "DEEP AUTUMN–WINTER SAUCES",
+      "sr": "Brown Stock, Espagnole, Demi-Glace, Bordelaise, Peppercorn & Mornay"
+    }
+  },
+  "atlas_spread": {
+    "left_banner_color": "#B88626",
+    "right_banner_color": "#233D5E",
+    "left_banner": {
+      "vi": "HỆ THỐNG NỀN TẢNG CỦA AUGUSTE ESCOFFIER",
+      "fr": "L'ARCHITECTURE CULINAIRE D'ESCOFFIER",
+      "en": "ESCOFFIER'S CULINARY ARCHITECTURE"
+    },
+    "right_banner": {
+      "vi": "4 CHƯƠNG KỸ PHÁP ĐỨNG CHẢO XỐT",
+      "fr": "4 PILIERS DU SAVOIR-FAIRE SAUCIER",
+      "en": "FOUR PILLARS OF FRENCH SAUCE CRAFT"
+    },
+    "essay_title": {
+      "vi": "Vì sao 'Fond' trong tiếng Pháp vừa là nước hầm vừa là nền móng?",
+      "fr": "Pourquoi le mot « Fond » signifie aussi fondation ?",
+      "en": "Why 'Fond' Means Both Stock and Foundation"
+    },
+    "essay_body": {
+      "vi": "Một món ăn Pháp có vị sâu hay nông được quyết định trước khi bật chảo nấu món chính: đó là sự tinh khiết của nồi nước hầm Fond, độ chín đúng sắc của Roux và sự cân bằng sắc nét giữa bơ béo với axit rượu vang hoặc chanh.",
+      "fr": "La profondeur d'un plat français se joue en amont : limpidité du fond, justesse de cuisson du roux et équilibre entre beurre et acidité.",
+      "en": "The depth of any French dish is won before the main pan heats: clear gelatin-rich stocks, properly toasted roux, and bright acid cutting velvety butter."
+    },
+    "table_title": {
+      "vi": "4 Chương · 16 Bí Quyết Xốt & Nền Bếp Pháp",
+      "fr": "4 Chapitres · 16 Bases Indispensables",
+      "en": "4 Chapters · 16 Essential Foundations"
+    },
+    "table_rows": [
+      {
+        "color": "#233D5E",
+        "cols": {
+          "vi": [
+            "Ch.1 · Fond & Roux",
+            "Fond gà, Fond bò nâu, Fumet cá, Roux 3 cấp",
+            "Nền nước dùng collagen không muối và chất tạo sánh cổ điển."
+          ],
+          "fr": [
+            "Ch.1 · Fonds & Roux",
+            "Fond blanc, Fond brun, Fumet, Roux",
+            "Bases aromatiques non salées et liaisons classiques."
+          ],
+          "en": [
+            "Ch.1 · Stocks & Roux",
+            "White, Brown, Fish Fumet & 3-Stage Roux",
+            "Unsalted collagen-rich stocks and classic thickeners."
+          ]
+        }
+      },
+      {
+        "color": "#7F2232",
+        "cols": {
+          "vi": [
+            "Ch.2 · Xốt Mẹ Trắng–Nâu",
+            "Béchamel–Mornay, Velouté, Espagnole, Bordelaise",
+            "Ba trụ cột xốt dựa trên Roux từ thanh nhẹ đến đậm vang đỏ."
+          ],
+          "fr": [
+            "Ch.2 · Mères au Roux",
+            "Béchamel, Velouté, Espagnole, Bordelaise",
+            "Trois piliers au roux du plus doux au plus corsé."
+          ],
+          "en": [
+            "Ch.2 · Roux Mother Sauces",
+            "Béchamel, Velouté, Espagnole & Bordelaise",
+            "Three roux-bound pillars from creamy white to burgundy glaze."
+          ]
+        }
+      },
+      {
+        "color": "#C99936",
+        "cols": {
+          "vi": [
+            "Ch.3 · Nhũ Hóa & Bơ",
+            "Hollandaise, Sauce Tomate, Xốt tiêu, Bơ chanh",
+            "Xốt Mẹ #4 & #5 cùng xốt chảo bít-tết và bơ thảo mộc."
+          ],
+          "fr": [
+            "Ch.3 · Émulsions & Beurre",
+            "Hollandaise, Tomate, Poivre, Maître d'Hôtel",
+            "Sauces Mères #4 & #5 et finitions de bistro."
+          ],
+          "en": [
+            "Ch.3 · Emulsions & Butter",
+            "Hollandaise, Tomate, Peppercorn & Herb Butter",
+            "Mother Sauces #4 & #5 plus bistro pan finishes."
+          ]
+        }
+      },
+      {
+        "color": "#4A6B54",
+        "cols": {
+          "vi": [
+            "Ch.4 · Xốt Nguội & Salad",
+            "Vinaigrette Dijon, Mayonnaise, Aïoli, Gribiche",
+            "Bốn loại xốt nguội đánh tay nâng tầm rau củ, cá và trứng."
+          ],
+          "fr": [
+            "Ch.4 · Sauces Froides",
+            "Vinaigrette, Mayonnaise, Aïoli, Gribiche",
+            "Quatre émulsions froides incontournables à table."
+          ],
+          "en": [
+            "Ch.4 · Cold Emulsions",
+            "Dijon Vinaigrette, Mayo, Aïoli & Gribiche",
+            "Four hand-whisked cold sauces elevating vegetables and seafood."
+          ]
+        }
+      }
+    ],
+    "callout": {
+      "vi": "<b>Công thức tỷ lệ Roux chuẩn:</b> Luôn dùng 1 phần Bơ : 1 phần Bột mì (theo khối lượng) — nấu 2 phút cho Roux trắng, 4 phút cho Roux vàng, 8–10 phút cho Roux nâu!",
+      "fr": "<b>Ratio du Roux :</b> Toujours 50% beurre + 50% farine en poids — 2 min blanc, 4 min blond, 8–10 min brun !",
+      "en": "<b>Classic Roux Ratio:</b> Always 1:1 butter to flour by weight—2 min white, 4 min blond, 8–10 min nutty brown!"
+    },
+    "right_note": {
+      "vi": "Chạm lên từng thẻ để nhảy ngay đến chương kỹ thuật nền của Tập 3.",
+      "fr": "Touchez une carte pour ouvrir directement le chapitre du Volume 3.",
+      "en": "Tap any card to jump directly into that Volume 3 technique chapter."
+    },
+    "landmarks": [
+      {
+        "chapter_id": "01-stocks-mirepoix-roux",
+        "image": "landmarks/landmark_paris_loire.png",
+        "name": {
+          "vi": "Ch.1 · Fond & 3 Cấp Roux",
+          "fr": "Ch.1 · Fonds & Roux",
+          "en": "Ch.1 · Stocks & Roux"
+        },
+        "place": {
+          "vi": "Bếp Cổ Điển Paris",
+          "fr": "Paris Classique",
+          "en": "Classical Paris"
+        },
+        "signature": {
+          "vi": "Fond gà, Fond bò, Fumet cá, Roux",
+          "fr": "Fond blanc, Fond brun, Fumet, Roux",
+          "en": "Chicken, Beef, Fish Stocks & Roux"
+        }
+      },
+      {
+        "chapter_id": "02-white-brown-mother-sauces",
+        "image": "landmarks/landmark_bordeaux_perigord.png",
+        "name": {
+          "vi": "Ch.2 · Xốt Mẹ Trắng & Nâu",
+          "fr": "Ch.2 · Béchamel à Bordelaise",
+          "en": "Ch.2 · White & Brown Sauces"
+        },
+        "place": {
+          "vi": "Paris · Bordeaux",
+          "fr": "Paris · Bordeaux",
+          "en": "Paris · Bordeaux"
+        },
+        "signature": {
+          "vi": "Béchamel–Mornay, Velouté, Espagnole, Bordelaise",
+          "fr": "Béchamel, Velouté, Espagnole, Bordelaise",
+          "en": "Béchamel, Velouté, Espagnole & Bordelaise"
+        }
+      },
+      {
+        "chapter_id": "03-emulsions-butter-sauces",
+        "image": "landmarks/landmark_normandie_bretagne.png",
+        "name": {
+          "vi": "Ch.3 · Nhũ Hóa & Bơ Thảo Mộc",
+          "fr": "Ch.3 · Émulsions Chaudes",
+          "en": "Ch.3 · Warm Emulsions & Butter"
+        },
+        "place": {
+          "vi": "Normandie · Paris · Provence",
+          "fr": "Normandie · Paris · Provence",
+          "en": "Normandy · Paris · Provence"
+        },
+        "signature": {
+          "vi": "Hollandaise, Tomate, Tiêu xanh, Maître d'Hôtel",
+          "fr": "Hollandaise, Tomate, Poivre, Beurre",
+          "en": "Hollandaise, Tomate, Pepper & Herb Butter"
+        }
+      },
+      {
+        "chapter_id": "04-vinaigrettes-pan-sauces",
+        "image": "landmarks/landmark_provence_corse.png",
+        "name": {
+          "vi": "Ch.4 · Xốt Nguội Cổ Điển",
+          "fr": "Ch.4 · Sauces Froides",
+          "en": "Ch.4 · Cold French Sauces"
+        },
+        "place": {
+          "vi": "Dijon · Provence · Lyon",
+          "fr": "Dijon · Provence · Lyon",
+          "en": "Dijon · Provence · Lyon"
+        },
+        "signature": {
+          "vi": "Vinaigrette, Mayonnaise, Aïoli, Gribiche",
+          "fr": "Vinaigrette, Mayonnaise, Aïoli, Gribiche",
+          "en": "Vinaigrette, Mayo, Aïoli & Gribiche"
+        }
+      }
+    ]
+  }
+}

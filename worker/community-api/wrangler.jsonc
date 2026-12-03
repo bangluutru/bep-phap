@@ -1,0 +1,49 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bep-phap-community-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-11-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bep-phap-community",
+      "database_id": "8a755838-335e-4171-90b7-93db6958c958"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "CONTENT_VAULT",
+      "bucket_name": "bep-phap-vault"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "GLOBE_ROOM",
+        "class_name": "KitchenGlobeRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "KitchenGlobeRoom"
+      ]
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "ALLOWED_ORIGINS": "https://bepphap.chottoday.com,https://bep-phap.pages.dev,http://localhost,http://127.0.0.1",
+    "PRIMARY_AI_MODEL": "@cf/google/gemma-4-26b-a4b-it",
+    "FALLBACK_AI_MODEL": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "NMT_FALLBACK_MODEL": "@cf/meta/m2m100-1.2b",
+    "LOCAL_TRANSLATE_URL": "",
+    "LOCAL_TRANSLATE_MODEL": "translategemma:4b",
+    "DAILY_NEURON_SOFT_CAP": "9000",
+    "TURNSTILE_SITE_KEY": "",
+    "TURNSTILE_HOSTNAMES": "bepphap.chottoday.com,bep-phap.pages.dev"
+  }
+}

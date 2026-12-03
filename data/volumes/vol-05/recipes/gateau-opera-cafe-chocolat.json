@@ -1,0 +1,231 @@
+{
+  "id": "gateau-opera-cafe-chocolat",
+  "chapter_id": "ch04",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "auvergne-rhone-alpes",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie",
+    "viet_bridge"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Opéra Cà Phê & Sô-cô-la (Gâteau Opéra)",
+    "fr": "Gâteau Opéra Café & Chocolat Noir",
+    "en": "Parisian Opéra Coffee & Chocolate Torte"
+  },
+  "phonetic": {
+    "ipa": "/ɡa.to ɔ.pe.ʁa/",
+    "vi_read": "Ga-tô Ô-pê-ra",
+    "search_ascii": "gateau opera cafe chocolat joconde ganache paris patisserie"
+  },
+  "time": "75'",
+  "servings": "10",
+  "difficulty_level": 4,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 2,
+      "umami": 5,
+      "herbal": 1,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.6,
+      "label": {
+        "vi": "Kiến Trúc 6 Tầng Đa Âm Sắc",
+        "fr": "Architecture Fine en Six Strates",
+        "en": "Six-Layer Flavor Architecture"
+      },
+      "note": {
+        "vi": "Cắt gọn 4 viền sau khi phủ gương để khoe những đường tầng song song sắc nét như bức vẽ kiến trúc Paris.",
+        "fr": "Parer les bords au couteau chaud révèle les strates nettes qui font la fierté du pâtissier.",
+        "en": "Trimming the edges with a hot blade reveals the razor-clean strata that define Parisian haute patisserie."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Bạt Joconde (bột hạnh nhân 100 g, đường bột 100…",
+      "fr": "Biscuit Joconde aux amandes",
+      "en": "Almond Joconde sponge",
+      "amount": "1 khay 30×40"
+    },
+    {
+      "vi": "Cà phê phin đậm đặc (hoặc Espresso) + 40 g đường",
+      "fr": "Café corsé + sucre (sirop)",
+      "en": "Strong coffee + sugar syrup",
+      "amount": "140 ml"
+    },
+    {
+      "vi": "Kem bơ cà phê (160 g bơ mềm + 2 lòng đỏ + 70 g…",
+      "fr": "Crème au beurre au café",
+      "en": "Coffee French buttercream",
+      "amount": "1 mẻ"
+    },
+    {
+      "vi": "Ganache nhân (140 g sô-cô-la đen 70% + 140 ml…",
+      "fr": "Ganache chocolat noir",
+      "en": "Dark chocolate ganache",
+      "amount": "280 g"
+    },
+    {
+      "vi": "Men gương phủ (100 g sô-cô-la đen + 25 ml dầu…",
+      "fr": "Glaçage opéra brillant",
+      "en": "Mirror chocolate glaze",
+      "amount": "125 g"
+    },
+    {
+      "vi": "Bơ lạt chảy cho bạt Joconde",
+      "fr": "Beurre fondu (Joconde)",
+      "en": "Melted butter (sponge)",
+      "amount": "25 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Làm kem bơ cà phê siêu nhanh tại nhà → Đánh bông 160 g bơ lạt mềm với 80 g sữa đặc (hoặc đường bột) + 2 tbsp cà phê phin đậm đặc — mịn…",
+      "fr": "Crème au beurre express → Fouetter beurre pommade, sucre glace et extrait de café corsé.",
+      "en": "Express coffee buttercream → Whip 160 g soft butter with 80 g powdered sugar and 2 tbsp intense coffee."
+    },
+    {
+      "vi": "Tỷ lệ vàng chiều cao < 3.5 cm → Luôn trải từng lớp kem thật mỏng đều (3–4 mm) để khi xắn nĩa trọn 6 tầng chỉ bằng 1 miếng.",
+      "fr": "Hauteur idéale (< 3,5 cm) → Étaler chaque couche finement (3–4 mm) pour l'équilibre parfait.",
+      "en": "True Parisian height (< 3.5 cm) → Spread each cream layer thin (3–4 mm) so every forkful hits all layers."
+    },
+    {
+      "vi": "Không dùng khuôn vuông chuyên dụng → Dựng bánh tự do trên khay phẳng rồi gọt gọn 4 cạnh sau khi làm lạnh — vẫn sắc nét chuẩn tiệm Paris!",
+      "fr": "Montage sans cadre → Monter librement puis parer net les 4 côtés bien froids au couteau chaud.",
+      "en": "No pastry frame needed → Stack freeform on parchment, chill firm, then trim all 4 sides cleanly."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Nướng bạt hạnh nhân Joconde: đánh 3 trứng + 100 g bột hạnh nhân + 100 g đường bột + 30 g bột mì + 25 g bơ chảy; gấp 2 lòng trắng đánh bông, dàn khay 30×40…",
+      "fr": "Cuire le biscuit Joconde 8–9 min à 200 °C sur plaque 30×40 cm ; tailler 3 rectangles de 12×28 cm.",
+      "en": "Bake almond Joconde sheet 8–9 min at 200°C on a 30×40 cm tray; cool and cut into three 12×28 cm slabs."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Pha xirô cà phê (140 ml cà phê phin đậm nóng khuấy tan 40 g đường), để nguội. Đánh sẵn kem bơ cà phê mịn và ganache sô-cô-la đen (140 g sô-cô-la + 140 ml…",
+      "fr": "Préparer le sirop de café, la crème au beurre café et la ganache noire ; tempérer.",
+      "en": "Prepare coffee soaking syrup, silky coffee buttercream, and smooth dark chocolate ganache."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Đặt tấm Joconde 1 (phết lớp sô-cô-la mỏng dưới đáy khóa cứng), quét đẫm xirô cà phê rồi dàn đều 1/2 lớp kem bơ cà phê mỏng 4 mm.",
+      "fr": "Imbiber le 1er biscuit de sirop café et étaler la moitié de la crème au beurre café (4 mm).",
+      "en": "Brush slab 1 generously with coffee syrup and spread half the coffee buttercream in a crisp 4 mm layer."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Đặt tấm Joconde 2, quét xirô cà phê và dàn toàn bộ lớp ganache sô-cô-la đen mịn; đặt tấm 3, quét xirô cà phê và phủ nốt 1/2 kem bơ cà phê phẳng tắp.",
+      "fr": "Poser le 2e biscuit imbibé + ganache noire, puis le 3e biscuit imbibé + reste de crème café bien lissée.",
+      "en": "Add slab 2 + syrup + dark ganache; top with slab 3 + syrup + remaining coffee buttercream smoothed flat."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Cất toàn bộ khối bánh vào tủ lạnh 1 giờ (hoặc ngăn đá 20 phút) cho lớp kem trên thật cứng trước khi đổ men gương.",
+      "fr": "Refroidir le montage 1 h au frais (ou 20 min au congélateur) pour figer la surface.",
+      "en": "Chill assembled torte 1 hour (or freeze 20 min) so the top buttercream turns firm and flat."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Đun chảy 100 g sô-cô-la đen hòa 25 ml dầu hạt (32°C), đổ láng kín mặt bánh để se lạnh 20 phút rồi dùng dao nóng cắt bỏ 4 rìa để lộ 6 tầng sắc nét tuyệt đẹp!",
+      "fr": "Couler le glaçage brillant à 32 °C, figer 20 min puis parer les 4 bords au couteau chaud pour révéler les strates.",
+      "en": "Pour 32°C glossy glaze cleanly over top, set 20 min chilled, and trim all 4 edges with a hot knife to expose razor-sharp layers!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Quét xirô cà phê thật hào phóng lên cả 3 lớp bạt Joconde — bánh Opéra ngon là bánh ẩm tan chứ không bao giờ khô bở!",
+    "fr": "N'hésitez pas à bien imbiber les trois biscuits Joconde : un vrai Opéra fond littéralement en bouche.",
+    "en": "Be generous with coffee syrup on all three almond sponges—a true Opéra melts softly on the fork."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Cắt thành từng miếng chữ nhật thanh mảnh 3×8 cm, để nguội bớt lạnh 10 phút ăn kèm trà đen hoặc cà phê phin nóng.",
+      "fr": "Couper en rectangles élégants de 3×8 cm et servir légèrement tempéré avec un café.",
+      "en": "Slice into sleek 3×8 cm rectangles and temper 10 minutes before serving with coffee."
+    },
+    {
+      "vi": "Giữ lạnh trong hộp kín tới 3 ngày — ngày thứ 2 hương cà phê và sô-cô-la hòa quyện sâu nhất!",
+      "fr": "Meilleur le lendemain, quand café et chocolat noir ont pleinement fusionné au frais.",
+      "en": "Tastes even deeper on day two once coffee syrup, buttercream, and ganache fully marry."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Kiệt tác kiến trúc 6 tầng mỏng dưới 3.5 cm: bạt hạnh nhân Joconde thấm cà phê đậm, kem bơ cà phê, ganache đen và lớp gương bóng",
+    "fr": "Chef-d'œuvre d'architecture : biscuit Joconde imbibé au café, crème au beurre café, ganache noire et glaçage miroir",
+    "en": "Architectural six-layer Parisian torte: espresso-soaked almond Joconde sponge, coffee buttercream, dark ganache & mirror glaze"
+  },
+  "story": {
+    "vi": "Ra đời tại nhà Dalloyau Paris năm 1955 lấy cảm hứng từ Nhà Hát Lớn Palais Garnier. Mục tiêu của bậc thầy Cyriaque Gavillon: chỉ cần một miếng cắn duy nhất đã cảm nhận trọn vẹn đủ 6 tầng vị mà không bị ngấy.",
+    "fr": "Créé chez Dalloyau en 1955 en hommage au Palais Garnier, conçu pour qu'une seule bouchée révèle toutes les saveurs.",
+    "en": "Born at Maison Dalloyau in Paris in 1955 honoring the Palais Garnier—engineered so one single bite tastes every layer at once."
+  },
+  "viet_bridge": {
+    "vi": "Giao thoa Việt–Pháp: Thay espresso Ý bằng cà phê phin Việt Nam đậm đặc (pha không đường) thấm bạt hạnh nhân Joconde — vị đắng thơm mạnh mẽ của hạt Robusta hòa sô-cô-la đen nâng Opéra lên đỉnh cao!",
+    "fr": "Pont Vietnam–France : un café filtre vietnamien corsé sublime le sirop d'imbibage du biscuit Joconde.",
+    "en": "Franco-Vietnamese bridge: Bold Vietnamese phin-brewed coffee elevates the Joconde soaking syrup with unforgettable roasted depth."
+  }
+}

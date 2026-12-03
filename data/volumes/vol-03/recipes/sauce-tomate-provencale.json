@@ -1,0 +1,209 @@
+{
+  "id": "sauce-tomate-provencale",
+  "chapter_id": "03-emulsions-butter-sauces",
+  "region_code": "mediterranee",
+  "region_ids": [
+    "provence-alpes-cote-d-azur"
+  ],
+  "regional_region_ids": [
+    "occitanie",
+    "corse"
+  ],
+  "province_scope": "local",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "mother_sauce",
+    "bistro_classic"
+  ],
+  "origin_place": {
+    "vi": "Provence & Trường Bếp Escoffier",
+    "fr": "Provence · Sauce Mère #5",
+    "en": "Provence · Mother Sauce #5"
+  },
+  "region": {
+    "vi": "Nam Địa Trung Hải · Xốt Mẹ #5 Escoffier",
+    "fr": "Midi · Sauce Mère #5",
+    "en": "Mediterranean South · Mother Sauce #5"
+  },
+  "season": {
+    "code": "summer",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "vi": "Hè – Thu · Quanh năm",
+    "fr": "Été – Automne",
+    "en": "Summer – Autumn"
+  },
+  "title": {
+    "vi": "Xốt Mẹ #5 Cà Chua Pháp Provençale",
+    "fr": "Sauce Tomate à la Française",
+    "en": "Mother Sauce #5 French Tomato"
+  },
+  "phonetic": {
+    "ipa": "/sos tɔ.mat pʁɔ.vɑ̃.sal/",
+    "vi_read": "Xốt Tô-mát Pờ-rô-văng-xan",
+    "search_ascii": "sauce tomate provencale xot me 5 ca chua phap mirepoix thao moc"
+  },
+  "time": "45'",
+  "servings": "6",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 1,
+      "sour": 4,
+      "umami": 5,
+      "herbal": 5,
+      "roasted": 2
+    },
+    "philosophy": {
+      "position": -0.4,
+      "label": {
+        "vi": "Đỏ Rực Nắng Hè & Thảo Mộc Dịu",
+        "fr": "Solaire, Doux & Parfumé aux Herbes",
+        "en": "Sunlit Red & Fragrant Garden Herbs"
+      },
+      "note": {
+        "vi": "Khác xốt cà chua nhanh miền Nam Ý, Xốt Mẹ #5 của Pháp xào nền Mirepoix dịu lửa cùng chút mỡ thịt muối (hoặc dầu olive) và Bouquet Garni tạo vị ngọt sâu.",
+        "fr": "Contrairement aux coulis express, la Sauce Mère #5 française mijote lentement mirepoix, tomates et bouquet garni.",
+        "en": "Unlike brisk raw-tomato sauces, Escoffier's Mother Sauce #5 slowly melds sweet mirepoix, tomatoes, and bouquet garni."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Cà chua chín đỏ bóc vỏ (hoặc 2 hộp cà chua Ý)",
+      "fr": "Tomates mûres mondées (ou 2 boîtes)",
+      "en": "Ripe peeled tomatoes (or 2 tins)",
+      "amount": "800 g"
+    },
+    {
+      "vi": "Hành tây, cà rốt, cần tây băm nhỏ (Mirepoix)",
+      "fr": "Oignon, carotte et céleri en brunoise",
+      "en": "Finely diced onion, carrot & celery",
+      "amount": "220 g"
+    },
+    {
+      "vi": "Dầu olive nguyên chất EVOO & 15 g bơ",
+      "fr": "Huile d'olive EVOO et 15 g de beurre",
+      "en": "EVOO & 15 g butter",
+      "amount": "3 tbsp + 15 g"
+    },
+    {
+      "vi": "Tỏi băm nhỏ & 1 tbsp cà chua cô đặc",
+      "fr": "3 gousses d'ail et concentré de tomate",
+      "en": "3 garlic cloves & 1 tbsp tomato paste",
+      "amount": "1 bộ"
+    },
+    {
+      "vi": "Nước hầm gà/rau củ & Bó Bouquet Garni",
+      "fr": "Bouillon clair et bouquet garni",
+      "en": "Light stock & bouquet garni",
+      "amount": "200 ml + 1 bó"
+    },
+    {
+      "vi": "Herbes de Provence, muối, tiêu & 1/2 tsp đường",
+      "fr": "Herbes de Provence, sel, poivre, sucre",
+      "en": "Herbes de Provence, salt & pinch sugar",
+      "amount": "1 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cà chua mùa mưa ít ngọt → Dùng 2 hộp cà chua nguyên quả (400 g/hộp) hoặc thêm nửa củ cà rốt bào mịn để xốt ngọt dịu tự nhiên.",
+      "fr": "Tomates hors saison → Utilisez de bonnes tomates pelées en boîte ; la carotte adoucit naturellement l'acidité.",
+      "en": "Out-of-season tomatoes → Canned whole plum tomatoes plus finely grated carrot balance acidity naturally."
+    },
+    {
+      "vi": "Phiên bản thuần chay → Chỉ dùng 3 tbsp dầu olive EVOO và nước hầm rau củ (bỏ bơ) tạo Xốt Provençale thuần chay cực thơm!",
+      "fr": "Version végane → Remplacez le beurre par de l'huile d'olive et utilisez un bouillon de légumes clair.",
+      "en": "Vegan version → Use pure olive oil and vegetable broth for an authentic Provençal coulis!"
+    },
+    {
+      "vi": "Biến tấu Provençale chuẩn Marseille → Thêm 1 nắm ô-liu đen thái lát, 1 tbsp nụ bạch hoa và lá húng quế tươi ở 5 phút cuối!",
+      "fr": "Sauce Provençale → Ajoutez olives noires, câpres et basilic frais dans les 5 dernières minutes !",
+      "en": "Provençale twist → Fold in sliced black olives, capers, and torn basil for the final 5 minutes!"
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "5'",
+      "image": "steps/step_1.png",
+      "vi": "Chần cà chua chín 30 giây trong nước sôi rồi thả nước lạnh lột vỏ, bỏ hạt và thái hạt lựu (hoặc bóp nhẹ cà chua đóng hộp); băm nhỏ Mirepoix.",
+      "fr": "Mondez, épépinez et concassez les tomates fraîches ; taillez oignon, carotte et céleri en petits dés.",
+      "en": "Blanch and peel fresh tomatoes (or crush canned ones); finely dice onion, carrot, and celery."
+    },
+    {
+      "num": 2,
+      "icon": "cocotte",
+      "badge": "8'",
+      "image": "steps/step_2.png",
+      "vi": "Đun dầu olive và bơ lửa nhỏ, xào hành tây, cà rốt và cần tây 8 phút cho thật mềm ngọt mà không bị cháy cạnh.",
+      "fr": "Faites suer doucement oignon, carotte et céleri dans huile et beurre 8 min sans les brûler.",
+      "en": "Sweat onion, carrot, and celery gently in oil and butter 8 min until tender and sweet."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "2'",
+      "image": "steps/step_3.png",
+      "vi": "Cho tỏi băm và 1 tbsp cà chua cô đặc đảo đều 2 phút cho thơm lừng và lên màu đỏ cam đậm.",
+      "fr": "Ajoutez l'ail haché et le concentré de tomate ; faites revenir 2 min pour développer l'arôme.",
+      "en": "Stir in minced garlic and tomato paste for 2 min until fragrant and brick-red."
+    },
+    {
+      "num": 4,
+      "icon": "cocotte",
+      "badge": "25'",
+      "image": "steps/step_4.png",
+      "vi": "Trút cà chua, 200 ml nước hầm, Herbes de Provence và bó Bouquet Garni; đun mở hé vung lửa nhỏ liu riu 25 phút cho xốt sánh lại 1/3.",
+      "fr": "Versez tomates, bouillon, herbes et bouquet garni ; mijotez doucement 25 min à demi-couvert.",
+      "en": "Add tomatoes, stock, Herbes de Provence, and bouquet garni; simmer gently 25 min until thickened."
+    },
+    {
+      "num": 5,
+      "icon": "spoon",
+      "badge": "3'",
+      "image": "steps/step_5.png",
+      "vi": "Vớt bỏ bó thảo mộc; xay mịn bằng máy xay cầm tay (nếu muốn xốt mịn kiểu Escoffier) hoặc giữ nguyên hạt lựu mộc mạc kiểu Provence.",
+      "fr": "Retirez le bouquet garni ; mixez finement pour un coulis lisse ou gardez une texture rustique.",
+      "en": "Discard herb bundle; blend silky for classic Escoffier style or leave chunky for Provençal charm."
+    },
+    {
+      "num": 6,
+      "icon": "bowl",
+      "badge": "2'",
+      "image": "steps/step_6.png",
+      "vi": "Nêm muối biển, tiêu đen và 1 nhúm nhỏ đường (nếu cà chua hơi gắt chua); rưới thêm 1 thìa dầu olive sống để hoàn thiện.",
+      "fr": "Rectifiez sel, poivre et pointe de sucre si besoin ; terminez d'un filet d'huile d'olive crue.",
+      "en": "Adjust salt, black pepper, and a pinch of sugar if tart; finish with raw extra-virgin olive oil."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "mamie_solange_provence",
+    "vi": "Mẩu cà rốt nhỏ trong Mirepoix chính là bí kíp cổ điển của bếp Pháp giúp trung hòa vị chua gắt của cà chua một cách tự nhiên nhất!",
+    "fr": "La carotte finement hachée apporte une douceur naturelle qui arrondit l'acidité de la tomate sans excès de sucre !",
+    "en": "Finely diced carrot naturally softens tomato acidity so the sauce tastes rounded and sunlit!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng làm nền cho Ratatouille, cà chua nhồi thịt (Tomates Farcies), cá nướng Địa Trung Hải hoặc trứng đút lò.",
+      "fr": "Base idéale pour Ratatouille, Tomates Farcies, poissons grillés et œufs en cocotte.",
+      "en": "Ideal base for Ratatouille, stuffed tomatoes, grilled sea fish, or baked eggs."
+    },
+    {
+      "vi": "Trữ hũ thủy tinh trong tủ lạnh 5 ngày hoặc cấp đông 3 tháng cho những bữa tối nhanh gọn.",
+      "fr": "Se conserve 5 jours au frais en bocal ou 3 mois au congélateur.",
+      "en": "Keeps 5 days refrigerated in a glass jar or 3 months frozen."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "front_matter": [
+    {
+      "id": "cover-title",
+      "pages": [
+        1,
+        2
+      ],
+      "vi": "Bìa & Trang Tên Sách",
+      "fr": "Couverture et Frontispice",
+      "en": "Cover & Title"
+    },
+    {
+      "id": "intro-harmony",
+      "pages": [
+        3,
+        4
+      ],
+      "vi": "Lò Bánh Boulangerie & Cố Vấn",
+      "fr": "Fournil & Mentors",
+      "en": "French Bakery & Mentors"
+    },
+    {
+      "id": "toc",
+      "pages": [
+        5,
+        6
+      ],
+      "vi": "Mục Lục Tập 4",
+      "fr": "Sommaire Tome 4",
+      "en": "Volume 4 Contents"
+    },
+    {
+      "id": "calendar",
+      "pages": [
+        7,
+        8
+      ],
+      "vi": "Lịch Mùa Vụ Terroir Pháp",
+      "fr": "Calendrier des Saisons",
+      "en": "French Terroir Calendar"
+    },
+    {
+      "id": "atlas-culture",
+      "pages": [
+        9,
+        10
+      ],
+      "vi": "4 Nhánh Lò Bánh Pháp",
+      "fr": "4 Piliers de la Boulangerie",
+      "en": "4 Pillars of Boulangerie"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "pain-de-campagne-levain",
+      "chapter": "01-rustic-sourdough-breads",
+      "planned_pages": [
+        13,
+        14
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mì Đồng Quê Pain de Campagne",
+        "fr": "Pain de Campagne en Cocotte",
+        "en": "Rustic French Country Bread"
+      }
+    },
+    {
+      "id": "pain-de-mie-beurre",
+      "chapter": "01-rustic-sourdough-breads",
+      "planned_pages": [
+        15,
+        16
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mì Gối Bơ Sữa Pain de Mie",
+        "fr": "Pain de Mie Pur Beurre",
+        "en": "All-Butter French Pain de Mie"
+      }
+    },
+    {
+      "id": "fougasse-provencale-olives",
+      "chapter": "01-rustic-sourdough-breads",
+      "planned_pages": [
+        17,
+        18
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "folk",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season": {
+        "vi": "Xuân – Hè – Thu",
+        "fr": "Printemps – Automne",
+        "en": "Spring – Autumn"
+      },
+      "title": {
+        "vi": "Bánh Mì Lá Ô-Liu Fougasse Provence",
+        "fr": "Fougasse Provençale aux Olives",
+        "en": "Provençal Olive Leaf Fougasse"
+      }
+    },
+    {
+      "id": "pain-aux-noix-auvergne",
+      "chapter": "01-rustic-sourdough-breads",
+      "planned_pages": [
+        19,
+        20
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "regional",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Bánh Mì Hạt Óc Chó Pain aux Noix",
+        "fr": "Pain aux Noix de Grenoble",
+        "en": "French Toasted Walnut Bread"
+      }
+    },
+    {
+      "id": "pain-au-chocolat-beurre",
+      "chapter": "02-viennoiserie-lamination",
+      "planned_pages": [
+        23,
+        24
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Sô-cô-la Ngàn Lớp Pain au Chocolat",
+        "fr": "Pain au Chocolat · Chocolatine",
+        "en": "All-Butter Pain au Chocolat"
+      }
+    },
+    {
+      "id": "pain-aux-raisins-creme",
+      "chapter": "02-viennoiserie-lamination",
+      "planned_pages": [
+        25,
+        26
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Cuộn Nho Khô Kem Trứng Pháp",
+        "fr": "Pain aux Raisins · Escargot",
+        "en": "French Custard & Raisin Swirl"
+      }
+    },
+    {
+      "id": "chausson-aux-pommes",
+      "chapter": "02-viennoiserie-lamination",
+      "planned_pages": [
+        27,
+        28
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "patisserie",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Thu – Đông",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Bánh Gấp Táo Ngàn Lớp Chausson",
+        "fr": "Chausson aux Pommes Maison",
+        "en": "French Flaky Apple Turnover"
+      }
+    },
+    {
+      "id": "kouign-amann-breton",
+      "chapter": "02-viennoiserie-lamination",
+      "planned_pages": [
+        29,
+        30
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Bơ Đường Caramel Kouign-Amann",
+        "fr": "Kouign-Amann Breton Caramélisé",
+        "en": "Brittany Caramelized Kouign-Amann"
+      }
+    },
+    {
+      "id": "brioche-nanterre-beurre",
+      "chapter": "03-brioche-regional-sweet-breads",
+      "planned_pages": [
+        33,
+        34
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mì Hoa Cúc Brioche Nanterre",
+        "fr": "Brioche Nanterre Pur Beurre",
+        "en": "Feathery All-Butter Brioche Nanterre"
+      }
+    },
+    {
+      "id": "chouquettes-sucre-perle",
+      "chapter": "03-brioche-regional-sweet-breads",
+      "planned_pages": [
+        35,
+        36
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Su Đường Hạt Ngọc Chouquettes",
+        "fr": "Chouquettes au Sucre Perlé",
+        "en": "Parisian Pearl-Sugar Chouquettes"
+      }
+    },
+    {
+      "id": "kougelhopf-alsacien",
+      "chapter": "03-brioche-regional-sweet-breads",
+      "planned_pages": [
+        37,
+        38
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "regional",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Đông · Lễ Hội Noël",
+        "fr": "Hiver · Fêtes de Noël",
+        "en": "Winter · Festive Season"
+      },
+      "title": {
+        "vi": "Bánh Vương Miện Kougelhopf Alsace",
+        "fr": "Kougelhopf Traditionnel d'Alsace",
+        "en": "Alsace Fluted Kougelhopf Brioche"
+      }
+    },
+    {
+      "id": "tarte-au-sucre-du-nord",
+      "chapter": "03-brioche-regional-sweet-breads",
+      "planned_pages": [
+        39,
+        40
+      ],
+      "status": "ready",
+      "region_code": "nord-ouest",
+      "heritage_tier": "folk",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season": {
+        "vi": "Thu – Đông · Quanh năm",
+        "fr": "Automne – Hiver",
+        "en": "Autumn – Winter"
+      },
+      "title": {
+        "vi": "Bánh Brioche Đường Nâu Tarte au Sucre",
+        "fr": "Tarte au Sucre du Nord",
+        "en": "Northern French Brown Sugar Tart"
+      }
+    },
+    {
+      "id": "gougeres-au-comte",
+      "chapter": "04-savory-boulangerie",
+      "planned_pages": [
+        43,
+        44
+      ],
+      "status": "ready",
+      "region_code": "est-centre",
+      "heritage_tier": "classic",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Su Phô Mai Gougères Bourgogne",
+        "fr": "Gougères Bourguignonnes au Comté",
+        "en": "Burgundy Comté Cheese Gougères"
+      }
+    },
+    {
+      "id": "pissaladiere-nicoise",
+      "chapter": "04-savory-boulangerie",
+      "planned_pages": [
+        45,
+        46
+      ],
+      "status": "ready",
+      "region_code": "mediterranee",
+      "heritage_tier": "folk",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season": {
+        "vi": "Xuân – Hè – Thu",
+        "fr": "Printemps – Automne",
+        "en": "Spring – Autumn"
+      },
+      "title": {
+        "vi": "Bánh Hành Tây Ô-Liu Pissaladière",
+        "fr": "Pissaladière Niçoise aux Oignons",
+        "en": "Nice Caramelized Onion Pissaladière"
+      }
+    },
+    {
+      "id": "cake-sale-olives-jambon",
+      "chapter": "04-savory-boulangerie",
+      "planned_pages": [
+        47,
+        48
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "folk",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season": {
+        "vi": "Quanh năm",
+        "fr": "Toute l'année",
+        "en": "Year-round"
+      },
+      "title": {
+        "vi": "Bánh Mặn Ô-Liu Giăm Bông Cake Salé",
+        "fr": "Cake Salé aux Olives & Jambon",
+        "en": "French Olive & Ham Savory Cake"
+      }
+    },
+    {
+      "id": "galette-des-rois-frangipane",
+      "chapter": "04-savory-boulangerie",
+      "planned_pages": [
+        49,
+        50
+      ],
+      "status": "ready",
+      "region_code": "paris-loire",
+      "heritage_tier": "patisserie",
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "season": {
+        "vi": "Mùa Đông · Tháng 1",
+        "fr": "Hiver · Janvier",
+        "en": "Winter · January"
+      },
+      "title": {
+        "vi": "Bánh Vua Hạnh Nhân Galette des Rois",
+        "fr": "Galette des Rois à la Frangipane",
+        "en": "Almond Frangipane Galette des Rois"
+      }
+    }
+  ]
+}

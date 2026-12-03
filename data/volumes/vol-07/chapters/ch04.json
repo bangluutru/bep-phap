@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#233D5E",
+  "title": {
+    "vi": "Chương 4 · Savoie, Alps & Auvergne: Vương Quốc Phô Mai",
+    "fr": "Chap. 4 · Alpes, Savoie & Auvergne : Fromages Fondants",
+    "en": "Ch.4 · Alps, Savoy & Auvergne: Melted Cheese Feasts"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Savoie, Alps & Auvergne: Vương Quốc Phô Mai",
+    "fr": "CH.4 · Alpes, Savoie & Auvergne : Fromages Fondants",
+    "en": "CH.4 · Alps, Savoy & Auvergne: Melted Cheese Feasts"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Savoie, Alps &…",
+    "fr": "Ch.4 · Alpes, Savoie &…",
+    "en": "Ch.4 · Alps, Savoy &…"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "mentor_id": "monsieur_paul_lyon",
+  "recipes": [
+    "fondue-savoyarde-trois-fromages",
+    "raclette-savoyarde-montagne",
+    "truffade-auvergnate-tomme",
+    "croziflette-sarrasin-reblochon"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_bourgogne_alps.png",
+    "mentor_id": "monsieur_paul_lyon",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · ĐÔNG – TRUNG · LYON & ALPS",
+      "fr": "CHAPITRE 4 · EST, BOURGOGNE & ALPES",
+      "en": "CHAPTER 4 · EAST, BURGUNDY, LYON & ALPS"
+    },
+    "title": {
+      "vi": "Savoie, Alps & Auvergne: Vương Quốc Phô Mai",
+      "fr": "Alpes, Savoie & Auvergne : Fromages Fondants",
+      "en": "Alps, Savoy & Auvergne: Melted Cheese Feasts"
+    },
+    "lead": {
+      "vi": "Lẩu phô mai Fondue Savoyarde, tiệc Raclette khoai nóng, khoai Truffade kéo sợi và mì kiều mạch Croziflette",
+      "fr": "Fondue savoyarde, Raclette d'alpage, Truffade auvergnate et Croziflette au Reblochon",
+      "en": "Alpine cheese Fondue, bubbling Raclette, stretchy Auvergne Truffade, and buckwheat Croziflette"
+    },
+    "landmark_name": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "landmark_place": {
+      "vi": "Đông – Trung · Lyon & Alps",
+      "fr": "Est, Bourgogne & Alpes",
+      "en": "East, Burgundy, Lyon & Alps"
+    },
+    "story": {
+      "vi": "Giữa mùa đông núi tuyết, Comté, Beaufort, Reblochon và Tomme tươi trở thành sợi dây gắn kết ấm lòng quanh bàn ăn.",
+      "fr": "Comté, Beaufort, Reblochon et Tomme fraîche réunissent amis et familles autour du caquelon brûlant.",
+      "en": "Alpine cheeses—Comté, Beaufort, Reblochon, and Tomme—bring everyone together around a single molten pot."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Phô mai Comté ủ 12 tháng bào sợi",
+        "Phô mai Raclette cắt lát dày 5 mm (200 g/người)",
+        "Khoai tây ruột vàng thái lát mỏng 3 mm"
+      ],
+      "fr": [
+        "Comté affiné râpé",
+        "Fromage à raclette en tranches",
+        "Pommes de terre fermes en rondelles"
+      ],
+      "en": [
+        "Aged Comté cheese, grated",
+        "Sliced Raclette cheese",
+        "Waxy potatoes, 3 mm slices"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Giữa mùa đông núi tuyết, Comté, Beaufort, Reblochon và Tomme tươi trở thành sợi dây gắn kết ấm lòng quanh bàn ăn.</span>",
+      "fr": "<b>Note chap. 4 :</b><span>Comté, Beaufort, Reblochon et Tomme fraîche réunissent amis et familles autour du caquelon brûlant.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>Alpine cheeses—Comté, Beaufort, Reblochon, and Tomme—bring everyone together around a single molten pot.</span>"
+    },
+    "card_descs": {
+      "fondue-savoyarde-trois-fromages": {
+        "vi": "Nồi gốm Caquelon nóng hổi chà tỏi thơm, ngập dòng phô mai Comté – Beaufort – Emmental nấu vang trắng sóng…",
+        "fr": "Caquelon frotté à l'ail rempli de Beaufort, Comté et Emmental fondus au vin blanc sec de Savoie",
+        "en": "Garlic-rubbed clay pot brimming with molten Comté, Beaufort, and Emmental whisked smooth in crisp Savoy white wine"
+      },
+      "raclette-savoyarde-montagne": {
+        "vi": "Lát phô mai Raclette núi Alps nướng chảy sủi bọt thơm lừng, rưới tràn lên khoai tây hấp nguyên vỏ, thịt…",
+        "fr": "Fromage à raclette fondu et doré raclé sur pommes de terre vapeur, charcuteries fines et pickles croquants",
+        "en": "Bubbling golden Alpine Raclette cheese scraped molten over steaming baby potatoes, cured meats, and crisp pickles"
+      },
+      "truffade-auvergnate-tomme": {
+        "vi": "Chiếc bánh khoai tây áp chảo vàng rụm với tỏi và ba chỉ xông khói, quyện dải phô mai kéo sợi mềm mướt vùng…",
+        "fr": "Galette dorée de pommes de terre poêlées à l'ail et au lard, filante de tomme fraîche du Cantal",
+        "en": "Crisp golden garlic-and-bacon pan-fried potato cake bound together with luscious stretchy Auvergne mountain cheese"
+      },
+      "croziflette-sarrasin-reblochon": {
+        "vi": "Phiên bản mì vuông kiều mạch của Tartiflette: hạt mì nhỏ thơm bùi nướng ngập hành tây vang trắng, ba chỉ và…",
+        "fr": "Petits carrés de pâtes au sarrasin de Savoie gratinés aux oignons, vin blanc, lardons et Reblochon coulant",
+        "en": "Savoy's nutty buckwheat pasta squares baked bubbling with caramelized onions, white wine, bacon & melted cheese"
+      }
+    }
+  }
+}

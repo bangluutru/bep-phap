@@ -1,0 +1,216 @@
+{
+  "id": "quenelles-de-brochet-nantua",
+  "chapter_id": "ch03",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "seafood",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "vi": "Mùa Đông",
+    "fr": "Hiver",
+    "en": "Winter"
+  },
+  "title": {
+    "vi": "Chả Cá Nướng Phồng Xốt Tôm (Quenelles)",
+    "fr": "Quenelles de Brochet Sauce Nantua",
+    "en": "Lyon Fish Quenelles in Crayfish Nantua Sauce"
+  },
+  "phonetic": {
+    "ipa": "/kə.nɛl nɑ̃.ty.a/",
+    "vi_read": "Cơ-nen Năng-tuy-a",
+    "search_ascii": "quenelles de brochet sauce nantua lyon fish dumpling crayfish"
+  },
+  "time": "75'",
+  "servings": "4",
+  "difficulty_level": 3,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 5,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.45,
+      "label": {
+        "vi": "Bột Choux Biến Chả Cá Thành Mây Soufflé",
+        "fr": "Panade Choux & Douceur Soufflée",
+        "en": "Choux Panade Turns Fish Into Soufflé"
+      },
+      "note": {
+        "vi": "Khác chả cá Việt dai giòn, bột Panade giúp chả cá Lyon nhẹ tênh, xốp tan trong miệng và nở bồng bềnh khi gặp lò nóng.",
+        "fr": "Grâce à la panade, la quenelle gonfle au four comme un soufflé tout en fondant sur la langue.",
+        "en": "Blending choux pastry into cold fish puree makes the dumplings puff in the oven and melt on the tongue."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Phi-lê cá trắng nạc không da (cá lóc/cá…",
+      "fr": "Filets de brochet ou cabillaud/bar",
+      "en": "Skinless white fish fillets",
+      "amount": "350 g"
+    },
+    {
+      "vi": "Bột Choux Panade (120 ml sữa, 45 g bơ, 75 g bột)",
+      "fr": "Panade (lait, beurre & farine)",
+      "en": "Choux base (milk, butter, flour)",
+      "amount": "1 mẻ"
+    },
+    {
+      "vi": "Trứng gà (2 quả + 1 lòng đỏ) & 40 g bơ mềm",
+      "fr": "2 œufs + 1 jaune & beurre mou",
+      "en": "2 eggs + 1 yolk & butter",
+      "amount": "3 phần"
+    },
+    {
+      "vi": "Tôm tươi (giữ đầu vỏ nấu xốt Nantua) + 200 ml kem",
+      "fr": "Crevettes/écrevisses + crème",
+      "en": "Shell-on shrimp + heavy cream",
+      "amount": "300 g + 200 ml"
+    },
+    {
+      "vi": "Hành tím, cà rốt, cà chua cô đặc & vang trắng",
+      "fr": "Échalote, carotte, tomate & vin blanc",
+      "en": "Aromatics, tomato paste & wine",
+      "amount": "100 ml vang"
+    },
+    {
+      "vi": "Nhục đậu khấu, ớt bột ngọt Paprika & muối tiêu",
+      "fr": "Muscade, paprika, sel & poivre",
+      "en": "Nutmeg, paprika, salt & pepper",
+      "amount": "1/2 tsp"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Cá trắng chợ Việt Nam cực chuẩn → Cá lóc (cá quả) đồng, cá thác lác nạo sẵn hoặc phi-lê cá chẽm/cá tuyết thịt trắng dai ngọt — xay…",
+      "fr": "Poissons adaptés → Brochet traditionnellement, ou cabillaud, merlan ou sandre bien frais et secs.",
+      "en": "Vietnam fish swap → Snakehead (cá lóc), sea bass, or cod fillets blend silky and puff just like Rhône pike!"
+    },
+    {
+      "vi": "Tôm sú/tôm thẻ thay tôm càng đỏ Écrevisses → Đảo vàng đầu và vỏ 300 g tôm tươi với cà rốt, cà chua cô đặc và kem tạo xốt Nantua hồng…",
+      "fr": "Sauce Nantua maison → Les têtes et carcasses de crevettes rôties remplacent très bien les écrevisses.",
+      "en": "Easy Nantua sauce → Roasting shrimp shells with tomato paste, butter, and cream builds vivid coral Nantua!"
+    },
+    {
+      "vi": "Phiên bản 0% cồn → Thay 100 ml vang trắng trong xốt tôm bằng 100 ml nước dùng cá (hoặc nước lọc) + 1 tsp nước cốt chanh vàng.",
+      "fr": "Sans alcool → Remplacer le vin blanc par de l'eau ou fumet + 1 c. à c. de jus de citron.",
+      "en": "0% alcohol swap → Swap white wine for water or fish broth plus 1 tsp fresh lemon juice."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "12'",
+      "image": "steps/step_1.png",
+      "vi": "Làm xốt Nantua trước: bóc vỏ 300 g tôm (giữ thịt tôm riêng); xào đỏ đầu vỏ tôm với 20 g bơ, hành tím, cà rốt, 1 tbsp cà chua cô đặc; rót 100 ml vang trắng +…",
+      "fr": "Préparer la sauce Nantua : rôtir têtes/carcasses de crevettes avec aromates et tomate, mouiller vin/eau 15 min, filtrer et lier à la crème.",
+      "en": "Make Nantua sauce: sear shrimp shells with shallots, carrot & tomato paste; simmer 15 min with wine & water, strain pressing well, reduce with cream."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_2.png",
+      "vi": "Làm khối Panade (như bột Choux): đun sôi 120 ml sữa + 45 g bơ + muối + nhục đậu khấu, đổ 75 g bột mì đảo chín ráo 1 phút rồi trải đĩa để nguội hẳn.",
+      "fr": "Cuire la panade (lait, beurre, farine, muscade) 1 min jusqu'à boule sèche ; refroidir complètement.",
+      "en": "Cook choux panade (120 ml milk, 45 g butter, 75 g flour, nutmeg) until dry ball forms; spread to cool completely."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "12'",
+      "image": "steps/step_3.png",
+      "vi": "Xay nhuyễn 350 g cá trắng thật lạnh trong máy xay (Food processor), thêm khối Panade nguội, 40 g bơ mềm, 2 quả trứng + 1 lòng đỏ xay tới hỗn hợp mịn dẻo…",
+      "fr": "Mixer finement le poisson glacé, incorporer panade froide, beurre mou et œufs en mousse ferme ; réfrigérer 45 min.",
+      "en": "Puree icy-cold white fish in a food processor; blend in cool panade, 40 g butter, and eggs until silky; chill 45 min."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "12'",
+      "image": "steps/step_4.png",
+      "vi": "Dùng 2 chiếc thìa canh nhúng nước nóng múc tạo 8 viên Quenelles hình bầu dục thon mượt, thả nhẹ vào chảo rộng nước muối sôi lăn tăn 85°C chần 12 phút tới…",
+      "fr": "Façonner 8 quenelles ovales à deux cuillères et pocher 12 min dans l'eau frémissante salée ; égoutter.",
+      "en": "Shape 8 smooth ovals with two wet spoons; poach gently 12 min in barely simmering salted water until plump; drain."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "12'",
+      "image": "steps/step_5.png",
+      "vi": "Xếp 8 viên Quenelles cùng phần thịt tôm tươi xào sơ vào đĩa gốm sâu lòng phết bơ, rưới ngập dòng xốt tôm Nantua hồng san hô nóng hổi.",
+      "fr": "Disposer les quenelles et queues de crevettes dans un plat beurré et couvrir de sauce Nantua.",
+      "en": "Arrange poached quenelles and seared shrimp tails in a buttered baking dish; pour hot coral Nantua sauce over."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "12'",
+      "image": "steps/step_6.png",
+      "vi": "Đút lò 200°C trong 18–20 phút đến khi những chiếc Quenelles nở phồng gấp rưỡi như bánh soufflé vàng ươm mép; bưng ra bàn ngay lập tức!",
+      "fr": "Gratiner 18–20 min à 200 °C jusqu'à ce que les quenelles gonflent spectaculairement ; servir aussitôt !",
+      "en": "Bake 18–20 min at 200°C until quenelles puff dramatically like golden soufflés; rush straight to the table!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Cá, tô xay và trứng phải thật LẠNH (cất ngăn đá 10 phút trước khi xay) để hỗn hợp cá–bơ liên kết mượt không bị tách nước!",
+    "fr": "Travaillez un poisson glacé : le froid garantit une émulsion lisse qui gonfle parfaitement au four.",
+    "en": "Keep fish and bowl icy-cold before pureeing so the fish-and-butter emulsion stays silky and puffs sky-high!"
+  },
+  "how_to_eat": [
+    {
+      "vi": "Múc kèm cơm trắng Pilaf tơi hạt hoặc khoai tây hấp để thưởng thức độ xốp nhẹ như mây hòa cùng xốt tôm Nantua ngọt lịm!",
+      "fr": "Accompagner traditionnellement de riz blanc nature pour savourer la sauce Nantua jusqu'au bout.",
+      "en": "Traditionally served alongside plain white pilaf rice to soak up every luscious spoonful of shellfish cream."
+    },
+    {
+      "vi": "Dọn ngay khi vừa lấy khỏi lò để cả bàn trầm trồ trước độ phồng tròn căng tuyệt đẹp của Quenelles Lyon.",
+      "fr": "Servir sans attendre à la sortie du four tant qu'elles sont encore magnifiquement soufflées.",
+      "en": "Serve the second it exits the oven while the quenelles remain gloriously puffed and airy."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Những chiếc bánh cá bầu dục mềm xốp như mây soufflé nở phồng trong lò, tắm trong xốt tôm hồng san hô Sauce Nantua thơm bơ",
+    "fr": "Quenelles aériennes de poisson blanc soufflées au four dans une sauce Nantua veloutée aux crustacés",
+    "en": "Cloud-light poached fish dumplings puffed golden in the oven inside velvety coral-pink shellfish Nantua sauce"
+  },
+  "story": {
+    "vi": "Kiệt tác cầu kỳ của thành phố Lyon: kết hợp kỹ thuật bột Choux (Panade) với thịt cá trắng xay mịn đánh bơ trứng rồi nướng ngập trong xốt tôm càng đỏ vùng Nantua (Auvergne-Rhône-Alpes).",
+    "fr": "Chef-d'œuvre lyonnais mariant panade à choux, chair de poisson fine et la célèbre sauce Nantua aux écrevisses.",
+    "en": "Lyon's proudest culinary marvel—folding delicate fish paste with choux panade, baked puffed inside rich crayfish Nantua sauce."
+  }
+}

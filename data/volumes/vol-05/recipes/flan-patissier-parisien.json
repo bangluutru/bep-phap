@@ -1,0 +1,231 @@
+{
+  "id": "flan-patissier-parisien",
+  "chapter_id": "ch01",
+  "region_code": "paris-loire",
+  "region_ids": [
+    "ile-de-france"
+  ],
+  "regional_region_ids": [
+    "hauts-de-france",
+    "normandie"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "patisserie",
+    "viennoiserie"
+  ],
+  "origin_place": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "season": {
+    "code": "all",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "vi": "Quanh năm",
+    "fr": "Toute l'année",
+    "en": "Year-round"
+  },
+  "title": {
+    "vi": "Bánh Flan Nướng Paris (Flan Pâtissier)",
+    "fr": "Flan Pâtissier Parisien à la Vanille",
+    "en": "Parisian Bakery Vanilla Custard Tart"
+  },
+  "phonetic": {
+    "ipa": "/flɑ̃ pa.ti.sje/",
+    "vi_read": "Phờ-lăng Pa-ti-xi-ê",
+    "search_ascii": "flan patissier parisien custard tart vanilla boulangerie"
+  },
+  "time": "67'",
+  "servings": "8",
+  "difficulty_level": 2,
+  "balance": {
+    "five_flavors": {
+      "creamy": 5,
+      "sour": 1,
+      "umami": 3,
+      "herbal": 2,
+      "roasted": 4
+    },
+    "philosophy": {
+      "position": 0.1,
+      "label": {
+        "vi": "Đốm Cháy Hổ Phách & Tâm Kem Rung",
+        "fr": "Croûte Tigrée & Cœur Crémeux",
+        "en": "Blistered Top & Trembling Heart"
+      },
+      "note": {
+        "vi": "Nấu chín kem trên bếp trước giúp rút ngắn thời gian nướng lò, giữ tâm bánh mịn mượt mà vỏ vẫn giòn khô.",
+        "fr": "Précuire l'appareil évite de détremper la pâte et garde un cœur de velours.",
+        "en": "Pre-cooking the pastry cream keeps the crust crisp while locking in a lush, velvety interior."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Đế vỏ ngàn lớp bơ (hoặc vỏ Pâte Brisée)",
+      "fr": "Pâte feuilletée ou brisée",
+      "en": "Butter puff or shortcrust",
+      "amount": "1 tấm (24 cm)"
+    },
+    {
+      "vi": "Sữa tươi nguyên kem",
+      "fr": "Lait entier",
+      "en": "Whole milk",
+      "amount": "750 ml"
+    },
+    {
+      "vi": "Kem tươi béo (Whipping cream 35%)",
+      "fr": "Crème liquide entière",
+      "en": "Heavy cream",
+      "amount": "200 ml"
+    },
+    {
+      "vi": "Trứng gà (3 quả + 2 lòng đỏ)",
+      "fr": "Œufs + jaunes",
+      "en": "3 eggs + 2 yolks",
+      "amount": "5 phần"
+    },
+    {
+      "vi": "Đường cát trắng",
+      "fr": "Sucre semoule",
+      "en": "Granulated sugar",
+      "amount": "140 g"
+    },
+    {
+      "vi": "Bột bắp (Maïzena)",
+      "fr": "Fécule de maïs (Maïzena)",
+      "en": "Cornstarch",
+      "amount": "75 g"
+    },
+    {
+      "vi": "Quả vani Bourbon & 30 g bơ lạt",
+      "fr": "Vanille & beurre doux",
+      "en": "Vanilla bean & butter",
+      "amount": "1 quả + 30 g"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Không có khuôn vòng cao 5 cm → Dùng khuôn đế rời (Springform) đường kính 20–22 cm lót giấy nến đáy và phết bơ thành khuôn.",
+      "fr": "Moule haut → Un moule à charnière de 20–22 cm chemisé de papier cuisson fonctionne parfaitement.",
+      "en": "Tall mold swap → A 20–22 cm springform pan lined at the base works just like a pastry ring."
+    },
+    {
+      "vi": "Bản không vỏ (Flan sans pâte) → Bỏ hoàn toàn vỏ bánh, phết bơ rắc đường vào khuôn rồi đổ kem nướng giảm 5 phút vẫn thơm béo tuyệt vời!",
+      "fr": "Version sans pâte → Beurrer et sucrer directement le moule pour un flan pur fondant.",
+      "en": "Crustless version → Skip the pastry, butter and sugar the pan, and bake 5 min less for pure custard."
+    },
+    {
+      "vi": "Vani Bourbon vs Tinh chất vani → Nếu không có quả vani tươi, dùng 2 tsp chiết xuất vani tự nhiên có hạt đen (Vanilla bean paste).",
+      "fr": "Vanille → La pâte de vanille avec grains remplace parfaitement la gousse fraîche.",
+      "en": "Vanilla swap → Use 2 tsp vanilla bean paste if fresh pods are unavailable."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "11'",
+      "image": "steps/step_1.png",
+      "vi": "Lót tấm vỏ bánh vào khuôn cao 20–22 cm (ép sát góc, châm lỗ nĩa đáy), cất ngăn đông 20 phút cho vỏ thật lạnh giữ dáng khi nướng.",
+      "fr": "Foncer un moule haut de 20–22 cm, piquer le fond et congeler 20 min.",
+      "en": "Line a deep 20–22 cm pan with pastry, dock the base with a fork, and freeze 20 minutes."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_2.png",
+      "vi": "Đun sôi nhẹ 750 ml sữa, 200 ml kem tươi và vani Bourbon tách hạt, tắt bếp ủ thơm 10 phút.",
+      "fr": "Porter à frémissement lait, crème et vanille fendue ; infuser 10 min.",
+      "en": "Bring milk, cream, and split vanilla bean to a gentle simmer; steep 10 minutes."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "11'",
+      "image": "steps/step_3.png",
+      "vi": "Đánh đều 3 trứng, 2 lòng đỏ, 140 g đường và 75 g bột bắp cho thật mịn không vón cục.",
+      "fr": "Fouetter œufs, jaunes, sucre et Maïzena jusqu'à appareil lisse.",
+      "en": "Whisk eggs, yolks, sugar, and cornstarch together until completely lump-free."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "11'",
+      "image": "steps/step_4.png",
+      "vi": "Rót sữa kem nóng vào hỗn hợp trứng khuấy đều rồi đổ lại nồi, đun lửa vừa khuấy liên tục đến khi sôi lụp bụp đặc sánh (2 phút); tắt bếp đánh tan 30 g bơ.",
+      "fr": "Reverser dans la casserole, cuire au fouet jusqu'à ébullition 2 min ; hors du feu incorporer le beurre.",
+      "en": "Return to pot, whisk over medium heat until boiling and thick (2 min); remove and beat in 30 g butter."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "11'",
+      "image": "steps/step_5.png",
+      "vi": "Rót kem nóng vào khuôn vỏ lạnh, gạt phẳng mặt; nướng 185°C trong 38–42 phút (3 phút cuối bật lửa trên 210°C tạo đốm cháy vàng đặc trưng).",
+      "fr": "Verser dans le fond froid, lisser et cuire 38–42 min à 185 °C (3 min grill pour tigrer le dessus).",
+      "en": "Pour hot custard into chilled shell, smooth top, bake 38–42 min at 185°C until deeply blistered golden."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "11'",
+      "image": "steps/step_6.png",
+      "vi": "Để nguội hoàn toàn ở nhiệt độ phòng 1 giờ rồi cất tủ lạnh tối thiểu 4 giờ trước khi cắt lát sắc nét.",
+      "fr": "Laisser refroidir 1 h puis réfrigérer 4 h minimum avant de trancher net.",
+      "en": "Cool 1 hour at room temp, then refrigerate at least 4 hours so every slice cuts razor-clean."
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "chef_henri_paris",
+    "vi": "Tuyệt đối đừng cắt Flan khi còn nóng — hãy chờ đủ 4 tiếng lạnh để bánh định hình đứng sắc nét như tiệm Paris!",
+    "fr": "Ne coupez jamais un flan chaud : 4 heures au frais lui donnent sa tenue de boulangerie.",
+    "en": "Never slice warm flan—4 hours of chilling transforms it into that iconic bakery wedge."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Dùng ở nhiệt độ mát dịu (lấy khỏi tủ lạnh trước 15 phút) kèm trà đen hoặc cà phê đen không đường.",
+      "fr": "Déguster frais (sorti 15 min avant) avec un thé noir ou un espresso.",
+      "en": "Enjoy cool (tempered 15 minutes from fridge) alongside black tea or espresso."
+    },
+    {
+      "vi": "Bảo quản hộp kín trong tủ lạnh 3 ngày, bánh ngày hôm sau càng đậm hương vani béo mịn.",
+      "fr": "Se conserve 3 jours au frais, les arômes de vanille s'intensifient le lendemain.",
+      "en": "Keeps 3 days chilled—day-two slices taste even deeper in Bourbon vanilla."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Lát bánh cao 5 cm mặt cháy xém đốm hổ phách, nhân kem trứng vani đặc mịn rung rinh trên vỏ giòn thơm bơ",
+    "fr": "Haute tranche dorée et tigrée de crème vanille fondante sur pâte feuilletée ou brisée croustillante",
+    "en": "Tall caramelized-top vanilla custard slice trembling inside a crisp golden butter pastry shell"
+  },
+  "story": {
+    "vi": "Không tiệm bánh nào ở Paris thiếu những lát Flan Pâtissier dày cộm đốm cháy đặc trưng. Khác Crème Caramel, nhân Flan Paris có bột bắp nên cắt đứng phom đẹp mắt mà cắn vào vẫn béo tan.",
+    "fr": "Indispensable de toute boulangerie parisienne, le flan pâtissier mêle tenue impeccable à la découpe et cœur ultra-crémeux.",
+    "en": "Every Paris bakery displays thick, blistered slices of flan pâtissier—structured enough to slice cleanly yet lush inside."
+  }
+}

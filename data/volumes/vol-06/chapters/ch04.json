@@ -1,0 +1,111 @@
+{
+  "id": "ch04",
+  "number": 4,
+  "color": "#7F2232",
+  "title": {
+    "vi": "Chương 4 · Thung Lũng Loire & Xứ Nantes Thanh Lịch",
+    "fr": "Chap. 4 · Pays de la Loire & Jardin de la France",
+    "en": "Ch.4 · Nantes & The Royal Loire Valley"
+  },
+  "toc_title": {
+    "vi": "CH.4 · Thung Lũng Loire & Xứ Nantes Thanh Lịch",
+    "fr": "CH.4 · Pays de la Loire & Jardin de la France",
+    "en": "CH.4 · Nantes & The Royal Loire Valley"
+  },
+  "pill_label": {
+    "vi": "Ch.4 · Thung Lũng Loire…",
+    "fr": "Ch.4 · Pays de la Loire…",
+    "en": "Ch.4 · Nantes & The…"
+  },
+  "region": {
+    "vi": "Paris & Thung Lũng Loire",
+    "fr": "Paris & Val de Loire",
+    "en": "Paris & Loire Valley"
+  },
+  "mentor_id": "chef_henri_paris",
+  "recipes": [
+    "rillettes-de-tours-porc",
+    "gateau-nantais-rhum-amande",
+    "fouees-angevines-rillettes",
+    "poires-tapees-vin-rouge"
+  ],
+  "showcase": {
+    "style": "scenic_gallery",
+    "landmark_image": "landmarks/landmark_paris_loire.png",
+    "mentor_id": "chef_henri_paris",
+    "eyebrow": {
+      "vi": "CHƯƠNG 4 · PARIS & THUNG LŨNG LOIRE",
+      "fr": "CHAPITRE 4 · PARIS & VAL DE LOIRE",
+      "en": "CHAPTER 4 · PARIS & LOIRE VALLEY"
+    },
+    "title": {
+      "vi": "Thung Lũng Loire & Xứ Nantes Thanh Lịch",
+      "fr": "Pays de la Loire & Jardin de la France",
+      "en": "Nantes & The Royal Loire Valley"
+    },
+    "lead": {
+      "vi": "Rillettes Tours béo tan, bánh hạnh nhân Gâteau Nantais, bánh mì túi Fouées nướng phồng và lê rim vang đỏ Loire",
+      "fr": "Rillettes de Tours, Gâteau Nantais aux amandes, Fouées angevines et Poires au vin rouge",
+      "en": "Slow-cooked Tours rillettes, almond Gâteau Nantais, puffed Fouées bread pockets, and Loire red-wine pears"
+    },
+    "landmark_name": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "landmark_place": {
+      "vi": "Paris & Thung Lũng Loire",
+      "fr": "Paris & Val de Loire",
+      "en": "Paris & Loire Valley"
+    },
+    "story": {
+      "vi": "Được mệnh danh 'Khu Vườn Nước Pháp', lưu vực sông Loire dung hòa tinh tế vị ngọt vườn cây với vang đỏ thanh mát.",
+      "fr": "Surnommée le Jardin de la France, la vallée de la Loire marie vergers généreux et vins délicats.",
+      "en": "Known as the Garden of France, the Loire Valley marries orchard sweetness with silky red wines."
+    },
+    "local_ingredients": {
+      "vi": [
+        "Thịt nạc vai heo (có vân mỡ) cắt khối 4 cm",
+        "Bơ mặn nhẹ (hoặc bơ lạt + 1/4 tsp muối) mềm",
+        "Bột mì đa dụng (T55 hoặc T65)"
+      ],
+      "fr": [
+        "Échine de porc en cubes de 4 cm",
+        "Beurre demi-sel pommade",
+        "Farine T55 ou T65"
+      ],
+      "en": [
+        "Pork shoulder, 4 cm cubes",
+        "Softened salted butter",
+        "All-purpose or bread flour"
+      ]
+    },
+    "cheer": {
+      "vi": "<b>Ghi chú chương 4:</b><span>Được mệnh danh 'Khu Vườn Nước Pháp', lưu vực sông Loire dung hòa tinh tế vị ngọt vườn cây với vang đỏ thanh mát.</span>",
+      "fr": "<b>Note chap. 4 :</b><span>Surnommée le Jardin de la France, la vallée de la Loire marie vergers généreux et vins délicats.</span>",
+      "en": "<b>Chapter 4 tip:</b><span>Known as the Garden of France, the Loire Valley marries orchard sweetness with silky red wines.</span>"
+    },
+    "card_descs": {
+      "rillettes-de-tours-porc": {
+        "vi": "Ba chỉ và nạc vai heo nấu riu lửa 4 tiếng với vang trắng, cỏ xạ hương rồi đánh tơi thành món phết bánh mì…",
+        "fr": "Poitrine et échine de porc confites 4 heures au vin blanc et thym, effilochées en rillettes fondantes",
+        "en": "Pork belly and shoulder slow-confited 4 hours with white wine and thyme, shredded into rich, silky bread spread"
+      },
+      "gateau-nantais-rhum-amande": {
+        "vi": "Ổ bánh bơ mặn hạnh nhân ẩm mượt phủ lớp men đường trắng đục thơm hương chanh vàng (hoặc rhum cảng Nantes)…",
+        "fr": "Gâteau moelleux au beurre demi-sel et poudre d'amande, nappé d'un glaçage blanc parfumé au citron ou rhum",
+        "en": "Moist salted-butter almond cake topped with a snowy crackled glaze perfumed with bright lemon or Nantes rum"
+      },
+      "fouees-angevines-rillettes": {
+        "vi": "Những chiếc bánh mì dẹt nướng nhiệt cao phồng căng như quả bóng rỗng ruột, xẻ nóng nhồi Rillettes, phô mai…",
+        "fr": "Petits pains soufflés cuits à four vif, ouverts brûlants et garnis à table de rillettes, chèvre ou beurre salé",
+        "en": "Blistered pocket breads puffed hollow in high oven heat, split steaming hot and stuffed with rillettes or goat cheese"
+      },
+      "poires-tapees-vin-rouge": {
+        "vi": "Trái lê nguyên cuống nhuộm sắc hồng ngọc ruby lộng lẫy, mềm ngọt thanh tao trong xirô vang đỏ quế hồi và vỏ…",
+        "fr": "Poires entières parées d'une robe rubis, pochées dans un sirop de vin rouge à la cannelle, vanille et agrumes",
+        "en": "Whole stemmed pears stained jewel-ruby, poached tender in spiced red-wine syrup with cinnamon, vanilla, and orange"
+      }
+    }
+  }
+}

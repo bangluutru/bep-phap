@@ -1,0 +1,216 @@
+{
+  "id": "salade-lyonnaise-lardon",
+  "chapter_id": "ch03",
+  "region_code": "est-centre",
+  "region_ids": [
+    "auvergne-rhone-alpes"
+  ],
+  "regional_region_ids": [
+    "bourgogne-franche-comte",
+    "ile-de-france"
+  ],
+  "province_scope": "regional",
+  "heritage_tier": "classic",
+  "heritage_tags": [
+    "bistro_classic",
+    "terroir_aoc"
+  ],
+  "origin_place": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "region": {
+    "vi": "Đông – Trung · Lyon & Alps",
+    "fr": "Est, Bourgogne & Alpes",
+    "en": "East, Burgundy, Lyon & Alps"
+  },
+  "season": {
+    "code": "spring",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "vi": "Mùa Xuân",
+    "fr": "Printemps",
+    "en": "Spring"
+  },
+  "title": {
+    "vi": "Salad Lyon Ba Chỉ & Trứng Chần (Lyonnaise)",
+    "fr": "Salade Lyonnaise aux Lardons & Œuf Poché",
+    "en": "Classic Salade Lyonnaise with Poached Egg"
+  },
+  "phonetic": {
+    "ipa": "/sa.lad ljɔ.nɛz/",
+    "vi_read": "Xa-lát Li-ô-ne-dơ",
+    "search_ascii": "salade lyonnaise frisee lardons poached egg croutons lyon bouchon"
+  },
+  "time": "27'",
+  "servings": "4",
+  "difficulty_level": 1,
+  "balance": {
+    "five_flavors": {
+      "creamy": 3,
+      "sour": 4,
+      "umami": 4,
+      "herbal": 3,
+      "roasted": 5
+    },
+    "philosophy": {
+      "position": 0.15,
+      "label": {
+        "vi": "Nhiệt Ấm Của Ba Chỉ Làm Dịu Rau Đắng",
+        "fr": "Contraste Chaud–Froid sur Frisée",
+        "en": "Warm Bacon Meets Crisp Bitter Greens"
+      },
+      "note": {
+        "vi": "Rau diếp Frisée có vị hơi nhẫn tự nhiên — khi gặp xốt giấm mỡ ba chỉ nóng ấm và lòng đỏ trứng béo sẽ hài hòa hoàn hảo.",
+        "fr": "La vinaigrette tiède aux lardons assouplit juste l'amertume vive de la frisée croquante.",
+        "en": "Warm bacon vinaigrette slightly softens crisp bitter frisée while runny yolk unifies every element."
+      }
+    }
+  },
+  "ingredients": [
+    {
+      "vi": "Xà lách diếp xoăn Frisée (hoặc xà lách Carol giòn)",
+      "fr": "Salade frisée (cœur blond)",
+      "en": "Crisp frisée or curly endive",
+      "amount": "220 g"
+    },
+    {
+      "vi": "Thịt ba chỉ xông khói cắt thanh dày (Lardons)",
+      "fr": "Lardons fumés épais",
+      "en": "Thick smoked bacon lardons",
+      "amount": "180 g"
+    },
+    {
+      "vi": "Trứng gà thật tươi (chần lòng đào)",
+      "fr": "Œufs extra-frais",
+      "en": "Extra-fresh eggs",
+      "amount": "4 quả"
+    },
+    {
+      "vi": "Bánh mì đồng quê cắt khối 1.5 cm (Croûtons)",
+      "fr": "Pain de campagne en dés",
+      "en": "Country bread cubes",
+      "amount": "150 g"
+    },
+    {
+      "vi": "Giấm vang đỏ + 1 tbsp mù tạt Dijon + hành tím",
+      "fr": "Vinaigre vin rouge, Dijon & échalote",
+      "en": "Red-wine vinegar, Dijon & shallot",
+      "amount": "3 tbsp giấm"
+    },
+    {
+      "vi": "Dầu olive dịu, tỏi & hành tăm thái nhỏ",
+      "fr": "Huile d'olive, ail & ciboulette",
+      "en": "Olive oil, garlic & chives",
+      "amount": "3 tbsp dầu"
+    }
+  ],
+  "abroad_swaps": [
+    {
+      "vi": "Chọn rau xà lách giòn tại VN → Xà lách Frisée (bán tại Đà Lạt Hasfarm/Annam/AEON), hoặc thay bằng xà lách Carol xoăn kết hợp chút cải…",
+      "fr": "Salades → Cœur de frisée idéalement, ou mélange scarole et roquette bien croquante.",
+      "en": "Vietnam greens swap → Curly frisée or crisp curly lettuce mixed with a handful of peppery arugula."
+    },
+    {
+      "vi": "Mẹo xốt nóng Vinaigrette chuẩn Bouchon → Rót thẳng 3 tbsp giấm vang đỏ vào chảo vừa rán ba chỉ (đang nóng!) để cạo hết lớp mỡ thơm…",
+      "fr": "Vinaigrette tiède → Déglacer directement la poêle des lardons au vinaigre de vin rouge : pur génie lyonnais !",
+      "en": "Warm pan vinaigrette → Deglaze the hot bacon skillet straight with red-wine vinegar to dissolve every smoky bit!"
+    },
+    {
+      "vi": "Trứng chần nhanh gọn bằng trứng luộc lòng đào 6 phút → Nếu ngại chần nước xoáy, luộc trứng 6 phút thả nước đá bóc vỏ bổ đôi đặt lên…",
+      "fr": "Alternative œuf → Un œuf mollet cuit 6 min puis écalé offre le même jaune coulant en toute sérénité.",
+      "en": "No-stress egg swap → A 6-minute soft-boiled egg (œuf mollet) delivers the exact same luscious runny yolk."
+    }
+  ],
+  "steps": [
+    {
+      "num": 1,
+      "icon": "knife",
+      "badge": "4'",
+      "image": "steps/step_1.png",
+      "vi": "Rửa sạch xà lách Frisée, quay/vẩy thật ráo nước, xé miếng vừa ăn cho vào tô lớn khô ráo.",
+      "fr": "Laver et essorer parfaitement la frisée ; la déchirer en bouchées dans un grand saladier.",
+      "en": "Wash and spin frisée completely dry; tear into bite-sized tufts in a large mixing bowl."
+    },
+    {
+      "num": 2,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_2.png",
+      "vi": "Cắt 150 g bánh mì đồng quê thành khối vuông 1.5 cm, áp chảo cùng 2 tbsp dầu olive và 1 tép tỏi đập dập 4 phút tới vàng giòn rụm; vớt ra giấy thấm.",
+      "fr": "Dorer les dés de pain 4 min dans l'huile d'olive avec une gousse d'ail écrasée ; égoutter.",
+      "en": "Crisp country bread cubes 4 min in olive oil with a smashed garlic clove until golden; drain."
+    },
+    {
+      "num": 3,
+      "icon": "spoon",
+      "badge": "4'",
+      "image": "steps/step_3.png",
+      "vi": "Đặt chảo lửa vừa đảo 180 g ba chỉ xông khói cắt thanh 5 phút tới khi mỡ tứa ra và cạnh thịt vàng giòn thơm; vớt thịt ra giữ lại 2 tbsp mỡ thơm trong chảo.",
+      "fr": "Faire rissoler les lardons 5 min jusqu'à dorure croquante ; réserver en gardant 2 c. à s. de gras.",
+      "en": "Cook thick bacon lardons 5 min until crisp and golden; transfer out leaving 2 tbsp smoky fat in pan."
+    },
+    {
+      "num": 4,
+      "icon": "pot",
+      "badge": "4'",
+      "image": "steps/step_4.png",
+      "vi": "Đun nồi nước sôi lăn tăn pha 2 tbsp giấm, chần 4 quả trứng thật tươi đúng 3 phút (lòng trắng chín gọn, lòng đỏ lỏng dẻo); vớt ra khăn giấy.",
+      "fr": "Pocher les 4 œufs 3 min dans l'eau vinaigrée frémissante ; déposer sur papier absorbant.",
+      "en": "Poach 4 extra-fresh eggs 3 minutes in barely simmering vinegared water; rest on paper towels."
+    },
+    {
+      "num": 5,
+      "icon": "oven",
+      "badge": "4'",
+      "image": "steps/step_5.png",
+      "vi": "Làm nóng nhanh chảo mỡ ba chỉ, phi 1 củ hành tím băm 30 giây, tắt bếp rót 3 tbsp giấm vang đỏ cạo sạch đáy chảo rồi khuấy tan 1 tbsp mù tạt Dijon, 1 tbsp…",
+      "fr": "Suer l'échalote 30 s, déglacer au vinaigre, puis fouetter hors du feu moutarde de Dijon, huile et poivre.",
+      "en": "Sizzle minced shallot 30 sec in bacon fat, deglaze with red-wine vinegar, and whisk in Dijon, oil, and pepper."
+    },
+    {
+      "num": 6,
+      "icon": "clock",
+      "badge": "4'",
+      "image": "steps/step_6.png",
+      "vi": "Trộn ngay xốt ấm cùng thịt ba chỉ nóng vào tô xà lách (rau hơi dịu nhẹ mà vẫn giòn), chia ra 4 đĩa, rắc bánh mì giòn, đặt trứng chần lên đỉnh và rắc hành tăm!",
+      "fr": "Mélanger salade et lardons avec la vinaigrette tiède, dresser, ajouter croûtons, œuf poché et ciboulette.",
+      "en": "Toss greens and hot bacon with warm vinaigrette, pile onto 4 plates, crown with croutons, poached egg, and chives!"
+    }
+  ],
+  "mentor_tip": {
+    "mentor_id": "monsieur_paul_lyon",
+    "vi": "Luôn trộn xốt vào rau ở giây cuối cùng ngay trước khi bưng ra bàn để lá Frisée giữ trọn độ giòn rụm và không bị xẹp!",
+    "fr": "Assaisonnez la salade à la toute dernière seconde avant de poser l'œuf poché pour garder tout son croquant.",
+    "en": "Toss greens with warm vinaigrette at the very last second so they stay vibrant and crisp."
+  },
+  "how_to_eat": [
+    {
+      "vi": "Xắn nĩa cho lòng đỏ trứng ấm vỡ chảy phủ xuống cọng xà lách giòn đẫm vị giấm mù tạt và thịt xông khói giòn sật!",
+      "fr": "Casser le jaune d'œuf sur la salade tiède pour lier l'ensemble en une sauce onctueuse minute.",
+      "en": "Break the warm egg yolk right over the crisp greens so it doubles as an instant creamy dressing."
+    },
+    {
+      "vi": "Dùng 1 đĩa lớn làm bữa trưa nhanh 25 phút cực kỳ đủ chất, chuẩn phong cách bistro Lyon.",
+      "fr": "Idéale en entrée bistrot ou en déjeuner complet rapide et équilibré.",
+      "en": "Serves effortlessly as a classic bistro starter or a deeply satisfying 25-minute complete lunch."
+    }
+  ],
+  "assets": {
+    "hero": "hero_cutout.png"
+  },
+  "tagline": {
+    "vi": "Xà lách diếp xoăn giòn rụm trộn xốt giấm hành tím nóng từ mỡ ba chỉ xông khói, bánh mì tỏi giòn và trứng chần lòng đào",
+    "fr": "Salade frisée croquante, vinaigrette chaude aux lardons fumés, croûtons dorés à l'ail et œuf poché coulant",
+    "en": "Crisp frisée greens tossed in warm smoky bacon-shallot vinaigrette with garlic croutons and a runny poached egg"
+  },
+  "story": {
+    "vi": "Biểu tượng khai vị số một của mọi quán ăn Bouchon tại Lyon: chứng minh rằng salad Pháp không hề nhạt nhẽo mà ấm áp, đậm đà và đối lập kết cấu giòn – mềm đầy quyến rũ!",
+    "fr": "L'entrée reine de tout bouchon lyonnais : un jeu magistral entre chaud et froid, amer et fumé, croquant et coulant.",
+    "en": "The undisputed king of Lyon's bouchon starters—a thrilling interplay of warm and crisp, smoky and sharp, crunchy and runny."
+  }
+}
