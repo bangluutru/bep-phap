@@ -11,13 +11,14 @@
 |---|---|
 | **Tên thương hiệu chính thức** | **Sổ Tay Ẩm Thực Pháp — Bếp Pháp** *(quy ước khiêm tốn: dùng "Sổ Tay", KHÔNG dùng "Bách Khoa")* |
 | **Thư mục cục bộ & GitHub Repo** | `/Users/tranhaibang/.gemini/antigravity-ide/scratch/chotto/bep-phap` · `https://github.com/bangluutru/bep-phap` |
-| **Live Pages URL & Custom Domain mục tiêu** | `https://bep-phap.pages.dev` *(mục tiêu gắn custom domain `https://bepphap.chottoday.com`)* |
+| **Production URL & Pages Mirror** | `https://bepphap.chottoday.com` (**SSL Active**, Cloudflare Pages mirror: `https://bep-phap.pages.dev`) |
 | **Worker Community & Vault API** | `https://bep-phap-community-api.bangluutru.workers.dev` |
+| **Cloudflare Turnstile (Invisible)** | Widget `bep-phap` (`invisible`) · Public Site Key `0x4AAAAAAGfF3Qs5QqaqmCib` · Hostnames: `bepphap.chottoday.com, bep-phap.pages.dev, localhost, 127.0.0.1` · `TURNSTILE_SECRET_KEY` đã nạp vào Worker |
 | **Quy mô nội dung đã phát hành** | **14 / 14 Tập** · **56 Chương** · **224 Công thức độc lập** (`224` slug duy nhất) · **42 Gia vị & Thảo mộc Pháp** · **13 / 13 Vùng Pháp chính quốc (Régions INSEE 2016 + Đảo Corse)** · **5 Cụm Ẩm Thực** · **2 Chuyên mục Di sản** (`5 Xốt Mẹ & Kỹ Pháp`, `Patisserie & Phô Mai`) |
 | **Ngôn ngữ** | Tam ngữ chuyển đổi tức thì: **`VI · Français · EN`** kèm phiên âm IPA + cách đọc tiếng Việt (`vi_read`) và đơn vị đo lường bản địa hóa 100% (`0/1.344` lỗi lọt đơn vị) |
 | **Ấn phẩm in ấn (Print/KDP)** | **42 file PDF A5 Print** (`50 trang/cuốn`) + **42 file PDF Spread** (`25 spread/cuốn`) = **84 file PDF** (`vol-01..vol-14` × `vi/fr/en`), **0 lỗi preflight** |
 | **Kho tranh màu nước** | 100% vẽ nội sinh bằng `image-generator` (0 API trả phí): **14 bìa tập**, **224 tranh món ăn hero**, **1.344 tranh bước nấu (6 bước/món)**, **5 danh thắng**, **6 nhân vật cố vấn**, **164/164 pack cắt QA 0 cảnh báo** |
-| **Trạng thái kiểm định** | `validate_content.py`: **0 lỗi (224 món)** · `check_design_compliance.py`: **PASSED (0 lỗi, 0 emoji)** · `probe_shield.py --profile fortress --mode safe`: **10/10 PASS (0 WARN, 0 FAIL)** · Browser Visual QA Desktop + Mobile (`VI · FR · EN`): **4/4 PASS, 0 console errors** |
+| **Trạng thái kiểm định** | `validate_content.py`: **0 lỗi (224 món)** · `check_design_compliance.py`: **PASSED (0 lỗi, 0 emoji)** · `probe_shield.py --profile fortress --mode safe` (`https://bepphap.chottoday.com`): **10/10 PASS (0 WARN, 0 FAIL)** · `test_anti_scrape.py` (`https://bepphap.chottoday.com`): **29/29 PASS (gồm Turnstile, PoW, Honeypot, Bot UA)** · Browser Visual QA Desktop + Mobile (`VI · FR · EN`): **4/4 PASS, 0 console errors** |
 | **Code Health** | 🟢 **Healthy & Production Live (14/14 Volumes)** |
 
 ---
@@ -74,21 +75,16 @@
 
 ### 4.1 Tài Nguyên Cloudflare (`OBSERVED`)
 - **Cloudflare Account:** `1b9498a0ce4a2d692b5639adbc2fbb37` (`bangluutru@gmail.com`)
-- **Pages Project:** `bep-phap` (`https://bep-phap.pages.dev`) — Pages Secret `EDGE_GUARD_SECRET` đã cài khớp Worker.
+- **Pages Project:** `bep-phap` — Custom Domain **`https://bepphap.chottoday.com`** (CNAME proxied trên zone `chottoday.com`, SSL Active; mirror `https://bep-phap.pages.dev`) — Pages Secret `EDGE_GUARD_SECRET` đã cài khớp Worker.
 - **Worker API:** `bep-phap-community-api` (`https://bep-phap-community-api.bangluutru.workers.dev`)
   - **D1 Database:** `bep-phap-community` (`8a755838-335e-4171-90b7-93db6958c958`)
   - **R2 Private Vault:** `bep-phap-vault` (`1,065` shard đã đồng bộ)
   - **Durable Object:** `KitchenGlobeRoom` (`GLOBE_ROOM` — presence + IP-ban sync + scraper behavior detection)
   - **Workers AI:** `@cf/google/gemma-4-26b-a4b-it`
+  - **Turnstile Widget:** `bep-phap` (chế độ `invisible`, sitekey public `0x4AAAAAAGfF3Qs5QqaqmCib` trong `wrangler.jsonc`, secret `TURNSTILE_SECRET_KEY` đã nạp trên Worker, `siteverify` kiểm tra đủ `success`, `action: "reader_session"`, và `hostname`).
 
-### 4.2 Hai Cấu Hình Tùy Chọn Cần Người Dùng Thực Hiện Trên Cloudflare Dashboard
-1. **Gắn Custom Domain `bepphap.chottoday.com`:**
-   - Mở Cloudflare Dashboard → **Workers & Pages** → **bep-phap** → **Custom domains** → **Set up a custom domain** → nhập `bepphap.chottoday.com` (CNAME tự trỏ về `bep-phap.pages.dev`, SSL cấp tự động sau ~1 phút).
-2. **(Tùy chọn) Bật Cloudflare Turnstile Invisible:**
-   - Tạo Turnstile widget (chế độ *Invisible*, hostnames: `bepphap.chottoday.com`, `bep-phap.pages.dev`).
-   - Dán Site Key vào `TURNSTILE_SITE_KEY` trong `worker/community-api/wrangler.jsonc`.
-   - Chạy `cd worker/community-api && npx wrangler secret put TURNSTILE_SECRET_KEY && npx wrangler deploy`.
-   - Sau đó chạy `BP_PAGES_URL=https://bepphap.chottoday.com python3 scripts/test_anti_scrape.py` để xác nhận **19/19 PASS**.
+### 4.2 Trạng Thái Production
+- Toàn bộ Custom Domain (`https://bepphap.chottoday.com`), SSL/TLS, Invisible Turnstile, Dynamic PoW, Edge Honeypot và Private R2 Vault đã kích hoạt hoàn chỉnh và vượt qua **29/29 kiểm thử `scripts/test_anti_scrape.py`** + **10/10 `probe_shield.py --profile fortress`**.
 
 ---
 

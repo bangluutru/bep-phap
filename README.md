@@ -3,10 +3,10 @@
 > **Carnet de Cuisine Française · Handbook of French Cuisine**
 > Bộ sổ tay ẩm thực Pháp minh họa màu nước tam ngữ **`VI · Français · EN`** (kèm phiên âm IPA & cách đọc tiếng Việt), bản đồ tương tác **5 Cụm · 13 Vùng Pháp chính quốc (Régions) + Đảo Corse**, **2 Chuyên mục Di sản** (*5 Xốt Mẹ Escoffier & Kỹ Pháp Nền* + *Patisserie, Bánh Mì & Phô Mai*), cầu nối **Giao thoa Bếp Việt ↔ Pháp** và gợi ý nguyên liệu/0% cồn thực tế tại Việt Nam.
 
-- **Webbook 3D Live:** `https://bep-phap.pages.dev` *(mục tiêu: `https://bepphap.chottoday.com`)*
+- **Webbook 3D Live:** `https://bepphap.chottoday.com` *(mirror: `https://bep-phap.pages.dev`)*
 - **Quy mô:** **14 Tập · 56 Chương · 224 Công thức độc lập · 42 Gia vị & Thảo mộc Pháp · 6 Cố vấn ẩm thực**
 - **Ấn phẩm in A5:** **42 cuốn PDF A5 sẵn sàng in KDP** (`14 tập × 3 ngôn ngữ VI/FR/EN`, 50 trang/cuốn, 0 lỗi preflight)
-- **Bảo mật chống cào:** `awf-shield` mức **Fortress** (Cloudflare Pages Edge Shield + Private R2 Vault `1,065` shards + Worker Dynamic PoW + Durable Object IP-ban sync)
+- **Bảo mật chống cào:** `awf-shield` mức **Fortress** (Cloudflare Pages Edge Shield + Private R2 Vault `1,065` shards + Invisible Turnstile `0x4AAAAAAGfF3Qs5QqaqmCib` + Dynamic PoW + Durable Object IP-ban sync — **29/29 PASS**)
 
 ## Hệ Thiết Kế Paris–Provence
 - **Bảng màu:** Giấy kem Paris `#F6F1E7`, Đỏ rượu vang Bordeaux `#7F2232`, Xanh Navy Pháp `#233D5E`, Vàng bơ Normandie `#C99936`, Xanh thảo mộc Provence `#4A6B54`, Tím oải hương `#64587A`.
