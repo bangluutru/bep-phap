@@ -1,5 +1,7 @@
 # Sổ Tay Ẩm Thực Pháp — Bếp Pháp (`bep-phap`)
 
+> **Trạng thái triển khai (`2026-12-04`):** 🟢 **ĐÃ HOÀN THÀNH 14/14 TẬP · 56 CHƯƠNG · 224 CÔNG THỨC LIVE** tại `https://bepphap.chottoday.com` (Custom Domain SSL Active + Cloudflare Turnstile Invisible + Fortress R2 Vault `1.065` shards + 84 PDFs A5/Spread preflight 0 lỗi). Xem hồ sơ kỹ thuật vận hành chi tiết tại [PROJECT_XRAY.md](PROJECT_XRAY.md).
+
 > **Tuyên ngôn bộ sách / Manifeste / Handbook Manifesto**
 > - **VI:** Bộ sổ tay ẩm thực minh họa tam ngữ (`VI · Français · EN`) kèm phiên âm **IPA & cách đọc ngắn tiếng Việt** cho tên món, 13 vùng Pháp và gia vị; tôn vinh triết lý **Terroir (Thổ Nhưỡng)** & **Savoir-Faire (Kỹ Pháp Chuẩn Mực)** xuyên suốt **5 Cụm Ẩm Thực · 13 Vùng Chính Quốc (*Régions* + Đảo Corse)**, gắn kết **5 Xốt Mẹ Escoffier**, **Patisserie – Bánh Mì – Phô Mai**, những giao thoa lịch sử thú vị với **Bếp Việt** và hướng dẫn mua/thay thế nguyên liệu thực tế tại Việt Nam.
 > - **Français:** Un carnet illustré trilingue (`VI · Français · EN`) avec transcription phonétique IPA pour les plats, régions et ingrédients — célébrant le **Terroir** et le **Savoir-Faire** à travers **5 Grands Territoires et 13 Régions métropolitaines (Corse incluse)**, les **5 Sauces Mères**, la **Pâtisserie, Boulangerie & Fromages**, les ponts historiques avec la cuisine vietnamienne et des équivalences pratiques au Vietnam.
