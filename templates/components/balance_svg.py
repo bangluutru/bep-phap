@@ -152,15 +152,17 @@ def render_french_table_bar(philosophy: dict, accent_color: str = "#7F2232", lan
         segs.append(f'<rect x="{sx:.1f}" y="{bar_y - 2.6}" width="{seg_w + 0.4:.1f}" height="5.2" rx="{rx}" fill="{sc}" opacity="0.88"/>')
 
     return (
-        f'<svg class="yy-svg" viewBox="0 0 186 38" xmlns="http://www.w3.org/2000/svg">'
-        f'<text x="2" y="17.2" class="yy-end yy-cool">{html.escape(light_lbl)}</text>'
-        f'<text x="184" y="17.2" text-anchor="end" class="yy-end yy-warm">{html.escape(rich_lbl)}</text>'
+        f'<div class="yy-bar-wrap">'
+        f'<svg class="yy-svg" viewBox="0 0 186 24" xmlns="http://www.w3.org/2000/svg">'
+        f'<text x="2" y="16.2" class="yy-end yy-cool">{html.escape(light_lbl)}</text>'
+        f'<text x="184" y="16.2" text-anchor="end" class="yy-end yy-warm">{html.escape(rich_lbl)}</text>'
         f'{"".join(segs)}'
         f'<line x1="{bar_x + bar_w / 2:.1f}" y1="{bar_y - 4.8}" x2="{bar_x + bar_w / 2:.1f}" y2="{bar_y + 4.8}" stroke="#7A7368" stroke-width="0.9" stroke-dasharray="1.5,1.2"/>'
         f'<circle cx="{marker_x:.1f}" cy="{bar_y}" r="5.0" fill="#FFFFFF" stroke="{accent_color}" stroke-width="2.1"/>'
         f'<circle cx="{marker_x:.1f}" cy="{bar_y}" r="2.0" fill="{accent_color}"/>'
-        f'<text x="93.0" y="33.5" text-anchor="middle" class="yy-badge-lg">{badge_txt}</text>'
         f'</svg>'
+        f'<div class="yy-badge-html">{badge_txt}</div>'
+        f'</div>'
     )
 
 

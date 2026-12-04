@@ -4,6 +4,7 @@ with IPA & Vietnamese phonetics, Terroir & Savoir-Faire balance, and Vietnam sub
 """
 
 import html
+import re
 from templates.components.balance_svg import (
     render_five_flavors_radar,
     render_flow_arrows_layer,
@@ -46,6 +47,135 @@ UI_COPY = {
 
 def _esc(val: object) -> str:
     return html.escape(str(val or ""))
+
+
+_AMOUNT_RULES: list[tuple[str, str, str]] = [
+    ("vừa đủ", "à goût", "to taste"),
+    ("tùy thích", "au choix", "to taste"),
+    ("bánh xu", "choux", "puffs"),
+    ("bánh mì", "pain", "bread"),
+    ("vụn bánh", "chapelure", "crumbs"),
+    ("râu mực", "tentacules", "tentacles"),
+    ("thảo mộc", "herbes", "herbs"),
+    ("rau thơm", "herbes", "herbs"),
+    ("gia vị", "épices", "spices"),
+    ("hỗn hợp", "mélange", "mixed"),
+    ("hạnh nhân", "amandes", "almonds"),
+    ("đường hạt", "sucre", "sugar"),
+    ("dưa chua", "pickles", "pickles"),
+    ("phô mai", "fromage", "cheese"),
+    ("bát muối", "bol gros sel", "cup rock salt"),
+    ("bộ hương", "aromates", "aromatics"),
+    ("bộ phết", "dorure", "egg wash"),
+    ("cà bi", "tomates cerises", "cherry tomatoes"),
+    ("lòng đỏ", "jaunes", "yolks"),
+    ("nửa quả", "demi-pièces", "halves"),
+    ("ô-liu", "olives", "olives"),
+    ("ít lá", "qques feuilles", "few leaves"),
+    ("quả vani", "gousse vanille", "vanilla bean"),
+    ("lát mỏng", "tranches fines", "thin slices"),
+    ("lát dày", "tranches épaisses", "thick slices"),
+    ("tấm lớn", "grande pâte", "large sheet"),
+    ("hộp nhỏ", "petites boîtes", "small tins"),
+    ("bó lớn", "grands bouquets", "large bunches"),
+    ("bó nhỏ", "petit bouquet", "small bunch"),
+    ("củ lớn", "gros", "large"),
+    ("củ nhỏ", "petit", "small"),
+    ("củ vừa", "moyens", "medium"),
+    ("cây lớn", "grands", "large"),
+    ("ổ lớn", "grand pain", "large loaf"),
+    ("ổ nhỏ", "petits pains", "small loaves"),
+    ("quả lớn", "grosses pièces", "large"),
+    ("chén nhỏ", "petit bol", "small bowl"),
+    ("mẻ nhỏ", "petit lot", "small batch"),
+    ("nắm nhỏ", "petite poignée", "small handful"),
+    ("mỗi loại", "chacun", "each"),
+    ("hoặc", "ou", "or"),
+    ("nhúm", "pincée", "pinch"),
+    ("nhánh", "brins", "sprigs"),
+    ("miếng", "morceaux", "pcs"),
+    ("chiếc", "pièces", "pcs"),
+    ("phần", "portions", "servings"),
+    ("tổng", "total", "total"),
+    ("trái", "pièces", "pcs"),
+    ("quả", "pièces", "pcs"),
+    ("tép", "gousses", "cloves"),
+    ("cây", "tiges", "stalks"),
+    ("cồi", "noix", "scallops"),
+    ("củ", "pièces", "pcs"),
+    ("cái", "pièces", "pcs"),
+    ("con", "pièces", "pcs"),
+    ("bó", "bouquet", "bunch"),
+    ("lát", "tranches", "slices"),
+    ("lá", "feuilles", "sheets"),
+    ("hộp", "boîte", "box"),
+    ("đùi", "cuisses", "legs"),
+    ("búp", "pièces", "heads"),
+    ("bắp", "chou", "head"),
+    ("chai", "bouteille", "bottle"),
+    ("khay", "plaque", "tray"),
+    ("thanh", "bâtons", "sticks"),
+    ("nắm", "poignée", "handful"),
+    ("nửa", "moitiés", "halves"),
+    ("dải", "bandes", "strips"),
+    ("vụn", "chapelure", "crumbs"),
+    ("muối", "sel", "salt"),
+    ("nước", "eau", "water"),
+    ("kem", "crème", "cream"),
+    ("bột", "farine", "flour"),
+    ("đĩa", "assiette", "plate"),
+    ("gói", "sachets", "packets"),
+    ("hũ", "pots", "jars"),
+    ("ly", "verres", "glasses"),
+    ("lít", "L", "L"),
+    ("tờ", "feuilles", "sheets"),
+    ("ống", "tubes", "tubes"),
+    ("vỏ", "zeste", "zest"),
+    ("ớt", "piment", "chili"),
+    ("bộ", "assortiment", "set"),
+    ("ổ", "pain", "loaf"),
+    ("đế", "fond", "shell"),
+    ("mẻ", "lot", "batch"),
+    ("hạt", "grains", "whole"),
+    ("viên", "pièces", "pcs"),
+    ("giọt", "gouttes", "drops"),
+    ("khô", "sec", "dry"),
+    ("sữa", "lait", "milk"),
+    ("khoai", "p.d.t", "potatoes"),
+    ("vang", "vin", "wine"),
+    ("giấm", "vinaigre", "vinegar"),
+    ("dầu", "huile", "oil"),
+    ("bơ", "beurre", "butter"),
+    ("tấm", "pâte", "sheet"),
+    ("khuôn", "moule", "pan"),
+    ("lớn", "grand", "large"),
+    ("nhỏ", "petit", "small"),
+    ("vừa", "moyen", "medium"),
+]
+
+_WORD_BOUNDARY_L = r"(?<![A-Za-zÀ-ỹĐđ])"
+_WORD_BOUNDARY_R = r"(?![A-Za-zÀ-ỹĐđ])"
+_AMOUNT_REGEXES: list[tuple[re.Pattern[str], str, str]] = [
+    (re.compile(_WORD_BOUNDARY_L + re.escape(vi) + _WORD_BOUNDARY_R, re.IGNORECASE), fr, en)
+    for vi, fr, en in _AMOUNT_RULES
+]
+_FR_UNIT_REGEXES: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"\btbsp\b", re.IGNORECASE), "c. à s."),
+    (re.compile(r"\btsp\b", re.IGNORECASE), "c. à c."),
+]
+
+
+def localize_amount(amount: str, lang: str) -> str:
+    if lang == "vi" or not amount:
+        return amount
+    out = str(amount)
+    is_fr = lang == "fr"
+    for pat, fr_tok, en_tok in _AMOUNT_REGEXES:
+        out = pat.sub(fr_tok if is_fr else en_tok, out)
+    if is_fr:
+        for pat, rep in _FR_UNIT_REGEXES:
+            out = pat.sub(rep, out)
+    return out
 
 
 def render_recipe_canvas(
@@ -117,66 +247,12 @@ def render_recipe_canvas(
                 f'</div>'
             )
 
-    def _localize_amount(amount: str, lang: str) -> str:
-        if lang == "vi" or not amount:
-            return amount
-        pairs = [
-            ("vừa đủ", "à goût", "to taste"),
-            ("tùy thích", "au choix", "to taste"),
-            ("lòng đỏ", "jaunes", "yolks"),
-            ("bó lớn", "grands bouquets", "large bunches"),
-            ("củ lớn", "gros", "large"),
-            ("ổ lớn", "grand pain", "large loaf"),
-            ("bánh mì", "pain", "bread"),
-            ("mỗi loại", "chacun", "each"),
-            ("hỗn hợp", "mélange", "mixed"),
-            ("nhúm", "pincée", "pinch"),
-            ("nhánh", "brins", "sprigs"),
-            ("miếng", "morceaux", "pcs"),
-            ("phần", "portions", "parts"),
-            ("tổng", "total", "total"),
-            ("trái", "pièces", "pcs"),
-            ("quả", "pièces", "pcs"),
-            ("tép", "gousses", "cloves"),
-            ("cây", "tiges", "stalks"),
-            ("củ", "pièces", "pcs"),
-            ("bó", "bouquet", "bunch"),
-            ("lát", "tranches", "slices"),
-            ("lá", "feuilles", "sheets"),
-            ("hộp", "boîte", "box"),
-            ("đùi", "cuisses", "legs"),
-            ("búp", "pièces", "heads"),
-            ("bắp", "chou", "head"),
-            ("ổ", "pain", "loaf"),
-            ("đế", "fond", "shell"),
-            ("mẻ", "lot", "batch"),
-            ("hạt", "grains", "whole"),
-            ("viên", "pièces", "pcs"),
-            ("giọt", "gouttes", "drops"),
-            ("khô", "sec", "dry"),
-            ("sữa", "lait", "milk"),
-            ("khoai", "p.d.t", "potatoes"),
-            ("vang", "vin", "wine"),
-            ("giấm", "vinaigre", "vinegar"),
-            ("dầu", "huile", "oil"),
-            ("bơ", "beurre", "butter"),
-            ("tấm", "pâte", "sheet"),
-            ("khuôn", "moule", "pan"),
-        ]
-        out = amount
-        idx = 1 if lang == "fr" else 2
-        for vi_tok, fr_tok, en_tok in pairs:
-            if vi_tok in out:
-                out = out.replace(vi_tok, fr_tok if idx == 1 else en_tok)
-        return out
-
-
     ing_html = []
     for item in recipe["ingredients"]:
         ing_html.append(
             f'<div class="ing-row">'
             f'  <span class="ing-name">{_esc(item.get(lang, item["vi"]))}</span>'
-            f'  <span class="ing-amt">{_esc(_localize_amount(item["amount"], lang))}</span>'
+            f'  <span class="ing-amt">{_esc(localize_amount(item["amount"], lang))}</span>'
             f'</div>'
         )
 
@@ -238,8 +314,6 @@ def render_recipe_canvas(
         sub_title = f'{_esc(t["fr"])} · {_esc(ipa)}' + (f' ({_esc(vi_read)})' if vi_read else '')
 
     mentor_sub = ""
-    if lang in ("fr", "en"):
-        mentor_sub = f'{_esc(mentor["name"]["vi"])}'
 
     return f'''
 <div class="spread-canvas lang-{lang}" style="--chapter-color: {_esc(ch_color)};">

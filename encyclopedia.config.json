@@ -681,7 +681,7 @@
     {
       "id": "vol-13",
       "number": 13,
-      "status": "planned",
+      "status": "ready",
       "data_root": "data/volumes/vol-13",
       "assets_root": "assets/volumes/vol-13",
       "pdf_prefix": "bep_phap_vol13",
@@ -714,7 +714,7 @@
     {
       "id": "vol-14",
       "number": 14,
-      "status": "planned",
+      "status": "ready",
       "data_root": "data/volumes/vol-14",
       "assets_root": "assets/volumes/vol-14",
       "pdf_prefix": "bep_phap_vol14",

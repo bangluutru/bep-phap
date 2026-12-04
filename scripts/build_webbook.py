@@ -7282,21 +7282,47 @@ def _render_index_html() -> str:
           const locAmt = (amt) => {
             if (lang === "vi" || !amt) return amt || "";
             const tbl = [
-              ["vừa đủ","à goût","to taste"],["tùy thích","au choix","to taste"],["lòng đỏ","jaunes","yolks"],
-              ["bó lớn","grands bouquets","large bunches"],["củ lớn","gros","large"],["ổ lớn","grand pain","large loaf"],
-              ["bánh mì","pain","bread"],["mỗi loại","chacun","each"],["nhúm","pincée","pinch"],
-              ["nhánh","brins","sprigs"],["miếng","morceaux","pcs"],["phần","portions","parts"],
-              ["tổng","total","total"],["trái","pièces","pcs"],["quả","pièces","pcs"],["tép","gousses","cloves"],
-              ["cây","tiges","stalks"],["củ","pièces","pcs"],["bó","bouquet","bunch"],["lát","tranches","slices"],
+              ["vừa đủ","à goût","to taste"],["tùy thích","au choix","to taste"],["bánh xu","choux","puffs"],
+              ["bánh mì","pain","bread"],["vụn bánh","chapelure","crumbs"],["râu mực","tentacules","tentacles"],
+              ["thảo mộc","herbes","herbs"],["rau thơm","herbes","herbs"],["gia vị","épices","spices"],
+              ["hỗn hợp","mélange","mixed"],["hạnh nhân","amandes","almonds"],["đường hạt","sucre","sugar"],
+              ["dưa chua","pickles","pickles"],["phô mai","fromage","cheese"],["bát muối","bol gros sel","cup rock salt"],
+              ["bộ hương","aromates","aromatics"],["bộ phết","dorure","egg wash"],["cà bi","tomates cerises","cherry tomatoes"],
+              ["lòng đỏ","jaunes","yolks"],["nửa quả","demi-pièces","halves"],["ô-liu","olives","olives"],
+              ["ít lá","qques feuilles","few leaves"],["quả vani","gousse vanille","vanilla bean"],
+              ["lát mỏng","tranches fines","thin slices"],["lát dày","tranches épaisses","thick slices"],
+              ["tấm lớn","grande pâte","large sheet"],["hộp nhỏ","petites boîtes","small tins"],
+              ["bó lớn","grands bouquets","large bunches"],["bó nhỏ","petit bouquet","small bunch"],
+              ["củ lớn","gros","large"],["củ nhỏ","petit","small"],["củ vừa","moyens","medium"],
+              ["cây lớn","grands","large"],["ổ lớn","grand pain","large loaf"],["ổ nhỏ","petits pains","small loaves"],
+              ["quả lớn","grosses pièces","large"],["chén nhỏ","petit bol","small bowl"],["mẻ nhỏ","petit lot","small batch"],
+              ["nắm nhỏ","petite poignée","small handful"],["mỗi loại","chacun","each"],["hoặc","ou","or"],
+              ["nhúm","pincée","pinch"],["nhánh","brins","sprigs"],["miếng","morceaux","pcs"],["chiếc","pièces","pcs"],
+              ["phần","portions","servings"],["tổng","total","total"],["trái","pièces","pcs"],["quả","pièces","pcs"],
+              ["tép","gousses","cloves"],["cây","tiges","stalks"],["cồi","noix","scallops"],["củ","pièces","pcs"],
+              ["cái","pièces","pcs"],["con","pièces","pcs"],["bó","bouquet","bunch"],["lát","tranches","slices"],
               ["lá","feuilles","sheets"],["hộp","boîte","box"],["đùi","cuisses","legs"],["búp","pièces","heads"],
-              ["bắp","chou","head"],["ổ","pain","loaf"],["đế","fond","shell"],["mẻ","lot","batch"],
-              ["hạt","grains","whole"],["viên","pièces","pcs"],["giọt","gouttes","drops"],["khô","sec","dry"],
-              ["sữa","lait","milk"],["khoai","p.d.t","potatoes"],["vang","vin","wine"],["giấm","vinaigre","vinegar"],
-              ["dầu","huile","oil"],["bơ","beurre","butter"],["tấm","pâte","sheet"],["khuôn","moule","pan"],
+              ["bắp","chou","head"],["chai","bouteille","bottle"],["khay","plaque","tray"],["thanh","bâtons","sticks"],
+              ["nắm","poignée","handful"],["nửa","moitiés","halves"],["dải","bandes","strips"],["vụn","chapelure","crumbs"],
+              ["muối","sel","salt"],["nước","eau","water"],["kem","crème","cream"],["bột","farine","flour"],
+              ["đĩa","assiette","plate"],["gói","sachets","packets"],["hũ","pots","jars"],["ly","verres","glasses"],
+              ["lít","L","L"],["tờ","feuilles","sheets"],["ống","tubes","tubes"],["vỏ","zeste","zest"],
+              ["ớt","piment","chili"],["bộ","assortiment","set"],["ổ","pain","loaf"],["đế","fond","shell"],
+              ["mẻ","lot","batch"],["hạt","grains","whole"],["viên","pièces","pcs"],["giọt","gouttes","drops"],
+              ["khô","sec","dry"],["sữa","lait","milk"],["khoai","p.d.t","potatoes"],["vang","vin","wine"],
+              ["giấm","vinaigre","vinegar"],["dầu","huile","oil"],["bơ","beurre","butter"],["tấm","pâte","sheet"],
+              ["khuôn","moule","pan"],["lớn","grand","large"],["nhỏ","petit","small"],["vừa","moyen","medium"],
             ];
             let s = String(amt);
             const k = lang === "fr" ? 1 : 2;
-            for (const row of tbl) { if (s.includes(row[0])) s = s.split(row[0]).join(row[k]); }
+            const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            for (const row of tbl) {
+              const re = new RegExp("(?<![\\p{L}])" + escRe(row[0]) + "(?![\\p{L}])", "giu");
+              s = s.replace(re, row[k]);
+            }
+            if (lang === "fr") {
+              s = s.replace(/\btbsp\b/gi, "c. à s.").replace(/\btsp\b/gi, "c. à c.");
+            }
             return s;
           };
           const ingHtml = rec.ingredients.map((ing, idx) => {
