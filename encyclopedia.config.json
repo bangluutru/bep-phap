@@ -583,7 +583,7 @@
     {
       "id": "vol-10",
       "number": 10,
-      "status": "planned",
+      "status": "ready",
       "data_root": "data/volumes/vol-10",
       "assets_root": "assets/volumes/vol-10",
       "pdf_prefix": "bep_phap_vol10",
