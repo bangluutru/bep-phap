@@ -43,7 +43,7 @@
     "LOCAL_TRANSLATE_URL": "",
     "LOCAL_TRANSLATE_MODEL": "translategemma:4b",
     "DAILY_NEURON_SOFT_CAP": "9000",
-    "TURNSTILE_SITE_KEY": "",
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAGfF3Qs5QqaqmCib",
     "TURNSTILE_HOSTNAMES": "bepphap.chottoday.com,bep-phap.pages.dev"
   }
 }
